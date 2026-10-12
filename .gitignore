@@ -1,0 +1,12 @@
+# BEGIN collab
+/.collab/
+/.worktrees/
+code/.venv
+# END collab
+
+# Local application settings and generated caches
+/.claude/
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.pyc

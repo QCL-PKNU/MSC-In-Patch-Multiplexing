@@ -26,7 +26,7 @@ LIMIT_DEFAULTS = {"max_plan_rounds": 4, "max_code_rounds": 4,
 TOP_KEYS = {"schema_version", "name", "instructions", "language", "timezone", "environment",
             "shared_paths", "required_paths", "agents", "limits", "checks", "required_checks",
             "models", "max_cost_usd", "protected_paths", "test_patterns", "require_plan_approval",
-            "research_paths", "idle_timeout", "review_packet_bytes", "reuse_sessions"}
+            "research_paths", "idle_timeout", "review_packet_bytes", "reuse_sessions", "planning_watch"}
 CHECK_KEYS = {"id", "argv", "cwd", "timeout", "fixed_targets", "target_roots", "isolation"}
 
 
@@ -419,7 +419,13 @@ def _normalize(root, data):
     _require(packet_bytes >= 4096, 'review_packet_bytes must be at least 4096')
     reuse = data.get('reuse_sessions', True)
     _require(type(reuse) is bool, 'reuse_sessions must be boolean')
-    return {"schema_version": 1, "name": name, "instructions": instructions,
+    watch = {}
+    if "planning_watch" in data:
+        raw = data["planning_watch"]
+        _require(isinstance(raw, dict) and set(raw) == {"notify_interval"},
+                 "planning_watch needs exactly notify_interval")
+        watch["planning_watch"] = {"notify_interval": _positive_int(raw["notify_interval"], "planning_watch.notify_interval")}
+    return {**watch, "schema_version": 1, "name": name, "instructions": instructions,
             "language": language, "timezone": timezone, "environment": environment,
             "shared_paths": shared, "required_paths": required_paths, "agents": agents,
             "limits": limits, "checks": checks, "required_checks": list(required),

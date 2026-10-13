@@ -55,12 +55,19 @@ def proposal(project, options, overrides=None):
             'notice': 'Codex exec JSON currently omits actual model ID and USD cost. Unknown is not zero. '
                       'A cost cap bounds reported costs; Claude also receives --max-budget-usd. '
                       'Claude may report auxiliary helper models separately. No inference is used for discovery.'}
+    if "planning_watch" in project.data:
+        data["planning_watch"] = dict(project.data["planning_watch"])
     validate_settings(data, complete=False)
     data['sha256'] = canonical_hash(data)
     return data
 
 
 def validate_settings(data, complete=True):
+    if 'planning_watch' in data:
+        watch = data['planning_watch']
+        if (not isinstance(watch, dict) or set(watch) != {'notify_interval'}
+                or type(watch['notify_interval']) is not int or watch['notify_interval'] <= 0):
+            raise ValueError('planning_watch needs a positive notify_interval')
     if data.get('classification') != optimization.classification(data['limits']) or data.get('fast_mode') is not False:
         raise ValueError('Task classification must match confirmed limits; fast mode is disabled')
     models = data.get('models')

@@ -106,5 +106,8 @@
     "code/tools/**"
   ],
   "require_plan_approval": true,
-  "idle_timeout": 180
+  "idle_timeout": 180,
+  "planning_watch": {
+    "notify_interval": 1800
+  }
 }

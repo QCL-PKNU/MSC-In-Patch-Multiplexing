@@ -276,20 +276,22 @@ sys.exit(code)
 """
 
 
-def execute(argv, *, cwd, env, prompt, stdout, stderr, timeout, stop_file=None, lease_fd=None, idle_timeout=None):
+def execute(argv, *, cwd, env, prompt, stdout, stderr, timeout, stop_file=None, lease_fd=None, idle_timeout=None, progress=None, notice_interval=None):
     """No shell interpolation. Kill the entire child process group on interruption."""
     with tempfile.TemporaryFile(mode="w+", encoding="utf-8") as input_file, open(stdout, "w") as out, open(stderr, "w") as err:
         # A seekable input avoids pipe backpressure while the CLI starts up.
         # Retrying communicate(None) after a timeout can leave large input unsent.
         input_file.write(prompt)
         input_file.seek(0)
-        launched = [sys.executable, "-c", SUPERVISOR, str(stop_file) if stop_file else "", str(time.monotonic() + timeout), *argv] if lease_fd is not None else argv
+        launched = [sys.executable, "-c", SUPERVISOR, str(stop_file) if stop_file else "", str(time.monotonic() + timeout if timeout is not None else float("inf")), *argv] if lease_fd is not None else argv
         child = subprocess.Popen(launched, cwd=cwd, env=env, stdin=input_file,
                                  stdout=out, stderr=err, text=True, start_new_session=True,
                                  pass_fds=(lease_fd,) if lease_fd is not None else ())
         try:
-            deadline = time.monotonic() + timeout
-            last_output, last_size = time.monotonic(), 0
+            began = time.monotonic()
+            deadline = began + timeout if timeout is not None else float('inf')
+            next_notice = began + notice_interval if progress and notice_interval else float('inf')
+            last_output, last_size = began, 0
             while True:
                 if stop_file is not None and stop_file.exists():
                     raise RequestedStop("Stopped from the Codex control interface")
@@ -299,6 +301,11 @@ def execute(argv, *, cwd, env, prompt, stdout, stderr, timeout, stop_file=None, 
                 size = os.fstat(out.fileno()).st_size + os.fstat(err.fileno()).st_size
                 if size != last_size:
                     last_output, last_size = time.monotonic(), size
+                now = time.monotonic()
+                if now >= next_notice:
+                    progress({'elapsed_seconds': round(now - began, 3),
+                              'idle_seconds': round(now - last_output, 3), 'output_bytes': size})
+                    next_notice = now + notice_interval
                 if idle_timeout and time.monotonic() - last_output >= idle_timeout:
                     raise IdleTimeout(f'No CLI output for {idle_timeout} seconds')
                 try:
@@ -363,6 +370,22 @@ class CLI:
         self.execution_approval = execution_approval
         self.deadline = time.monotonic() + options["wall_timeout"]
 
+    def progress_notice(self, who, stage, call_id, attempt, item):
+        notice = dict(item, kind='long_running_planning', agent=who, stage=stage,
+                      call=call_id, attempt=attempt, timestamp=datetime.now(ZoneInfo(self.project.timezone)).isoformat(),
+                      reported_subtotal_usd=execution.reported_total(self.run_dir),
+                      cost_note='Reported subtotal excludes unreported and in-flight costs; unknown is not zero.',
+                      message='계획 작업이 계속 진행 중입니다. 시간·비용 상한으로 중단하지 않습니다. 필요하면 ./collab.sh stop으로 중단할 수 있습니다.')
+        with (self.run_dir / 'notifications.jsonl').open('a') as out:
+            out.write(json.dumps(notice, ensure_ascii=False) + '\n')
+        save(self.run_dir / 'latest-notification.json', notice)
+        print('collab notification: ' + json.dumps(notice, ensure_ascii=False), flush=True)
+        state_path = self.run_dir / 'state.json'
+        if state_path.exists():
+            state = json.loads(state_path.read_text())
+            state['latest_notification'] = notice
+            write_report(self.run_dir, state)
+
     def timeout(self, key):
         remaining = self.deadline - time.monotonic()
         if remaining <= 0:
@@ -375,6 +398,10 @@ class CLI:
             execution.verify_confirmation(approved, approved.get('sha256') if approved else None)
         except ValueError as exc:
             raise NeedsUser(str(exc)) from exc
+        watch = self.project.data.get('planning_watch')
+        if watch != approved.get('planning_watch'):
+            raise NeedsUser('Planning notification policy requires matching execution confirmation')
+        notify_only = bool(watch) and stage in {'plan', 'plan_review'}
         selected = approved['models'][who]
         cap = approved['max_cost_usd']
         folder = self.run_dir / f'call-{call_id:03d}-{who}-{stage}'
@@ -405,7 +432,7 @@ class CLI:
             if who == 'claude':
                 writing = stage == 'implement'
                 argv = [approved['cli'][who]['path'], '-p', '--model', selected['model'], '--effort', selected['effort'],
-                        '--output-format', 'stream-json', '--verbose', '--json-schema', json.dumps(schema),
+                        '--output-format', 'stream-json', '--verbose', '--include-partial-messages', '--json-schema', json.dumps(schema),
                         '--tools', 'Read,Glob,Grep,Edit,Write,Bash' if writing else 'Read,Glob,Grep',
                         '--allowedTools', claude_allowed(self.project, writing), '--permission-mode', 'dontAsk',
                         '--strict-mcp-config', '--mcp-config', '{"mcpServers":{}}',
@@ -440,8 +467,10 @@ class CLI:
             failure = None; idle = False; code = None
             try:
                 code = execute(argv, cwd=self.worktree, env=self.env, prompt=stdin, stdout=out, stderr=err,
-                               timeout=self.timeout('call_timeout'), stop_file=self.run_dir / 'STOP',
-                               lease_fd=self.lease_fd, idle_timeout=self.project.data['idle_timeout'])
+                               timeout=None if notify_only else self.timeout('call_timeout'), stop_file=self.run_dir / 'STOP',
+                               lease_fd=self.lease_fd, idle_timeout=None if notify_only else self.project.data['idle_timeout'],
+                               progress=(lambda item: self.progress_notice(who, stage, call_id, attempt, item)) if notify_only else None,
+                               notice_interval=watch['notify_interval'] if notify_only else None)
             except IdleTimeout as exc:
                 failure, idle = exc, True
             except subprocess.TimeoutExpired as exc:
@@ -738,7 +767,8 @@ class Workflow:
         self.checkpoint()
         try:
             while self.s["phase"] != "done":
-                if time.monotonic() - self.started > self.s["options"]["wall_timeout"]:
+                notify_only = bool(self.project.data.get('planning_watch')) and self.s['phase'] in {'plan', 'plan_review', 'await_plan_approval'}
+                if not notify_only and time.monotonic() - self.started > self.s["options"]["wall_timeout"]:
                     raise StopRun("Run time limit reached; resume explicitly to continue")
                 if (self.run_dir / "STOP").exists():
                     raise RequestedStop("Stopped from the Codex control interface")
@@ -988,6 +1018,13 @@ def write_report(folder, state):
                    f"보고 비용 상한: {model_settings['max_cost_usd']} USD (null은 미설정)",
                    '실제 Codex 모델 ID·달러 비용은 현재 CLI에서 미제공입니다. 요청값과 관측값은 usage.json에서 구분합니다.', '']
         lines[2:2] = header
+    watch = state.get('config', {}).get('planning_watch')
+    if watch:
+        lines += [f"계획·계획 검토: 호출/무출력/전체 시간에 의한 강제 중단 없음. {watch['notify_interval']}초마다 상태 알림. 비용 기록 유지.", ""]
+    notice_path = folder / 'latest-notification.json'
+    if notice_path.exists():
+        notice = json.loads(notice_path.read_text())
+        lines += ['## 최근 장시간 작업 알림', '', json.dumps(notice, ensure_ascii=False), '']
     records = execution.usage_records(folder)
     if records:
         lines += ['', '## 호출별 성능 관측', '',
@@ -1245,6 +1282,7 @@ def main(argv=None):
     resume.add_argument("run_id", nargs="?", default="latest")
     resume.add_argument("--max-plan-rounds", type=int)
     resume.add_argument("--max-code-rounds", type=int)
+    resume.add_argument("--call-timeout", type=int, help="Propose a new per-call time limit; requires execution confirmation before calling a model")
     resume.add_argument("--answer-file", "--feedback-file", dest="feedback_file", type=Path)
     resume.add_argument("--replan", action="store_true")
     resume.add_argument("--implement", action="store_true")
@@ -1298,6 +1336,8 @@ def main(argv=None):
             else:
                 result = {k: state.get(k) for k in ["id", "status", "phase", "task_class", "class_reason", "class_history", "plan_round", "code_round", "calls", "active_call", "worktree", "result_commit", "error", "pending_questions"]}
                 result["report"] = str(folder / "REPORT.md")
+                notice = folder / 'latest-notification.json'
+                result['latest_notification'] = json.loads(notice.read_text()) if notice.exists() else None
                 print(json.dumps(result, ensure_ascii=False, indent=2))
             return 0
         with lock(ROOT) as lease_fd:
@@ -1369,11 +1409,11 @@ def main(argv=None):
                 reopen_for_feedback(state, args.feedback_file.read_text() if args.feedback_file else None,
                                     replan=args.replan)
                 limits_changed = False
-                for key in ["max_plan_rounds", "max_code_rounds"]:
+                for key in ["max_plan_rounds", "max_code_rounds", "call_timeout"]:
                     value = getattr(args, key)
                     if value is not None:
                         if value <= 0:
-                            raise StopRun("Round limits must be positive")
+                            raise StopRun("Round/time limits must be positive")
                         limits_changed |= state['options'][key] != value
                         state["options"][key] = value
                 if limits_changed:
@@ -1384,7 +1424,7 @@ def main(argv=None):
                     execution_question(state)
                     save(folder / 'state.json', state)
                     write_report(folder, state)
-                    raise NeedsUser('Changed round limits require confirmation of the updated execution proposal')
+                    raise NeedsUser('Changed round/time limits require confirmation of the updated execution proposal')
                 if hashlib.sha256(state["task"].encode()).hexdigest() != state["task_sha256"]:
                     raise StopRun("Original task changed; create a new run instead")
                 (folder / "STOP").unlink(missing_ok=True)

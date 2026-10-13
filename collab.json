@@ -10,7 +10,8 @@
       "PYTHONPATH": "{worktree}/code/src",
       "MPLBACKEND": "Agg",
       "MPLCONFIGDIR": "{worktree}/.collab/matplotlib",
-      "PYTHONDONTWRITEBYTECODE": "1"
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "DISABLE_AUTOUPDATER": "1"
     },
     "path_prepend": [
       "{project}/code/.venv/bin"
@@ -24,7 +25,7 @@
     "code/.venv/bin/python"
   ],
   "agents": {
-    "claude": "claude",
+    "claude": "/root/document/.collab-tools/claude/2.1.287/claude",
     "codex": "codex"
   },
   "limits": {
@@ -75,12 +76,12 @@
   ],
   "models": {
     "claude": {
-      "model": "",
-      "effort": ""
+      "model": "claude-fable-5-1",
+      "effort": "xhigh"
     },
     "codex": {
-      "model": "",
-      "effort": ""
+      "model": "gpt-6-astra",
+      "effort": "xhigh"
     }
   },
   "max_cost_usd": null,

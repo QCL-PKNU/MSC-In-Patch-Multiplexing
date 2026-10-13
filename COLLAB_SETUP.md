@@ -18,8 +18,27 @@ Claude가 정리한 연구 환경과 알려진 오류는 기존 `SETUP_NOTES.md`
 간단·일반 작업은 최대 2라운드, 연구 작업은 기존 최대 4라운드이며, 미합의 상태에서 한도에
 도달하면 사용자에게 묻는다. Fast mode는 사용하지 않고 모델·effort와 필수 검사를 낮추지 않는다.
 
-모델 후보는 비워 두었다. 이번 업그레이드에서는 실제 모델 호출을 새로 실행하지 않았다.
-요청된 실제 연동 시험 1회는 별도 작은 프로젝트에 준비되어 있고, 모델·effort·비용 설정 확인을 기다린다.
+2026-10-13 사용자 요청에 따라 모델을 다음과 같이 명시적으로 고정했다.
+
+| 역할 | 모델 ID | 추론 강도 |
+|---|---|---|
+| Claude 계획·구현 | `claude-fable-5-1` | Extra high (`xhigh`) |
+| Codex 검토 | `gpt-6-astra` | Extra high (`xhigh`) |
+
+Fable 5.1은 요청된 Claude 후보 중 성능 최상위이고, Astra는 Codex 목록에서 성능 최상위다.
+목록 첫 번째인 GPT-6.1 Sol은 기본 추천 순서이며 성능 등급 순서가 아니므로 선택하지 않았다.
+두 모델의 목록 노출과 `xhigh` 지원을 CLI의 비추론 메타데이터 조회로 확인했다.
+이는 실제 추론 성공이나 과금 가능 여부의 검증은 아니다.
+
+Fable 5.1의 공식 최소 버전은 Claude Code 2.1.257이다. 협업용 안정판 **2.1.287**을
+`/root/document/.collab-tools/claude/2.1.287/claude`에 별도 설치하고 공식 SHA-256을 대조했다.
+`collab.json`의 `agents.claude`가 이 실행 파일을 가리킨다. 전역 CLI 2.1.159는 교체하지 않았고,
+협업 환경에는 `DISABLE_AUTOUPDATER=1`을 지정해 확인 중인 실행 파일이 자동 변경되지 않게 했다.
+다른 컴퓨터로 옮길 때 이 경로의 CLI도 준비하거나 해당 컴퓨터의 실행 파일 경로를 지정해야 한다.
+Codex CLI는 기존 **0.162.0-alpha.17.2**를 사용한다. 두 역할 모두 별칭·자동 모델 대체를 사용하지 않는다.
+
+요청된 실제 연동 시험 1회는 별도 작은 프로젝트에 준비되어 있다. 현재 실제 모델 호출은 0회이며,
+보고 비용 한도와 CLI의 미제공 정보 제한 확인이 남았다. 프로젝트의 `max_cost_usd`는 기존 `null`을 보존했다.
 현재 Codex CLI의 실제 모델 ID와 USD 비용 미제공 제한을 실행 전 설명하고 확인받는다.
 보고 비용 상한은 전체 청구액의 절대 상한이 아니다. 별도 VS Code Claude 대화는 이 실행기에 연결되지 않는다.
 Codex 채팅이 열려 있는 동안 운영하며 앱이 닫혀도 알림을 보내는 상시 서비스는 아니다.
@@ -42,3 +61,7 @@ IC 폐기율 0.154655 (30,931회). 복사본에서 측정한 참고용 값이며
 
 반영/보류 이유: `/root/document/codex-handoff/2026-10-12_claude_collab_review.md`의 결정 기록.
 검증 증거: `/root/document/codex-claude-collab/VALIDATION.md` 및 `validation/`.
+
+모델 선정 근거: [Claude Fable 5.1](https://platform.claude.com/docs/en/models/fable-5-1/overview),
+[Claude Code 모델·버전·effort](https://code.claude.com/docs/en/model-config),
+[OpenAI 공식 GPT-6 Astra 설명](https://developers.openai.com/api/docs/models/gpt-6-astra).

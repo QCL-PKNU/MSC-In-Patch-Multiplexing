@@ -31,9 +31,9 @@
   "limits": {
     "max_plan_rounds": 4,
     "max_code_rounds": 4,
-    "call_timeout": 900,
+    "call_timeout": null,
     "test_timeout": 300,
-    "wall_timeout": 7200
+    "wall_timeout": null
   },
   "checks": [
     {
@@ -69,6 +69,25 @@
       "isolation": "copy",
       "fixed_targets": [],
       "target_roots": []
+    },
+    {
+      "id": "controller",
+      "argv": [
+        "{controller_python}",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "{worktree}/collab/tests",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": ".",
+      "timeout": 60,
+      "isolation": "worktree",
+      "fixed_targets": [],
+      "target_roots": []
     }
   ],
   "required_checks": [
@@ -77,11 +96,11 @@
   "models": {
     "claude": {
       "model": "claude-fable-5-1",
-      "effort": "xhigh"
+      "effort": "high"
     },
     "codex": {
       "model": "gpt-6-astra",
-      "effort": "xhigh"
+      "effort": "high"
     }
   },
   "max_cost_usd": null,
@@ -106,8 +125,8 @@
     "code/tools/**"
   ],
   "require_plan_approval": true,
-  "idle_timeout": 180,
-  "planning_watch": {
+  "idle_timeout": null,
+  "continuation_watch": {
     "notify_interval": 1800
   }
 }

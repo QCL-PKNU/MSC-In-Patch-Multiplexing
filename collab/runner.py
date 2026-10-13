@@ -360,6 +360,24 @@ def numeric_result(sub, criteria):
     return comparisons
 
 
+def continuation_question(folder):
+    path = folder / 'continuation-request.json'
+    if not path.exists():
+        return None
+    request = json.loads(path.read_text())
+    if (folder / ('continuation-answer-' + request['request_id'] + '.json')).exists():
+        return None
+    return request
+
+
+def visible_questions(folder, state):
+    questions = [q for q in state.get('pending_questions', []) if q['stage'] != 'continuation']
+    pending = continuation_question(folder)
+    if pending:
+        questions.append(dict(pending, source='controller', stage='continuation'))
+    return questions
+
+
 class CLI:
     def __init__(self, root, worktree, run_dir, options, project=None, lease_fd=None, execution_approval=None):
         self.root, self.worktree, self.run_dir, self.options = root, worktree, run_dir, options
@@ -368,7 +386,8 @@ class CLI:
         self.lease_fd = lease_fd
         self.env = self.project.environment(worktree)
         self.execution_approval = execution_approval
-        self.deadline = time.monotonic() + options["wall_timeout"]
+        self.deadline = (time.monotonic() + options["wall_timeout"]
+                         if options["wall_timeout"] is not None else float("inf"))
 
     def progress_notice(self, who, stage, call_id, attempt, item):
         notice = dict(item, kind='long_running_planning', agent=who, stage=stage,
@@ -376,6 +395,17 @@ class CLI:
                       reported_subtotal_usd=execution.reported_total(self.run_dir),
                       cost_note='Reported subtotal excludes unreported and in-flight costs; unknown is not zero.',
                       message='계획 작업이 계속 진행 중입니다. 시간·비용 상한으로 중단하지 않습니다. 필요하면 ./collab.sh stop으로 중단할 수 있습니다.')
+        if self.project.data.get('continuation_watch'):
+            notice['kind'] = 'continuation_required'
+            notice['message'] = '장시간 작업입니다. 현재 상황을 사용자에게 알리고 속행 여부를 물으세요. 현재 호출은 완료할 수 있지만 답변 전 다음 단계는 시작하지 않습니다.'
+            pending = continuation_question(self.run_dir)
+            if pending is None:
+                pending = dict(request_id=uuid.uuid4().hex,
+                    question='장시간 작업을 계속할까요?',
+                    reason=f"{who}/{stage} #{call_id}: 경과 {item['elapsed_seconds']}초, 마지막 출력 이후 {item['idle_seconds']}초, 출력 {item['output_bytes']} bytes. 보고 비용 ${notice['reported_subtotal_usd']:.6f} (진행 중·미보고 비용 제외).",
+                    options=['계속', '중단'])
+                save(self.run_dir / 'continuation-request.json', pending)
+            notice['request_id'] = pending['request_id']
         with (self.run_dir / 'notifications.jsonl').open('a') as out:
             out.write(json.dumps(notice, ensure_ascii=False) + '\n')
         save(self.run_dir / 'latest-notification.json', notice)
@@ -390,7 +420,10 @@ class CLI:
         remaining = self.deadline - time.monotonic()
         if remaining <= 0:
             raise StopRun("Run time limit reached")
-        return min(self.options[key], remaining)
+        value = self.options[key]
+        if value is None:
+            return None if math.isinf(remaining) else remaining
+        return min(value, remaining)
 
     def call(self, who, stage, prompt, schema, call_id):
         approved = self.execution_approval
@@ -402,6 +435,10 @@ class CLI:
         if watch != approved.get('planning_watch'):
             raise NeedsUser('Planning notification policy requires matching execution confirmation')
         notify_only = bool(watch) and stage in {'plan', 'plan_review'}
+        continuation = self.project.data.get('continuation_watch')
+        if continuation != approved.get('continuation_watch'):
+            raise NeedsUser('Continuation policy requires matching execution confirmation')
+        notifications = continuation or (watch if notify_only else None)
         selected = approved['models'][who]
         cap = approved['max_cost_usd']
         folder = self.run_dir / f'call-{call_id:03d}-{who}-{stage}'
@@ -423,6 +460,8 @@ class CLI:
         payload = delta if resuming else prompt
         out, err = folder / 'stdout.log', folder / 'stderr.log'
         for attempt in (1, 2):
+            if continuation_question(self.run_dir):
+                raise NeedsUser('A user continuation answer is required before another model attempt')
             if execution.fingerprint(self.agents[who], self.env, self.root) != approved['cli'][who]:
                 raise NeedsUser(f'{who} CLI path, version or binary changed after confirmation')
             remaining = None if cap is None else cap - execution.reported_total(self.run_dir)
@@ -469,8 +508,8 @@ class CLI:
                 code = execute(argv, cwd=self.worktree, env=self.env, prompt=stdin, stdout=out, stderr=err,
                                timeout=None if notify_only else self.timeout('call_timeout'), stop_file=self.run_dir / 'STOP',
                                lease_fd=self.lease_fd, idle_timeout=None if notify_only else self.project.data['idle_timeout'],
-                               progress=(lambda item: self.progress_notice(who, stage, call_id, attempt, item)) if notify_only else None,
-                               notice_interval=watch['notify_interval'] if notify_only else None)
+                               progress=(lambda item: self.progress_notice(who, stage, call_id, attempt, item)) if notifications else None,
+                               notice_interval=notifications['notify_interval'] if notifications else None)
             except IdleTimeout as exc:
                 failure, idle = exc, True
             except subprocess.TimeoutExpired as exc:
@@ -768,7 +807,11 @@ class Workflow:
         try:
             while self.s["phase"] != "done":
                 notify_only = bool(self.project.data.get('planning_watch')) and self.s['phase'] in {'plan', 'plan_review', 'await_plan_approval'}
-                if not notify_only and time.monotonic() - self.started > self.s["options"]["wall_timeout"]:
+                pending = continuation_question(self.run_dir)
+                if pending:
+                    self.ask('controller', 'continuation', [pending])
+                wall = self.s['options']['wall_timeout']
+                if not notify_only and wall is not None and time.monotonic() - self.started > wall:
                     raise StopRun("Run time limit reached; resume explicitly to continue")
                 if (self.run_dir / "STOP").exists():
                     raise RequestedStop("Stopped from the Codex control interface")
@@ -1021,6 +1064,9 @@ def write_report(folder, state):
     watch = state.get('config', {}).get('planning_watch')
     if watch:
         lines += [f"계획·계획 검토: 호출/무출력/전체 시간에 의한 강제 중단 없음. {watch['notify_interval']}초마다 상태 알림. 비용 기록 유지.", ""]
+    continuation = state.get('config', {}).get('continuation_watch')
+    if continuation:
+        lines += [f"모든 모델 단계: {continuation['notify_interval']}초마다 진행 상황과 속행 여부 확인. 답변 전 다음 단계 시작 금지.", '']
     notice_path = folder / 'latest-notification.json'
     if notice_path.exists():
         notice = json.loads(notice_path.read_text())
@@ -1039,7 +1085,7 @@ def write_report(folder, state):
     if state.get("active_call"):
         a = state["active_call"]
         lines += [f"현재 호출: {a['agent']} / {a['stage']} / #{a['number']}", ""]
-    for q in state.get("pending_questions", []):
+    for q in visible_questions(folder, state):
         lines += [f"## 사용자 판단 필요 ({q['source']} · {q['stage']})", "", q["question"], "", q["reason"], ""]
         lines += [f"- {x}" for x in q["options"]] + [""]
     if state.get("user_clarifications"):
@@ -1213,7 +1259,8 @@ def cli_check(root, ids, targets):
     base = root / ".collab/checks" / datetime.now(ZoneInfo(project.timezone)).strftime("%Y%m%d-%H%M%S-%f")
     protected_before = policy.snapshot(root, project.data['protected_paths'], project.shared_paths)
     base.mkdir(parents=True)
-    deadline = time.monotonic() + project.limits["wall_timeout"]
+    deadline = (time.monotonic() + project.limits["wall_timeout"]
+                if project.limits["wall_timeout"] is not None else float("inf"))
     overall = 0
     for command in commands:
         sub = base / command["id"]
@@ -1290,6 +1337,10 @@ def main(argv=None):
     settings = commands.add_parser('execution', help='Display or prepare run-specific model settings without model calls')
     settings.add_argument('run_id', nargs='?', default='latest')
     settings.add_argument('--settings-file', type=Path)
+    proceed = commands.add_parser('continue', help='Record an actual user decision for the displayed long-running request; does not launch models')
+    proceed.add_argument('run_id', nargs='?', default='latest')
+    proceed.add_argument('--request-id', required=True)
+    proceed.add_argument('--answer-file', type=Path, required=True)
     for name in ["status", "report", "questions", "stop"]:
         command = commands.add_parser(name)
         command.add_argument("run_id", nargs="?", default="latest")
@@ -1299,6 +1350,18 @@ def main(argv=None):
     commands.add_parser("doctor", help="Diagnose configuration and prerequisites")
     args = parser.parse_args(argv)
     try:
+        if args.command == 'continue':
+            folder, state = find_run(ROOT, args.run_id)
+            pending = continuation_question(folder)
+            if not pending or pending['request_id'] != args.request_id:
+                raise StopRun('No matching pending continuation request')
+            answer = args.answer_file.read_text().strip()
+            if not answer:
+                raise StopRun('An actual user answer is required')
+            save(folder / ('continuation-answer-' + pending['request_id'] + '.json'),
+                 dict(request=pending, answer=answer, decision='continue', timestamp=datetime.now().astimezone().isoformat()))
+            print('Continuation answer recorded. No model launched. If the controller has exited, resume explicitly.')
+            return 0
         if args.command == "doctor":
             return doctor(ROOT)
         if args.command == "check":
@@ -1329,12 +1392,13 @@ def main(argv=None):
             if args.command == "report":
                 print((folder / "REPORT.md").read_text())
             elif args.command == "questions":
-                print(json.dumps(state.get("pending_questions", []), ensure_ascii=False, indent=2))
+                print(json.dumps(visible_questions(folder, state), ensure_ascii=False, indent=2))
             elif args.command == "stop":
                 (folder / "STOP").write_text("Operator requested stop\n")
                 print(f"Stop requested: {state['id']}")
             else:
                 result = {k: state.get(k) for k in ["id", "status", "phase", "task_class", "class_reason", "class_history", "plan_round", "code_round", "calls", "active_call", "worktree", "result_commit", "error", "pending_questions"]}
+                result["pending_questions"] = visible_questions(folder, state)
                 result["report"] = str(folder / "REPORT.md")
                 notice = folder / 'latest-notification.json'
                 result['latest_notification'] = json.loads(notice.read_text()) if notice.exists() else None
@@ -1396,6 +1460,9 @@ def main(argv=None):
                     write_report(folder, state)
                 if not state.get('execution_approval'):
                     raise NeedsUser('Use execution --settings-file, then resume --confirm-execution HASH after actual user confirmation')
+                state['pending_questions'] = visible_questions(folder, state)
+                if any(q['stage'] == 'continuation' for q in state['pending_questions']):
+                    raise NeedsUser('Answer the long-running request via continue --request-id ... --answer-file ..., or stop')
                 if args.implement and state['phase'] == 'await_plan_approval':
                     approve_plan(state)
                 if state["status"] == "planned" and args.implement:

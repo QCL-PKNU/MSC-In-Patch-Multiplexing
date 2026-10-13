@@ -26,7 +26,7 @@ LIMIT_DEFAULTS = {"max_plan_rounds": 4, "max_code_rounds": 4,
 TOP_KEYS = {"schema_version", "name", "instructions", "language", "timezone", "environment",
             "shared_paths", "required_paths", "agents", "limits", "checks", "required_checks",
             "models", "max_cost_usd", "protected_paths", "test_patterns", "require_plan_approval",
-            "research_paths", "idle_timeout", "review_packet_bytes", "reuse_sessions", "planning_watch"}
+            "research_paths", "idle_timeout", "review_packet_bytes", "reuse_sessions", "planning_watch", "continuation_watch"}
 CHECK_KEYS = {"id", "argv", "cwd", "timeout", "fixed_targets", "target_roots", "isolation"}
 
 
@@ -381,7 +381,8 @@ def _normalize(root, data):
     limits = dict(LIMIT_DEFAULTS)
     for key in LIMIT_DEFAULTS:
         if key in limits_raw:
-            limits[key] = _positive_int(limits_raw[key], f"limits.{key}")
+            limits[key] = (None if key in {"call_timeout", "wall_timeout"} and limits_raw[key] is None
+                           else _positive_int(limits_raw[key], f"limits.{key}"))
 
     checks_raw = data.get("checks")
     _require(isinstance(checks_raw, list) and checks_raw, "checks must be a nonempty list")
@@ -414,7 +415,9 @@ def _normalize(root, data):
     cost = data.get("max_cost_usd")
     _require(cost is None or (type(cost) in (int, float) and math.isfinite(cost) and cost > 0),
              "max_cost_usd must be null or a positive finite number")
-    idle = _positive_int(data.get("idle_timeout", 180), "idle_timeout")
+    idle = data.get("idle_timeout", 180)
+    if idle is not None:
+        idle = _positive_int(idle, "idle_timeout")
     packet_bytes = _positive_int(data.get('review_packet_bytes', 100_000), 'review_packet_bytes')
     _require(packet_bytes >= 4096, 'review_packet_bytes must be at least 4096')
     reuse = data.get('reuse_sessions', True)
@@ -425,6 +428,11 @@ def _normalize(root, data):
         _require(isinstance(raw, dict) and set(raw) == {"notify_interval"},
                  "planning_watch needs exactly notify_interval")
         watch["planning_watch"] = {"notify_interval": _positive_int(raw["notify_interval"], "planning_watch.notify_interval")}
+    if "continuation_watch" in data:
+        raw = data["continuation_watch"]
+        _require(isinstance(raw, dict) and set(raw) == {"notify_interval"},
+                 "continuation_watch needs exactly notify_interval")
+        watch["continuation_watch"] = {"notify_interval": _positive_int(raw["notify_interval"], "continuation_watch.notify_interval")}
     return {**watch, "schema_version": 1, "name": name, "instructions": instructions,
             "language": language, "timezone": timezone, "environment": environment,
             "shared_paths": shared, "required_paths": required_paths, "agents": agents,

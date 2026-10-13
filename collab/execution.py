@@ -7,6 +7,11 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import importlib.util
+
+_spec = importlib.util.spec_from_file_location('collab_optimization', Path(__file__).with_name('optimization.py'))
+optimization = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(optimization)
 
 
 def fingerprint(program, env, root):
@@ -43,6 +48,8 @@ def proposal(project, options, overrides=None):
             'allow_unknown_cost': overrides.get('allow_unknown_cost', False),
             'allow_unverified_codex_model': overrides.get('allow_unverified_codex_model', False),
             'limits': dict(options),
+            'classification': optimization.classification(options),
+            'fast_mode': False,
             'cli': {who: fingerprint(program, project.environment(project.root), project.root)
                     for who, program in project.agents.items()},
             'notice': 'Codex exec JSON currently omits actual model ID and USD cost. Unknown is not zero. '
@@ -54,6 +61,8 @@ def proposal(project, options, overrides=None):
 
 
 def validate_settings(data, complete=True):
+    if data.get('classification') != optimization.classification(data['limits']) or data.get('fast_mode') is not False:
+        raise ValueError('Task classification must match confirmed limits; fast mode is disabled')
     models = data.get('models')
     if not isinstance(models, dict) or set(models) != {'claude', 'codex'}:
         raise ValueError('Both Claude and Codex model settings are required')
@@ -90,11 +99,12 @@ def verify_confirmation(data, expected_hash):
 
 
 def observed(events, who):
-    models, usages, cost, auxiliary = set(), [], None, {}
+    models, init_models, usages, cost, auxiliary = set(), set(), [], None, {}
     for event in events:
         model = event.get('model')
         if isinstance(model, str):
             models.add(model)
+            if event.get('type') == 'system': init_models.add(model)
         # Claude assistant events can expose a provider-remapped primary model.
         message = event.get('message')
         if isinstance(message, dict) and isinstance(message.get('model'), str):
@@ -107,7 +117,17 @@ def observed(events, who):
                 cost = value
             auxiliary = event.get('modelUsage', {})
     return {'actual_models': sorted(models), 'reported_cost_usd': cost,
-            'usage': usages[-1] if usages else None, 'model_usage': auxiliary}
+            'init_models': sorted(init_models), 'usage': usages[-1] if usages else None, 'model_usage': auxiliary}
+
+
+def models_match(who, selected, metadata):
+    actual = metadata['actual_models']
+    if who != 'claude': return not actual or all(m == selected for m in actual)
+    # Claude init includes the explicitly selected context suffix, assistant messages omit it.
+    # Keep init exact: selecting the base ID never silently opts into a [1m] variant.
+    allowed = {selected}
+    if selected.endswith('[1m]'): allowed.add(selected[:-4])
+    return metadata['init_models'] == [selected] and all(m in allowed for m in actual)
 
 
 def usage_records(folder):

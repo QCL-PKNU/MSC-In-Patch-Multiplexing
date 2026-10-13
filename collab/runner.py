@@ -37,7 +37,7 @@ _project = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_project)
 Project = _project.Project
 ConfigError = _project.ConfigError
-for _name in ("execution", "policy"):
+for _name in ("execution", "policy", "optimization"):
     _module_spec = importlib.util.spec_from_file_location("collab_" + _name, Path(__file__).with_name(_name + ".py"))
     _module = importlib.util.module_from_spec(_module_spec)
     _module_spec.loader.exec_module(_module)
@@ -50,7 +50,7 @@ BOOL = {"type": "boolean"}
 # recorded hash and either the original root or the worktree rejects resume. Absent
 # files are pinned as None so that a later addition is also detected.
 PROTECTED = ("collab.json", "collab.sh", "collab/runner.py", "collab/project.py",
-             "collab/execution.py", "collab/policy.py", "collab/magicstate_checks.py",
+             "collab/execution.py", "collab/policy.py", "collab/magicstate_checks.py", "collab/optimization.py",
              "collab/WORKFLOW.md", "collab/manifest.json", "AGENTS.md", "CLAUDE.md", ".gitignore")
 
 
@@ -376,103 +376,142 @@ class CLI:
         except ValueError as exc:
             raise NeedsUser(str(exc)) from exc
         selected = approved['models'][who]
-        if execution.fingerprint(self.agents[who], self.env, self.root) != approved['cli'][who]:
-            raise NeedsUser(f'{who} CLI path, version or binary changed after confirmation')
         cap = approved['max_cost_usd']
-        remaining_budget = None if cap is None else cap - execution.reported_total(self.run_dir)
-        if remaining_budget is not None and remaining_budget <= 0:
-            raise NeedsUser('Reported cost limit reached; explicit budget confirmation is required')
-        folder = self.run_dir / f"call-{call_id:03d}-{who}-{stage}"
+        folder = self.run_dir / f'call-{call_id:03d}-{who}-{stage}'
         folder.mkdir()
-        (folder / "prompt.txt").write_text(prompt)
-        save(folder / "schema.json", schema)
-        out, err = folder / "stdout.log", folder / "stderr.log"
-        if who == "claude":
-            writing = stage == "implement"
-            toolset = "Read,Glob,Grep,Edit,Write,Bash" if writing else "Read,Glob,Grep"
-            allowed = claude_allowed(self.project, writing)
-            argv = [approved['cli'][who]['path'], "-p", "--model", selected['model'], "--effort", selected['effort'],
-                    "--output-format", "stream-json", "--verbose", "--json-schema", json.dumps(schema),
-                    "--tools", toolset, "--allowedTools", allowed, "--permission-mode", "dontAsk",
-                    "--no-session-persistence", "--strict-mcp-config", "--mcp-config", '{"mcpServers":{}}',
-                    "--disable-slash-commands", "--setting-sources", ""]
-            if remaining_budget is not None:
-                argv += ['--max-budget-usd', str(remaining_budget)]
-        else:
-            argv = [approved['cli'][who]['path'], "--no-daemon", "-a", "never", "exec", "--sandbox", "read-only",
-                    '--model', selected['model'], '-c', 'model_reasoning_effort=' + json.dumps(selected['effort']),
-                    "--ephemeral", "--json", "--output-schema", str(folder / "schema.json"),
-                    "--output-last-message", str(folder / "answer.json"), "-"]
-        save(folder / "command.json", argv)
+        (folder / 'prompt-full.txt').write_text(prompt)
+        save(folder / 'schema.json', schema)
+        sessions = optimization.read_sessions(self.run_dir)
+        key = who + ':' + stage
+        prior = sessions.pop(key, None)
+        # Invalidate before starting: a crash or partial response must never leave a resumable cache entry.
+        optimization.write_sessions(self.run_dir, sessions)
+        binding = optimization.session_binding(who, stage, self.worktree, approved, schema)
+        delta = None
+        if (self.project.data['reuse_sessions'] and prior and prior.get('binding') == binding
+                and optimization.valid_id(prior.get('id'))):
+            delta = optimization.continuation(prompt, prior['prompt'])
+        resuming = delta is not None
+        sid = prior['id'] if resuming else str(uuid.uuid4()) if who == 'claude' else None
+        payload = delta if resuming else prompt
+        out, err = folder / 'stdout.log', folder / 'stderr.log'
         for attempt in (1, 2):
+            if execution.fingerprint(self.agents[who], self.env, self.root) != approved['cli'][who]:
+                raise NeedsUser(f'{who} CLI path, version or binary changed after confirmation')
+            remaining = None if cap is None else cap - execution.reported_total(self.run_dir)
+            if remaining is not None and remaining <= 0:
+                raise NeedsUser('Reported cost limit reached; explicit budget confirmation is required')
+            stdin = payload
+            if who == 'claude':
+                writing = stage == 'implement'
+                argv = [approved['cli'][who]['path'], '-p', '--model', selected['model'], '--effort', selected['effort'],
+                        '--output-format', 'stream-json', '--verbose', '--json-schema', json.dumps(schema),
+                        '--tools', 'Read,Glob,Grep,Edit,Write,Bash' if writing else 'Read,Glob,Grep',
+                        '--allowedTools', claude_allowed(self.project, writing), '--permission-mode', 'dontAsk',
+                        '--strict-mcp-config', '--mcp-config', '{"mcpServers":{}}',
+                        '--disable-slash-commands', '--setting-sources', '', '--settings', '{"fastMode":false}']
+                if self.project.data['reuse_sessions']:
+                    argv += ['--resume' if resuming else '--session-id', sid]
+                else:
+                    argv += ['--no-session-persistence']
+                if remaining is not None: argv += ['--max-budget-usd', str(remaining)]
+                if resuming:
+                    # Avoid the reported Claude print+resume+stdin hang. Large payloads use a readable artifact.
+                    argument = payload
+                    if len(payload.encode()) > 60_000:
+                        path = folder / f'resume-input-{attempt}.txt'; path.write_text(payload)
+                        argument = f'Read the continuation instructions and updated task data from this file, then complete this same stage: {path}'
+                    argv += ['--', argument]
+                    stdin = ''
+            else:
+                argv = [approved['cli'][who]['path'], '--no-daemon', '-a', 'never', 'exec', '--sandbox', 'read-only']
+                if resuming: argv += ['resume', sid]
+                argv += ['--model', selected['model'], '-c', 'model_reasoning_effort=' + json.dumps(selected['effort']),
+                         '-c', 'service_tier="default"', '--disable', 'fast_mode', '--disable', 'ultrafast_mode',
+                         '--json', '--output-schema', str(folder / 'schema.json'),
+                         '--output-last-message', str(folder / 'answer.json')]
+                if not self.project.data['reuse_sessions']: argv += ['--ephemeral']
+                argv += ['-']
+            save(folder / ('command.json' if attempt == 1 else 'retry-command.json'), argv)
+            (folder / ('prompt.txt' if attempt == 1 else 'retry-prompt.txt')).write_text(payload)
+            (folder / 'answer.json').unlink(missing_ok=True)
             before = digest(self.worktree)
-            retry = False
+            began = time.monotonic()
+            failure = None; idle = False; code = None
             try:
-                code = execute(argv, cwd=self.worktree, env=self.env, prompt=prompt, stdout=out,
-                               stderr=err, timeout=self.timeout("call_timeout"), stop_file=self.run_dir / "STOP",
+                code = execute(argv, cwd=self.worktree, env=self.env, prompt=stdin, stdout=out, stderr=err,
+                               timeout=self.timeout('call_timeout'), stop_file=self.run_dir / 'STOP',
                                lease_fd=self.lease_fd, idle_timeout=self.project.data['idle_timeout'])
-            except IdleTimeout:
-                # Retrying an edit could duplicate side effects. Only an unchanged read-only stage retries.
-                if stage == 'implement' or attempt == 2 or digest(self.worktree) != before:
-                    raise
-                retry = True
+            except IdleTimeout as exc:
+                failure, idle = exc, True
             except subprocess.TimeoutExpired as exc:
-                raise StopRun(f"{who} {stage} timed out; resume to retry. Logs: {folder}") from exc
+                failure = StopRun(f'{who} {stage} timed out; inspect {folder}')
             finally:
                 events = []
                 for line in out.read_text().splitlines() if out.exists() else []:
                     try:
                         event = json.loads(line)
-                        if isinstance(event, dict):
-                            events.append(event)
+                        if isinstance(event, dict): events.append(event)
                     except ValueError:
                         pass
-                metadata = execution.observed(events, who)
+                metadata = dict(execution.observed(events, who), **optimization.telemetry(events, who))
                 execution.record_usage(self.run_dir, dict(metadata, agent=who, stage=stage, call=call_id,
-                    attempt=attempt, requested_model=selected['model'], effort=selected['effort'],
-                    cli=approved['cli'][who]))
+                    attempt=attempt, requested_model=selected['model'], effort=selected['effort'], cli=approved['cli'][who],
+                    elapsed_seconds=round(time.monotonic() - began, 3), resumed=resuming,
+                    requested_session_id=sid, prompt_bytes=len(payload.encode()), full_prompt_bytes=len(prompt.encode())))
             actual = metadata['actual_models']
             if execution.fingerprint(self.agents[who], self.env, self.root) != approved['cli'][who]:
                 raise NeedsUser('CLI changed during the call; result not accepted')
-            if actual and any(m != selected['model'] for m in actual):
+            if actual and not execution.models_match(who, selected['model'], metadata):
                 raise NeedsUser(f'Actual {who} model differs from confirmation: {actual}')
+            observed_usage = metadata.get('usage') or {}
+            if observed_usage.get('speed') in ('fast', 'ultrafast') or observed_usage.get('service_tier') in ('priority', 'fast', 'ultrafast'):
+                raise NeedsUser('CLI reported fast/priority service despite the disabled setting; result not accepted')
             if cap is not None and execution.reported_total(self.run_dir) > cap:
                 raise NeedsUser('Reported cost exceeded the confirmed budget')
-            if not retry:
-                break
-            with (self.run_dir / 'events.log').open('a') as log:
-                log.write(f'Idle timeout: retrying unchanged read-only {who}/{stage} once\n')
-            out.rename(folder / 'stdout-attempt-01.log')
-            err.rename(folder / 'stderr-attempt-01.log')
-            if execution.fingerprint(self.agents[who], self.env, self.root) != approved['cli'][who]:
-                raise NeedsUser('CLI changed before retry')
-            if remaining_budget is not None:
-                remaining_budget = cap - execution.reported_total(self.run_dir)
-                if remaining_budget <= 0:
-                    raise NeedsUser('Reported cost limit reached before retry')
-                if who == 'claude':
-                    argv[argv.index('--max-budget-usd') + 1] = str(remaining_budget)
-            save(folder / 'retry-command.json', argv)
-        if code:
-            raise StopRun(f"{who} exited {code}; inspect {folder}")
-        try:
-            if who == "claude":
-                if not actual:
-                    raise NeedsUser('Claude did not report the actual primary model; result not accepted')
-                results = [event for event in events if event.get("type") == "result"]
-                if not results:
-                    raise StopRun(f"Claude returned no final result; inspect {folder}")
-                envelope = results[-1]
-                if envelope.get("is_error") or envelope.get("subtype") != "success":
-                    raise StopRun(f"Claude did not finish successfully; inspect {folder}")
-                answer = envelope.get("structured_output")
-            else:
-                answer = json.loads((folder / "answer.json").read_text())
-            validate(answer, schema)
-        except (ValueError, OSError) as exc:
-            raise StopRun(f"Invalid/missing {who} response; inspect {folder}: {exc}") from exc
-        save(folder / "answer.json", answer)
-        return answer
+            if not failure:
+                try:
+                    if code: raise StopRun(f'{who} exited {code}; inspect {folder}')
+                    if who == 'claude':
+                        if not actual: raise NeedsUser('Claude did not report the actual primary model; result not accepted')
+                        results = [e for e in events if e.get('type') == 'result']
+                        if not results or results[-1].get('is_error') or results[-1].get('subtype') != 'success':
+                            raise StopRun(f'Claude did not finish successfully; inspect {folder}')
+                        answer = results[-1].get('structured_output')
+                    else:
+                        answer = json.loads((folder / 'answer.json').read_text())
+                    validate(answer, schema)
+                    observed_id = metadata['session_id']
+                    if resuming and observed_id != sid:
+                        raise StopRun('Resumed CLI did not report the expected session ID')
+                    if who == 'claude' and observed_id and observed_id != sid:
+                        raise StopRun('Claude session ID differs from the requested session')
+                except NeedsUser:
+                    raise
+                except (StopRun, OSError, ValueError) as exc:
+                    failure = StopRun(str(exc))
+            unchanged = digest(self.worktree) == before
+            if failure:
+                # One full-context fallback only. Never repeat an implementation with partial file edits.
+                safe_retry = attempt == 1 and unchanged and (resuming or (idle and stage != 'implement'))
+                if not safe_retry: raise failure
+                reason = 'session continuation failed' if resuming else 'idle timeout'
+                with (self.run_dir / 'events.log').open('a') as log:
+                    log.write(f'{reason}: retrying {who}/{stage} once with a fresh session and full context\n')
+                if out.exists(): out.rename(folder / 'stdout-attempt-01.log')
+                if err.exists(): err.rename(folder / 'stderr-attempt-01.log')
+                resuming, payload = False, prompt
+                sid = str(uuid.uuid4()) if who == 'claude' else None
+                continue
+            if stage != 'implement' and not unchanged:
+                raise StopRun('A planning/review call modified files; session not retained')
+            observed_id = metadata['session_id']
+            if self.project.data['reuse_sessions'] and optimization.valid_id(observed_id):
+                sessions[key] = {'id': observed_id, 'binding': binding, 'prompt': prompt, 'last_call': call_id}
+                optimization.write_sessions(self.run_dir, sessions)
+            save(folder / 'answer.json', answer)
+            return answer
+        raise StopRun('No valid response after the bounded retry')
 
     def verify(self, plan, round_number):
         """Run every compiled command (required + requested); pass only if ALL pass."""
@@ -529,6 +568,8 @@ class Workflow:
         records = execution.usage_records(self.run_dir)
         self.s['costs'] = {'reported_subtotal_usd': execution.reported_total(self.run_dir),
                            'unknown_cost_calls': sum(x.get('reported_cost_usd') is None for x in records)}
+        self.s['sessions'] = {k: {'id': v['id'], 'last_call': v['last_call']}
+                              for k, v in optimization.read_sessions(self.run_dir).items()}
         save(self.run_dir / "state.json", self.s)
         write_report(self.run_dir, self.s)
 
@@ -557,6 +598,10 @@ class Workflow:
                    "implementation_report": self.s.get("report"),
                    "previous_code_review": self.s.get("code_review"), "check_results": self.s.get("tests")}
         context["previous_controller_feedback"] = self.s.get("controller_feedback")
+        context['task_classification'] = optimization.classification(self.s['options'])
+        if stage in ('plan_review', 'code_review'):
+            context['review_packet'] = optimization.packet(self.worktree, self.s['base'], stage,
+                self.run_dir, self.s['calls'], execution.usage_records(self.run_dir), self.project.data['review_packet_bytes'])
         context['project_rules'] = {name: (self.worktree / name).read_text()
                                     for name in ('AGENTS.md', 'CLAUDE.md', 'collab/WORKFLOW.md')
                                     if (self.worktree / name).is_file()}
@@ -589,9 +634,13 @@ class Workflow:
         self.check_worktree()
         before = digest(self.worktree)
         try:
-            answer = self.provider.call(who, stage, self.prompt(stage), schema, self.s["calls"])
-        finally:
-            self.check_worktree()
+            try:
+                answer = self.provider.call(who, stage, self.prompt(stage), schema, self.s["calls"])
+            finally:
+                self.check_worktree()
+        except BaseException:
+            optimization.write_sessions(self.run_dir, {})
+            raise
         if git(self.worktree, "rev-parse", "HEAD") != self.s.get("agent_head", self.s["base"]):
             raise StopRun("An agent changed Git history; inspect the worktree before resuming")
         self.check_worktree()
@@ -608,10 +657,47 @@ class Workflow:
         for base in (self.root, self.worktree):
             if protected_hashes(base) != self.s["protected"]:
                 raise StopRun("Controller or configuration files changed; inspect before resuming")
+        if self.s.get('research_restart_required'):
+            raise NeedsUser('Research-class changes were made before confirmation. Inspect/restore the tree and start a research run; result cannot be adopted')
+        if self.s['task_class'] != 'research':
+            touched = [p for p in optimization.paths_changed(self.worktree, self.s['base'])
+                       if policy.matches(p, self.project.data['research_paths'] + self.project.data['protected_paths'])]
+            for base, key in ((self.root, 'original_data'), (self.worktree, 'worktree_data')):
+                touched += policy.changed(self.s[key], policy.snapshot(base, self.project.data['protected_paths'], self.project.shared_paths))
+            if touched:
+                self.promote_research('Implementation touched research/protected paths: ' + ', '.join(sorted(set(touched))[:12]), after_implementation=True)
         try:
             policy.check_protections(self.root, self.worktree, self.s, self.project)
         except ValueError as exc:
             raise StopRun(str(exc)) from exc
+
+    def promote_research(self, reason, after_implementation=False):
+        previous = self.s['task_class']
+        if previous == 'research': return
+        self.s.setdefault('class_history', []).append({'from': previous, 'to': 'research', 'reason': reason})
+        self.s['task_class'] = 'research'; self.s['class_reason'] = reason
+        self.s['options'].update(task_class='research', class_reason=reason)
+        for key in ('max_plan_rounds', 'max_code_rounds'):
+            self.s['options'][key] = max(self.s['options'][key], self.project.limits[key])
+        self.s.pop('user_plan_approval', None)
+        self.s.pop('agreed_plan_sha256', None)
+        optimization.write_sessions(self.run_dir, {})
+        previous_settings = self.s.pop('execution_approval', None) or self.s.get('execution_proposal')
+        if previous_settings:
+            overrides = {k: previous_settings[k] for k in ('models', 'max_cost_usd', 'allow_unknown_cost', 'allow_unverified_codex_model')}
+            self.s['execution_proposal'] = execution.proposal(self.project, self.s['options'], overrides)
+        if after_implementation:
+            self.s['research_restart_required'] = True
+            self.s['phase'] = 'await_research_restart'
+            questions = [{'source': 'controller', 'stage': 'classification',
+                'question': '연구/보호 경로 변경을 감지해 research로 승격했습니다. 변경을 검토하고 복원하거나 새 research 작업으로 시작해 주세요.',
+                'reason': reason + ' 현재 결과는 채택하거나 자동 재시도하지 않습니다.', 'options': ['변경 검토 후 복원', '새 연구 작업으로 재계획']}]
+            self.s['pending_questions'] = questions
+        else:
+            execution_question(self.s)
+        self.s['status'] = 'awaiting_user'
+        self.checkpoint()
+        raise NeedsUser('Research classification requires new user execution confirmation: ' + reason)
 
     def check_worktree(self):
         self.check_control()
@@ -669,6 +755,8 @@ class Workflow:
                         self.ask("claude", phase, plan["open_questions"])
                     validate_plan(plan, self.worktree, self.project)
                     self.s["phase"] = "plan_review"
+                    if plan['research_change'] or plan['test_changes']:
+                        self.promote_research('Plan declares research assumptions or existing test changes')
                 elif phase == "plan_review":
                     review = self.call("codex", phase, REVIEW)
                     self.s["plan_review"] = review
@@ -817,6 +905,7 @@ def lock(root):
 def create_run(root, task, options):
     if not task.strip():
         raise StopRun("Task is empty")
+    task_class = optimization.classification(options)
     try:
         project = Project.load(root)
     except ConfigError as exc:
@@ -855,7 +944,8 @@ def create_run(root, task, options):
     state = {"id": run_id, "task": task, "task_sha256": hashlib.sha256(task.encode()).hexdigest(),
              "base": base, "original_branch": branch, "worktree": str(worktree), "options": options,
              "phase": "plan", "status": "created", "plan_round": 0, "code_round": 0, "calls": 0,
-             "format_version": 3, "config": project.data, "config_sha256": project.sha256,
+             "format_version": 4, "config": project.data, "config_sha256": project.sha256,
+             'task_class': task_class['name'], 'class_reason': task_class['reason'], 'class_history': [],
              "protected": protected_hashes(root),
              "original_data": policy.snapshot(root, project.data['protected_paths'], project.shared_paths),
              "worktree_data": policy.snapshot(worktree, project.data['protected_paths'], project.shared_paths),
@@ -881,6 +971,10 @@ def write_report(folder, state):
              f"상태: **{state['status']}** / 단계: `{state['phase']}`", "",
              f"계획 {state['plan_round']}회 · 구현 {state['code_round']}회 · 모델 호출 {state['calls']}회", "",
              "## 원래 요청", "", state["task"], ""]
+    lines += [f"작업 등급: **{state.get('task_class', 'research')}** — {state.get('class_reason', '')}",
+              '모든 등급에서 계획·검토·사용자 승인·필수 검사·보호 정책 유지. Fast mode 사용 안 함.', '']
+    for change in state.get('class_history', []):
+        lines += [f"- 등급 승격: {change['from']} → {change['to']} / {change['reason']}"]
     model_settings = state.get('execution_approval') or state.get('execution_proposal')
     if model_settings:
         header = ['## 실행 설정', '', '| 역할 | 모델 | effort | CLI 버전 |', '|---|---|---|---|']
@@ -894,6 +988,17 @@ def write_report(folder, state):
                    f"보고 비용 상한: {model_settings['max_cost_usd']} USD (null은 미설정)",
                    '실제 Codex 모델 ID·달러 비용은 현재 CLI에서 미제공입니다. 요청값과 관측값은 usage.json에서 구분합니다.', '']
         lines[2:2] = header
+    records = execution.usage_records(folder)
+    if records:
+        lines += ['', '## 호출별 성능 관측', '',
+                  '| 호출/시도 | 역할/단계 | 초 | 세션 재개 | 도구/명령 | 입력/출력 토큰 | 전송/전체 맥락 bytes |',
+                  '|---|---|---:|---|---|---|---|']
+        for r in records:
+            lines += [f"| {r['call']}/{r['attempt']} | {r['agent']}/{r['stage']} | {r.get('elapsed_seconds', '?')} | {r.get('resumed', False)} | "
+                      f"{r.get('tool_calls', '?')}/{r.get('command_count', '?')} | {r.get('input_tokens')}/{r.get('output_tokens')} | "
+                      f"{r.get('prompt_bytes', '?')}/{r.get('full_prompt_bytes', '?')} |"]
+        lines += ['', '토큰은 CLI가 보고한 값이며 None은 미제공입니다. Claude 입력은 캐시 생성·읽기를 포함합니다. '
+                  '도구/명령 수는 중복 이벤트를 제거한 관측치이며 API 왕복 횟수와 동일하지 않습니다.', '']
     if state.get("active_call"):
         a = state["active_call"]
         lines += [f"현재 호출: {a['agent']} / {a['stage']} / #{a['number']}", ""]
@@ -1132,6 +1237,8 @@ def main(argv=None):
     run.add_argument("task", nargs="?")
     run.add_argument("--task-file", type=Path)
     run.add_argument("--plan-only", action="store_true")
+    run.add_argument('--task-class', choices=optimization.CLASSES, default='research')
+    run.add_argument('--class-reason', default='Unclassified: conservatively use the full research workflow')
     for key in ["max-plan-rounds", "max-code-rounds", "call-timeout", "test-timeout", "wall-timeout"]:
         run.add_argument("--" + key, type=int, default=None)
     resume = commands.add_parser("resume", help="Continue a stopped run with actual user feedback")
@@ -1189,7 +1296,7 @@ def main(argv=None):
                 (folder / "STOP").write_text("Operator requested stop\n")
                 print(f"Stop requested: {state['id']}")
             else:
-                result = {k: state.get(k) for k in ["id", "status", "phase", "plan_round", "code_round", "calls", "active_call", "worktree", "result_commit", "error", "pending_questions"]}
+                result = {k: state.get(k) for k in ["id", "status", "phase", "task_class", "class_reason", "class_history", "plan_round", "code_round", "calls", "active_call", "worktree", "result_commit", "error", "pending_questions"]}
                 result["report"] = str(folder / "REPORT.md")
                 print(json.dumps(result, ensure_ascii=False, indent=2))
             return 0
@@ -1207,6 +1314,11 @@ def main(argv=None):
                 options = {key: (getattr(args, key) if getattr(args, key) is not None else config.limits[key])
                            for key in ["max_plan_rounds", "max_code_rounds", "call_timeout", "test_timeout", "wall_timeout"]}
                 options["plan_only"] = args.plan_only
+                options.update(task_class=args.task_class, class_reason=args.class_reason)
+                optimization.classification(options)
+                if args.task_class != 'research':
+                    for key in ('max_plan_rounds', 'max_code_rounds'):
+                        options[key] = min(options[key], 2)
                 if any(type(v) is int and v <= 0 for v in options.values()):
                     raise StopRun("Round/time limits must be positive")
                 for program in sorted(set(config.agents.values())):
@@ -1222,7 +1334,7 @@ def main(argv=None):
                 raise NeedsUser('Confirm explicit models, CLI versions, effort, limits and cost visibility before any model call')
             else:
                 folder, state = find_run(ROOT, args.run_id)
-                if state.get("format_version") != 3:
+                if state.get("format_version") != 4:
                     raise StopRun("이 실행 기록은 현재 컨트롤러와 호환되지 않습니다. 새 작업을 시작하세요")
                 project = Project(ROOT, state["config"])
                 if project.sha256 != state.get("config_sha256"):

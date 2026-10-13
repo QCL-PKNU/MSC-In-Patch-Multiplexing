@@ -26,7 +26,7 @@ LIMIT_DEFAULTS = {"max_plan_rounds": 4, "max_code_rounds": 4,
 TOP_KEYS = {"schema_version", "name", "instructions", "language", "timezone", "environment",
             "shared_paths", "required_paths", "agents", "limits", "checks", "required_checks",
             "models", "max_cost_usd", "protected_paths", "test_patterns", "require_plan_approval",
-            "research_paths", "idle_timeout"}
+            "research_paths", "idle_timeout", "review_packet_bytes", "reuse_sessions"}
 CHECK_KEYS = {"id", "argv", "cwd", "timeout", "fixed_targets", "target_roots", "isolation"}
 
 
@@ -415,13 +415,17 @@ def _normalize(root, data):
     _require(cost is None or (type(cost) in (int, float) and math.isfinite(cost) and cost > 0),
              "max_cost_usd must be null or a positive finite number")
     idle = _positive_int(data.get("idle_timeout", 180), "idle_timeout")
+    packet_bytes = _positive_int(data.get('review_packet_bytes', 100_000), 'review_packet_bytes')
+    _require(packet_bytes >= 4096, 'review_packet_bytes must be at least 4096')
+    reuse = data.get('reuse_sessions', True)
+    _require(type(reuse) is bool, 'reuse_sessions must be boolean')
     return {"schema_version": 1, "name": name, "instructions": instructions,
             "language": language, "timezone": timezone, "environment": environment,
             "shared_paths": shared, "required_paths": required_paths, "agents": agents,
             "limits": limits, "checks": checks, "required_checks": list(required),
             "models": models, "max_cost_usd": cost, "protected_paths": protected,
             "test_patterns": tests, "research_paths": research, "require_plan_approval": approval,
-            "idle_timeout": idle}
+            "idle_timeout": idle, 'review_packet_bytes': packet_bytes, 'reuse_sessions': reuse}
 
 
 def _patterns(values, name):

@@ -145,5 +145,63 @@ def record_usage(folder, item):
 
 
 def reported_total(folder):
-    return sum(x['reported_cost_usd'] for x in usage_records(folder)
-               if x.get('reported_cost_usd') is not None)
+    return sum(item['increment_usd'] for item in cost_breakdown(usage_records(folder))
+               if item['increment_usd'] is not None)
+
+
+def _cumulative_session_key(item):
+    """Use only the Claude CLI protocol verified by the 2026-10-13 incident.
+
+    Other versions, missing telemetry, and non-resumed calls remain additive.
+    The raw usage records are never rewritten to make a budget check pass.
+    """
+    cli = item.get('cli') or {}
+    sid = item.get('session_id')
+    if (item.get('agent') != 'claude' or cli.get('version') != '2.1.287 (Claude Code)'
+            or not cli.get('path') or not cli.get('sha256')
+            or not optimization.valid_id(sid) or item.get('requested_session_id') != sid):
+        return None
+    models = item.get('model_usage')
+    if not isinstance(models, dict) or not models:
+        return None
+    amounts = [model.get('costUSD') for model in models.values() if isinstance(model, dict)]
+    if (len(amounts) != len(models) or any(type(x) not in (int, float)
+            or not math.isfinite(x) or x < 0 for x in amounts)
+            or not math.isclose(sum(amounts), item['reported_cost_usd'], rel_tol=1e-9, abs_tol=1e-9)):
+        return None
+    return (sid, canonical_hash(cli), item.get('requested_model'))
+
+
+def cost_breakdown(records):
+    """Per-call contributions, retaining unknown costs and conservative fallbacks."""
+    previous = {}
+    result = []
+    for item in records:
+        raw = item.get('reported_cost_usd')
+        if raw is None:
+            result.append({'call': item.get('call'), 'reported_usd': None,
+                           'increment_usd': None, 'basis': 'unknown'})
+            continue
+        if type(raw) not in (int, float) or not math.isfinite(raw) or raw < 0:
+            raise ValueError('Invalid reported cost in usage records')
+        key = _cumulative_session_key(item)
+        prior = previous.get(key) if key else None
+        amount, basis = raw, 'reported-call-or-unverified-scope'
+        if key and item.get('resumed') is True and prior:
+            # A reset/decrease or incomplete model ledger must not reduce the cap.
+            old_cost, old_models = prior
+            new_models = item['model_usage']
+            monotonic = (raw >= old_cost and old_models.keys() <= new_models.keys()
+                         and all(new_models[name]['costUSD'] >= model['costUSD']
+                                 for name, model in old_models.items()))
+            if monotonic:
+                amount, basis = raw - old_cost, 'verified-claude-session-increment'
+            else:
+                basis = 'session-counter-reset-conservative'
+        elif key:
+            basis = 'verified-claude-session-first-observation'
+        if key:
+            previous[key] = raw, item['model_usage']
+        result.append({'call': item.get('call'), 'reported_usd': raw,
+                       'increment_usd': amount, 'basis': basis})
+    return result

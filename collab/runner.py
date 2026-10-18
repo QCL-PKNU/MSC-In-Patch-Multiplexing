@@ -51,7 +51,22 @@ BOOL = {"type": "boolean"}
 # files are pinned as None so that a later addition is also detected.
 PROTECTED = ("collab.json", "collab.sh", "collab/runner.py", "collab/project.py",
              "collab/execution.py", "collab/policy.py", "collab/magicstate_checks.py", "collab/optimization.py",
-             "collab/WORKFLOW.md", "collab/manifest.json", "AGENTS.md", "CLAUDE.md", ".gitignore")
+             "collab/source_reader.py", "collab/tests/test_source_reader.py", "collab/WORKFLOW.md", "collab/manifest.json", "AGENTS.md", "CLAUDE.md", ".gitignore")
+
+
+
+def codex_source_options(root, worktree):
+    """Per-invocation MCP config; no global config/auth/sandbox changes."""
+    settings = {
+        'command': sys.executable,
+        'args': ['-B', str(root / 'collab/source_reader.py'), '--root', str(worktree)],
+        'enabled': True,
+        'required': True,
+        'startup_timeout_sec': 15,
+        'tool_timeout_sec': 30,
+    }
+    return [arg for key, value in settings.items()
+            for arg in ('-c', 'mcp_servers.collab_source.' + key + '=' + json.dumps(value))]
 
 
 def array(item=TEXT):
@@ -491,6 +506,7 @@ class CLI:
                     stdin = ''
             else:
                 argv = [approved['cli'][who]['path'], '--no-daemon', '-a', 'never', 'exec', '--sandbox', 'read-only']
+                argv += codex_source_options(self.root, self.worktree)
                 if resuming: argv += ['resume', sid]
                 argv += ['--model', selected['model'], '-c', 'model_reasoning_effort=' + json.dumps(selected['effort']),
                          '-c', 'service_tier="default"', '--disable', 'fast_mode', '--disable', 'ultrafast_mode',
@@ -668,6 +684,14 @@ class Workflow:
         context["previous_controller_feedback"] = self.s.get("controller_feedback")
         context['task_classification'] = optimization.classification(self.s['options'])
         if stage in ('plan_review', 'code_review'):
+            context['source_access'] = (
+                'Use MCP server collab_source tools read_file, list_directory, search_file for independent '
+                'inspection of CURRENT worktree source. They do not require shell sandbox execution. '
+                'Start by reading AGENTS.md and relevant source/tests yourself; follow pagination and cite paths/lines. '
+                'The server is read-only and confined to this worktree, including new untracked source files. '
+                'Use the controller review packet for baseline git diff and check results. '
+                'Do not treat planner read paths or an environment error as completed independent review. '
+                'If a source is unavailable, report the exact missing path. Never relax sandbox/permissions.')
             context['review_packet'] = optimization.packet(self.worktree, self.s['base'], stage,
                 self.run_dir, self.s['calls'], execution.usage_records(self.run_dir), self.project.data['review_packet_bytes'])
         context['project_rules'] = {name: (self.worktree / name).read_text()

@@ -1,4 +1,4 @@
-"""4-corner cultivation on a single shared ~454-qubit d=15 patch.
+"""4-corner cultivation on a single shared d=15 patch.
 
 Reflects the actual hardware topology: all 4 cultivation zones and the
 escape region share ONE d=15 rotated surface code patch.
@@ -6,18 +6,46 @@ escape region share ONE d=15 rotated surface code patch.
 IC phase:
   4 color-code patches are placed at the 4 diamond tips using combined
   transforms (rotation/mirror + position shift).  Each patch uses ~15
-  non-overlapping qubits within the shared ~454q space.  The 4 IC circuits
+  non-overlapping qubits within the shared qubit space.  The 4 IC circuits
   are interleaved at TICK boundaries into ONE merged cultivation circuit.
 
 Escape phase:
-  Built from the original per-corner end-to-end circuits, remapped to the
-  shared qubit index space via inverse coordinate transforms.  Only the
-  winning corner's escape runs.
+  Built from the per-corner escape chunks (rotation/mirror only, i.e. the
+  *local* frame ``L_c``), then placed on the shared patch with the forward
+  corner shift ``T_c(p) = L_c(p) + shift_c`` where ``shift_c`` is the
+  diamond tip of corner ``c`` (the translation part of the combined IC
+  transform).  Only the winning corner's escape runs, on the winning
+  corner's own physical qubits.
 
-Simulation flow per batch:
-  1. ONE FlipSimulator(~457q) runs the merged IC circuit.
-  2. Cultivation detectors checked per corner → pick winner.
-  3. sim.copy() (457q, not 1816q), reset losers, idle noise, escape.
+Coordinate frames (see ``_CORNER_SHIFTS``):
+  * local frame   ``L_c``: coordinates of ``escape_local_circuits[c]`` and of
+    the decoders (``escape_decoders[c]``), produced with
+    ``qubit_transform=_ORIGINAL_TRANSFORMS[c]`` (no shift).
+  * physical frame ``T_c``: coordinates of ``escape_remapped_circuits[c]``,
+    ``merged_cult_instructions`` and ``master_q2i``.  Physical = local +
+    ``shift_c``.  Qubit indices of the remapped circuits are master indices.
+
+Qubit allocation assumption (NOT verified in this module):
+  The escape circuits of corners 1-3 use physical positions that lie
+  outside the union of the standard end-to-end circuit's positions and the
+  4 IC patches (d=3: 23 extra positions, 462 → 485 qubits; d=5: 26 extra
+  positions, 484 → 510 qubits).  These extra positions are added to the
+  master position set (``extra_escape_positions_per_corner``).  Whether
+  they are actually free on a packed logical-qubit plane, or collide with
+  neighbouring patches, is an unverified physical assumption of this
+  sampler.
+
+Simulation flow per batch (``sample``):
+  1. ONE FlipSimulator(num_qubits) runs the merged IC circuit.
+  2. Cultivation detectors checked per corner → pick winner
+     (``_select_winners`` consumes exactly one ``random((4, batch))`` draw
+     from ``self._winner_rng``).
+  3. sim.copy(), reset losers, run the winner's escape, decode.
+
+Not covered here: the IC↔escape MPP boundary (the escape starts with a
+noiseless MPP boundary, so IC-stage errors are not carried into the escape
+in this construction), fault-distance guarantees, and E2E error-rate
+performance.
 """
 
 import time
@@ -37,7 +65,8 @@ from ._hardware_cultivation_sampler import (
 
 _N_CORNERS = 4
 
-# Original rotation/mirror transforms (no shift).
+# Original rotation/mirror transforms (no shift).  These define the local
+# frame L_c of each corner's escape circuit.
 _ORIGINAL_TRANSFORMS: list[Callable[[complex], complex]] = [
     lambda q: q,
     lambda q: -q.real + q.imag * 1j,
@@ -53,13 +82,20 @@ _COMBINED_TRANSFORMS: list[Callable[[complex], complex]] = [
     lambda q: (-q.imag + q.real * 1j) + (14 - 14j),     # BOTTOM (14,-14)
 ]
 
-# Inverse transforms (map corner frame → canonical frame).
-_INVERSE_TRANSFORMS: list[Callable[[complex], complex]] = [
-    lambda q: q,
-    lambda q: -q.real + q.imag * 1j,
-    lambda q: -q.imag + q.real * 1j,
-    lambda q: q.imag - q.real * 1j,
-]
+# Translation part of the combined transforms: physical = local + shift_c.
+_CORNER_SHIFTS: list[complex] = [ct(0) for ct in _COMBINED_TRANSFORMS]
+
+# The combined transform must be exactly "original transform + shift".
+for _c in range(_N_CORNERS):
+    for _probe in (1, 1j, 2 + 3j):
+        assert (_COMBINED_TRANSFORMS[_c](_probe) - _CORNER_SHIFTS[_c]
+                == _ORIGINAL_TRANSFORMS[_c](_probe)), _c
+del _c, _probe
+
+
+def _canonical_position(q: complex) -> complex:
+    """Round a position so that float noise cannot break dict lookups."""
+    return complex(round(q.real, 4) + 0.0, round(q.imag, 4) + 0.0)
 
 
 def _get_cultivation_detector_indices(circuit: stim.Circuit) -> list[int]:
@@ -171,8 +207,104 @@ def _interleave_instruction_lists(
     return result
 
 
+def _ic_chunk_positions(chunks) -> set[complex]:
+    """Collect the qubit positions used by a list of IC chunks."""
+    positions: set[complex] = set()
+    for ch in chunks:
+        if hasattr(ch, 'q2i'):
+            positions |= set(ch.q2i.keys())
+        elif hasattr(ch, 'chunks'):
+            # ChunkLoop: positions of the loop body chunks.
+            positions |= _ic_chunk_positions(ch.chunks)
+    return positions
+
+
+def _build_merged_ic(
+    *,
+    dcolor: int,
+    basis: str,
+    inject_style: str,
+    noise_strength: float,
+    positions: set[complex],
+) -> tuple[list[stim.CircuitInstruction], list[set[int]]]:
+    """Build the merged (interleaved, noisy) 4-corner IC circuit.
+
+    The IC circuits are compiled with ``positions`` as the full qubit set, so
+    qubit index ``i`` is position ``gen.sorted_complex(positions)[i]``.
+
+    Returns ``(merged_instructions, cult_qubits_per_corner)``.
+    """
+    import cultiv
+    import gen
+    from cultiv._construction._integration import (
+        flow_to_extra_coords, _interleave_circuits,
+    )
+
+    make_ic_chunks = (
+        cultiv.make_inject_and_cultivate_chunks_d3 if dcolor == 3
+        else cultiv.make_inject_and_cultivate_chunks_d5
+    )
+
+    noiseless_tagged: list[stim.Circuit] = []
+    cult_qubits_per_corner: list[set[int]] = []
+
+    for c, ct in enumerate(_COMBINED_TRANSFORMS):
+        chunks = make_ic_chunks(style=inject_style)
+        chunks = [ch.with_transformed_coords(ct) for ch in chunks]
+
+        compiler = gen._chunk.ChunkCompiler(
+            flow_to_extra_coords_func=flow_to_extra_coords)
+        compiler.ensure_qubits_included(positions)
+        compiler.append(chunks[0].mpp_init_chunk())
+        for ch in chunks:
+            compiler.append(ch)
+        compiler.append(chunks[-1].mpp_end_chunk())
+        circuit = compiler.finish_circuit()
+
+        if basis == 'X':
+            from cultiv._construction._injection_stage import (
+                injection_circuit_with_rewritten_injection_rotation,
+            )
+            circuit = injection_circuit_with_rewritten_injection_rotation(
+                circuit, turns=1)
+
+        # Identify cultivation gate qubits BEFORE noise.
+        gate_qubits: set[int] = set()
+        for inst in circuit.flattened():
+            if inst.name in ('CX', 'CZ', 'CY', 'XCZ', 'MPP',
+                             'MXX', 'MYY', 'MZZ'):
+                for t in inst.targets_copy():
+                    if (not t.is_combiner
+                            and not t.is_measurement_record_target):
+                        gate_qubits.add(t.qubit_value)
+        cult_qubits_per_corner.append(gate_qubits)
+
+        # Tag DETECTOR with corner index; remove OBSERVABLE_INCLUDE
+        # so observable reflects escape contribution only.
+        tagged = stim.Circuit()
+        for inst in circuit.flattened():
+            if inst.name == 'OBSERVABLE_INCLUDE':
+                continue
+            elif inst.name == 'DETECTOR':
+                args = list(inst.gate_args_copy())
+                while len(args) < 6:
+                    args.append(0.0)
+                args[5] = float(c)
+                tagged.append(stim.CircuitInstruction(
+                    'DETECTOR', inst.targets_copy(), args))
+            else:
+                tagged.append(inst)
+        noiseless_tagged.append(tagged)
+
+    # Interleave NOISELESS, then apply noise to merged circuit.
+    merged_noiseless = _interleave_circuits(noiseless_tagged)
+    merged_noisy = gen.NoiseModel.uniform_depolarizing(noise_strength) \
+        .noisy_circuit_skipping_mpp_boundaries(merged_noiseless)
+    return list(merged_noisy.flattened()), cult_qubits_per_corner
+
+
 class SharedQubitCultivationSampler:
-    """4-corner sampler on a single shared ~454-qubit d=15 patch.
+    """4-corner sampler on a single shared d=15 patch.
 
     Usage:
         sampler = SharedQubitCultivationSampler(
@@ -181,6 +313,24 @@ class SharedQubitCultivationSampler:
             inject_style='unitary', noise_strength=1e-3,
         )
         result = sampler.sample(10000)
+
+    Exposed structure (all indices are master indices unless noted):
+        master_q2i: physical position → master qubit index (bijective onto
+            range(num_qubits)).
+        base_positions: standard e2e positions ∪ 4-corner IC positions.
+        extra_escape_positions_per_corner[c]: escape positions of corner c
+            that are outside ``base_positions`` (see module docstring).
+        escape_data_positions_per_corner[c]: physical positions that are
+            data qubits of corner c's hybrid code (role annotation).
+        escape_local_circuits[c]: noisy escape circuit in the local frame
+            L_c (local indices; this is what the decoder is built from).
+        escape_remapped_circuits[c]: the same circuit with master indices and
+            coordinate annotations moved to the physical frame.
+        escape_instructions[c]: flattened escape_remapped_circuits[c].
+        escape_qubits_per_corner[c]: gate-target support of
+            escape_instructions[c].
+        cult_qubits_per_corner[c]: IC gate-target support of corner c.
+        reset_instructions[c]: R on the IC qubits of the losing corners.
     """
 
     def __init__(
@@ -200,100 +350,107 @@ class SharedQubitCultivationSampler:
         from cultiv._construction._integration import (
             _reindex_circuit, flow_to_extra_coords,
         )
+        from cultiv._construction._escape_stage import (
+            make_color_code_to_big_matchable_code_escape_chunks,
+            make_hybrid_color_surface_code,
+        )
+        from ._desaturation_sampler import CompiledDesaturationSampler
 
         make_ic_chunks = (
             cultiv.make_inject_and_cultivate_chunks_d3 if dcolor == 3
             else cultiv.make_inject_and_cultivate_chunks_d5
         )
 
-        # ── 1. Build master position set ──
+        # ── 1. Base position set ──
         # Canonical d=15 positions from Corner 0's end2end circuit.
         ref_circuit = cultiv.make_end2end_cultivation_circuit(
             dcolor=dcolor, dsurface=dsurface, basis=basis,
             r_growing=r_growing, r_end=r_end, inject_style=inject_style,
             _skip_layer_optimization=True,
         )
-        master_positions: set[complex] = set()
+        base_positions: set[complex] = set()
         for inst in ref_circuit.flattened():
             if inst.name == 'QUBIT_COORDS':
                 a = inst.gate_args_copy()
-                master_positions.add(complex(a[0], a[1]))
+                base_positions.add(_canonical_position(complex(a[0], a[1])))
 
         # Add IC positions from all corners (some may extend beyond canonical).
         for ct in _COMBINED_TRANSFORMS:
             chunks = make_ic_chunks(style=inject_style)
             chunks = [ch.with_transformed_coords(ct) for ch in chunks]
-            for ch in chunks:
-                if hasattr(ch, 'q2i'):
-                    master_positions |= set(ch.q2i.keys())
-                elif hasattr(ch, 'body'):
-                    # ChunkLoop: extract positions from the loop body.
-                    master_positions |= set(ch.body.q2i.keys())
+            base_positions |= {
+                _canonical_position(q) for q in _ic_chunk_positions(chunks)}
+        self.base_positions: frozenset[complex] = frozenset(base_positions)
 
-        master_q2i = {
+        # ── 2. Per-corner escape circuits in the local frame L_c ──
+        # Compile with MPP boundaries, layer-optimize, add noise.  The
+        # physical position of local qubit index i is L_c(i) + shift_c.
+        self.escape_local_circuits: list[stim.Circuit] = []
+        self.escape_decoders: list[CompiledDesaturationSampler] = []
+        self.escape_data_positions_per_corner: list[frozenset[complex]] = []
+        self.extra_escape_positions_per_corner: list[frozenset[complex]] = []
+        escape_phys_coords: list[dict[int, complex]] = []
+
+        for c in range(_N_CORNERS):
+            qt = _ORIGINAL_TRANSFORMS[c]
+            shift = _CORNER_SHIFTS[c]
+
+            escape_chunks = make_color_code_to_big_matchable_code_escape_chunks(
+                dcolor=dcolor, dsurface=dsurface, basis=basis,
+                r_growing=r_growing, r_end=r_end, qubit_transform=qt,
+            )
+            escape_circuit = gen.compile_chunks_into_circuit(
+                escape_chunks, add_mpp_boundaries=True,
+                flow_to_extra_coords_func=flow_to_extra_coords,
+            )
+            lc = gen.LayerCircuit.from_stim_circuit(escape_circuit)
+            lc = lc.with_locally_optimized_layers()
+            lc = lc.with_whole_layers_slid_as_to_merge_with_previous_layer_of_same_type(gen.ResetLayer)
+            lc = lc.with_whole_layers_slid_as_early_as_possible_for_merge_with_same_layer(gen.InteractLayer)
+            lc = lc.with_locally_optimized_layers()
+            lc = lc.with_whole_measurement_layers_slid_earlier()
+            optimized_esc = lc.to_stim_circuit()
+
+            noisy_esc = gen.NoiseModel.uniform_depolarizing(noise_strength) \
+                .noisy_circuit_skipping_mpp_boundaries(optimized_esc)
+            self.escape_local_circuits.append(noisy_esc)
+
+            phys = {
+                idx: _canonical_position(pos + shift)
+                for idx, pos in _extract_qubit_coords(noisy_esc).items()
+            }
+            escape_phys_coords.append(phys)
+            self.extra_escape_positions_per_corner.append(
+                frozenset(set(phys.values()) - base_positions))
+
+            hybrid = make_hybrid_color_surface_code(
+                dcolor=dcolor, dsurface=dsurface, obs_location='right',
+            ).with_transformed_coords(qt)
+            self.escape_data_positions_per_corner.append(frozenset(
+                _canonical_position(q + shift) for q in hybrid.data_set))
+
+            # Decoder from the SAME optimized local escape circuit.
+            dem = noisy_esc.detector_error_model(
+                decompose_errors=True, ignore_decomposition_failures=True)
+            task = sinter.Task(circuit=noisy_esc, detector_error_model=dem)
+            self.escape_decoders.append(
+                CompiledDesaturationSampler.from_task(task))
+
+        # ── 3. Master position set = base ∪ 4-corner escape positions ──
+        master_positions: set[complex] = set(base_positions)
+        for phys in escape_phys_coords:
+            master_positions |= set(phys.values())
+        self.master_q2i: dict[complex, int] = {
             q: i for i, q in enumerate(gen.sorted_complex(master_positions))
         }
-        self.num_qubits = len(master_q2i)
+        self.num_qubits = len(self.master_q2i)
 
-        # ── 2. Build 4 NOISELESS IC circuits, tag, interleave, THEN noise ──
-        from cultiv._construction._integration import _interleave_circuits
-
-        noiseless_tagged: list[stim.Circuit] = []
-        self.cult_qubits_per_corner: list[set[int]] = []
-
-        for c, ct in enumerate(_COMBINED_TRANSFORMS):
-            chunks = make_ic_chunks(style=inject_style)
-            chunks = [ch.with_transformed_coords(ct) for ch in chunks]
-
-            compiler = gen._chunk.ChunkCompiler(
-                flow_to_extra_coords_func=flow_to_extra_coords)
-            compiler.ensure_qubits_included(master_positions)
-            compiler.append(chunks[0].mpp_init_chunk())
-            for ch in chunks:
-                compiler.append(ch)
-            compiler.append(chunks[-1].mpp_end_chunk())
-            circuit = compiler.finish_circuit()
-
-            if basis == 'X':
-                from cultiv._construction._injection_stage import (
-                    injection_circuit_with_rewritten_injection_rotation,
-                )
-                circuit = injection_circuit_with_rewritten_injection_rotation(
-                    circuit, turns=1)
-
-            # Identify cultivation gate qubits BEFORE noise.
-            gate_qubits: set[int] = set()
-            for inst in circuit.flattened():
-                if inst.name in ('CX', 'CZ', 'CY', 'XCZ', 'MPP',
-                                 'MXX', 'MYY', 'MZZ'):
-                    for t in inst.targets_copy():
-                        if (not t.is_combiner
-                                and not t.is_measurement_record_target):
-                            gate_qubits.add(t.qubit_value)
-            self.cult_qubits_per_corner.append(gate_qubits)
-
-            # Tag DETECTOR with corner index; remove OBSERVABLE_INCLUDE
-            # so observable reflects escape contribution only.
-            tagged = stim.Circuit()
-            for inst in circuit.flattened():
-                if inst.name == 'OBSERVABLE_INCLUDE':
-                    continue
-                elif inst.name == 'DETECTOR':
-                    args = list(inst.gate_args_copy())
-                    while len(args) < 6:
-                        args.append(0.0)
-                    args[5] = float(c)
-                    tagged.append(stim.CircuitInstruction(
-                        'DETECTOR', inst.targets_copy(), args))
-                else:
-                    tagged.append(inst)
-            noiseless_tagged.append(tagged)
-
-        # ── 3. Interleave NOISELESS, then apply noise to merged circuit ──
-        merged_noiseless = _interleave_circuits(noiseless_tagged)
-        merged_noisy = gen.NoiseModel.uniform_depolarizing(noise_strength) \
-            .noisy_circuit_skipping_mpp_boundaries(merged_noiseless)
-        self.merged_cult_instructions = list(merged_noisy.flattened())
+        # ── 4. Merged noisy IC circuit on the master qubit set ──
+        self.merged_cult_instructions, self.cult_qubits_per_corner = \
+            _build_merged_ic(
+                dcolor=dcolor, basis=basis, inject_style=inject_style,
+                noise_strength=noise_strength, positions=master_positions,
+            )
 
         # Identify cultivation detectors per corner in merged circuit.
         tmp = stim.Circuit()
@@ -313,72 +470,46 @@ class SharedQubitCultivationSampler:
             np.sort(a).astype(np.int64) for a in self.cult_det_per_corner]
         self.num_ic_detectors = len(merged_det_coords)
 
-        # ── 5. Build 4 optimized standalone escape circuits ──
-        # Each escape circuit is self-contained (MPP boundary) AND layer-
-        # optimized.  The optimization improves DEM error-decomposition
-        # quality: ER drops from ~9e-3 (non-optimized) to ~3.8e-3.
-        from cultiv._construction._escape_stage import (
-            make_color_code_to_big_matchable_code_escape_chunks,
-        )
-        from ._desaturation_sampler import CompiledDesaturationSampler
-
+        # ── 5. Remap escape circuits to master indices (forward map) ──
+        self.escape_remapped_circuits: list[stim.Circuit] = []
         self.escape_instructions: list[list[stim.CircuitInstruction]] = []
-        self.escape_decoders: list[CompiledDesaturationSampler] = []
+        self.escape_qubits_per_corner: list[set[int]] = []
 
         for c in range(_N_CORNERS):
-            qt = _ORIGINAL_TRANSFORMS[c]
-            inv = _INVERSE_TRANSFORMS[c]
-
-            escape_chunks = make_color_code_to_big_matchable_code_escape_chunks(
-                dcolor=dcolor, dsurface=dsurface, basis=basis,
-                r_growing=r_growing, r_end=r_end, qubit_transform=qt,
-            )
-
-            # Compile with MPP boundaries, then layer-optimize.
-            escape_circuit = gen.compile_chunks_into_circuit(
-                escape_chunks, add_mpp_boundaries=True,
-                flow_to_extra_coords_func=flow_to_extra_coords,
-            )
-            lc = gen.LayerCircuit.from_stim_circuit(escape_circuit)
-            lc = lc.with_locally_optimized_layers()
-            lc = lc.with_whole_layers_slid_as_to_merge_with_previous_layer_of_same_type(gen.ResetLayer)
-            lc = lc.with_whole_layers_slid_as_early_as_possible_for_merge_with_same_layer(gen.InteractLayer)
-            lc = lc.with_locally_optimized_layers()
-            lc = lc.with_whole_measurement_layers_slid_earlier()
-            optimized_esc = lc.to_stim_circuit()
-
-            noisy_esc = gen.NoiseModel.uniform_depolarizing(noise_strength) \
-                .noisy_circuit_skipping_mpp_boundaries(optimized_esc)
-
-            # Remap qubit indices to master space (inverse transform).
-            corner_coords = _extract_qubit_coords(noisy_esc)
+            shift = _CORNER_SHIFTS[c]
             remap: dict[int, int] = {}
-            for idx, pos in corner_coords.items():
-                canonical = inv(pos)
-                key = complex(round(canonical.real, 4), round(canonical.imag, 4))
-                for mp, mi in master_q2i.items():
-                    if (abs(mp.real - key.real) < 0.01
-                            and abs(mp.imag - key.imag) < 0.01):
-                        remap[idx] = mi
-                        break
+            for idx, pos in escape_phys_coords[c].items():
+                mi = self.master_q2i.get(pos)
+                if mi is None:
+                    role = ('data' if pos in self.escape_data_positions_per_corner[c]
+                            else 'measure')
+                    raise ValueError(
+                        f'Escape position not in master qubit set: corner={c} '
+                        f'position=({pos.real}, {pos.imag}) role={role}')
+                remap[idx] = mi
 
-            remapped_esc = _reindex_circuit(noisy_esc, remap)
-            self.escape_instructions.append(list(remapped_esc.flattened()))
+            remapped = _reindex_circuit(self.escape_local_circuits[c], remap)
+            remapped = gen.stim_circuit_with_transformed_coords(
+                remapped, lambda q, _s=shift: q + _s)
+            self.escape_remapped_circuits.append(remapped)
+            instructions = list(remapped.flattened())
+            self.escape_instructions.append(instructions)
 
-            # ── 5b. Build decoder from the SAME optimized escape circuit ──
-            dem = noisy_esc.detector_error_model(
-                decompose_errors=True, ignore_decomposition_failures=True)
-            task = sinter.Task(circuit=noisy_esc, detector_error_model=dem)
-            self.escape_decoders.append(
-                CompiledDesaturationSampler.from_task(task))
+            support: set[int] = set()
+            for inst in instructions:
+                if inst.name in _NON_GATE_NAMES:
+                    continue
+                for t in inst.targets_copy():
+                    if (not t.is_combiner
+                            and not t.is_measurement_record_target
+                            and not t.is_sweep_bit_target):
+                        support.add(t.qubit_value)
+            self.escape_qubits_per_corner.append(support)
 
         # ── 6. Idle noise on escape qubits ──
         # NOTE: escape qubits already receive per-tick idle DEPOLARIZE1
-        # from the noise model applied to the merged IC circuit (line 294).
+        # from the noise model applied to the merged IC circuit.
         # No additional idle noise needed here.
-        all_cult_qubits: set[int] = set()
-        for s in self.cult_qubits_per_corner:
-            all_cult_qubits |= s
         self.idle_noise_inst = None
 
         # ── 7. Reset instructions for losing corners ──
@@ -391,6 +522,9 @@ class SharedQubitCultivationSampler:
             targets = [stim.GateTarget(q) for q in sorted(other_qubits)]
             self.reset_instructions.append(
                 stim.CircuitInstruction('R', targets))
+
+        # Winner selection RNG (unseeded in production).
+        self._winner_rng = np.random.default_rng()
 
     # ── Sampling ──────────────────────────────────────────────────────────
 
@@ -427,12 +561,120 @@ class SharedQubitCultivationSampler:
         return sinter.AnonTaskStats(
             shots=batch, errors=0, discards=num_discards)
 
+    # ── sample() building blocks ──────────────────────────────────────────
+
+    def _run_ic_batch(
+        self,
+        batch: int,
+        *,
+        seed: int | None = None,
+        disable_stabilizer_randomization: bool = False,
+    ) -> stim.FlipSimulator:
+        """Phase 1: run the merged IC circuit on a fresh FlipSimulator."""
+        sim = stim.FlipSimulator(
+            batch_size=batch,
+            num_qubits=self.num_qubits,
+            seed=seed,
+            disable_stabilizer_randomization=disable_stabilizer_randomization,
+        )
+        for inst in self.merged_cult_instructions:
+            sim.do(inst)
+        return sim
+
+    def _corner_pass(self, det_flips: np.ndarray) -> np.ndarray:
+        """(4, batch) bool: corner c passed cultivation (no detector fired)."""
+        batch = det_flips.shape[1]
+        corner_pass = np.ones((_N_CORNERS, batch), dtype=bool)
+        for c in range(_N_CORNERS):
+            idxs = self.cult_det_per_corner[c]
+            if len(idxs) > 0:
+                corner_pass[c] = ~np.any(det_flips[idxs, :], axis=0)
+        return corner_pass
+
+    def _select_winners(
+        self, corner_pass: np.ndarray,
+    ) -> tuple[np.ndarray, np.ndarray]:
+        """Pick one passing corner per shot.
+
+        Consumes exactly one ``self._winner_rng.random((4, batch))`` draw;
+        the winner is the argmax of ``draw * corner_pass`` over corners.
+        Returns ``(winners, any_pass)``; ``winners`` is meaningless where
+        ``any_pass`` is False.
+        """
+        batch = corner_pass.shape[1]
+        any_pass = np.any(corner_pass, axis=0)
+        rng_weights = self._winner_rng.random((_N_CORNERS, batch)) * corner_pass
+        winners = np.argmax(rng_weights, axis=0)
+        return winners, any_pass
+
+    def _run_escape_on_copy(
+        self, sim: stim.FlipSimulator, c: int,
+    ) -> stim.FlipSimulator:
+        """Phase 2: copy post-IC state, reset losers, run corner c's escape."""
+        sim_c = sim.copy()
+        sim_c.do(self.reset_instructions[c])
+        if self.idle_noise_inst is not None:
+            sim_c.do(self.idle_noise_inst)
+        for inst in self.escape_instructions[c]:
+            sim_c.do(inst)
+        return sim_c
+
+    def _decode_corner(
+        self, sim_c: stim.FlipSimulator, c: int, c_mask: np.ndarray,
+    ) -> tuple[int, int, 'collections.Counter']:
+        """Phase 3: extract escape detectors for the shots in c_mask, decode.
+
+        Returns ``(n_kept, n_errors, counter)`` where ``counter`` holds the
+        per-gap 'E<gap>'/'C<gap>' counts of the kept shots.
+        """
+        import collections as _col
+
+        decoder = self.escape_decoders[c]
+        n_c = int(np.count_nonzero(c_mask))
+        counter = _col.Counter()
+
+        all_dets = sim_c.get_detector_flips(bit_packed=False)
+        esc_dets = all_dets[self.num_ic_detectors:, :]
+        N_esc = esc_dets.shape[0]
+        N_dec = decoder.num_dets
+
+        # Pad to decoder size (virtual + obs detectors stay 0).
+        corner_esc = esc_dets[:, c_mask].T  # (n_c, N_esc)
+        padded = np.zeros((n_c, N_dec), dtype=np.bool_)
+        padded[:, :N_esc] = corner_esc
+
+        packed = np.packbits(padded, axis=1, bitorder='little')
+        obs_all = sim_c.get_observable_flips(bit_packed=False)
+        actual_obs_raw = obs_all[0, c_mask]
+
+        # Postselection.
+        keep_mask = ~np.any(packed & decoder._discard_mask, axis=1)
+        packed_kept = packed[keep_mask]
+        n_kept = len(packed_kept)
+        if n_kept == 0:
+            return 0, 0, counter
+
+        # Decode with PyMatching.
+        predictions, gaps = \
+            decoder._decode_batch_overwrite_last_byte(packed_kept)
+
+        actual_obs = actual_obs_raw[keep_mask]
+        errors = predictions ^ actual_obs
+        n_errors = int(np.count_nonzero(errors))
+
+        for gap, err in zip(gaps, errors):
+            counter[f'E{round(float(gap))}' if err
+                    else f'C{round(float(gap))}'] += 1
+        return n_kept, n_errors, counter
+
     def sample(self, shots: int) -> sinter.AnonTaskStats:
         """Full E2E: IC on shared patch + escape on winning corner + decode.
 
-        Phase 1 — IC on shared 462q patch via FlipSimulator.
-        Phase 2 — sim.copy() → escape on winning corner (hardware-realistic).
-        Phase 3 — Remap standalone detectors → full-E2E decoder space → decode.
+        Phase 1 — IC on the shared patch via FlipSimulator (_run_ic_batch).
+        Phase 2 — sim.copy() → reset losers → escape on the winning corner's
+                  own physical qubits (_run_escape_on_copy).
+        Phase 3 — Escape detectors → per-corner decoder → decode
+                  (_decode_corner).
         """
         import collections as _col
 
@@ -448,78 +690,27 @@ class SharedQubitCultivationSampler:
             shots_left -= batch
 
             # ── Phase 1: IC on shared patch ──
-            sim = stim.FlipSimulator(
-                batch_size=batch, num_qubits=self.num_qubits)
-            for inst in self.merged_cult_instructions:
-                sim.do(inst)
-
+            sim = self._run_ic_batch(batch)
             det_flips = sim.get_detector_flips(bit_packed=False)
-            corner_pass = np.ones((_N_CORNERS, batch), dtype=bool)
-            for c in range(_N_CORNERS):
-                idxs = self.cult_det_per_corner[c]
-                if len(idxs) > 0:
-                    corner_pass[c] = ~np.any(det_flips[idxs, :], axis=0)
-
-            any_pass = np.any(corner_pass, axis=0)
-            rng_weights = np.random.random((_N_CORNERS, batch)) * corner_pass
-            winners = np.argmax(rng_weights, axis=0)
+            corner_pass = self._corner_pass(det_flips)
+            winners, any_pass = self._select_winners(corner_pass)
 
             total_shots += batch
             total_discards += int(np.count_nonzero(~any_pass))
 
-            # ── Phase 2 & 3: Escape on winner + remap + decode ──
+            # ── Phase 2 & 3: Escape on winner + decode ──
             for c in range(_N_CORNERS):
                 c_mask = (winners == c) & any_pass
                 n_c = int(np.count_nonzero(c_mask))
                 if n_c == 0:
                     continue
 
-                decoder = self.escape_decoders[c]
-
-                # Copy post-IC state, reset losers, idle noise, run escape.
-                sim_c = sim.copy()
-                sim_c.do(self.reset_instructions[c])
-                if self.idle_noise_inst is not None:
-                    sim_c.do(self.idle_noise_inst)
-                for inst in self.escape_instructions[c]:
-                    sim_c.do(inst)
-
-                # Extract escape detectors + observable.
-                all_dets = sim_c.get_detector_flips(bit_packed=False)
-                esc_dets = all_dets[self.num_ic_detectors:, :]
-                N_esc = esc_dets.shape[0]
-                N_dec = decoder.num_dets
-
-                # Pad to decoder size (virtual + obs detectors stay 0).
-                corner_esc = esc_dets[:, c_mask].T  # (n_c, N_esc)
-                padded = np.zeros((n_c, N_dec), dtype=np.bool_)
-                padded[:, :N_esc] = corner_esc
-
-                packed = np.packbits(padded, axis=1, bitorder='little')
-                obs_all = sim_c.get_observable_flips(bit_packed=False)
-                actual_obs_raw = obs_all[0, c_mask]
-
-                # Postselection.
-                keep_mask = ~np.any(
-                    packed & decoder._discard_mask, axis=1)
-                packed_kept = packed[keep_mask]
-                n_kept = len(packed_kept)
+                sim_c = self._run_escape_on_copy(sim, c)
+                n_kept, n_errors, counter_c = self._decode_corner(
+                    sim_c, c, c_mask)
                 total_discards += n_c - n_kept
-
-                if n_kept == 0:
-                    continue
-
-                # Decode with PyMatching.
-                predictions, gaps = \
-                    decoder._decode_batch_overwrite_last_byte(packed_kept)
-
-                actual_obs = actual_obs_raw[keep_mask]
-                errors = predictions ^ actual_obs
-                total_errors += int(np.count_nonzero(errors))
-
-                for gap, err in zip(gaps, errors):
-                    counter[f'E{round(float(gap))}' if err
-                            else f'C{round(float(gap))}'] += 1
+                total_errors += n_errors
+                counter.update(counter_c)
 
         t1 = time.monotonic()
         return sinter.AnonTaskStats(

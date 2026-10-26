@@ -61,6 +61,15 @@ cd code
 ## 연구 코드에서 확인된 사항 (수정하지 않음)
 
 - `_shared_qubit_sampler.py`: escape 회로 4개가 모두 코너 0의 큐빗에서 실행된다. 또 escape가 노이즈 없는 MPP로 시작해서, IC 단계의 오류가 escape로 전달되지 않는다.
+  - 2026-10-19 메모: 승자별 Escape 물리 위치는 수정됨(d3 485q, d5 510q). IC↔Escape 경계는 그대로였다.
+  - 2026-10-26 메모(연결 구조 도입): 직접 E2E `sample()`은 이제 코너마다 원본 `make_end2end_cultivation_circuit(qubit_transform=L_c, _skip_layer_optimization=True)`로 IC chunks+Escape chunks를 하나의 chunk flow로 컴파일한 회로 C_c를 쓴다. IC 측정 수(d3 14, d5 93) 뒤 첫 Escape 게이트 직전 TICK에서 prefix/suffix로 나누고, 네 코너의 noiseless prefix를 interleave한 뒤 노이즈를 1회 적용해 IC를 실행하며, 승자 선택 후 패자 코너 IC 큐빗을 R로 비우고 승자의 noisy suffix(IC 측정 기록 참조는 병합 위치로 재매핑)를 이어서 실행한다. 디코더는 전체 N_c(노이즈 적용 C_c)의 desaturation 디코더이고, 입력은 [승자 IC 검출기(모두 0), suffix 검출기]이다.
+    - 노이즈 스케줄 변경: (1) IC 끝·Escape 시작의 noiseless MPP 층 제거, (2) Escape를 layer 최적화하지 않으므로 TICK 수가 기존 최적화 단독 Escape보다 많다(테스트 보고서 r5_schedule 실측: d3 prefix 41 TICK, suffix 127 TICK vs 기존 최적화 단독 Escape 91(c0)/115(c1); d5 prefix 96, suffix 155 vs 111(c0)/139(c1)), (3) IC 중 idle 노이즈는 기존 merged IC와 같은 방식(1회 적용), (4) 승자의 IC 전용 큐빗(예: d3 cat-check 보조 큐빗)도 suffix 동안 idle DEPOLARIZE1을 받는다(원본 E2E와 같은 스케줄, 기존 단독 Escape에는 없던 대상; d3 코너당 1큐빗, d5 코너당 2큐빗), (5) 확장 packed-plane 위치 가용성은 여전히 미검증 가정이다.
+    - 패자 Reset 시점: 승자 선택 후 `R(패자 IC 큐빗)`을 TICK·노이즈 없는 별도 층으로 suffix 첫 층(성장 RX/R) 직전에 실행한다(기존 버전과 같은 시점). Escape가 재사용하는 패자 큐빗(d3 코너당 37~39, d5 105~106)은 R 뒤 성장/round 초기화로 다시 리셋되며(중복 초기화, 물리 비용은 범위 밖), 재사용되지 않는 패자 큐빗(d3 6~8, d5 20~21)은 R 뒤 방치되고 노이즈를 받지 않는다.
+    - 경계 검출기: 첫 hybrid round에서 IC-stage flow와 융합된 검출기는 coord[4]=-9로 표시되어 디코더가 폐기한다(재선택 없음; d3 코너당 6개, d5 18개). 이 검출기의 발화만으로 오류 시점을 IC 또는 Escape로 단정할 수 없다.
+    - 디코더 DEM 검증 주의: 실행 스트림(병합 IC+R+suffix)의 DEM을 N_c DEM과 비교할 때 두 회로를 모두 flatten해야 한다(stim은 REPEAT 블록 안팎의 같은 증상 오류를 합치지 않음). 또 타 코너의 OBSERVABLE_INCLUDE는 IC 기여만 있는 미완성 observable이라 비결정적이므로 분석 전에 제거한다(코너 c 디코더와 무관).
+    - 승자 선택은 prefix에 실제로 존재하는 코너 c의 모든 검출기(chunk 내부 검출기 포함)를 사용한다. 기존 코드와 IC-only 경로(`sample_ic_only`, `sample_ic_intercept_twirl`, `sample_e2e_with_1c_escape`)의 판정은 coord[4]==-9인 flow 검출기만 보고 3좌표 chunk 내부 검출기는 세지 않는다. IC-only 경로의 의미는 이번 작업에서 바꾸지 않았으므로 두 경로의 폐기 기준이 다르다(후속 과제).
+    - 기존 2B 결과 CSV·`run_2B.log`는 분리 컴파일 구조로 얻은 것이므로 새 구조와 직접 비교할 수 없다. 새 통계는 수집하지 않았다.
+    - 후속 과제: `run_experiment.py`의 `_D15_QUBITS_4C = {3: 462, 5: 484}`는 현재 샘플러의 485/510과 다르다. `HardwareCultivationSampler`의 분할점(마지막 -9 검출기 뒤 TICK)은 연결 구조에서 Escape 안의 -9 검출기까지 포함하므로 그대로 쓸 수 없다. suffix TICK 최적화, 즉시 중단 스케줄러, fault distance, 비용 계산은 범위 밖이다.
 - 공유 패치 IC 회로는 단독 회로보다 TICK이 2개 많다(41 vs 39). 그래서 코너 하나의 폐기율이 약간 높다(d1=3, p=5e-4에서 16.30% vs 15.59%). 코너들끼리는 독립이다.
 - `run_experiment.py`의 Life of cultivation 비용: 4c 비용에 `4 *`가 한 번 더 곱해진다(공유 패치 전제와 맞지 않음).
 - `verify_best_of_4.py`는 디코딩 없이 observable을 세므로, 오류율이 약 0.5로 나온다. 오류율 검사는 의미가 없다.

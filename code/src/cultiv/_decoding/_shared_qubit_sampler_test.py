@@ -1,29 +1,46 @@
-"""Structural regression tests for SharedQubitCultivationSampler escape placement.
+"""Structural regression tests for SharedQubitCultivationSampler (connected
+IC→escape construction, 2026-10-26).
 
 Scope (deterministic, no statistical experiments):
-  * The winning corner's escape runs on that corner's own physical qubits
-    (independent geometry oracle, existing public attributes only).
-  * Expanded master qubit allocation (d=3: 462→485, d=5: 484→510) and the
-    master index map.
-  * Local-frame decoder circuit ↔ physical-frame executed circuit.
-  * Loser reset / winner preservation / first-use initialisation of new qubits.
-  * IC circuit preserved at existing positions.
-  * Public sample() with controlled cultivation outcomes.
-  * Gate-conflict, detector-identity/coordinate, DEM-multiset and
-    single-error checks (R10).  Detector identity = the measurements a
-    detector references (physical position, pauli, occurrence index); the
-    coordinate annotations of MPP-boundary detectors are only reported
-    because gen labels them with a sort-order minimum qubit
-    (gen/_chunk/_chunk_interface.py:187) that is not equivariant under
-    reflection/rotation.  DEM comparisons are reported under both a
-    coordinate key and a measurement-identity key, separately.
+  * R1/R11  injection table: execution path (merged IC prefix → loser reset →
+            winner suffix) vs an independent, continuously compiled reference
+            circuit (IC chunks T_c + escape chunks L_c + shift_c).  Covers
+            IC-internal back-propagated logical errors, logical errors at the
+            IC/escape boundary, single Paulis near the boundary, growth and
+            first-round errors; decoder verdicts for the logical cases.
+  * R2      connected circuit == independent reference; prefix/suffix
+            observable and record-reference correspondence with N_c.
+  * R3      loser reset / winner preservation / re-initialisation basis.
+  * R4      winner-corner placement (gate support), expanded allocation,
+            IC-only circuit preserved, X-basis probe, prefix ≡ IC-only minus
+            end boundary.
+  * R5      split TICK, schedule and idle-noise accounting.
+  * R6      executed-stream DEM projected onto corner c == N_c DEM.
+  * R7      public sample() with controlled inputs and deterministic
+            X_ERROR(1)/Y_ERROR(1)/Z_ERROR(1) injections (a)–(e).
+  * R10     14 integer metrics recorded to COLLAB_METRICS_FILE (shots=4, seed=0)
+            and asserted to be exactly 0.
 
-NOT covered: IC↔escape MPP boundary state/error transfer, fault distance,
-E2E error rates, cost accounting.  The availability of the extra positions
-on a packed logical-qubit plane is an unverified physical assumption.
+Detector identity = the measurements a detector references (physical
+position, pauli, occurrence index) + coords[2:5].  In the merged 4-corner
+stream the occurrence index is counted over the corner's own IC
+measurements + the suffix only (``counted`` of ``_measurement_ids``): the
+other corners' IC measurements, some of them at positions the winner's
+escape reuses, are not part of the corner's single-corner circuit.  Spatial
+coordinate annotations of MPP-boundary detectors are only reported because
+gen labels them with a sort-order minimum qubit
+(gen/_chunk/_chunk_interface.py:187) that is not equivariant under
+reflection/rotation.
+
+NOT covered: fault distance, E2E error/discard rates, cost accounting,
+suffix TICK optimisation, early-abort IC scheduler.  The availability of the
+extra positions on a packed logical-qubit plane is an unverified physical
+assumption.  A fired IC→escape boundary detector is not attributed to the IC
+or to the escape.
 
 Tests marked "[old API]" only use attributes that exist at the baseline
-commit so that they fail there for the real defect (not for AttributeError).
+commit (through a small adapter where needed) so that they fail there for
+the real defect (not for AttributeError).
 """
 import collections
 import json
@@ -38,9 +55,11 @@ import stim
 
 import cultiv
 import gen
+from cultiv._construction._color_code import make_color_code
 from cultiv._construction._escape_stage import (
     make_color_code_to_big_matchable_code_escape_chunks,
     make_hybrid_color_surface_code,
+    make_post_escape_matchable_code,
 )
 from cultiv._construction._integration import flow_to_extra_coords
 from cultiv._construction._surface_code import make_surface_code
@@ -55,7 +74,7 @@ DSURFACE = 15
 R_END = 5
 NOISE = 1e-3
 N_CORNERS = 4
-METRIC_SHOTS = 4   # per d: one batch_size=1 forced-winner run per corner
+METRIC_SHOTS = 4   # per d: one batch_size=1 noisy IC run per corner (R3) / sample(4) rng seed (R7)
 METRIC_SEED = 0
 
 _ANNOTATIONS = frozenset({
@@ -65,13 +84,12 @@ _NOISE_NAMES = frozenset({
     'PAULI_CHANNEL_1', 'PAULI_CHANNEL_2', 'E', 'ELSE_CORRELATED_ERROR',
     'HERALDED_ERASE', 'HERALDED_PAULI_CHANNEL_1'})
 _RESET_NAMES = frozenset({'R', 'RX', 'RY', 'RZ', 'MR', 'MRX', 'MRY', 'MRZ'})
+_RESET_BASIS = {'R': 'Z', 'RZ': 'Z', 'RX': 'X', 'RY': 'Y'}
 _MEAS_BASIS = {'M': 'Z', 'MZ': 'Z', 'MR': 'Z', 'MRZ': 'Z', 'MX': 'X', 'MRX': 'X',
                'MY': 'Y', 'MRY': 'Y'}
+_TIMES = ("T0'", 'T0', 'T1', 'T2', 'T3')
 
 # ── Independent geometry specification ────────────────────────────────────
-# Diamond tips of the d=15 rotated surface code patch and the per-corner
-# placement T_c (defined here from the tip specification, independently of
-# the sampler module).
 _TIPS = {0: 0j, 1: 28 + 0j, 2: 14 + 14j, 3: 14 - 14j}
 
 
@@ -130,17 +148,16 @@ EXPECTED_EXTRA = {
 }
 EXPECTED_EXTRA_UNION_SIZE = {3: 23, 5: 26}
 EXPECTED_NUM_QUBITS = {3: (462, 485), 5: (484, 510)}
-# Extra positions that are *data* qubits of the corner's hybrid code.
 EXPECTED_EXTRA_DATA = {
     3: {0: set(), 1: {(25, 4)}, 2: set(), 3: set()},
     5: {0: set(), 1: {(21, 8), (23, 7)}, 2: {(21, 8), (21, 9)},
         3: {(7, -9), (7, -8)}},
 }
-# R10(d3): new data qubit (local frame) whose first use is RX.
+# New escape data qubit (local frame) whose first use is RX.
 NEW_DATA_PROBE = {3: 3 + 4j, 5: 5 + 7j}
 
 
-# ── Helpers (existing public API only) ────────────────────────────────────
+# ── Helpers ───────────────────────────────────────────────────────────────
 
 def _coords_of(instructions) -> dict[int, complex]:
     out: dict[int, complex] = {}
@@ -160,9 +177,11 @@ def _qubit_targets(inst) -> list[int]:
             and not t.is_sweep_bit_target]
 
 
-def _gate_support(instructions) -> set[int]:
+def _gate_support(instructions, *, include_noise: bool = False) -> set[int]:
     s: set[int] = set()
     for inst in instructions:
+        if not include_noise and inst.name in _NOISE_NAMES:
+            continue
         s.update(_qubit_targets(inst))
     return s
 
@@ -172,6 +191,18 @@ def _is_two_qubit(name: str) -> bool:
         return stim.gate_data(name).is_two_qubit_gate
     except Exception:
         return False
+
+
+def _is_1q_unitary(name: str) -> bool:
+    try:
+        g = stim.gate_data(name)
+        return g.is_unitary and g.is_single_qubit_gate
+    except Exception:
+        return False
+
+
+def _is_physical(inst) -> bool:
+    return inst.name not in _ANNOTATIONS and inst.name not in _NOISE_NAMES
 
 
 def _noiseless(instructions):
@@ -188,26 +219,35 @@ def _noiseless(instructions):
     return out
 
 
-def _measurement_ids(instructions, pos_of, transform, *, with_occurrence=True):
-    """Transform-consistent identifier for every measurement of a circuit.
+def _count_meas(inst) -> int:
+    if inst.name in _MEAS_BASIS:
+        return len(inst.targets_copy())
+    if inst.name == 'MPP':
+        return len(inst.target_groups())
+    if inst.name in ('MXX', 'MYY', 'MZZ', 'MPAD'):
+        raise NotImplementedError(inst.name)
+    return 0
 
-    Measurement ``support`` = sorted tuple of ``(physical position, pauli)``
-    of the qubits it reads (single-qubit measurements and MPP products
-    alike).  With ``with_occurrence`` the identifier is ``(support, n)``
-    where ``n`` is the number of earlier measurements of the *same* support
-    in circuit order (the occurrence / round index), so measurements of the
-    same stabiliser in different rounds are distinguishable.  Without it the
-    identifier is ``(support,)`` (the earlier, round-blind key; kept only for
-    the regression check in test_detector_key_distinguishes_round_swaps).
 
-    Returns ``(ids, is_mpp)`` in measurement-record order.
-    """
-    ids: list[tuple] = []
-    is_mpp: list[bool] = []
+def _measurement_ids(instructions, pos_of, *, with_occurrence=True, counted=None):
+    """Transform-consistent identifier for every measurement of a circuit:
+    ``(support, n)`` with support = sorted ((physical position, pauli), …) and
+    n = occurrence index of that support.  Returns ``(ids, is_mpp)``.
+
+    ``counted`` (optional set of measurement indices): measurements outside
+    it belong to another corner of a merged stream; they get the unique id
+    ``('other', index)`` and do not advance the occurrence counter, so the
+    occurrence indices of the counted measurements equal those of the same
+    corner's single-corner circuit (reused loser positions carry extra
+    historical measurements in the merged stream)."""
+    ids, is_mpp = [], []
     seen = collections.Counter()
 
     def add(support, mpp):
-        if with_occurrence:
+        k = len(ids)
+        if counted is not None and k not in counted:
+            ids.append(('other', k))
+        elif with_occurrence:
             ids.append((support, seen[support]))
             seen[support] += 1
         else:
@@ -218,11 +258,11 @@ def _measurement_ids(instructions, pos_of, transform, *, with_occurrence=True):
         name = inst.name
         if name in _MEAS_BASIS:
             for t in inst.targets_copy():
-                add(((xy(transform(pos_of[t.qubit_value])), _MEAS_BASIS[name]),), False)
+                add(((xy(pos_of[t.qubit_value]), _MEAS_BASIS[name]),), False)
         elif name == 'MPP':
             for group in inst.target_groups():
                 add(tuple(sorted(
-                    (xy(transform(pos_of[t.qubit_value])),
+                    (xy(pos_of[t.qubit_value]),
                      'X' if t.is_x_target else 'Y' if t.is_y_target else 'Z')
                     for t in group)), True)
         elif name in ('MXX', 'MYY', 'MZZ', 'MPAD'):
@@ -230,51 +270,92 @@ def _measurement_ids(instructions, pos_of, transform, *, with_occurrence=True):
     return ids, is_mpp
 
 
-def _detector_keys(instructions, pos_of, transform, *, with_occurrence=True):
-    """Annotation-independent, transform-equivariant detector identities.
+def _detector_keys(instructions, pos_of, *, with_occurrence=True, with_max_ref=False,
+                   counted=None):
+    """Annotation-independent detector identities, in detector order.
 
-    Each detector is keyed by the sorted tuple of the identifiers of the
-    measurements it references (see ``_measurement_ids``: physical position,
-    pauli and occurrence index of each referenced measurement) plus the
-    non-spatial DETECTOR coordinate components (time, basis/colour tags).
-    The spatial (x, y) coordinate annotation is deliberately NOT part of the
-    key: for MPP-boundary detectors gen labels the flow centre with
-    ``min(port.qubits, key=complex_key)`` (gen/_chunk/_chunk_interface.py:187),
-    a sort-order minimum that is not equivariant under reflection/rotation.
-
-    Returns ``[(key, refs_mpp)]`` in detector order, where ``refs_mpp`` tells
-    whether the detector references an MPP (boundary) measurement.
+    key = (sorted referenced measurement identities, coords[2:5] padded).
+    coords[5] (corner tag) and the spatial (x, y) annotation are excluded.
+    Returns ``[(key, refs_mpp)]`` or, with ``with_max_ref``,
+    ``[(key, refs_mpp, max_referenced_measurement_index)]``.
+    ``counted``: see ``_measurement_ids``.
     """
-    meas, is_mpp = _measurement_ids(
-        instructions, pos_of, transform, with_occurrence=with_occurrence)
+    meas, is_mpp = _measurement_ids(instructions, pos_of, with_occurrence=with_occurrence,
+                                    counted=counted)
     out = []
-    n_meas = 0
+    n = 0
     for inst in instructions:
         name = inst.name
-        if name in _MEAS_BASIS:
-            n_meas += len(inst.targets_copy())
-        elif name == 'MPP':
-            n_meas += len(inst.target_groups())
+        if name in _MEAS_BASIS or name == 'MPP':
+            n += _count_meas(inst)
         elif name == 'DETECTOR':
-            refs = []
-            boundary = False
+            refs, boundary, max_ref = [], False, -1
             for t in inst.targets_copy():
                 assert t.is_measurement_record_target
-                k = n_meas + t.value
+                k = n + t.value
                 refs.append(meas[k])
                 boundary |= is_mpp[k]
-            coords = inst.gate_args_copy()
-            out.append(((tuple(sorted(refs)), tuple(round(x, 6) for x in coords[2:])),
-                        boundary))
-    assert n_meas == len(meas)
+                max_ref = max(max_ref, k)
+            coords = list(inst.gate_args_copy()) + [0.0] * 5
+            key = (tuple(sorted(refs)), tuple(round(x, 6) for x in coords[2:5]))
+            out.append((key, boundary, max_ref) if with_max_ref else (key, boundary))
+    assert n == len(meas)
     return out
 
 
-def _first_mpp(instructions):
+def _observable_ids(instructions, pos_of):
+    """[(index, sorted referenced measurement identities)] per OBSERVABLE_INCLUDE."""
+    meas, _ = _measurement_ids(instructions, pos_of)
+    out = []
+    n = 0
     for inst in instructions:
-        if inst.name == 'MPP':
-            return inst
-    raise AssertionError('no MPP in escape instructions')
+        if inst.name in _MEAS_BASIS or inst.name == 'MPP':
+            n += _count_meas(inst)
+        elif inst.name == 'OBSERVABLE_INCLUDE':
+            refs = tuple(sorted(meas[n + t.value] for t in inst.targets_copy()))
+            out.append((int(round(inst.gate_args_copy()[0])), refs))
+    return out
+
+
+def _corner_meas_indices(instructions, pos_of, corner_positions) -> list[int]:
+    """Indices (in measurement order) of the measurements whose qubits all lie
+    in ``corner_positions`` — the measurements of one corner's IC inside a
+    merged 4-corner stream (the four IC regions are disjoint)."""
+    out, k = [], 0
+    for inst in instructions:
+        if inst.name in _MEAS_BASIS:
+            for t in inst.targets_copy():
+                if pos_of[t.qubit_value] in corner_positions:
+                    out.append(k)
+                k += 1
+        elif inst.name == 'MPP':
+            for group in inst.target_groups():
+                if all(pos_of[t.qubit_value] in corner_positions for t in group):
+                    out.append(k)
+                k += 1
+    return out
+
+
+def _corner_counted(ic_insts, suffix_insts, pos_of, corner_positions) -> set[int]:
+    """Measurement indices of ``ic_insts + suffix_insts`` that belong to the
+    corner: its IC measurements plus every suffix measurement."""
+    n_ic = sum(_count_meas(i) for i in ic_insts)
+    n_suf = sum(_count_meas(i) for i in suffix_insts)
+    return set(_corner_meas_indices(ic_insts, pos_of, corner_positions)) | set(range(n_ic, n_ic + n_suf))
+
+
+def _det_coords(instructions):
+    c = stim.Circuit()
+    for inst in instructions:
+        c.append(inst)
+    return _get_detector_coords_from_circuit(c)
+
+
+def _as_circuit(instructions) -> stim.Circuit:
+    c = stim.Circuit()
+    for inst in instructions:
+        c.append(inst)
+    return c
 
 
 def _make_ic_chunks(d: int):
@@ -293,8 +374,128 @@ def _chunk_positions(chunks) -> set[complex]:
     return out
 
 
+def _ic_measurement_count(chunks) -> int:
+    def count(ch):
+        if hasattr(ch, 'repetitions'):
+            return sum(count(x) for x in ch.chunks) * ch.repetitions
+        if hasattr(ch, 'circuit'):
+            return ch.circuit.num_measurements
+        return 0
+    return chunks[0].mpp_init_chunk().circuit.num_measurements + sum(count(ch) for ch in chunks)
+
+
+def _split_index(insts, n_meas: int) -> int:
+    """Index of the TICK separating the IC prefix (exactly n_meas measurements,
+    then only annotations/noise) from the first escape gate."""
+    cum, k = 0, 0
+    while cum < n_meas:
+        cum += _count_meas(insts[k])
+        k += 1
+    assert cum == n_meas
+    g = k
+    while not _is_physical(insts[g]):
+        g += 1
+    t = g - 1
+    while insts[t].name != 'TICK':
+        assert not _is_physical(insts[t]), str(insts[t])
+        t -= 1
+    assert t >= k, (t, k)
+    return t
+
+
+def _tick_after(insts, start: int, n: int) -> int:
+    """Index of the n-th TICK at or after index start."""
+    seen = 0
+    for k in range(start, len(insts)):
+        if insts[k].name == 'TICK':
+            seen += 1
+            if seen == n:
+                return k
+    raise AssertionError('not enough TICKs')
+
+
+def _blocks(insts):
+    blocks, cur = [[]], []
+    for inst in insts:
+        if inst.name == 'TICK':
+            blocks.append([])
+        else:
+            blocks[-1].append(inst)
+    return blocks
+
+
+def _gate_signature(insts, pos_of):
+    """Per-TICK-block multiset of physical gate applications keyed by position
+    (order-independent, frame-independent): 1q gates per target, 2q gates per
+    ordered pair, MPP per sorted product."""
+    out = []
+    for block in _blocks(insts):
+        sig = collections.Counter()
+        for inst in block:
+            if not _is_physical(inst):
+                continue
+            if inst.name == 'MPP':
+                for group in inst.target_groups():
+                    sig[('MPP', tuple(sorted(
+                        (xy(pos_of[t.qubit_value]),
+                         'X' if t.is_x_target else 'Y' if t.is_y_target else 'Z')
+                        for t in group)))] += 1
+            elif _is_two_qubit(inst.name):
+                qs = _qubit_targets(inst)
+                for a, b in zip(qs[::2], qs[1::2]):
+                    sig[(inst.name, xy(pos_of[a]), xy(pos_of[b]))] += 1
+            else:
+                for q in _qubit_targets(inst):
+                    sig[(inst.name, xy(pos_of[q]))] += 1
+        out.append(sig)
+    while out and not out[-1]:
+        out.pop()
+    return out
+
+
+def _target_key(t, pos_of: dict[int, complex]):
+    if t.is_combiner:
+        return ('comb',)
+    if t.is_measurement_record_target:
+        return ('rec', t.value)
+    if t.is_sweep_bit_target:
+        return ('sweep', t.value)
+    kind = ('x' if t.is_x_target else 'y' if t.is_y_target
+            else 'z' if t.is_z_target else 'q')
+    return (kind, xy(pos_of[t.qubit_value]), bool(t.is_inverted_result_target))
+
+
+def _normalize(inst, pos_of, coord_shift: complex = 0, obs_map=None):
+    """Frame-independent instruction key: positions instead of indices,
+    DETECTOR/QUBIT_COORDS coordinates + coord_shift, DETECTOR args cut to 5
+    (corner tag dropped), OBSERVABLE_INCLUDE index through obs_map."""
+    args = list(inst.gate_args_copy())
+    if inst.name in ('QUBIT_COORDS', 'DETECTOR'):
+        while len(args) < 2:
+            args.append(0.0)
+        s = complex(coord_shift)
+        args[0] = round(args[0] + s.real, 6)
+        args[1] = round(args[1] + s.imag, 6)
+        if inst.name == 'DETECTOR':
+            args = (args + [0.0] * 5)[:5]
+    if inst.name == 'OBSERVABLE_INCLUDE' and obs_map is not None:
+        args = [float(obs_map(int(round(args[0]))))]
+    return (inst.name, tuple(round(a, 12) for a in args),
+            tuple(_target_key(t, pos_of) for t in inst.targets_copy()))
+
+
 _E0_CACHE: dict[int, frozenset[complex]] = {}
 _BASE_CACHE: dict[int, frozenset[complex]] = {}
+_OPT_ESCAPE_TICKS: dict[tuple[int, int], int] = {}
+_IC_POS_CACHE: dict[tuple[int, int], frozenset[complex]] = {}
+
+
+def _corner_ic_positions(d: int, c: int) -> frozenset[complex]:
+    """Physical positions of corner c's IC chunks (T_c of the d-colour IC)."""
+    if (d, c) not in _IC_POS_CACHE:
+        chunks = [ch.with_transformed_coords(lambda q, c=c: T(c, q)) for ch in _make_ic_chunks(d)]
+        _IC_POS_CACHE[(d, c)] = frozenset(_chunk_positions(chunks))
+    return _IC_POS_CACHE[(d, c)]
 
 
 def _standard_escape_positions(d: int) -> frozenset[complex]:
@@ -308,6 +509,26 @@ def _standard_escape_positions(d: int) -> frozenset[complex]:
             flow_to_extra_coords_func=flow_to_extra_coords)
         _E0_CACHE[d] = frozenset(_coords_of(circuit.flattened()).values())
     return _E0_CACHE[d]
+
+
+def _optimized_standalone_escape_ticks(d: int, c: int) -> int:
+    """TICK count of the previous (separately compiled, layer-optimised)
+    standalone escape of corner c — for the schedule report only."""
+    if (d, c) not in _OPT_ESCAPE_TICKS:
+        chunks = make_color_code_to_big_matchable_code_escape_chunks(
+            dcolor=d, dsurface=DSURFACE, basis='Y', r_growing=d, r_end=R_END,
+            qubit_transform=lambda q, c=c: L(c, q))
+        circuit = gen.compile_chunks_into_circuit(
+            chunks, add_mpp_boundaries=True,
+            flow_to_extra_coords_func=flow_to_extra_coords)
+        lc = gen.LayerCircuit.from_stim_circuit(circuit)
+        lc = lc.with_locally_optimized_layers()
+        lc = lc.with_whole_layers_slid_as_to_merge_with_previous_layer_of_same_type(gen.ResetLayer)
+        lc = lc.with_whole_layers_slid_as_early_as_possible_for_merge_with_same_layer(gen.InteractLayer)
+        lc = lc.with_locally_optimized_layers()
+        lc = lc.with_whole_measurement_layers_slid_earlier()
+        _OPT_ESCAPE_TICKS[(d, c)] = lc.to_stim_circuit().num_ticks
+    return _OPT_ESCAPE_TICKS[(d, c)]
 
 
 def _independent_base_positions(d: int) -> frozenset[complex]:
@@ -376,6 +597,460 @@ def sampler(request):
     return s
 
 
+@pytest.fixture(autouse=True)
+def _timed(request):
+    """Record the wall time of every test in the report (durations section)."""
+    t0 = time.monotonic()
+    yield
+    _report('durations', {'test': request.node.name, 'seconds': round(time.monotonic() - t0, 2)})
+
+
+# ── adapter: baseline attributes vs connected implementation ──────────────
+
+def _api(sampler):
+    new = hasattr(sampler, 'e2e_ic_instructions')
+    return {
+        'new': new,
+        'ic_insts': sampler.e2e_ic_instructions if new else sampler.merged_cult_instructions,
+        'ic_det': sampler.e2e_ic_det_per_corner if new else sampler.cult_det_per_corner,
+        'n_ic': sampler.num_e2e_ic_detectors if new else sampler.num_ic_detectors,
+        'obs_row': (lambda c: c) if new else (lambda c: 0),
+    }
+
+
+# ── independent reference circuit (IC chunks T_c + escape chunks L_c+shift) ─
+
+class _Ref:
+    def __init__(self, d, c):
+        t0 = time.monotonic()
+        ic_chunks = [ch.with_transformed_coords(lambda q, c=c: T(c, q))
+                     for ch in _make_ic_chunks(d)]
+        esc_chunks = make_color_code_to_big_matchable_code_escape_chunks(
+            dcolor=d, dsurface=DSURFACE, basis='Y', r_growing=d, r_end=R_END,
+            qubit_transform=lambda q, c=c: L(c, q))
+        esc_chunks = [ch.with_transformed_coords(lambda q, c=c: q + shift(c))
+                      for ch in esc_chunks]
+        self.circuit = gen.compile_chunks_into_circuit(
+            [*ic_chunks, *esc_chunks], add_mpp_boundaries=True,
+            flow_to_extra_coords_func=flow_to_extra_coords)
+        self.insts = self.circuit.flattened()
+        self.pos = _coords_of(self.insts)
+        self.q_of = {p: i for i, p in self.pos.items()}
+        self.n_meas_ic = _ic_measurement_count(ic_chunks)
+        self.split = _split_index(self.insts, self.n_meas_ic)
+        self.n_ic_det = sum(1 for i in self.insts[:self.split + 1] if i.name == 'DETECTOR')
+        self.seconds = time.monotonic() - t0
+
+
+_REF_CACHE: dict[tuple[int, int], _Ref] = {}
+_MINUS9_CASE: dict[tuple[int, int], str] = {}   # filled by the R11 test, used by R7(e)
+
+
+def _reference(d: int, c: int) -> _Ref:
+    if (d, c) not in _REF_CACHE:
+        _REF_CACHE[(d, c)] = _Ref(d, c)
+        _report('ref_build', {'d': d, 'corner': c,
+                              'seconds': round(_REF_CACHE[(d, c)].seconds, 1),
+                              'n_meas_ic': _REF_CACHE[(d, c)].n_meas_ic,
+                              'detectors': _REF_CACHE[(d, c)].circuit.num_detectors})
+    return _REF_CACHE[(d, c)]
+
+
+# ── R11 injection table ───────────────────────────────────────────────────
+
+def _case_table(d: int, c: int):
+    cc = make_color_code(d)
+    data = sorted(cc.data_set, key=gen.complex_key)
+    tile_count = collections.Counter(q for tile in cc.tiles for q in tile.data_set)
+    best = max(tile_count[q] for q in data)
+    interior = min((q for q in data if tile_count[q] == best), key=gen.complex_key)
+    boundary = max((q for q in data if q.imag == 0), key=lambda q: q.real)
+    apex = 0j
+    assert apex in cc.data_set
+    P = lambda q: canon(T(c, q))
+    XL = {P(q): 'X' for q in data}
+    cases = [
+        ('A1', "T0'", {P(apex): 'Z'}),
+        ('A2', 'T0', 'P_t'),
+        ('B0', 'T1', {}),
+        ('B1', 'T1', XL),
+        ('B2', 'T1', {P(apex): 'X'}),
+        ('B3', 'T1', {P(apex): 'Z'}),
+        ('B4', 'T1', {P(interior): 'X'}),
+        ('B5', 'T1', {P(interior): 'Z'}),
+        ('B6', 'T1', {P(boundary): 'X'}),
+        ('B7', 'T1', {P(boundary): 'Z'}),
+        ('C1', 'T2', {P(NEW_DATA_PROBE[d]): 'Z'}),
+        ('C2', 'T3', {P(apex): 'X'}),
+    ]
+    info = {'apex': xy(P(apex)), 'interior': xy(P(interior)), 'boundary': xy(P(boundary)),
+            'new_data': xy(P(NEW_DATA_PROBE[d])), 'x_l_weight': len(XL)}
+    return cases, XL, info
+
+
+def _last_two_qubit_gate(insts, end: int, allowed: set[int] | None) -> int:
+    """Last two-qubit gate instruction at or before ``end`` touching ``allowed``.
+
+    In a noisy merged stream the gen noise model fuses the four corners'
+    gates of one moment into a single instruction, so membership is tested
+    by intersection, not inclusion."""
+    for k in range(end, -1, -1):
+        inst = insts[k]
+        if _is_two_qubit(inst.name):
+            qs = _qubit_targets(inst)
+            if allowed is None or set(qs) & allowed:
+                return k
+    raise AssertionError('no two-qubit gate')
+
+
+def _back_propagated(insts, start: int, end: int, allowed, x_l_qubits, n_qubits):
+    """P_t = X_L.before(single-qubit unitaries of the corner in
+    insts[start+1 .. end]); also returns the names of non-unitary gates in
+    that range acting on supp(P_t) (must be empty)."""
+    unitaries = stim.Circuit()
+    others = []
+    for k in range(start + 1, end + 1):
+        inst = insts[k]
+        if not _is_physical(inst):
+            continue
+        qs = _qubit_targets(inst)
+        if allowed is not None:
+            qs = [q for q in qs if q in allowed]
+            if not qs:
+                continue
+        if _is_1q_unitary(inst.name):
+            unitaries.append(inst.name, qs)
+        else:
+            others.append((inst.name, qs))
+    ps = stim.PauliString(n_qubits)
+    for q in x_l_qubits:
+        ps[q] = 'X'
+    pt = ps.before(unitaries)
+    out = {i: '_XYZ'[pt[i]] for i in pt.pauli_indices()}
+    overlaps = sorted({name for name, qs in others if set(qs) & set(out)})
+    return out, len(unitaries), overlaps
+
+
+def _inject(sim, n_qubits, batch, events):
+    for pauli in 'XYZ':
+        mask = np.zeros((n_qubits, batch), dtype=np.bool_)
+        for shot, pm in events:
+            for q, p in pm.items():
+                if p == pauli:
+                    mask[q, shot] = True
+        if mask.any():
+            sim.broadcast_pauli_errors(pauli=pauli, mask=mask)
+
+
+def _run_stream(insts, n_qubits, batch, events, *, stop_after=None):
+    sim = stim.FlipSimulator(batch_size=batch, num_qubits=n_qubits,
+                             disable_stabilizer_randomization=True)
+    for k, inst in enumerate(insts):
+        sim.do(inst)
+        if k in events:
+            _inject(sim, n_qubits, batch, events[k])
+        if stop_after is not None and k == stop_after:
+            break
+    return sim
+
+
+def _run_table(insts, n_qubits, q_of, times, cases, p_t):
+    results, runs = {}, 0
+    for label in _TIMES:
+        group = [case for case in cases if case[1] == label]
+        batch = len(group)
+        events = {times[label]: []}
+        for j, (name, _, pm) in enumerate(group):
+            pm = p_t if pm == 'P_t' else {q_of[p]: pauli for p, pauli in pm.items()}
+            events[times[label]].append((j, pm))
+        sim = _run_stream(insts, n_qubits, batch, events)
+        runs += 1
+        dets = sim.get_detector_flips(bit_packed=False)
+        obs = sim.get_observable_flips(bit_packed=False)
+        for j, (name, _, _) in enumerate(group):
+            results[name] = (dets[:, j].copy(), obs[:, j].copy(), sim, j)
+    return results, runs
+
+
+def _align(exec_keys, ref_keys):
+    """Permutation p with exec_keys[p[i]] == ref_keys[i], or None."""
+    if collections.Counter(exec_keys) != collections.Counter(ref_keys):
+        return None
+    pos = collections.defaultdict(list)
+    for i, k in enumerate(exec_keys):
+        pos[k].append(i)
+    return np.array([pos[k].pop(0) for k in ref_keys], dtype=np.int64)
+
+
+def _exec_times(sampler, api, ic_nl, stream, c):
+    """Injection indices of the execution stream for corner c."""
+    pre_end = len(ic_nl) - 1
+    suffix0 = len(ic_nl) + 1
+    last2q = _last_two_qubit_gate(ic_nl, pre_end, set(sampler.cult_qubits_per_corner[c]))
+    return {"T0'": last2q - 1, 'T0': last2q, 'T1': pre_end,
+            'T2': _tick_after(stream, suffix0, 1), 'T3': _tick_after(stream, suffix0, 3)}
+
+
+def test_ic_escape_continuity_injection_table(sampler):
+    """[old API via adapter] R1/R11: deterministic injection table, execution
+    path vs independent reference; metrics 1-8 of R10.
+
+    Baseline (2fdfd8f) values recorded in the step-1 run: d3/d5 each
+    ic_internal_logical_error_hidden_count=4, ic_logical_error_hidden_count=4,
+    boundary_error_visibility_mismatch_count=24, e2e_flow_response_mismatch
+    _count=48 (detector sets not alignable; A2/B1 pass the IC with observable
+    0 and decoder verdict "no error").
+
+    Per-case verdict (F2/F3): every case records ic_passed (no corner-c IC
+    detector fired), and — only if it passed — the real ``_decode_corner``
+    result on that single shot (n_kept, n_errors), escape_discarded
+    (n_kept == 0) and expected_discard (a fired corner-c detector, in decoder
+    order, lies in ``escape_decoders[c].postselected_detectors``).  IC-failed
+    cases record decoder/escape_discarded = None with a skipped_reason.
+    Expectations: A1 not passed; A2/B1 kept + error; B0 kept + no error;
+    C1 kept + no error; B2-B7/C2 discarded or kept exactly as the
+    postselection rule says (reported)."""
+    d = sampler._test_dcolor
+    api = _api(sampler)
+    n = sampler.num_qubits
+    master = {i: p for p, i in sampler.master_q2i.items()}
+    ic_nl = _noiseless(api['ic_insts'])
+    all_ic_rows = np.concatenate([np.asarray(a, dtype=np.int64) for a in api['ic_det']])
+    assert len(set(all_ic_rows.tolist())) == len(all_ic_rows)
+
+    metrics = collections.Counter()
+    runs_total = 0
+    decoder_calls_total = 0
+    rows_out = []
+    all_overlaps = []
+    for c in range(N_CORNERS):
+        ref = _reference(d, c)
+        cases, XL, info = _case_table(d, c)
+        cult = set(sampler.cult_qubits_per_corner[c])
+        esc_nl = _noiseless(sampler.escape_instructions[c])
+        stream = ic_nl + [sampler.reset_instructions[c]] + esc_nl
+        times = _exec_times(sampler, api, ic_nl, stream, c)
+        last2q, pre_end = times['T0'], times['T1']
+        x_l_exec = [sampler.master_q2i[p] for p in XL]
+        p_t_exec, n_unit, overlaps = _back_propagated(ic_nl, last2q, pre_end, cult, x_l_exec, n)
+        if overlaps:
+            all_overlaps.append((c, overlaps))
+
+        r_last2q = _last_two_qubit_gate(ref.insts, ref.split, None)
+        r_times = {"T0'": r_last2q - 1, 'T0': r_last2q, 'T1': ref.split,
+                   'T2': _tick_after(ref.insts, ref.split + 1, 1),
+                   'T3': _tick_after(ref.insts, ref.split + 1, 3)}
+        x_l_ref = [ref.q_of[p] for p in XL]
+        p_t_ref, n_unit_ref, overlaps_ref = _back_propagated(
+            ref.insts, r_last2q, ref.split, None, x_l_ref, ref.circuit.num_qubits)
+        assert n_unit == n_unit_ref
+        assert not overlaps_ref, overlaps_ref
+        assert {master[q]: p for q, p in p_t_exec.items()} == \
+            {ref.pos[q]: p for q, p in p_t_ref.items()}
+        p_t_paulis = collections.Counter(p_t_exec.values())
+
+        exec_res, r1 = _run_table(stream, n, sampler.master_q2i, times, cases, p_t_exec)
+        ref_res, r2 = _run_table(ref.insts, ref.circuit.num_qubits, ref.q_of, r_times, cases, p_t_ref)
+        runs_total += r1 + r2
+
+        # detector alignment by measurement identity.  Identities of the
+        # execution stream are computed with the occurrence counter restricted
+        # to corner c's own IC measurements + the suffix (the merged stream also
+        # contains the other corners' measurements, some at positions the
+        # winner's escape reuses).
+        corner_pos = _corner_ic_positions(d, c)
+        for o in range(N_CORNERS):
+            if o != c:
+                assert not (corner_pos & _corner_ic_positions(d, o)), (c, o)
+        ic_meas_c = _corner_meas_indices(ic_nl, master, corner_pos)
+        if api['new']:
+            assert ic_meas_c == list(sampler.e2e_ic_meas_positions[c]), c
+        counted = _corner_counted(ic_nl, esc_nl, master, corner_pos)
+        exec_keys_all = [k for k, _ in _detector_keys(ic_nl + esc_nl, master, counted=counted)]
+        ic_rows = np.asarray(api['ic_det'][c], dtype=np.int64)
+        other_rows = np.array(sorted(set(all_ic_rows.tolist()) - set(ic_rows.tolist())), dtype=np.int64)
+        n_ic = api['n_ic']
+        esc_rows = np.arange(n_ic, len(exec_keys_all))
+        corner_rows = np.concatenate([ic_rows, esc_rows])
+        exec_keys = [exec_keys_all[i] for i in corner_rows]
+        ref_keys = [k for k, _ in _detector_keys(ref.insts, ref.pos)]
+        perm = _align(exec_keys, ref_keys)
+        exec_coords = _det_coords(ic_nl + esc_nl)
+        ref_coords = _det_coords(ref.insts)
+        is_m9_exec = {int(i) for i in esc_rows
+                      if len(exec_coords[int(i)]) > 4 and exec_coords[int(i)][4] == -9}
+        is_m9_ref = {i for i in range(ref.n_ic_det, len(ref_keys))
+                     if len(ref_coords[i]) > 4 and ref_coords[i][4] == -9}
+        obs_row = api['obs_row'](c)
+
+        per_case = {}
+        decoder_calls = 0
+        for name, label, _ in cases:
+            dets, obs, sim, j = exec_res[name]
+            rdets, robs, _, _ = ref_res[name]
+            e_ic, e_esc = dets[ic_rows], dets[esc_rows]
+            e_other = int(dets[other_rows].sum()) + int(sum(obs[o] for o in range(len(obs)) if o != obs_row))
+            r_ic, r_esc = rdets[:ref.n_ic_det], rdets[ref.n_ic_det:]
+            e_m9 = [xy(complex(exec_coords[i][0], exec_coords[i][1])) for i in sorted(is_m9_exec) if dets[i]]
+            r_m9 = [xy(complex(ref_coords[i][0], ref_coords[i][1])) for i in sorted(is_m9_ref) if rdets[i]]
+            exact = (perm is not None
+                     and np.array_equal(np.concatenate([e_ic, e_esc])[perm], rdets)
+                     and bool(obs[obs_row]) == bool(robs[0]))
+            vis_match = ((bool(e_ic.any() or e_esc.any()), bool(obs[obs_row]))
+                         == (bool(r_ic.any() or r_esc.any()), bool(robs[0])))
+            row = {
+                'd': d, 'corner': c, 'case': name, 'time': label,
+                'exec': {'ic_fired': int(e_ic.sum()), 'esc_fired': int(e_esc.sum()),
+                         'obs': int(obs[obs_row]), 'minus9_fired': e_m9[:6],
+                         'other_corner_nonzero': e_other},
+                'ref': {'ic_fired': int(r_ic.sum()), 'esc_fired': int(r_esc.sum()),
+                        'obs': int(robs[0]), 'minus9_fired': r_m9[:6]},
+                'detectors_aligned': perm is not None,
+                'exact_match': bool(exact), 'visibility_match': bool(vis_match),
+            }
+            # Per-case verdict (R11/F2): IC selection, escape postselection and
+            # decoder verdict of the executed shot.  The decoder is only
+            # called for shots that pass the IC (the sampler refuses inputs
+            # with fired IC detectors, as sample() never selects them).
+            passed = not e_ic.any()
+            verdict = None
+            escape_discarded = None
+            skipped_reason = None
+            # decoder-order detector vector of corner c: [IC rows, suffix rows]
+            # (baseline decoder: suffix rows only)
+            corner_vec = np.concatenate([e_ic, e_esc]) if api['new'] else e_esc
+            postselected = sampler.escape_decoders[c].postselected_detectors
+            expected_discard = bool(any(corner_vec[k] for k in range(len(corner_vec)) if k in postselected))
+            if passed:
+                mask = np.zeros(sim.batch_size, dtype=bool)
+                mask[j] = True
+                n_kept, n_err, _ = sampler._decode_corner(sim, c, mask)
+                decoder_calls += 1
+                verdict = {'n_kept': n_kept, 'n_errors': n_err}
+                escape_discarded = n_kept == 0
+            else:
+                skipped_reason = 'IC detector fired: corner not selectable, decoder not called'
+            row.update(ic_passed=passed, decoder=verdict, escape_discarded=escape_discarded,
+                       expected_discard=expected_discard, skipped_reason=skipped_reason)
+            if name in ('A2', 'B1'):
+                hidden = not (passed and bool(obs[obs_row]) and verdict == {'n_kept': 1, 'n_errors': 1})
+                row['hidden'] = hidden
+                key = ('ic_internal_logical_error_hidden_count' if name == 'A2'
+                       else 'ic_logical_error_hidden_count')
+                metrics[f'{key}_d{d}'] += int(hidden)
+            if name in ('B2', 'B3', 'B4', 'B5', 'B6', 'B7'):
+                metrics[f'boundary_error_visibility_mismatch_count_d{d}'] += int(not vis_match)
+                if r_m9 and (d, c) not in _MINUS9_CASE:
+                    _MINUS9_CASE[(d, c)] = name
+            metrics[f'e2e_flow_response_mismatch_count_d{d}'] += int(not exact) + int(e_other > 0)
+            per_case[name] = row
+            rows_out.append(row)
+            _report('r11_cases', row)
+
+        _report('r11_corner', {
+            'd': d, 'corner': c, 'api': 'connected' if api['new'] else 'baseline',
+            'positions': info, 'p_t_paulis': dict(p_t_paulis), 'p_t_weight': len(p_t_exec),
+            'unitaries_after_T0': n_unit, 'nonunitary_after_T0_overlapping_P_t': overlaps,
+            'exec_times': times, 'ref_times': r_times,
+            'exec_corner_detectors': int(len(corner_rows)), 'ref_detectors': len(ref_keys),
+            'exec_corner_ic_measurements': len(ic_meas_c), 'ref_ic_measurements': ref.n_meas_ic,
+            'detectors_aligned': perm is not None,
+            'minus9_detectors_exec_suffix': len(is_m9_exec), 'minus9_detectors_ref_suffix': len(is_m9_ref),
+            'ref_n_ic_detectors': ref.n_ic_det, 'exec_n_ic_detectors_corner': int(len(ic_rows)),
+            'minus9_case_for_r7e': _MINUS9_CASE.get((d, c)),
+            'ic_passed_cases': sum(1 for v in per_case.values() if v['ic_passed']),
+            'decoder_calls': decoder_calls,
+            'escape_discarded_cases': sorted(k for k, v in per_case.items() if v['escape_discarded']),
+            'kept_cases': sorted(k for k, v in per_case.items() if v['escape_discarded'] is False),
+            'runs': r1 + r2})
+        assert decoder_calls == sum(1 for v in per_case.values() if v['ic_passed'])
+        decoder_calls_total += decoder_calls
+        print(f'[r11] d={d} corner {c}: aligned={perm is not None} '
+              + ' '.join(f"{k}:{'ok' if v['exact_match'] else 'DIFF'}" for k, v in per_case.items())
+              + f' decoder_calls={decoder_calls} discarded='
+              + ','.join(k for k, v in per_case.items() if v['escape_discarded']))
+
+    for key in ('ic_internal_logical_error_hidden_count', 'ic_logical_error_hidden_count',
+                'boundary_error_visibility_mismatch_count', 'e2e_flow_response_mismatch_count'):
+        metrics.setdefault(f'{key}_d{d}', 0)
+    _record_metrics({k: float(v) for k, v in metrics.items()})
+    _report('r11_metrics', {'d': d, 'runs': runs_total, 'decoder_calls': decoder_calls_total,
+                            'ic_passed_cases': sum(1 for r in rows_out if r['ic_passed']), **metrics})
+    print(f'[r11] d={d} runs={runs_total} decoder_calls={decoder_calls_total} metrics={dict(metrics)}')
+    assert runs_total == 40
+    assert decoder_calls_total == sum(1 for r in rows_out if r['ic_passed'])
+
+    # Pre-declared expectations (R11).
+    assert not all_overlaps, ('non-unitary gates after T0 act on supp(P_t)', all_overlaps)
+    for row in rows_out:
+        name, e, r = row['case'], row['exec'], row['ref']
+        assert row['detectors_aligned'], (row['corner'], 'detector identities differ from reference')
+        assert e['other_corner_nonzero'] == 0, row
+        if row['ic_passed']:
+            # escape postselection verdict == rule from postselected_detectors
+            assert row['escape_discarded'] == row['expected_discard'], row
+            assert row['decoder']['n_kept'] == int(not row['expected_discard']), row
+        else:
+            assert row['decoder'] is None and row['escape_discarded'] is None and row['skipped_reason'], row
+        if name == 'A1':
+            assert e['ic_fired'] >= 1 and r['ic_fired'] >= 1, row
+            assert not row['ic_passed'], row
+        elif name in ('A2', 'B1'):
+            assert e['ic_fired'] == 0 and e['esc_fired'] == 0 and e['obs'] == 1, row
+            assert row['decoder'] == {'n_kept': 1, 'n_errors': 1}, row
+            assert not row['hidden'], row
+        elif name == 'B0':
+            assert e['ic_fired'] == 0 and e['esc_fired'] == 0 and e['obs'] == 0, row
+            assert row['decoder'] == {'n_kept': 1, 'n_errors': 0}, row
+        elif name == 'C1':
+            assert e['esc_fired'] >= 1, row
+            # single fault inside the noise model → kept and corrected (R11 expectation)
+            assert row['decoder'] == {'n_kept': 1, 'n_errors': 0}, row
+        assert row['exact_match'], row
+    for c in range(N_CORNERS):
+        assert (d, c) in _MINUS9_CASE, c
+    assert all(v == 0 for v in metrics.values()), dict(metrics)
+
+
+# ── small stim checks (plan step 1 a/b) ───────────────────────────────────
+
+def test_flip_simulator_rec_lookback_across_do_calls():
+    sim = stim.FlipSimulator(batch_size=1, num_qubits=2, disable_stabilizer_randomization=True)
+    sim.do(stim.CircuitInstruction('R', [0, 1]))
+    sim.do(stim.CircuitInstruction('M', [0, 1]))
+    sim.broadcast_pauli_errors(pauli='X', mask=np.array([[True], [False]]))
+    sim.do(stim.CircuitInstruction('M', [0, 1]))
+    sim.do(stim.CircuitInstruction('DETECTOR', [stim.target_rec(-4), stim.target_rec(-2)]))
+    sim.do(stim.CircuitInstruction('DETECTOR', [stim.target_rec(-3), stim.target_rec(-1)]))
+    sim.do(stim.CircuitInstruction('OBSERVABLE_INCLUDE', [stim.target_rec(-2)], [0]))
+    dets = sim.get_detector_flips(bit_packed=False)[:, 0]
+    assert dets.tolist() == [True, False]
+    assert sim.get_observable_flips(bit_packed=False)[0, 0]
+
+
+def test_error_instructions_match_broadcast_and_plain_paulis_do_not():
+    def frame(ops, broadcast=None):
+        sim = stim.FlipSimulator(batch_size=1, num_qubits=3, disable_stabilizer_randomization=True)
+        sim.do(stim.CircuitInstruction('R', [0, 1, 2]))
+        for op in ops:
+            sim.do(op)
+        if broadcast is not None:
+            for pauli, qs in broadcast:
+                mask = np.zeros((3, 1), dtype=np.bool_)
+                mask[qs, 0] = True
+                sim.broadcast_pauli_errors(pauli=pauli, mask=mask)
+        return str(sim.peek_pauli_flips()[0])
+
+    ref = frame([], broadcast=[('X', [0]), ('Y', [1]), ('Z', [2])])
+    assert ref == '+XYZ'
+    assert frame([stim.CircuitInstruction('X_ERROR', [0], [1.0]),
+                  stim.CircuitInstruction('Y_ERROR', [1], [1.0]),
+                  stim.CircuitInstruction('Z_ERROR', [2], [1.0])]) == ref
+    assert frame([stim.CircuitInstruction('X', [0]), stim.CircuitInstruction('Y', [1]),
+                  stim.CircuitInstruction('Z', [2])]) == '+___'
+    assert _noiseless([stim.CircuitInstruction('X_ERROR', [0], [1.0])]) == []
+
+
 # ── [old API] independent geometry checks ─────────────────────────────────
 
 def test_corner_transforms_are_self_consistent():
@@ -393,35 +1068,47 @@ def test_corner_transforms_are_self_consistent():
 
 
 def test_escape_support_is_placed_at_winner_corner(sampler):
-    """[old API] gate targets of escape_instructions[c] == T_c(E_0)."""
+    """[old API] R4: physical gate support of escape_instructions[c] == T_c(gate_0),
+    gate_0 ⊆ E_0 (standard escape positions), execution support ⊆ corner c
+    e2e positions, two-qubit gates act on neighbours."""
     d = sampler._test_dcolor
     coords = _coords_of(sampler.merged_cult_instructions)
     assert sorted(coords) == list(range(sampler.num_qubits))
     e0 = _standard_escape_positions(d)
-    expected_0 = {canon(T(0, p)) for p in e0}
+    gate0 = {coords[q] for q in _gate_support(sampler.escape_instructions[0])}
+    assert gate0 <= e0
+    print(f'[r4] d={d}: |E_0 - gate_0| = {len(e0 - gate0)} ({sorted(xy(q) for q in e0 - gate0)[:8]}...)')
+    _report('r4_support', {'d': d, 'E0': len(e0), 'gate_0': len(gate0),
+                           'E0_minus_gate0': sorted(xy(q) for q in e0 - gate0)})
     for c in range(N_CORNERS):
         insts = sampler.escape_instructions[c]
         support = _gate_support(insts)
         assert all(q in coords for q in support), c
         support_pos = {coords[q] for q in support}
-        expected = {canon(T(c, p)) for p in e0}
-        missing = sorted(xy(q) for q in expected - support_pos)
-        unexpected = sorted(xy(q) for q in support_pos - expected)
+        expected = {canon(T(c, p)) for p in gate0}
         assert support_pos == expected, (
-            f'corner {c}: escape support != T_c(E_0); '
-            f'missing={missing[:10]}... unexpected={unexpected[:10]}...')
+            f'corner {c}: gate support != T_c(gate_0); '
+            f'missing={sorted(xy(q) for q in expected - support_pos)[:10]} '
+            f'unexpected={sorted(xy(q) for q in support_pos - expected)[:10]}')
         if c != 0:
-            assert support_pos != expected_0, c
+            assert support_pos != gate0, c
+        exec_support = _gate_support(insts, include_noise=True)
+        c_positions = set(_coords_of(sampler.e2e_remapped_circuits[c].flattened()).values())
+        assert {coords[q] for q in exec_support} <= c_positions, c
+        assert support <= exec_support
         for inst in insts:
             if _is_two_qubit(inst.name):
                 qs = _qubit_targets(inst)
                 for a, b in zip(qs[::2], qs[1::2]):
                     assert abs(coords[a] - coords[b]) == pytest.approx(1.0), (
                         c, inst.name, xy(coords[a]), xy(coords[b]))
+        _report('r4_support', {'d': d, 'corner': c, 'gate_support': len(support),
+                               'exec_support': len(exec_support),
+                               'exec_minus_gate': len(exec_support - support)})
 
 
 def test_reset_targets_are_losers_only(sampler):
-    """[old API] R4(a): reset_instructions[c] == ∪_{o≠c} cult_o, disjoint from cult_c."""
+    """[old API] R3: reset_instructions[c] == ∪_{o≠c} cult_o, disjoint from cult_c."""
     for c in range(N_CORNERS):
         inst = sampler.reset_instructions[c]
         assert inst.name == 'R'
@@ -434,27 +1121,8 @@ def test_reset_targets_are_losers_only(sampler):
         assert not (targets & sampler.cult_qubits_per_corner[c]), c
 
 
-def _first_mpp_outside_count(sampler, c: int) -> int:
-    mpp = _first_mpp(sampler.escape_instructions[c])
-    targets = set(_qubit_targets(mpp))
-    return len(targets - sampler.cult_qubits_per_corner[c])
-
-
-def test_first_mpp_targets_lie_in_winner_cult(sampler):
-    """[old API] R4(b): escape init boundary acts on the winner's IC qubits."""
-    for c in range(N_CORNERS):
-        mpp = _first_mpp(sampler.escape_instructions[c])
-        targets = set(_qubit_targets(mpp))
-        reset = set(_qubit_targets(sampler.reset_instructions[c]))
-        outside = targets - sampler.cult_qubits_per_corner[c]
-        assert not outside, (
-            f'corner {c}: {len(outside)}/{len(targets)} first-MPP targets '
-            f'outside winner cult set')
-        assert not (targets & reset), c
-
-
 def test_basis_x_probe_matches_baseline_behaviour():
-    """R6: basis='X' construction behaves as observed at the baseline commit.
+    """R4: basis='X' construction behaves as observed at the baseline commit.
 
     Baseline observation (82f5ece, d=3): ValueError raised inside
     make_end2end_cultivation_circuit → gen.compile_chunks_into_circuit while
@@ -480,12 +1148,14 @@ def test_basis_x_probe_matches_baseline_behaviour():
 # ── [new API] allocation / index map ──────────────────────────────────────
 
 def test_master_index_map_and_extra_positions(sampler):
-    """R2: master_q2i bijection, extra positions, qubit counts, roles."""
+    """R4: master_q2i bijection, extra positions, qubit counts, roles,
+    gate/execution supports as two separate attributes."""
     d = sampler._test_dcolor
     q2i = sampler.master_q2i
     assert sorted(q2i.values()) == list(range(sampler.num_qubits))
     coords = _coords_of(sampler.merged_cult_instructions)
     assert {q2i[p]: p for p in q2i} == coords
+    assert _coords_of(sampler.e2e_ic_instructions) == coords
 
     base = _independent_base_positions(d)
     assert set(sampler.base_positions) == set(base)
@@ -500,7 +1170,6 @@ def test_master_index_map_and_extra_positions(sampler):
         assert extra == expected, (c, sorted(xy(q) for q in extra))
         assert not (extra & base)
         union |= extra
-        # Role (data/measure) from the corner's hybrid code, computed here.
         hybrid = make_hybrid_color_surface_code(
             dcolor=d, dsurface=DSURFACE, obs_location='right'
         ).with_transformed_coords(lambda q, c=c: T(c, q))
@@ -508,120 +1177,293 @@ def test_master_index_map_and_extra_positions(sampler):
         extra_data = {xy(q) for q in extra & data_pos}
         assert extra_data == EXPECTED_EXTRA_DATA[d][c], (c, extra_data)
         assert set(sampler.escape_data_positions_per_corner[c]) == data_pos
-        print(f'[alloc] d={d} corner {c}: extra={len(extra)} '
-              f'data-role={sorted(extra_data)} '
-              f'measure-role={sorted(xy(q) for q in extra - data_pos)}')
         _report('allocation', {
             'd': d, 'corner': c, 'extra_count': len(extra),
             'data_role': sorted(extra_data),
             'measure_role': sorted(xy(q) for q in extra - data_pos)})
     assert len(union) == EXPECTED_EXTRA_UNION_SIZE[d]
     assert set(q2i) == set(base) | union
-    print(f'[alloc] d={d} num_qubits {n_before} → {sampler.num_qubits} '
-          f'(+{len(union)})')
+    print(f'[alloc] d={d} num_qubits {n_before} → {sampler.num_qubits} (+{len(union)})')
     _report('allocation', {'d': d, 'num_qubits_before': n_before,
                            'num_qubits_after': sampler.num_qubits,
                            'extra_union': len(union)})
 
     for c in range(N_CORNERS):
-        assert all(q < sampler.num_qubits for q in sampler.escape_qubits_per_corner[c])
-        assert sampler.escape_qubits_per_corner[c] == _gate_support(
-            sampler.escape_instructions[c])
+        gate = sampler.escape_gate_qubits_per_corner[c]
+        execs = sampler.escape_qubits_per_corner[c]
+        assert all(q < sampler.num_qubits for q in execs)
+        assert gate == _gate_support(sampler.escape_instructions[c])
+        assert execs == _gate_support(sampler.escape_instructions[c], include_noise=True)
+        assert gate <= execs
         assert all(q < sampler.num_qubits
                    for q in _qubit_targets(sampler.reset_instructions[c]))
 
 
-# ── [new API] local ↔ physical circuit correspondence ─────────────────────
+# ── [new API] connected circuit ↔ independent reference / N_c ─────────────
 
-def _target_key(t, pos_of: dict[int, complex]):
-    if t.is_combiner:
-        return ('comb',)
-    if t.is_measurement_record_target:
-        return ('rec', t.value)
-    if t.is_sweep_bit_target:
-        return ('sweep', t.value)
-    kind = ('x' if t.is_x_target else 'y' if t.is_y_target
-            else 'z' if t.is_z_target else 'q')
-    return (kind, xy(pos_of[t.qubit_value]), bool(t.is_inverted_result_target))
-
-
-def _normalize(inst, pos_of: dict[int, complex], coord_shift: complex = 0):
-    args = list(inst.gate_args_copy())
-    if inst.name in ('QUBIT_COORDS', 'DETECTOR'):
-        while len(args) < 2:
-            args.append(0.0)
-        s = complex(coord_shift)
-        args[0] = round(args[0] + s.real, 6)
-        args[1] = round(args[1] + s.imag, 6)
-    return (inst.name, tuple(round(a, 12) for a in args),
-            tuple(_target_key(t, pos_of) for t in inst.targets_copy()))
-
-
-def test_local_and_remapped_circuits_correspond(sampler):
-    """R3: decoder (local) circuit == executed (physical) circuit up to
-    index/coordinate relabelling; DEM error lists identical."""
+def test_connected_circuit_equals_reference_instruction_by_instruction(sampler):
+    """R2(i-b) [strict, F1]: the physical C_c (``e2e_remapped_circuits[c]``)
+    equals the independently compiled continuous reference circuit (IC
+    chunks T_c + escape chunks L_c + shift_c, ``_Ref``) instruction by
+    instruction after excluding only QUBIT_COORDS: same length and, at every
+    index, the same ``_normalize`` key (name, gate args, qubit targets by
+    physical position incl. Pauli kind and inversion flag, rec[-k] values,
+    combiners, SHIFT_COORDS args, DETECTOR coords[0:5] including the spatial
+    coordinates of the -9 boundary detectors; OBSERVABLE_INCLUDE c ↔ 0).
+    Corner tagging is asserted separately (DETECTOR has 6 args with
+    coord[5] == c, every OBSERVABLE_INCLUDE index == c).  The first mismatch
+    is written to the r2_strict report section and fails the test."""
+    d = sampler._test_dcolor
     master = {i: p for p, i in sampler.master_q2i.items()}
     for c in range(N_CORNERS):
-        local = sampler.escape_local_circuits[c]
-        remapped = sampler.escape_remapped_circuits[c]
-        local_flat = local.flattened()
-        remap_flat = remapped.flattened()
-        assert remap_flat == sampler.escape_instructions[c] or \
-            [str(i) for i in remap_flat] == [str(i) for i in sampler.escape_instructions[c]]
-        assert len(local_flat) == len(remap_flat), c
-        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(local_flat).items()}
-        for a, b in zip(local_flat, remap_flat):
-            assert _normalize(a, local_pos, shift(c)) == _normalize(b, master), (c, str(a), str(b))
-        assert local.num_detectors == remapped.num_detectors
-        assert local.num_observables == remapped.num_observables == 1
-        assert remapped.num_detectors <= sampler.escape_decoders[c].num_dets
-        dem_l = local.detector_error_model(
-            decompose_errors=True, ignore_decomposition_failures=True).flattened()
-        dem_r = remapped.detector_error_model(
-            decompose_errors=True, ignore_decomposition_failures=True).flattened()
-        err_l = [str(i) for i in dem_l if i.type == 'error']
-        err_r = [str(i) for i in dem_r if i.type == 'error']
-        assert err_l == err_r, c
-        assert dem_l.num_detectors == dem_r.num_detectors
-        assert dem_l.num_observables == dem_r.num_observables
-        print(f'[r3] d={sampler._test_dcolor} corner {c}: {len(remap_flat)} '
-              f'instructions, {remapped.num_detectors} detectors, '
-              f'{len(err_r)} DEM errors, decoder dets={sampler.escape_decoders[c].num_dets}')
-        _report('r3', {'d': sampler._test_dcolor, 'corner': c,
-                       'instructions': len(remap_flat),
-                       'detectors': remapped.num_detectors, 'dem_errors': len(err_r),
-                       'decoder_num_dets': sampler.escape_decoders[c].num_dets})
+        ref = _reference(d, c)
+        ours_all = sampler.e2e_remapped_circuits[c].flattened()
+        for inst in ours_all:
+            if inst.name == 'DETECTOR':
+                args = inst.gate_args_copy()
+                assert len(args) == 6 and int(round(args[5])) == c, (c, str(inst))
+            elif inst.name == 'OBSERVABLE_INCLUDE':
+                assert int(round(inst.gate_args_copy()[0])) == c, (c, str(inst))
+        ours = [i for i in ours_all if i.name != 'QUBIT_COORDS']
+        refs = [i for i in ref.insts if i.name != 'QUBIT_COORDS']
+        n_compared = 0
+        first_mismatch = None
+        for k in range(min(len(ours), len(refs))):
+            a = _normalize(ours[k], master, 0, lambda i, c=c: 0 if i == c else i)
+            b = _normalize(refs[k], ref.pos, 0)
+            if a != b:
+                category = ('name' if a[0] != b[0] else 'args' if a[1] != b[1]
+                            else 'targets')
+                if ours[k].name == 'DETECTOR' and a[0] == b[0] and a[1] != b[1]:
+                    category = 'coords'
+                first_mismatch = {'corner': c, 'index': k, 'ours': str(ours[k]),
+                                  'ref': str(refs[k]), 'category': category}
+                break
+            n_compared += 1
+        entry = {'d': d, 'corner': c, 'ours_instructions': len(ours),
+                 'ref_instructions': len(refs), 'compared_equal': n_compared,
+                 'detectors': sum(1 for i in ours if i.name == 'DETECTOR'),
+                 'boundary_minus9_detectors': sum(
+                     1 for i in ours if i.name == 'DETECTOR' and i.gate_args_copy()[4] == -9),
+                 'first_mismatch': first_mismatch}
+        _report('r2_strict', entry)
+        print(f'[r2-strict] d={d} corner {c}: {n_compared}/{len(ours)} instructions equal '
+              f'(ref {len(refs)}); first mismatch: {first_mismatch}')
+        assert first_mismatch is None, entry
+        assert len(ours) == len(refs), entry
+        assert n_compared == len(ours)
+
+
+def test_connected_circuit_matches_independent_reference(sampler):
+    """R2(i) auxiliary (multiset) check — NOT a substitute for the strict
+    instruction-by-instruction test above: C_0 == make_end2end_cultivation_
+    circuit(None); the physical C_c and the independently compiled continuous
+    circuit (IC chunks T_c + escape chunks L_c + shift_c) have the same
+    TICK-block gate multisets, detector identities (all, incl. boundary),
+    non-boundary detector coordinates, observable identities (index c ↔ 0)
+    and SHIFT_COORDS."""
+    d = sampler._test_dcolor
+    plain = cultiv.make_end2end_cultivation_circuit(
+        dcolor=d, dsurface=DSURFACE, basis='Y', r_growing=d, r_end=R_END,
+        inject_style='unitary', qubit_transform=None, _skip_layer_optimization=True)
+    assert sampler.e2e_local_circuits[0] == plain
+    master = {i: p for p, i in sampler.master_q2i.items()}
+    for c in range(N_CORNERS):
+        ref = _reference(d, c)
+        ours = sampler.e2e_remapped_circuits[c].flattened()
+        assert _coords_of(ours).keys() <= set(range(sampler.num_qubits))
+        assert set(_coords_of(ours).values()) == set(ref.pos.values()), c
+        assert _gate_signature(ours, master) == _gate_signature(ref.insts, ref.pos), c
+        keys_ours = _detector_keys(ours, master)
+        keys_ref = _detector_keys(ref.insts, ref.pos)
+        assert len(keys_ours) == len(keys_ref) == ref.circuit.num_detectors
+        assert collections.Counter(k for k, _ in keys_ours) == \
+            collections.Counter(k for k, _ in keys_ref), c
+        co_ours = _det_coords(ours)
+        co_ref = _det_coords(ref.insts)
+        interior_ours = collections.Counter(
+            tuple(round(x, 6) for x in co_ours[i][:5]) for i, (_, b) in enumerate(keys_ours) if not b)
+        interior_ref = collections.Counter(
+            tuple(round(x, 6) for x in (list(co_ref[i]) + [0.0] * 5)[:5]) for i, (_, b) in enumerate(keys_ref) if not b)
+        assert interior_ours == interior_ref, c
+        n_boundary = sum(b for _, b in keys_ours)
+        obs_ours = _observable_ids(ours, master)
+        obs_ref = _observable_ids(ref.insts, ref.pos)
+        assert all(i == c for i, _ in obs_ours) and all(i == 0 for i, _ in obs_ref)
+        assert collections.Counter(r for _, r in obs_ours) == collections.Counter(r for _, r in obs_ref), c
+        assert [str(i) for i in ours if i.name == 'SHIFT_COORDS'] == \
+            [str(i) for i in ref.insts if i.name == 'SHIFT_COORDS']
+        assert sampler.e2e_remapped_circuits[c].num_observables == c + 1
+        _report('r2_reference', {'d': d, 'corner': c, 'detectors': len(keys_ours),
+                                 'boundary_detectors': n_boundary,
+                                 'observable_includes': len(obs_ours),
+                                 'tick_blocks': len(_gate_signature(ours, master))})
+
+
+def test_prefix_suffix_correspond_to_decoder_circuit(sampler):
+    """R2(ii): prefix_c (noiseless) ≡ C_c prefix and suffix_c (noisy) ≡ N_c
+    suffix instruction-by-instruction under index/coordinate relabelling;
+    OBSERVABLE_INCLUDE indices all c and 1:1 with N_c's index-0 includes."""
+    d = sampler._test_dcolor
+    master = {i: p for p, i in sampler.master_q2i.items()}
+    n_meas = sampler.e2e_ic_num_measurements
+    for c in range(N_CORNERS):
+        local = sampler.e2e_local_circuits[c].flattened()
+        noisy = sampler.e2e_noisy_local_circuits[c].flattened()
+        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(local).items()}
+        k_l = _split_index(local, n_meas)
+        k_n = _split_index(noisy, n_meas)
+        prefix = sampler.e2e_prefix_instructions[c]
+        suffix = sampler.e2e_suffix_instructions[c]
+        assert len(prefix) == k_l + 1 and len(suffix) == len(noisy) - k_n - 1
+        for a, b in zip(local[:k_l + 1], prefix):
+            assert _normalize(a, local_pos, shift(c), lambda i, c=c: c) == _normalize(b, master), (c, str(a), str(b))
+        for a, b in zip(noisy[k_n + 1:], suffix):
+            assert _normalize(a, local_pos, shift(c), lambda i, c=c: c) == _normalize(b, master), (c, str(a), str(b))
+        # the noiseless N_c prefix has the same gates as the C_c prefix
+        assert _gate_signature(_noiseless(noisy[:k_n + 1]), local_pos) == _gate_signature(local[:k_l + 1], local_pos)
+        obs_phys = _observable_ids(prefix + suffix, master)
+        obs_local = _observable_ids(noisy, local_pos)
+        assert [i for i, _ in obs_phys] == [c] * len(obs_phys) and len(obs_phys) > 0
+        assert [i for i, _ in obs_local] == [0] * len(obs_local)
+        assert [r for _, r in obs_phys] == [r for _, r in obs_local], c
+        assert sampler.e2e_noisy_local_circuits[c].num_observables == 1
+        n_pre = sum(1 for i, _ in enumerate(prefix) if prefix[i].name == 'OBSERVABLE_INCLUDE')
+        _report('r2_observables', {'d': d, 'corner': c, 'observable_includes': len(obs_phys),
+                                   'in_prefix': n_pre, 'in_suffix': len(obs_phys) - n_pre})
+
+
+def test_suffix_record_references_point_at_ic_measurements(sampler):
+    """R2(v): every rec[-k] of escape_instructions[c] that reaches into the IC
+    identifies the same measurement (position, pauli, occurrence) as the
+    corresponding reference in N_c; OBSERVABLE_INCLUDE indices are c.
+    Metric: suffix_record_reference_mismatch_count_d{d} == 0."""
+    d = sampler._test_dcolor
+    master = {i: p for p, i in sampler.master_q2i.items()}
+    mismatches = 0
+    n_ic_refs_total = 0
+    n_refs_total = 0
+    for c in range(N_CORNERS):
+        ic_nl = _noiseless(sampler.e2e_ic_instructions)
+        suffix_exec = sampler.escape_instructions[c]
+        exec_stream = ic_nl + suffix_exec
+        corner_pos = _corner_ic_positions(d, c)
+        counted = _corner_counted(ic_nl, suffix_exec, master, corner_pos)
+        ic_meas_c = _corner_meas_indices(ic_nl, master, corner_pos)
+        assert ic_meas_c == list(sampler.e2e_ic_meas_positions[c]), c
+        # occurrence counter restricted to corner c (see _measurement_ids)
+        meas_exec, _ = _measurement_ids(exec_stream, master, counted=counted)
+        noisy = sampler.e2e_noisy_local_circuits[c].flattened()
+        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(noisy).items()}
+        meas_loc, _ = _measurement_ids(noisy, local_pos)
+        n_merged = sum(_count_meas(i) for i in ic_nl)
+        n_loc_ic = sampler.e2e_ic_num_measurements
+        assert len(ic_meas_c) == n_loc_ic
+        # explicit local → merged embedding of the IC measurements
+        embed = {j: ic_meas_c[j] for j in range(n_loc_ic)}
+        # walk both suffixes in parallel
+        k_n = _split_index(noisy, n_loc_ic)
+        suffix_loc = noisy[k_n + 1:]
+        assert len(suffix_loc) == len(suffix_exec)
+        m_exec, m_loc = n_merged, n_loc_ic
+        for a, b in zip(suffix_loc, suffix_exec):
+            assert a.name == b.name
+            if a.name in ('DETECTOR', 'OBSERVABLE_INCLUDE'):
+                ta, tb = a.targets_copy(), b.targets_copy()
+                assert len(ta) == len(tb)
+                for x, y in zip(ta, tb):
+                    ia, ib = m_loc + x.value, m_exec + y.value
+                    n_refs_total += 1
+                    into_ic = ia < n_loc_ic
+                    if into_ic:
+                        n_ic_refs_total += 1
+                        assert ib < n_merged and ib in counted, (c, ia, ib)
+                        if embed[ia] != ib:
+                            mismatches += 1
+                    else:
+                        assert ib >= n_merged and ia - n_loc_ic == ib - n_merged
+                    if meas_loc[ia] != meas_exec[ib]:
+                        mismatches += 1
+                if b.name == 'OBSERVABLE_INCLUDE' and int(round(b.gate_args_copy()[0])) != c:
+                    mismatches += 1
+            else:
+                m_exec += _count_meas(b)
+                m_loc += _count_meas(a)
+    _record_metrics({f'suffix_record_reference_mismatch_count_d{d}': float(mismatches)})
+    print(f'[r2v] d={d}: {n_ic_refs_total} IC record references in the suffixes '
+          f'({n_refs_total} references checked), mismatches={mismatches}')
+    _report('r2_records', {'d': d, 'ic_references': n_ic_refs_total,
+                           'references_checked': n_refs_total, 'mismatches': mismatches})
+    assert n_ic_refs_total > 0
+    assert mismatches == 0
 
 
 # ── [new API] reset / winner preservation / initialisation ────────────────
 
+def _expected_reset_basis(d: int, c: int) -> dict[complex, str]:
+    """Physical position → basis of the first re-initialisation in the escape
+    (growth init_basis for new data qubits, tile basis for measure qubits)."""
+    code1b = make_color_code(d, obs_location='x-top-z-bottom-right')
+    code2a = make_hybrid_color_surface_code(dcolor=d, dsurface=DSURFACE, obs_location='transition')
+    code2b = make_hybrid_color_surface_code(dcolor=d, dsurface=DSURFACE, obs_location='right')
+    code3 = make_post_escape_matchable_code(dcolor=d, dsurface=DSURFACE)
+    out: dict[complex, str] = {}
+    for q in code2a.data_set - code1b.data_set:
+        out[canon(T(c, q))] = 'XZ'[q.imag < 0]
+    for code in (code2b, code3):
+        for tile in code.tiles:
+            p = canon(T(c, tile.measure_qubit))
+            out.setdefault(p, tile.basis)
+    return out
+
+
 def test_new_escape_qubits_are_reset_before_use(sampler):
-    """R4(c): every escape qubit outside the winner's IC set is reset first."""
+    """R3: every suffix gate qubit outside the winner's IC set is first used
+    by a reset (physical gates only, noise ignored); reused loser qubits are
+    re-initialised in the growth/round basis; no gate between the loser R and
+    that re-initialisation; unused loser qubits are reported."""
+    d = sampler._test_dcolor
+    master = {i: p for p, i in sampler.master_q2i.items()}
     for c in range(N_CORNERS):
-        fresh = sampler.escape_qubits_per_corner[c] - sampler.cult_qubits_per_corner[c]
+        gate = sampler.escape_gate_qubits_per_corner[c]
+        cult = sampler.cult_qubits_per_corner[c]
+        reset_t = set(_qubit_targets(sampler.reset_instructions[c]))
+        fresh = gate - cult
         first_use: dict[int, str] = {}
         for inst in sampler.escape_instructions[c]:
-            if inst.name in _ANNOTATIONS or inst.name in _NOISE_NAMES:
+            if not _is_physical(inst):
                 continue
             for q in _qubit_targets(inst):
                 first_use.setdefault(q, inst.name)
-        bad = {q: first_use.get(q) for q in fresh
-               if first_use.get(q) not in _RESET_NAMES}
+        bad = {q: first_use.get(q) for q in fresh if first_use.get(q) not in _RESET_NAMES}
         assert not bad, (c, bad)
         assert fresh, c
+        expected = _expected_reset_basis(d, c)
+        reused = reset_t & gate
+        unused = reset_t - gate
+        wrong = {}
+        for q in reused:
+            p = master[q]
+            got = _RESET_BASIS.get(first_use[q])
+            if expected.get(p) != got:
+                wrong[xy(p)] = (expected.get(p), first_use[q])
+        assert not wrong, (c, wrong)
+        new_data = canon(T(c, NEW_DATA_PROBE[d]))
+        assert first_use[sampler.master_q2i[new_data]] == 'RX', c
+        print(f'[r3] d={d} corner {c}: fresh={len(fresh)} reused losers={len(reused)} unused losers={len(unused)}')
+        _report('r3_reset', {'d': d, 'corner': c, 'fresh_qubits': len(fresh),
+                             'reused_loser_qubits': len(reused), 'unused_loser_qubits': len(unused)})
 
 
 def test_forced_winner_escape_preserves_outside_frames(sampler):
-    """R4(d) + R7 metrics: one batch_size=1 forced-winner run per corner.
-
-    Injects X frames outside the escape support and on the winner's IC
-    qubits; checks the loser reset keeps the winner frame and the escape
-    does not touch qubits outside its support ∪ reset targets.
-    """
+    """R3 + metric: one batch_size=1 forced-winner noisy IC run per corner
+    (seed 0, randomization disabled).  Injects X frames outside the execution
+    support and on the winner's IC qubits; checks the loser reset keeps the
+    winner frame and the suffix does not touch qubits outside its execution
+    support ∪ reset targets."""
     d = sampler._test_dcolor
     n = sampler.num_qubits
     frame_change_total = 0
-    first_mpp_outside_total = 0
     runs = 0
     for c in range(N_CORNERS):
         sim = sampler._run_ic_batch(
@@ -636,8 +1478,6 @@ def test_forced_winner_escape_preserves_outside_frames(sampler):
         mask = np.zeros((n, 1), dtype=np.bool_)
         mask[q_out, 0] = True
         mask[sorted(cult), 0] = True
-        # broadcast_pauli_errors multiplies into the existing (noisy IC)
-        # frame, so record the resulting frame rather than assuming all-X.
         sim.broadcast_pauli_errors(pauli='X', mask=mask)
         xs0, zs0 = sim.peek_pauli_flips()[0].to_numpy(bit_packed=False)
         cult_idx = sorted(cult)
@@ -648,8 +1488,6 @@ def test_forced_winner_escape_preserves_outside_frames(sampler):
         xs_r, zs_r = sim_r.peek_pauli_flips()[0].to_numpy(bit_packed=False)
         assert np.array_equal(xs_r[cult_idx], xs0[cult_idx]), c
         assert np.array_equal(zs_r[cult_idx], zs0[cult_idx]), c
-        # R clears the X (bit-flip) frame of the losers; a Z frame on |0> is
-        # unobservable and is left as-is by the FlipSimulator.
         assert not xs_r[sorted(reset_t)].any()
         assert np.array_equal(xs_r[q_out], xs0[q_out]) and np.array_equal(zs_r[q_out], zs0[q_out])
 
@@ -659,26 +1497,19 @@ def test_forced_winner_escape_preserves_outside_frames(sampler):
                       + np.count_nonzero(zs_c[q_out] != zs0[q_out]))
         assert changed == 0, c
         frame_change_total += changed
-        first_mpp_outside_total += _first_mpp_outside_count(sampler, c)
     assert runs == METRIC_SHOTS
     assert frame_change_total == 0
-    assert first_mpp_outside_total == 0
-    _record_metrics({
-        f'escape_outside_support_frame_change_count_d{d}': frame_change_total,
-        f'escape_first_mpp_outside_winner_cult_count_d{d}': first_mpp_outside_total,
-    })
-    print(f'[metrics] d={d} runs={runs} (batch_size=1, seed={METRIC_SEED}) '
-          f'frame_change={frame_change_total} first_mpp_outside={first_mpp_outside_total}')
-    _report('metrics', {'d': d, 'runs': runs, 'batch_size': 1, 'seed': METRIC_SEED,
-                        'frame_change': frame_change_total,
-                        'first_mpp_outside': first_mpp_outside_total})
+    _record_metrics({f'escape_outside_support_frame_change_count_d{d}': frame_change_total})
+    _report('metrics_r3', {'d': d, 'runs': runs, 'batch_size': 1, 'seed': METRIC_SEED,
+                           'frame_change': frame_change_total})
 
 
 # ── [new API] IC preservation at existing positions ───────────────────────
 
 def test_merged_ic_preserved_at_existing_positions(sampler):
-    """R5: merged IC equals the reference built from base positions only,
-    except for the extra QUBIT_COORDS and idle noise on the extra qubits."""
+    """R4: IC-only merged circuit equals the reference built from base
+    positions only, except for the extra QUBIT_COORDS and idle noise on the
+    extra qubits (unchanged behaviour)."""
     from cultiv._decoding._shared_qubit_sampler import _build_merged_ic
     d = sampler._test_dcolor
     base = _independent_base_positions(d)
@@ -717,14 +1548,8 @@ def test_merged_ic_preserved_at_existing_positions(sampler):
     for c in range(N_CORNERS):
         assert {ref_pos[q] for q in ref_cult[c]} == \
             {cur_pos[q] for q in sampler.cult_qubits_per_corner[c]}
-    ref_circuit = stim.Circuit()
-    for inst in ref_insts:
-        ref_circuit.append(inst)
-    cur_circuit = stim.Circuit()
-    for inst in sampler.merged_cult_instructions:
-        cur_circuit.append(inst)
-    ref_det = _get_detector_coords_from_circuit(ref_circuit)
-    cur_det = _get_detector_coords_from_circuit(cur_circuit)
+    ref_det = _get_detector_coords_from_circuit(_as_circuit(ref_insts))
+    cur_det = _get_detector_coords_from_circuit(_as_circuit(sampler.merged_cult_instructions))
     assert ref_det == cur_det
     assert len(cur_det) == sampler.num_ic_detectors
     ref_per_corner = [[] for _ in range(N_CORNERS)]
@@ -733,14 +1558,191 @@ def test_merged_ic_preserved_at_existing_positions(sampler):
             ref_per_corner[int(coords[5])].append(k)
     for c in range(N_CORNERS):
         assert list(sampler.cult_det_per_corner[c]) == sorted(ref_per_corner[c])
-    print(f'[r5] d={d}: {len(cur_seq)} IC instructions identical at base '
-          f'positions; extra idle-noise targets={n_idle_extra}')
-    _report('r5', {'d': d, 'ic_instructions': len(cur_seq),
-                   'extra_idle_noise_targets': n_idle_extra,
-                   'ic_detectors': sampler.num_ic_detectors})
+    _report('r4_ic_only', {'d': d, 'ic_instructions': len(cur_seq),
+                           'extra_idle_noise_targets': n_idle_extra,
+                           'ic_detectors': sampler.num_ic_detectors})
 
 
-# ── [new API] public sample() with controlled inputs ──────────────────────
+def test_prefix_equals_ic_only_without_end_boundary(sampler):
+    """R4/R5: per corner, the noiseless prefix has the same gate schedule as
+    the separately compiled IC-only circuit minus its end MPP block, and its
+    detector set equals the IC-only detectors minus those referencing the end
+    boundary.  Split/TICK/idle-noise facts of R5 are checked and reported."""
+    d = sampler._test_dcolor
+    master = {i: p for p, i in sampler.master_q2i.items()}
+    n_meas = sampler.e2e_ic_num_measurements
+    prefix_ticks = []
+    for c in range(N_CORNERS):
+        prefix = sampler.e2e_prefix_instructions[c]
+        suffix = sampler.e2e_suffix_instructions[c]
+        assert _as_circuit(prefix).num_measurements == n_meas
+        assert prefix[-1].name == 'TICK'
+        assert all(not _is_physical(i) for i in prefix[len(prefix) - 1:])
+        n_tick = sum(1 for i in prefix if i.name == 'TICK')
+        prefix_ticks.append(n_tick)
+        assert n_tick == sampler.e2e_split_tick[c]
+        # first physical instruction of the suffix is a reset
+        first = next(i for i in suffix if _is_physical(i))
+        assert first.name in ('R', 'RX', 'RZ'), str(first)
+        # MPPs only in the trailing boundary block
+        last_phys_non_mpp = max(k for k, i in enumerate(suffix) if _is_physical(i) and i.name != 'MPP')
+        first_mpp = min(k for k, i in enumerate(suffix) if i.name == 'MPP')
+        assert first_mpp > last_phys_non_mpp, c
+        assert all(not _is_physical(i) or i.name == 'MPP' for i in suffix[first_mpp:])
+        assert not any(i.name in _NOISE_NAMES for i in suffix[first_mpp:])
+        # idle noise targets outside the gate support ⊆ winner IC-only qubits
+        gate = sampler.escape_gate_qubits_per_corner[c]
+        idle_extra = set()
+        for inst in suffix:
+            if inst.name == 'DEPOLARIZE1':
+                idle_extra |= set(_qubit_targets(inst)) - gate
+        assert idle_extra <= sampler.cult_qubits_per_corner[c] - gate, c
+        # IC-only circuit of this corner (independent compile)
+        chunks = [ch.with_transformed_coords(lambda q, c=c: T(c, q)) for ch in _make_ic_chunks(d)]
+        compiler = gen._chunk.ChunkCompiler(flow_to_extra_coords_func=flow_to_extra_coords)
+        compiler.append(chunks[0].mpp_init_chunk())
+        for ch in chunks:
+            compiler.append(ch)
+        compiler.append(chunks[-1].mpp_end_chunk())
+        ic_only = compiler.finish_circuit().flattened()
+        ic_pos = _coords_of(ic_only)
+        trail = len(ic_only)
+        while trail > 0 and ic_only[trail - 1].name in ('MPP', 'TICK', 'DETECTOR',
+                                                         'OBSERVABLE_INCLUDE', 'SHIFT_COORDS'):
+            trail -= 1
+        assert any(i.name == 'MPP' for i in ic_only[trail:])
+        assert _gate_signature(prefix, master) == _gate_signature(ic_only[:trail], ic_pos), c
+        keys_prefix = collections.Counter(k for k, _ in _detector_keys(prefix, master))
+        keys_ic = _detector_keys(ic_only, ic_pos, with_max_ref=True)
+        kept = collections.Counter(k for k, _, m in keys_ic if m < n_meas)
+        removed = [k for k, _, m in keys_ic if m >= n_meas]
+        assert keys_prefix == kept, c
+        n_m9_suffix = sum(1 for i in suffix if i.name == 'DETECTOR'
+                          and len(i.gate_args_copy()) > 4 and i.gate_args_copy()[4] == -9)
+        n_suffix_ticks = sum(1 for i in suffix if i.name == 'TICK')
+        opt_ticks = _optimized_standalone_escape_ticks(d, c) if c in (0, 1) else None
+        print(f'[r5] d={d} corner {c}: prefix TICKs={n_tick} suffix TICKs={n_suffix_ticks} '
+              f'(optimised standalone escape TICKs={opt_ticks}); IC-only end-boundary detectors '
+              f'removed={len(removed)}, -9 detectors in suffix={n_m9_suffix}; '
+              f'idle-noise-only qubits={len(idle_extra)}')
+        _report('r5_schedule', {
+            'd': d, 'corner': c, 'prefix_ticks': n_tick, 'suffix_ticks': n_suffix_ticks,
+            'optimized_standalone_escape_ticks': opt_ticks,
+            'prefix_measurements': n_meas, 'prefix_detectors': sum(keys_prefix.values()),
+            'ic_only_end_boundary_detectors_removed': len(removed),
+            'minus9_detectors_in_suffix': n_m9_suffix,
+            'suffix_idle_noise_qubits_outside_gate_support': len(idle_extra),
+            'suffix_idle_noise_positions': sorted(xy(master[q]) for q in idle_extra)})
+    assert len(set(prefix_ticks)) == 1
+
+
+# ── [new API] decoder error model ─────────────────────────────────────────
+
+def _dem_errors(circuit):
+    """(detector set, observables, p) of every error of the DEM of a FLAT
+    circuit (decompose_errors=False).  stim merges error mechanisms with
+    identical symptoms into one term with a combined probability, but keeps
+    the mechanisms of a REPEAT block separate from the ones outside it; the
+    two circuits compared in R6 must therefore both be flattened, otherwise
+    the same physical error mechanisms appear as different (unmerged) terms."""
+    assert not any(isinstance(inst, stim.CircuitRepeatBlock) for inst in circuit)
+    dem = circuit.detector_error_model(decompose_errors=False).flattened()
+    out = []
+    for inst in dem:
+        if inst.type != 'error':
+            continue
+        dets = frozenset(t.val for t in inst.targets_copy() if t.is_relative_detector_id())
+        obs = tuple(sorted(t.val for t in inst.targets_copy() if t.is_logical_observable_id()))
+        out.append((dets, obs, round(inst.args_copy()[0], 9)))
+    return out
+
+
+def test_decoder_dem_matches_projected_execution_stream(sampler):
+    """R6: decoder = N_c; detector layout n_ic_c + n_esc_c == N_c detectors ≤
+    decoder.num_dets; corner c IC detectors of the merged prefix ↔ N_c prefix
+    detectors 1:1 by identity; the DEM of the executed stream (merged noisy
+    IC + R + suffix) projected onto corner c (observable c → 0) equals the
+    N_c DEM as a multiset.  Metric decoder_dem_projection_mismatch_terms.
+
+    Projection details: (1) both circuits are flattened (REPEAT blocks keep
+    identical-symptom mechanisms unmerged, see _dem_errors); (2) the
+    OBSERVABLE_INCLUDE annotations of the other corners are removed from the
+    execution stream before the analysis — their observables only contain
+    the IC contribution, are never completed and anticommute with the growth
+    resets on reused loser qubits, so stim reports them as non-deterministic;
+    the decoder of corner c never sees them.  Errors with symptoms in other
+    corners' detectors are dropped after asserting that they carry no
+    corner-c symptom."""
+    d = sampler._test_dcolor
+    master = {i: p for p, i in sampler.master_q2i.items()}
+    total_mismatch = 0
+    projections = 0
+    for c in range(N_CORNERS):
+        noisy = sampler.e2e_noisy_local_circuits[c]
+        noisy_flat = noisy.flattened()
+        n_ic_c = len(sampler.e2e_ic_det_per_corner[c])
+        n_esc_c = sum(1 for i in sampler.escape_instructions[c] if i.name == 'DETECTOR')
+        assert n_ic_c + n_esc_c == noisy.num_detectors <= sampler.escape_decoders[c].num_dets
+        assert sampler.escape_decoders[c].task.circuit == noisy
+        assert noisy_flat.num_detectors == noisy.num_detectors
+        assert noisy_flat.num_observables == noisy.num_observables == 1
+        # IC detectors: identity 1:1 in order
+        keys_merged = _detector_keys(_noiseless(sampler.e2e_ic_instructions), master)
+        keys_ic = [keys_merged[int(i)][0] for i in sampler.e2e_ic_det_per_corner[c]]
+        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(noisy_flat).items()}
+        keys_local = [k for k, _ in _detector_keys(noisy_flat, local_pos)]
+        assert keys_ic == keys_local[:n_ic_c], c
+        # DEM projection
+        exec_insts = []
+        n_other_obs = 0
+        for inst in sampler.e2e_ic_instructions + [sampler.reset_instructions[c]] + sampler.escape_instructions[c]:
+            if inst.name == 'OBSERVABLE_INCLUDE' and int(round(inst.gate_args_copy()[0])) != c:
+                n_other_obs += 1
+                continue
+            exec_insts.append(inst)
+        assert n_other_obs > 0
+        exec_circuit = _as_circuit(exec_insts)
+        assert exec_circuit.num_detectors == sampler.num_e2e_ic_detectors + n_esc_c
+        n_merged = sampler.num_e2e_ic_detectors
+        ic_map = {int(idx): j for j, idx in enumerate(sampler.e2e_ic_det_per_corner[c])}
+        projected = collections.Counter()
+        dropped_other = 0
+        for dets, obs, p in _dem_errors(exec_circuit):
+            mapped, other = set(), False
+            for det in dets:
+                if det < n_merged:
+                    if det in ic_map:
+                        mapped.add(ic_map[det])
+                    else:
+                        other = True
+                else:
+                    mapped.add(det - n_merged + n_ic_c)
+            obs_c = tuple(0 for o in obs if o == c)
+            assert all(o == c for o in obs), (c, dets, obs)
+            if other:
+                assert not mapped and not obs_c, (c, dets, obs)
+                dropped_other += 1
+                continue
+            projected[(frozenset(mapped), obs_c, p)] += 1
+        projections += 1
+        ref = collections.Counter(_dem_errors(noisy_flat))
+        diff = sum((projected - ref).values()) + sum((ref - projected).values())
+        total_mismatch += diff
+        print(f'[r6] d={d} corner {c}: N_c errors={sum(ref.values())} projected={sum(projected.values())} '
+              f'other-corner errors dropped={dropped_other} other-corner observable includes '
+              f'removed={n_other_obs} diff_terms={diff}')
+        _report('r6_dem', {'d': d, 'corner': c, 'n_ic_detectors': n_ic_c, 'n_esc_detectors': n_esc_c,
+                           'decoder_num_dets': sampler.escape_decoders[c].num_dets,
+                           'nc_dem_errors': sum(ref.values()), 'projected_errors': sum(projected.values()),
+                           'other_corner_errors_dropped': dropped_other,
+                           'other_corner_observable_includes_removed': n_other_obs, 'diff_terms': diff,
+                           'example_diff': [str(k) for k in list((projected - ref) + (ref - projected))[:3]]})
+    assert projections == N_CORNERS
+    _record_metrics({f'decoder_dem_projection_mismatch_terms_d{d}': float(total_mismatch)})
+    assert total_mismatch == 0
+
+
+# ── [new API] public sample() ─────────────────────────────────────────────
 
 class _RecordingList(list):
     def __init__(self, items):
@@ -765,56 +1767,69 @@ def _scenarios():
     yield 'all-fail', np.zeros((N_CORNERS, 4), dtype=bool)
 
 
+def _instrumented_sample(sampler, monkeypatch, shots, *, ic_insts, esc_insts, corner_pass=None):
+    """Run sampler.sample(shots) with the given IC/escape instruction lists,
+    _winner_rng seeded 0 and recording wrappers.  Returns
+    (result, escape_calls, decode_calls, rec_lists)."""
+    monkeypatch.setattr(sampler, '_winner_rng', np.random.default_rng(METRIC_SEED))
+    monkeypatch.setattr(sampler, 'e2e_ic_instructions', list(ic_insts))
+    rec_lists = [_RecordingList(l) for l in esc_insts]
+    monkeypatch.setattr(sampler, 'escape_instructions', rec_lists)
+    if corner_pass is not None:
+        monkeypatch.setattr(sampler, '_corner_pass', lambda det_flips, f=corner_pass: f.copy())
+    orig_run = type(sampler)._run_escape_on_copy
+    orig_dec = type(sampler)._decode_corner
+    escape_calls: list[int] = []
+    decode_calls: list[tuple] = []
+
+    def run_wrapper(sim, c, *, _orig=orig_run):
+        before = [l.iterations for l in rec_lists]
+        out = _orig(sampler, sim, c)
+        after = [l.iterations for l in rec_lists]
+        assert after[c] == before[c] + 1
+        assert all(after[o] == before[o] for o in range(N_CORNERS) if o != c)
+        escape_calls.append(c)
+        return out
+
+    def dec_wrapper(sim_c, c, c_mask, *, _orig=orig_dec):
+        out = _orig(sampler, sim_c, c, c_mask)
+        decode_calls.append((c, np.array(c_mask, dtype=bool), *out))
+        return out
+
+    monkeypatch.setattr(sampler, '_run_escape_on_copy', run_wrapper)
+    monkeypatch.setattr(sampler, '_decode_corner', dec_wrapper)
+    result = sampler.sample(shots)
+    monkeypatch.undo()
+    return result, escape_calls, decode_calls, rec_lists
+
+
 def test_public_sample_with_controlled_inputs(sampler, monkeypatch):
-    """R8: public sample(4) with forced corner_pass and seeded winner rng."""
+    """R7: public sample(4) with forced corner_pass (noiseless IC so that the
+    forced winners are consistent), noisy escape, seeded winner rng:
+    the escape runs exactly once per winning corner, decode masks match,
+    aggregates are consistent."""
     d = sampler._test_dcolor
-    e0 = _standard_escape_positions(d)
     master = {i: p for p, i in sampler.master_q2i.items()}
+    ic_nl = _noiseless(sampler.e2e_ic_instructions)
     n_calls = 0
     for name, forced in _scenarios():
         shots = forced.shape[1]
-        draw = np.random.default_rng(0).random((N_CORNERS, shots))
+        draw = np.random.default_rng(METRIC_SEED).random((N_CORNERS, shots))
         exp_any = forced.any(axis=0)
         exp_winners = np.argmax(draw * forced, axis=0)
         exp_mask = {c: (exp_winners == c) & exp_any for c in range(N_CORNERS)}
-
-        monkeypatch.setattr(sampler, '_corner_pass', lambda det_flips, f=forced: f.copy())
-        monkeypatch.setattr(sampler, '_winner_rng', np.random.default_rng(0))
-        rec_lists = [_RecordingList(l) for l in sampler.escape_instructions]
-        monkeypatch.setattr(sampler, 'escape_instructions', rec_lists)
-        orig_run = type(sampler)._run_escape_on_copy
-        orig_dec = type(sampler)._decode_corner
-        escape_calls: list[int] = []
-        decode_calls: list[tuple] = []
-
-        def run_wrapper(sim, c, *, _orig=orig_run):
-            before = [l.iterations for l in rec_lists]
-            out = _orig(sampler, sim, c)
-            after = [l.iterations for l in rec_lists]
-            assert after[c] == before[c] + 1
-            assert all(after[o] == before[o] for o in range(N_CORNERS) if o != c)
-            escape_calls.append(c)
-            return out
-
-        def dec_wrapper(sim_c, c, c_mask, *, _orig=orig_dec):
-            out = _orig(sampler, sim_c, c, c_mask)
-            decode_calls.append((c, np.array(c_mask, dtype=bool), *out))
-            return out
-
-        monkeypatch.setattr(sampler, '_run_escape_on_copy', run_wrapper)
-        monkeypatch.setattr(sampler, '_decode_corner', dec_wrapper)
-        result = sampler.sample(shots)
+        result, escape_calls, decode_calls, rec_lists = _instrumented_sample(
+            sampler, monkeypatch, shots, ic_insts=ic_nl, esc_insts=sampler.escape_instructions,
+            corner_pass=forced)
         n_calls += 1
-        monkeypatch.undo()
-
         expected_corners = {c for c in range(N_CORNERS) if exp_mask[c].any()}
         assert set(escape_calls) == expected_corners, (name, escape_calls)
         assert len(escape_calls) == len(expected_corners)
         assert [c for c, *_ in decode_calls] == escape_calls
         for c, mask, n_kept, n_err, counter in decode_calls:
             assert np.array_equal(mask, exp_mask[c]), (name, c)
-            support_pos = {master[q] for q in _gate_support(rec_lists[c])}
-            assert support_pos == {canon(T(c, p)) for p in e0}
+            assert {master[q] for q in _gate_support(rec_lists[c])} == \
+                {master[q] for q in sampler.escape_gate_qubits_per_corner[c]}
             assert 0 <= n_kept <= int(mask.sum())
             assert sum(counter.values()) == n_kept
         if name == 'all-fail':
@@ -825,7 +1840,6 @@ def test_public_sample_with_controlled_inputs(sampler, monkeypatch):
             k = int(name.split('-')[1])
             assert escape_calls == [k]
             assert decode_calls[0][1].all()
-
         exp_discards = int(np.count_nonzero(~exp_any)) + sum(
             int(mask.sum()) - n_kept for _, mask, n_kept, _, _ in decode_calls)
         exp_errors = sum(n_err for *_, n_err, _ in decode_calls)
@@ -837,66 +1851,181 @@ def test_public_sample_with_controlled_inputs(sampler, monkeypatch):
         assert sum(v for k, v in cc.items() if k.startswith('E')) == result.errors
         assert sum(v for k, v in cc.items() if k.startswith('C')) == \
             shots - result.discards - result.errors
-        print(f'[r8] d={d} {name}: winners={exp_winners.tolist()} any={exp_any.tolist()} '
-              f'escape_calls={escape_calls} discards={result.discards} '
-              f'errors={result.errors}')
-        _report('r8', {'d': d, 'scenario': name, 'shots': shots,
-                       'winners': exp_winners.tolist(), 'any_pass': exp_any.tolist(),
-                       'escape_calls': escape_calls, 'discards': result.discards,
-                       'errors': result.errors, 'custom_counts': dict(cc)})
+        _report('r7_controlled', {'d': d, 'scenario': name, 'shots': shots,
+                                  'winners': exp_winners.tolist(), 'any_pass': exp_any.tolist(),
+                                  'escape_calls': escape_calls, 'discards': result.discards,
+                                  'errors': result.errors, 'custom_counts': dict(cc)})
     assert n_calls == 6
-    print(f'[r8] d={d}: {n_calls} × sample(4) executed')
 
 
-# ── [new API] deterministic defect-structure checks ───────────────────────
+def _error_instructions(pm: dict[int, str]):
+    out = []
+    for pauli in 'XYZ':
+        qs = sorted(q for q, p in pm.items() if p == pauli)
+        if qs:
+            out.append(stim.CircuitInstruction(f'{pauli}_ERROR', qs, [1.0]))
+    return out
 
-def _strip(instructions):
-    return [i for i in instructions
-            if i.name not in _NOISE_NAMES and i.name not in _ANNOTATIONS or i.name == 'TICK']
+
+def _with_insertions(insts, insertions):
+    """insertions: {index: [instructions]} inserted right AFTER index
+    (index -1 → before everything)."""
+    out = list(insertions.get(-1, []))
+    for k, inst in enumerate(insts):
+        out.append(inst)
+        out.extend(insertions.get(k, []))
+    return out
 
 
-def _boundary_split(stripped):
-    """Indices [lead_end, trail_start) of the body between the MPP boundaries."""
-    lead = 0
-    while lead < len(stripped) and stripped[lead].name in ('MPP', 'TICK'):
-        lead += 1
-    trail = len(stripped)
-    while trail > 0 and stripped[trail - 1].name in ('MPP', 'TICK'):
-        trail -= 1
-    assert 0 < lead < trail < len(stripped)
-    return lead, trail
+def test_public_sample_deterministic_injections(sampler, monkeypatch):
+    """R7 (a)-(e): noise-stripped IC/escape streams with X_ERROR(1)/Y_ERROR(1)/
+    Z_ERROR(1) inserted at the R11 time points for ALL four corners; real
+    selection, real decoders, _winner_rng seed 0, shots=4.
+      (a) nothing            → errors 0, discards 0
+      (b) A1 all corners     → discards 4, no escape call
+      (c) A2 all corners     → errors 4, discards 0
+      (d) B1 all corners     → errors 4, discards 0
+      (e) the B case firing a -9 boundary detector in the reference, all
+          corners → discards 4, errors 0, one escape/decode call per winner
+          corner, no re-selection.
+    Plus the F5 equivalence check: the frame right after an inserted error
+    instruction equals the frame after broadcast_pauli_errors at the same
+    point (batch 1, per corner, cases A1/A2/B1/(e))."""
+    d = sampler._test_dcolor
+    api = _api(sampler)
+    n = sampler.num_qubits
+    ic_nl = _noiseless(sampler.e2e_ic_instructions)
+    esc_nl = [_noiseless(l) for l in sampler.escape_instructions]
+    specs = {}        # corner → {case: (time_label, {master_q: pauli})}
+    times = {}
+    for c in range(N_CORNERS):
+        cases, XL, _ = _case_table(d, c)
+        stream = ic_nl + [sampler.reset_instructions[c]] + esc_nl[c]
+        t = _exec_times(sampler, api, ic_nl, stream, c)
+        times[c] = t
+        cult = set(sampler.cult_qubits_per_corner[c])
+        p_t, _, overlaps = _back_propagated(ic_nl, t['T0'], t['T1'], cult,
+                                            [sampler.master_q2i[p] for p in XL], n)
+        assert not overlaps
+        by_name = {}
+        for name, label, pm in cases:
+            pm = p_t if pm == 'P_t' else {sampler.master_q2i[p]: pauli for p, pauli in pm.items()}
+            by_name[name] = (label, pm)
+        specs[c] = by_name
+    e_case = {c: _MINUS9_CASE.get((d, c), 'B2') for c in range(N_CORNERS)}
+    assert all(v.startswith('B') and v != 'B0' and v != 'B1' for v in e_case.values())
 
+    def ic_with(case_of_corner):
+        """IC stream with the given case's error inserted for every corner."""
+        ins = collections.defaultdict(list)
+        for c in range(N_CORNERS):
+            name = case_of_corner(c)
+            if name is None:
+                continue
+            label, pm = specs[c][name]
+            idx = times[c][label]
+            assert label in ("T0'", 'T0', 'T1'), label
+            ins[idx].extend(_error_instructions(pm))
+        return _with_insertions(ic_nl, ins)
+
+    # F5 equivalence: inserted error instruction ≡ broadcast_pauli_errors.
+    n_equiv = 0
+    for c in range(N_CORNERS):
+        for name in ('A1', 'A2', 'B1', e_case[c]):
+            label, pm = specs[c][name]
+            idx = times[c][label]
+            modified = _with_insertions(ic_nl, {idx: _error_instructions(pm)})
+            stop = idx + len(_error_instructions(pm))
+            sim_a = _run_stream(modified, n, 1, {}, stop_after=stop)
+            sim_b = _run_stream(ic_nl, n, 1, {idx: [(0, pm)]}, stop_after=idx)
+            n_equiv += 1
+            assert sim_a.peek_pauli_flips()[0] == sim_b.peek_pauli_flips()[0], (c, name)
+            assert sim_a.peek_pauli_flips()[0].weight == len(pm)
+    assert n_equiv == 4 * N_CORNERS
+
+    outcomes = {}
+    n_sample_calls = 0
+
+    def run(label, ic_insts):
+        nonlocal n_sample_calls
+        result, escape_calls, decode_calls, _ = _instrumented_sample(
+            sampler, monkeypatch, 4, ic_insts=ic_insts, esc_insts=esc_nl)
+        n_sample_calls += 1
+        outcomes[label] = (result, escape_calls, decode_calls)
+        _report('r7_deterministic', {
+            'd': d, 'variant': label, 'shots': result.shots, 'errors': result.errors,
+            'discards': result.discards, 'escape_calls': escape_calls,
+            'decode': [(c, int(m.sum()), k, e) for c, m, k, e, _ in decode_calls],
+            'custom_counts': dict(result.custom_counts)})
+        return result, escape_calls, decode_calls
+
+    r, calls, dec = run('a_none', ic_nl)
+    assert r.shots == 4 and r.errors == 0 and r.discards == 0
+    assert sum(int(m.sum()) for _, m, *_ in dec) == 4 and all(k == int(m.sum()) for _, m, k, *_ in dec)
+
+    r, calls, dec = run('b_A1_all', ic_with(lambda c: 'A1'))
+    assert r.discards == 4 and r.errors == 0 and not calls and not dec
+
+    r, calls, dec = run('c_A2_all', ic_with(lambda c: 'A2'))
+    assert r.errors == 4 and r.discards == 0, (r.errors, r.discards)
+    assert len(calls) == len(set(calls)) and sum(k for *_, k, _e, _c in dec) == 4
+
+    r, calls, dec = run('d_B1_all', ic_with(lambda c: 'B1'))
+    assert r.errors == 4 and r.discards == 0, (r.errors, r.discards)
+
+    r, calls, dec = run('e_minus9_all', ic_with(lambda c: e_case[c]))
+    assert r.discards == 4 and r.errors == 0, (r.errors, r.discards)
+    assert len(calls) == len(set(calls)) >= 1          # one escape per winner corner
+    assert [c for c, *_ in dec] == calls                # one decode per escape, no re-selection
+    assert sum(int(m.sum()) for _, m, *_ in dec) == 4 and all(k == 0 for *_, k, _e, _c in dec)
+    assert n_sample_calls == 5
+    print(f'[r7] d={d}: 5 × sample(4) deterministic variants, {n_equiv} injection-equivalence runs; '
+          f'(e) cases={e_case}')
+    _report('r7_summary', {'d': d, 'sample_calls': n_sample_calls, 'equivalence_runs': n_equiv,
+                           'e_cases': e_case})
+
+
+# ── [new API] deterministic structure checks ──────────────────────────────
 
 def test_no_simultaneous_gate_conflicts(sampler):
-    """R10(a): within each TICK block of the physical escape schedule each
-    qubit takes part in at most one gate application."""
+    """Within each TICK block of the physical suffix (noise stripped) each
+    qubit takes part in at most one gate application.  The loser reset
+    ``R`` is a separate noiseless layer executed immediately before the first
+    suffix block (no TICK, no noise — the same timing as the previous
+    separately compiled version, R3 "reset 시점 불변"); it has no duplicate
+    targets itself.  The reused loser qubits are therefore reset twice in a
+    row (R, then the growth RX/R of the first block): this duplicate
+    initialisation is the one accepted in the approved plan, and the only
+    first-block instructions that touch an R target are resets."""
     for c in range(N_CORNERS):
-        stripped = _strip(sampler.escape_instructions[c])
-        lead, trail = _boundary_split(stripped)
-        blocks: list[list] = [[]]
-        for inst in stripped[lead:trail]:
-            if inst.name == 'TICK':
-                blocks.append([])
-            else:
-                blocks[-1].append(inst)
+        stripped = _noiseless(sampler.escape_instructions[c])
+        blocks = _blocks(stripped)
         worst = 0
         for bi, block in enumerate(blocks):
             uses = collections.Counter()
             for inst in block:
                 if inst.name == 'MPP':
-                    for group in inst.target_groups():
-                        for t in group:
-                            uses[t.qubit_value] += 1
-                else:
-                    for q in _qubit_targets(inst):
-                        uses[q] += 1
+                    continue        # boundary block: products share qubits by design
+                for q in _qubit_targets(inst):
+                    uses[q] += 1
             if uses:
                 worst = max(worst, max(uses.values()))
-                assert max(uses.values()) <= 1, (c, bi, [str(i) for i in block][:5])
-        print(f'[r10a] d={sampler._test_dcolor} corner {c}: {len(blocks)} TICK blocks, '
-              f'max uses/qubit/block={worst}')
-        _report('r10a', {'d': sampler._test_dcolor, 'corner': c,
-                         'tick_blocks': len(blocks), 'max_uses_per_qubit': worst})
+                assert max(uses.values()) <= 1, (c, bi, [str(i)[:40] for i in block][:5])
+        reset = sampler.reset_instructions[c]
+        reset_t = _qubit_targets(reset)
+        assert reset.name == 'R' and len(reset_t) == len(set(reset_t))
+        assert not reset.gate_args_copy()                      # noiseless
+        first_use_in_block0 = {}
+        for inst in blocks[0]:
+            for q in _qubit_targets(inst):
+                first_use_in_block0.setdefault(q, inst.name)
+        twice = {q: first_use_in_block0[q] for q in reset_t if q in first_use_in_block0}
+        assert all(name in ('R', 'RX', 'RZ') for name in twice.values()), (c, twice)
+        _report('r5_conflicts', {'d': sampler._test_dcolor, 'corner': c,
+                                 'tick_blocks': len(blocks), 'max_uses_per_qubit': worst,
+                                 'loser_reset_targets': len(reset_t),
+                                 'loser_targets_reset_again_in_first_block': len(twice),
+                                 'first_block_reset_names': sorted(set(twice.values()))})
 
 
 def _det_coord_list(circuit, transform):
@@ -907,20 +2036,14 @@ def _det_coord_list(circuit, transform):
             coords.append(0.0)
         p = transform(complex(coords[0], coords[1]))
         out.append((round(p.real, 6), round(p.imag, 6),
-                    *[round(x, 6) for x in coords[2:]]))
+                    *[round(x, 6) for x in coords[2:5]]))
     return out
 
 
 def test_detector_key_distinguishes_round_swaps():
-    """R10(b5): the occurrence index in _measurement_ids separates detectors
-    that reference the same stabiliser supports in different rounds.
-
-    Synthetic circuit: two qubits measured in two rounds.  D1 references
-    (q0, round 0) and (q1, round 1); D2 references (q0, round 1) and
-    (q1, round 0).  The support-only key cannot tell them apart; the key with
-    occurrence index can.  The key must also be invariant under qubit
-    relabelling and equivariant under a position transform.
-    """
+    """The occurrence index in _measurement_ids separates detectors that
+    reference the same stabiliser supports in different rounds; keys are
+    invariant under qubit relabelling and equivariant under a transform."""
     circuit = stim.Circuit("""
         R 0 1
         M 0 1
@@ -931,14 +2054,13 @@ def test_detector_key_distinguishes_round_swaps():
     """)
     pos = {0: 0j, 1: 1 + 0j}
     insts = circuit.flattened()
-    old = [k for k, _ in _detector_keys(insts, pos, lambda q: q, with_occurrence=False)]
-    new = [k for k, _ in _detector_keys(insts, pos, lambda q: q)]
+    old = [k for k, _ in _detector_keys(insts, pos, with_occurrence=False)]
+    new = [k for k, _ in _detector_keys(insts, pos)]
     assert old[0] == old[1], 'support-only key must NOT separate round swaps'
     assert new[0] != new[1], 'occurrence key must separate round swaps'
     assert new[0] != new[2] and new[1] != new[2]
-    ids, is_mpp = _measurement_ids(insts, pos, lambda q: q)
+    ids, is_mpp = _measurement_ids(insts, pos)
     assert [n for _, n in ids] == [0, 0, 1, 1] and not any(is_mpp)
-    # Relabelled circuit (qubit indices swapped, positions swapped) → same keys.
     relabelled = stim.Circuit("""
         R 1 0
         M 1 0
@@ -947,12 +2069,9 @@ def test_detector_key_distinguishes_round_swaps():
         DETECTOR rec[-3] rec[-2]
         DETECTOR rec[-4] rec[-3]
     """).flattened()
-    assert [k for k, _ in _detector_keys(relabelled, {1: 0j, 0: 1 + 0j}, lambda q: q)] == new
-    # Transformed positions → keys equal to the transformed original keys.
-    moved = [k for k, _ in _detector_keys(insts, pos, lambda q: 28 - q.conjugate())]
-    assert moved == [k for k, _ in _detector_keys(
-        relabelled, {1: 28 + 0j, 0: 27 + 0j}, lambda q: q)]
-    # MPP products are supported and flagged as boundary measurements.
+    assert [k for k, _ in _detector_keys(relabelled, {1: 0j, 0: 1 + 0j})] == new
+    moved = [k for k, _ in _detector_keys(insts, {q: 28 - p.conjugate() for q, p in pos.items()})]
+    assert moved == [k for k, _ in _detector_keys(relabelled, {1: 28 + 0j, 0: 27 + 0j})]
     mpp = stim.Circuit("""
         MPP X0*X1
         MPP X0*X1
@@ -960,276 +2079,44 @@ def test_detector_key_distinguishes_round_swaps():
         DETECTOR rec[-3] rec[-2]
         DETECTOR rec[-2] rec[-1]
     """).flattened()
-    keys = _detector_keys(mpp, pos, lambda q: q)
+    keys = _detector_keys(mpp, pos)
     assert [b for _, b in keys] == [True, True]
-    ids, is_mpp = _measurement_ids(mpp, pos, lambda q: q)
+    ids, is_mpp = _measurement_ids(mpp, pos)
     assert [n for _, n in ids] == [0, 1, 0] and is_mpp == [True, True, False]
+    # corner tag (coord[5]) must not change the key
+    tagged = stim.Circuit("R 0\nM 0\nDETECTOR(1, 2, 3, 4, 5, 2) rec[-1]").flattened()
+    plain = stim.Circuit("R 0\nM 0\nDETECTOR(1, 2, 3, 4, 5) rec[-1]").flattened()
+    assert _detector_keys(tagged, {0: 0j}) == _detector_keys(plain, {0: 0j})
 
 
 def test_detector_identities_are_corner_transformed(sampler):
-    """R10(b1-b4): corner c detectors (physical frame) == T_c(corner 0).
-
-      b1. The key list of the local circuit equals that of the physical
-          circuit in order (local→physical order / measurement record map).
-      b2. Detector *identity* (referenced measurements: physical position,
-          pauli, occurrence index): strict multiset equality under T_c for
-          ALL detectors (boundary included); detector/observable counts equal.
-      b3. Detector *coordinate annotations* of detectors that do not reference
-          an MPP-boundary measurement: strict multiset equality under T_c.
-      b4. Coordinate annotations of MPP-boundary detectors: counted and
-          reported only (asserted 0 for corner 0).  gen labels those flows
-          with ``min(port.qubits, key=complex_key)``
-          (gen/_chunk/_chunk_interface.py:187); a sort-order minimum is not
-          equivariant under reflection/rotation, so these annotations differ
-          by construction for corners 1-3.  This is metadata, not a physical
-          difference (b2 holds).  No global TICK-number equality is required.
-    """
+    """Corner c detectors of N_c (physical frame) == T_c(corner 0): strict
+    identity multiset equality for ALL detectors; strict coordinate equality
+    for non-boundary detectors; boundary-detector coordinate differences
+    reported (non-equivariant gen annotation rule)."""
     d = sampler._test_dcolor
-    master = {i: p for p, i in sampler.master_q2i.items()}
-    local0 = sampler.escape_local_circuits[0].flattened()
-    pos0 = _coords_of(local0)
+    n0 = sampler.e2e_noisy_local_circuits[0].flattened()
+    pos0 = _coords_of(n0)
     for c in range(N_CORNERS):
-        local = sampler.escape_local_circuits[c].flattened()
-        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(local).items()}
-        keys_local = _detector_keys(local, local_pos, lambda q: q)
-        keys_phys = _detector_keys(sampler.escape_instructions[c], master, lambda q: q)
-        keys_ref = _detector_keys(local0, pos0, lambda q, c=c: T(c, q))
-        assert keys_local == keys_phys, c
-        assert len(keys_local) == len(keys_ref) == sampler.escape_local_circuits[c].num_detectors
-        assert collections.Counter(k for k, _ in keys_local) == \
-            collections.Counter(k for k, _ in keys_ref), c
-        assert sampler.escape_local_circuits[c].num_observables == \
-            sampler.escape_local_circuits[0].num_observables
-
-        got = _det_coord_list(sampler.escape_local_circuits[c], lambda q, c=c: q + shift(c))
-        got_phys = _det_coord_list(sampler.escape_remapped_circuits[c], lambda q: q)
-        want = _det_coord_list(sampler.escape_local_circuits[0], lambda q, c=c: T(c, q))
-        assert got == got_phys, c
-        boundary = [b for _, b in keys_local]       # corner c detector order
-        boundary_ref = [b for _, b in keys_ref]     # corner 0 detector order
-        n_boundary = sum(boundary)
-        assert n_boundary == sum(boundary_ref)
+        nc = sampler.e2e_noisy_local_circuits[c].flattened()
+        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(nc).items()}
+        keys_c = _detector_keys(nc, local_pos)
+        keys_ref = _detector_keys(n0, {i: canon(T(c, p)) for i, p in pos0.items()})
+        assert len(keys_c) == len(keys_ref) == sampler.e2e_noisy_local_circuits[c].num_detectors
+        assert collections.Counter(k for k, _ in keys_c) == collections.Counter(k for k, _ in keys_ref), c
+        got = _det_coord_list(sampler.e2e_noisy_local_circuits[c], lambda q, c=c: q + shift(c))
+        want = _det_coord_list(sampler.e2e_noisy_local_circuits[0], lambda q, c=c: T(c, q))
+        boundary = [b for _, b in keys_c]
+        boundary_ref = [b for _, b in keys_ref]
+        assert sum(boundary) == sum(boundary_ref)
         interior_got = collections.Counter(g for g, b in zip(got, boundary) if not b)
         interior_want = collections.Counter(w for w, b in zip(want, boundary_ref) if not b)
-        assert interior_got == interior_want, (
-            f'corner {c}: interior detector coords != T_c(corner 0): '
-            f'extra={sorted(interior_got - interior_want)[:8]} '
-            f'lacking={sorted(interior_want - interior_got)[:8]}')
+        assert interior_got == interior_want, c
         boundary_got = collections.Counter(g for g, b in zip(got, boundary) if b)
         boundary_want = collections.Counter(w for w, b in zip(want, boundary_ref) if b)
-        n_boundary_coord_diff = sum((boundary_got - boundary_want).values())
-        print(f'[r10b] d={d} corner {c}: {len(keys_local)} detectors identical under T_c '
-              f'(position, pauli, occurrence); {n_boundary} MPP-boundary detectors, '
-              f'{n_boundary_coord_diff} of them with non-equivariant coordinate annotation')
-        _report('r10b', {'d': d, 'corner': c, 'detectors': len(keys_local),
-                         'identity_key': 'referenced measurements (position, pauli, occurrence) + coords[2:]',
-                         'identity_match_all_detectors': True,
-                         'interior_coord_match': True,
-                         'boundary_detectors': n_boundary,
-                         'boundary_coord_annotation_diffs': n_boundary_coord_diff,
-                         'boundary_annotation_rule': 'gen/_chunk/_chunk_interface.py:187 center=min(port.qubits, key=complex_key)'})
+        n_diff = sum((boundary_got - boundary_want).values())
+        _report('r2_equivariance', {'d': d, 'corner': c, 'detectors': len(keys_c),
+                                    'boundary_detectors': sum(boundary),
+                                    'boundary_coord_annotation_diffs': n_diff})
         if c == 0:
-            assert n_boundary_coord_diff == 0
-
-
-_DEM_KEY_DEFS = {
-    'A_coords': 'frozenset of physical-frame DETECTOR coordinates (T_c(x,y), t, extra...) '
-                'of the error\'s detectors, observables, p (rounded 9 digits)',
-    'B_measurements': 'frozenset of detector identities = referenced measurements '
-                      '(physical position, pauli, occurrence) + coords[2:], observables, '
-                      'p (rounded 9 digits)',
-}
-
-
-def _dem_errors(circuit):
-    """[(frozenset(detector indices), observables, p)] of a DEM built once
-    with decompose_errors=False (decomposition failures are not measured)."""
-    dem = circuit.detector_error_model(decompose_errors=False).flattened()
-    out = []
-    for inst in dem:
-        if inst.type != 'error':
-            continue
-        dets = frozenset(t.val for t in inst.targets_copy() if t.is_relative_detector_id())
-        obs = tuple(sorted(t.val for t in inst.targets_copy() if t.is_logical_observable_id()))
-        out.append((dets, obs, round(inst.args_copy()[0], 9)))
-    return out
-
-
-def _dem_multisets(errors, circuit, pos_of, pos_transform, coord_transform):
-    """Two multisets of the same DEM errors: key A (detector coordinate
-    annotations, original plan) and key B (detector measurement identities).
-
-    ``pos_transform`` maps the qubit positions in ``pos_of`` and
-    ``coord_transform`` maps the (x, y) DETECTOR coordinate annotations of
-    ``circuit`` into the common physical frame.  They differ for a local
-    corner circuit: ``pos_of`` may already be physical (identity) while the
-    annotations are still local (need ``+ shift_c``).
-    """
-    coord_key = _det_coord_list(circuit, coord_transform)
-    meas_key = [k for k, _ in _detector_keys(circuit.flattened(), pos_of, pos_transform)]
-    ms_a = collections.Counter()
-    ms_b = collections.Counter()
-    for dets, obs, p in errors:
-        ms_a[(frozenset(coord_key[k] for k in dets), obs, p)] += 1
-        ms_b[(frozenset(meas_key[k] for k in dets), obs, p)] += 1
-    return ms_a, ms_b
-
-
-def test_dem_multiset_comparison_report(sampler):
-    """R10(c): report-only comparison of corner c DEM vs corner 0 DEM under
-    two separate keys (see _DEM_KEY_DEFS), both in the physical frame:
-    A = detector coordinate annotations (original plan; expected to differ
-    for c≠0 because of the MPP-boundary annotation rule, see
-    test_detector_identities_...), and B = detector measurement identities.
-    Results are reported separately; no match is required by either key.
-    Regression (F2): key A built from the local circuit with its
-    annotations shifted by shift_c must equal key A built from the remapped
-    circuit (physical annotations), for the same DEM error list.
-    Decomposition failures are NOT measured (decompose_errors=False)."""
-    d = sampler._test_dcolor
-    master = {i: p for p, i in sampler.master_q2i.items()}
-    local0 = sampler.escape_local_circuits[0]
-    pos0 = _coords_of(local0.flattened())
-    errors0 = _dem_errors(local0)
-    for c in range(1, N_CORNERS):
-        local = sampler.escape_local_circuits[c]
-        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(local.flattened()).items()}
-        errors_c = _dem_errors(local)
-        # corner c: positions already physical (identity), annotations local (+shift_c)
-        got_a, got_b = _dem_multisets(
-            errors_c, local, local_pos, lambda q: q, lambda q, c=c: q + shift(c))
-        # same errors keyed through the remapped circuit (physical annotations/indices)
-        phys_a, phys_b = _dem_multisets(
-            errors_c, sampler.escape_remapped_circuits[c], master, lambda q: q, lambda q: q)
-        assert got_a == phys_a and got_b == phys_b, c
-        # corner 0 reference: positions and annotations both mapped by T_c
-        want_a, want_b = _dem_multisets(
-            errors0, local0, pos0, lambda q, c=c: T(c, q), lambda q, c=c: T(c, q))
-        diff_a = sum((got_a - want_a).values()) + sum((want_a - got_a).values())
-        diff_b = sum((got_b - want_b).values()) + sum((want_b - got_b).values())
-        print(f'[r10c] d={d} corner {c} vs 0: errors={len(errors_c)} (corner0 {len(errors0)}) '
-              f'keyA(coords) match={got_a == want_a} diff_terms={diff_a}; '
-              f'keyB(measurements) match={got_b == want_b} diff_terms={diff_b}; '
-              f'decomposition_failures=not measured')
-        _report('r10c', {
-            'd': d, 'corner': c, 'errors': len(errors_c), 'errors_corner0': len(errors0),
-            'frame': 'physical: corner c annotations + shift_c (== remapped circuit), '
-                     'corner 0 annotations and positions via T_c',
-            'local_shifted_vs_remapped_keys_equal': True,
-            'key_A_coords': {'definition': _DEM_KEY_DEFS['A_coords'],
-                             'match': got_a == want_a, 'diff_terms': diff_a},
-            'key_B_measurements': {'definition': _DEM_KEY_DEFS['B_measurements'],
-                                   'match': got_b == want_b, 'diff_terms': diff_b},
-            'decomposition_failures': 'not measured (decompose_errors=False)'})
-        assert len(errors_c) > 0
-
-
-def _run_with_injection(instructions, num_qubits, inject_after, qubit, pauli):
-    sim = stim.FlipSimulator(
-        batch_size=1, num_qubits=num_qubits, disable_stabilizer_randomization=True)
-    for k, inst in enumerate(instructions):
-        sim.do(inst)
-        if k == inject_after and pauli is not None:
-            mask = np.zeros((num_qubits, 1), dtype=np.bool_)
-            mask[qubit, 0] = True
-            sim.broadcast_pauli_errors(pauli=pauli, mask=mask)
-    return sim.get_detector_flips(bit_packed=False)[:, 0]
-
-
-def test_single_pauli_error_propagation(sampler):
-    """R10(d): single Pauli errors after initialisation produce the same
-    non-empty detector response in the local and the physical circuit."""
-    d = sampler._test_dcolor
-    master = {i: p for p, i in sampler.master_q2i.items()}
-    n_runs = 0
-    for c in range(N_CORNERS):
-        local = _noiseless(sampler.escape_local_circuits[c].flattened())
-        phys = _noiseless(sampler.escape_instructions[c])
-        assert len(local) == len(phys)
-        assert all(not i.gate_args_copy() for i in local if i.name in _MEAS_BASIS)
-        local_pos = {i: canon(p + shift(c)) for i, p in _coords_of(local).items()}
-        local_q = {p: i for i, p in local_pos.items()}
-        apex = canon(T(c, 0))
-        new_data = canon(T(c, NEW_DATA_PROBE[d]))
-        assert apex in local_q and new_data in local_q
-        # end of the leading MPP boundary section
-        lead = 0
-        while local[lead].name in ('MPP', 'TICK', 'QUBIT_COORDS', 'DETECTOR',
-                                   'OBSERVABLE_INCLUDE', 'SHIFT_COORDS'):
-            lead += 1
-        lead_end = lead - 1
-        assert any(i.name == 'MPP' for i in local[:lead])
-        # first reset on the new data qubit
-        first_reset = None
-        for k, inst in enumerate(local):
-            if inst.name in _RESET_NAMES and local_q[new_data] in _qubit_targets(inst):
-                first_reset = (k, inst.name)
-                break
-        assert first_reset is not None, c
-        assert first_reset[1] == 'RX', (c, first_reset)
-        cases = [
-            ('d1 Z@apex after init MPP', lead_end, apex, 'Z'),
-            ('d2 X@apex after init MPP', lead_end, apex, 'X'),
-            ('d3 Z@new-data after RX', first_reset[0], new_data, 'Z'),
-        ]
-        ctrl_l = _run_with_injection(local, sampler.escape_local_circuits[c].num_qubits, -1, 0, None)
-        ctrl_p = _run_with_injection(phys, sampler.num_qubits, -1, 0, None)
-        n_runs += 2
-        # Noiseless, randomization-disabled reference runs must be silent.
-        assert not ctrl_l.any() and not ctrl_p.any(), c
-        det_coords = _get_detector_coords_from_circuit(sampler.escape_remapped_circuits[c])
-        for label, after, pos, pauli in cases:
-            raw_l = _run_with_injection(
-                local, sampler.escape_local_circuits[c].num_qubits, after, local_q[pos], pauli)
-            raw_p = _run_with_injection(
-                phys, sampler.num_qubits, after, sampler.master_q2i[pos], pauli)
-            resp_l = raw_l ^ ctrl_l
-            resp_p = raw_p ^ ctrl_p
-            n_runs += 2
-            assert resp_l.any(), (c, label)
-            diff = np.flatnonzero(resp_l != resp_p)
-            assert np.array_equal(resp_l, resp_p), (
-                c, label, f'ctrl_l.any={ctrl_l.any()} ctrl_p.any={ctrl_p.any()} '
-                f'raw_l={np.flatnonzero(raw_l)[:12].tolist()} raw_p={np.flatnonzero(raw_p)[:12].tolist()} '
-                f'ctrl_l={np.flatnonzero(ctrl_l)[:12].tolist()} ctrl_p={np.flatnonzero(ctrl_p)[:12].tolist()} '
-                f'diff={diff[:12].tolist()} coords={[det_coords[int(k)] for k in diff[:6]]} '
-                f'local_q={local_q[pos]} master_q={sampler.master_q2i[pos]} after={after} '
-                f'inst={str(local[after])[:40]} / {str(phys[after])[:40]}')
-            print(f'[r10d] d={d} corner {c} {label} @{xy(pos)}: '
-                  f'{int(resp_l.sum())} detectors fired')
-            _report('r10d', {'d': d, 'corner': c, 'case': label, 'position': xy(pos),
-                             'detectors_fired': int(resp_l.sum())})
-    assert n_runs == 32
-    print(f'[r10d] d={d}: {n_runs} injection/control runs')
-    _report('r10d', {'d': d, 'runs': n_runs})
-
-
-# ── [chunk flow] IC + escape continuity in the physical frame ─────────────
-
-def test_chunk_flow_continuity_in_physical_frame(sampler):
-    """R1 (chunk flow): corner c IC chunks followed by corner c escape chunks
-    (local transform + shift_c) compile continuously with MPP boundaries and
-    yield a noiseless DEM."""
-    d = sampler._test_dcolor
-    e0 = _standard_escape_positions(d)
-    for c in range(N_CORNERS):
-        ic_chunks = [ch.with_transformed_coords(lambda q, c=c: T(c, q))
-                     for ch in _make_ic_chunks(d)]
-        esc_chunks = make_color_code_to_big_matchable_code_escape_chunks(
-            dcolor=d, dsurface=DSURFACE, basis='Y', r_growing=d, r_end=R_END,
-            qubit_transform=lambda q, c=c: L(c, q))
-        esc_chunks = [ch.with_transformed_coords(lambda q, c=c: q + shift(c))
-                      for ch in esc_chunks]
-        for ch in esc_chunks:
-            ch.verify()
-        circuit = gen.compile_chunks_into_circuit(
-            [*ic_chunks, *esc_chunks], add_mpp_boundaries=True,
-            flow_to_extra_coords_func=flow_to_extra_coords)
-        dem = circuit.detector_error_model()
-        assert dem.num_detectors == circuit.num_detectors
-        positions = set(_coords_of(circuit.flattened()).values())
-        assert {canon(T(c, p)) for p in e0} <= positions, c
-        print(f'[flow] d={d} corner {c}: continuous IC+escape compiled, '
-              f'{circuit.num_detectors} detectors, {len(positions)} positions')
-        _report('flow', {'d': d, 'corner': c, 'detectors': circuit.num_detectors,
-                         'positions': len(positions)})
+            assert n_diff == 0

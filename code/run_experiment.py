@@ -1847,326 +1847,66 @@ def plot_historical_comparison(sweep_1c, sweep_4c, vol_baselines, filename,
     print(f"  Plot saved: {filepath}")
 
 
-# ── Part 6: Life of a Cultivation (1c vs 4c) ──────────────────
+# ── Part 6: Life of a Cultivation — lossless lifetime records (no figure) ──
+#
+# 2026-10-27 (collab 20261027-095234-748f73): the previous Part 6 (IC-only layer
+# survival from ``merged_cult_instructions``, whole-patch ``_D15_QUBITS_4C``
+# charge, an extra ``4 *`` on the 4-corner cost, the 4-corner average presented
+# as "1-corner" and a final figure) was replaced by the data-first collection of
+# ``cultiv._lifetime_store``.  The cost is the upstream Fig.15 cumulative R/RX
+# activated-qubit accounting (``cultiv._lifetime_cost``; upstream commit
+# 871e68ff6df2f75190b1bfd6351459d1b5a037e3) applied per shot to the connected
+# IC→Escape execution; Single = corner-0 N_0 under the same schedule / noise /
+# decoder; Multiplexing = four corners on the shared patch.  Raw per-shot
+# records, circuits and the static layer map are saved so that survival
+# curves, qubit curves and costs for any gap threshold can be re-aggregated
+# without re-running (``run_lifetime_cost.py analyze``).  No figure is drawn
+# here (final plot form undecided) and nothing is overwritten: an existing run
+# directory is resumed only if its manifest matches.
 
-LIFE_SHOTS = 1024 * 100  # 논문과 동일
-
-
-def _circuit_to_layers(circuit: stim.Circuit) -> list[stim.Circuit]:
-    """회로를 논리적 레이어로 분해 (논문 make_lifetime_plot.py와 동일)."""
-    cur_layer = stim.Circuit()
-    prev_layers = []
-    saw_two_qubit_gate = False
-    saw_measurement = False
-    for inst in circuit.flattened():
-        data = stim.GateData(inst.name)
-        if inst.name == 'QUBIT_COORDS':
-            continue
-        elif data.is_two_qubit_gate:
-            if saw_measurement:
-                saw_measurement = False
-                prev_layers.append(cur_layer)
-                cur_layer = stim.Circuit()
-            saw_two_qubit_gate = True
-            cur_layer.append(inst)
-        elif data.produces_measurements:
-            cur_layer.append(inst)
-            saw_measurement = True
-        elif data.is_reset or data.produces_measurements:
-            if saw_two_qubit_gate:
-                saw_two_qubit_gate = False
-                saw_measurement = False
-                prev_layers.append(cur_layer)
-                cur_layer = stim.Circuit()
-            cur_layer.append(inst)
-        else:
-            cur_layer.append(inst)
-    if len(cur_layer):
-        prev_layers.append(cur_layer)
-    return prev_layers
+LIFE_SHOTS = 1024 * 100  # 논문과 동일한 shot 수 (per d, per mode)
+LIFETIME_LAYOUT = 'paper'
+LIFETIME_OUT_ROOT = os.path.join(PLOT_DIR, 'lifetime_cost')
 
 
-def _sample_layer_survival(circuit: stim.Circuit, shots: int
-                           ) -> tuple[collections.Counter, list[int]]:
-    """레이어별 생존 shot 수와 활성 큐빗 수 반환 (논문 sample_times와 동일)."""
-    sim = stim.FlipSimulator(batch_size=1024, num_qubits=circuit.num_qubits)
-    layers = _circuit_to_layers(circuit)
+def collect_lifetime_cost_data(layout: str = LIFETIME_LAYOUT, shots: int = LIFE_SHOTS,
+                               out_root: str = LIFETIME_OUT_ROOT, base_seed: int = 0) -> dict:
+    """Part 6: collect lossless lifetime records for Single and Multiplexing (d1 = 3, 5).
 
-    qubit_counts = []
-    used_qubits = set()
-    for layer in layers:
-        for inst in layer:
-            if inst.name in ['R', 'RX']:
-                for t in inst.targets_copy():
-                    used_qubits.add(t.qubit_value)
-        qubit_counts.append(len(used_qubits))
-
-    postselected_detectors = set()
-    for det, coord in circuit.get_detector_coordinates().items():
-        if len(coord) == 3 or coord[-1] == -9 or coord[4] == 0 or coord[4] == 4:
-            postselected_detectors.add(det)
-    counts = collections.Counter()
-
-    shots_left = shots
-    while shots_left > 0:
-        sim.clear()
-        cur_det = 0
-        tick = 0
-        survivors = np.ones(1024, dtype=np.bool_)
-        for layer in layers:
-            tick += 1
-            sim.do(layer)
-            if cur_det < sim.num_detectors:
-                while cur_det < sim.num_detectors:
-                    if cur_det in postselected_detectors:
-                        fired = sim.get_detector_flips(detector_index=cur_det)
-                        survivors &= ~fired
-                    cur_det += 1
-            counts[tick] += np.count_nonzero(survivors)
-
-        counts[0] += 1024
-        shots_left -= 1024
-
-    return counts, qubit_counts
-
-
-def _desc_cost(n: float) -> str:
-    """숫자를 '1.5·10^4' 형태로 표현."""
-    import math
-    power = math.floor(math.log10(max(n, 1)))
-    while 10 ** (power + 1) <= n:
-        power += 1
-    base = round(n / 10 ** power * 10) / 10
-    base_s = str(base).ljust(3, '0')
-    return fr'${base_s} \cdot 10^{{{power}}}$'
-
-
-def _sample_layer_survival_4corner(sampler, shots: int):
-    """공유 패치 merged IC에서 레이어별 4-corner 생존 시뮬레이션.
-
-    각 레이어 후 코너별 cultivation detector 체크 →
-    "4개 중 최소 1개 통과" 기준으로 생존 판정.
+    ``layout`` must be ``'paper'`` (the only layout with an executable Escape
+    circuit in this phase); any other value raises.  Returns ``{(d1, mode): summary}``.
     """
-    merged_circuit = stim.Circuit()
-    for inst in sampler.merged_cult_instructions:
-        merged_circuit.append(inst)
+    from cultiv._decoding._lifetime_sampler import LifetimeCostSampler, LAYOUTS as _LIFETIME_LAYOUTS
+    from cultiv._lifetime_store import RunConfig, run as _run_lifetime
 
-    layers = _circuit_to_layers(merged_circuit)
-    n_layers = len(layers)
-
-    # 어떤 detector가 어떤 코너의 cultivation detector인지 매핑
-    postsel_per_corner = [set(idx.tolist()) for idx in sampler.cult_det_per_corner]
-
-    counts_1c = collections.Counter()  # per-corner average survival
-    counts_4c = collections.Counter()  # 4-corner (any pass) survival
-    qubit_counts = []
-    used_qubits = set()
-    for layer in layers:
-        for inst in layer:
-            if inst.name in ['R', 'RX']:
-                for t in inst.targets_copy():
-                    used_qubits.add(t.qubit_value)
-        qubit_counts.append(len(used_qubits))
-
-    shots_left = shots
-    while shots_left > 0:
-        batch_size = min(1024, shots_left)
-        sim = stim.FlipSimulator(
-            batch_size=batch_size, num_qubits=sampler.num_qubits)
-
-        cur_det = 0
-        # per-corner survivors and 4-corner survivors
-        corner_survivors = np.ones((4, batch_size), dtype=np.bool_)
-        tick = 0
-
-        for layer in layers:
-            tick += 1
-            sim.do(layer)
-
-            if cur_det < sim.num_detectors:
-                while cur_det < sim.num_detectors:
-                    for c in range(4):
-                        if cur_det in postsel_per_corner[c]:
-                            fired = sim.get_detector_flips(
-                                detector_index=cur_det)
-                            corner_survivors[c] &= ~fired
-                    cur_det += 1
-
-            # 4-corner: any corner survives
-            any_surv = np.any(corner_survivors, axis=0)
-            counts_4c[tick] += int(np.count_nonzero(any_surv))
-
-            # 1-corner: average of 4 corners
-            avg_surv = np.mean(
-                [np.count_nonzero(corner_survivors[c])
-                 for c in range(4)])
-            counts_1c[tick] += avg_surv
-
-        counts_4c[0] += batch_size
-        counts_1c[0] += batch_size
-        shots_left -= batch_size
-
-    return counts_1c, counts_4c, qubit_counts
-
-
-def plot_life_of_cultivation(filename):
-    """Life of a Cultivation: 1-corner vs 4-corner 비교 플롯.
-
-    공유 d=15 패치에서 merged IC를 레이어별 실행하여 직접 시뮬레이션.
-    """
-    from cultiv._decoding._shared_qubit_sampler import SharedQubitCultivationSampler
-
+    if layout not in _LIFETIME_LAYOUTS:
+        raise ValueError(f'layout {layout!r} has no executable Escape circuit in this phase; '
+                         f'only {_LIFETIME_LAYOUTS} is supported')
     print()
     print("=" * 100)
-    print("  Part 6: Life of a Cultivation — 1c vs 4c (shared patch direct sim)")
+    print("  Part 6: Life of a Cultivation — lossless lifetime records (Single vs Multiplexing, no figure)")
     print("=" * 100)
-
-    fig, axes = plt.subplots(1, 2, figsize=(16, 7))
     p = 1e-3
-
-    for idx, d1 in enumerate(D1_LIST):
-        ax = axes[idx]
-
-        # 공유 패치 샘플러 생성
-        sampler = SharedQubitCultivationSampler(
-            dcolor=d1, dsurface=15, basis=BASIS,
-            r_growing=d1, r_end=R_END,
-            inject_style=INJECT_STYLE, noise_strength=p,
+    summaries = {}
+    for d1 in D1_LIST:
+        sampler = LifetimeCostSampler(
+            dcolor=d1, dsurface=15, basis=BASIS, r_growing=d1, r_end=R_END,
+            inject_style=INJECT_STYLE, noise_strength=p, layout=layout,
         )
-
-        print(f"  d1={d1}: simulating layer-by-layer on {sampler.num_qubits}q "
-              f"shared patch ({LIFE_SHOTS} shots)...")
-        ts_1c, ts_4c, qs = _sample_layer_survival_4corner(sampler, LIFE_SHOTS)
-        num_shots = ts_4c[0]
-        n_layers = max(k for k in ts_4c.keys() if k > 0)
-
-        # 1-corner 생존 비율 (4코너 평균)
-        surv_1c = np.array([ts_1c[k] / num_shots for k in range(n_layers + 1)])
-
-        # 4-corner 생존 비율 (any-pass, 직접 시뮬)
-        surv_4c = np.array([ts_4c[k] / num_shots for k in range(n_layers + 1)])
-
-        q_d15 = _D15_QUBITS_4C[d1]
-        max_q = q_d15
-
-        # ── Expected cost 계산 ──
-        # IC 동안 d=15 전체 패치를 점유하므로 layer별 qubit = q_d15
-        # 1-corner: sum(survived[k] * q_d15) / final_survival
-        final_surv_1c = surv_1c[n_layers]
-        cost_1c = sum(surv_1c[k] * q_d15
-                       for k in range(n_layers + 1))
-        if final_surv_1c > 0:
-            cost_1c /= final_surv_1c
-
-        # 4-corner: 4 × sum(survived^4[k] * q_d15) / final_survival^4
-        final_surv_4c = surv_4c[n_layers]
-        cost_4c = 4 * sum(surv_4c[k] * q_d15
-                          for k in range(n_layers + 1))
-        if final_surv_4c > 0:
-            cost_4c /= final_surv_4c
-
-        print(f"    final survival: 1c={final_surv_1c:.4f}, "
-              f"4c={final_surv_4c:.6f}")
-        print(f"    expected cost:  1c={cost_1c:.0f}, 4c={cost_4c:.0f} qubit·rounds")
-
-        # ── 플롯: step 함수 형태 ──
-        # 1-corner surviving shots (step plot)
-        xs_s1, ys_s1 = [], []
-        for k in range(n_layers + 1):
-            if k > 0:
-                xs_s1.append(k)
-                ys_s1.append(ys_s1[-1])
-            xs_s1.append(k)
-            ys_s1.append(surv_1c[k])
-
-        # 4-corner surviving shots
-        xs_s4, ys_s4 = [], []
-        for k in range(n_layers + 1):
-            if k > 0:
-                xs_s4.append(k)
-                ys_s4.append(ys_s4[-1])
-            xs_s4.append(k)
-            ys_s4.append(surv_4c[k])
-
-        # Qubits activated (1-corner: normalized to max)
-        xs_q1, ys_q1 = [], []
-        for k, q in enumerate(qs):
-            xs_q1.append(k)
-            xs_q1.append(k + 1)
-            ys_q1.append(q / max_q)
-            ys_q1.append(q / max_q)
-
-        # Qubits activated 4-corner (4× qubits, normalized to 4×max)
-        xs_q4, ys_q4 = [], []
-        for k, q in enumerate(qs):
-            xs_q4.append(k)
-            xs_q4.append(k + 1)
-            ys_q4.append(4 * q / (4 * max_q))  # 비율은 동일
-            ys_q4.append(4 * q / (4 * max_q))
-
-        xs_s1 = np.array(xs_s1)
-        ys_s1 = np.array(ys_s1)
-        xs_s4 = np.array(xs_s4)
-        ys_s4 = np.array(ys_s4)
-        xs_q1 = np.array(xs_q1)
-        ys_q1 = np.array(ys_q1)
-
-        # 1-corner (실선)
-        ax.plot(xs_s1, ys_s1, color='#1f77b4', linewidth=1.8,
-                label='Surviving Shots (1-corner)')
-        ax.fill_between(xs_s1, 0, ys_s1, alpha=0.15, color='#1f77b4')
-        ax.plot(xs_q1, ys_q1, color='#ff7f0e', linewidth=1.8,
-                label='Qubits Activated (1-corner)')
-        ax.fill_between(xs_q1, 0, ys_q1, alpha=0.15, color='#ff7f0e')
-
-        # 4-corner (점선, 굵게)
-        ax.plot(xs_s4, ys_s4, color='#d62728', linewidth=2.2, linestyle='--',
-                label='Surviving Shots (4-corner)')
-        ax.fill_between(xs_s4, 0, ys_s4, alpha=0.10, color='#d62728')
-
-        # ── 축 설정 ──
-        ax.set_ylim(0, 1.05)
-        ax.set_xlim(0, max(xs_s1))
-        ax.set_yticks([x * 0.1 for x in range(11)])
-        ax.set_ylabel('Proportion', fontsize=12)
-        ax.grid(True, alpha=0.3)
-        ax.legend(fontsize=8, loc='upper right')
-
-        # X축 레이블: IC 회로 stage 이름
-        if d1 == 3:
-            labels = [
-                'Encode T', 'Stabilize', 'Check T', 'Check T',
-                *(['Stabilize'] * d1),
-            ]
-        else:
-            labels = [
-                'Encode T', 'Stabilize', 'Check T', 'Check T',
-                'Stabilize', 'Stabilize', 'Stabilize',
-                'Check T', 'Check T',
-                *(['Stabilize'] * d1),
-            ]
-        # 레이어 수에 맞게 조정
-        while len(labels) < n_layers:
-            labels.append(f'Layer {len(labels) + 1}')
-        labels = labels[:n_layers]
-
-        ax.set_xticks(range(n_layers + 1), [''] * (n_layers + 1))
-        ax.set_xticks([e + 0.5 for e in range(n_layers)], labels,
-                      rotation=90, minor=True, fontsize=8)
-        ax.xaxis.set_tick_params(length=0, which='minor')
-
-        ax.set_title(
-            f"Life of a Fault-Distance-{d1} Cultivation\n"
-            f"(p={p}, noise=uniform, IC only)\n"
-            f"(1c: {_desc_cost(cost_1c)} qr, "
-            f"4c: {_desc_cost(cost_4c)} qr)",
-            fontsize=11)
-
-    plt.tight_layout()
-    filepath = os.path.join(PLOT_DIR, filename)
-    plt.savefig(filepath, dpi=200, facecolor='white', bbox_inches='tight')
-    plt.close()
-    print(f"  Plot saved: {filepath}")
+        for mode in ('single', 'multiplex'):
+            out_dir = os.path.join(out_root, layout, f'd{d1}_{mode}')
+            config = RunConfig(dcolor=d1, mode=mode, shots=shots, base_seed=base_seed, layout=layout,
+                               r_end=R_END, noise_strength=p)
+            print(f"  d1={d1} mode={mode}: {shots} shots → {out_dir} (resume if present)")
+            summary = _run_lifetime(sampler, config, out_dir, resume=True,
+                                    progress_callback=lambda i, n: print(f"    part {i + 1}/{n} written", flush=True))
+            summaries[(d1, mode)] = summary
+            row = summary['by_threshold'][str(summary['by_threshold'] and list(summary['by_threshold'])[0])]
+            o = row['original_last_two_layers']
+            print(f"    layers={summary['n_layers']} (ic {summary['n_ic_layers']}) ic_pass={summary['ic_pass_attempts']} "
+                  f"decoder_ran={summary['decoder_ran']} kept@{row['threshold_db']}dB={row['kept']} "
+                  f"qubit·rounds/kept={o['qubit_rounds_per_kept']} (representative threshold undecided)")
+    return summaries
 
 
 # ── 메인 ──────────────────────────────────────────────────────
@@ -2246,8 +1986,8 @@ def main():
                                'historical_comparison_1c_vs_4c.png',
                                raw_4c_direct=raw_4c_direct)
 
-    # Part 6: Life of a Cultivation (1-corner vs 4-corner)
-    plot_life_of_cultivation('life_of_cultivation_1c_vs_4c.png')
+    # Part 6: Life of a Cultivation — lossless lifetime records (Single vs Multiplexing); no figure
+    collect_lifetime_cost_data(layout=LIFETIME_LAYOUT)
 
     elapsed = time.time() - t0
     print(f"\n전체 실행 완료 ({elapsed:.1f}s)")

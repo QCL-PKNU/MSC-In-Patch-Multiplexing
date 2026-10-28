@@ -1,0 +1,265 @@
+{
+ "artifact": "witness",
+ "data": {
+  "code": "matchable_d5_ds15",
+  "n_data": 229,
+  "n_tiles": 232,
+  "seconds": 0.3,
+  "witness": {
+   "X": {
+    "anticommutes_observable": true,
+    "basis": "X",
+    "code_capacity_circuit_sha256": "f9f73212ba7ec0ef2d7598027247026d90c5ea5004632cdcf060dea23d3a7a52",
+    "commutes_all_stabilizers": true,
+    "inputs": {
+     "bases": [
+      "X",
+      "Z"
+     ],
+     "canonicalize_circuit_errors": true,
+     "dont_explore_detection_event_sets_with_size_above": 3,
+     "dont_explore_edges_increasing_symptom_degree": false,
+     "dont_explore_edges_with_degree_above": 3,
+     "noise": 0.001
+    },
+    "meaning": "validated upper bound; not an exact distance",
+    "pauli_xy": [
+     [
+      0.0,
+      0.0,
+      "Z"
+     ],
+     [
+      1.0,
+      -1.0,
+      "Z"
+     ],
+     [
+      2.0,
+      -2.0,
+      "Y"
+     ],
+     [
+      3.0,
+      -3.0,
+      "Y"
+     ],
+     [
+      4.0,
+      -4.0,
+      "Y"
+     ],
+     [
+      5.0,
+      -5.0,
+      "Y"
+     ],
+     [
+      6.0,
+      -6.0,
+      "Y"
+     ],
+     [
+      7.0,
+      -7.0,
+      "Y"
+     ],
+     [
+      8.0,
+      -8.0,
+      "Y"
+     ],
+     [
+      9.0,
+      -9.0,
+      "Y"
+     ],
+     [
+      10.0,
+      -10.0,
+      "Y"
+     ],
+     [
+      11.0,
+      -11.0,
+      "Y"
+     ],
+     [
+      12.0,
+      -12.0,
+      "Y"
+     ],
+     [
+      13.0,
+      -13.0,
+      "Y"
+     ],
+     [
+      14.0,
+      -14.0,
+      "Z"
+     ]
+    ],
+    "reported_locations": 15,
+    "status": "found_verified",
+    "weight": 15
+   },
+   "Z": {
+    "anticommutes_observable": true,
+    "basis": "Z",
+    "code_capacity_circuit_sha256": "fef17c6144b7ad77d7539306c8f0ef3da5b8475e51643ff3096e46a73da8132f",
+    "commutes_all_stabilizers": true,
+    "inputs": {
+     "bases": [
+      "X",
+      "Z"
+     ],
+     "canonicalize_circuit_errors": true,
+     "dont_explore_detection_event_sets_with_size_above": 3,
+     "dont_explore_edges_increasing_symptom_degree": false,
+     "dont_explore_edges_with_degree_above": 3,
+     "noise": 0.001
+    },
+    "meaning": "validated upper bound; not an exact distance",
+    "pauli_xy": [
+     [
+      0.0,
+      0.0,
+      "X"
+     ],
+     [
+      1.0,
+      1.0,
+      "Y"
+     ],
+     [
+      2.0,
+      3.0,
+      "Y"
+     ],
+     [
+      3.0,
+      4.0,
+      "Y"
+     ],
+     [
+      4.0,
+      6.0,
+      "Y"
+     ],
+     [
+      5.0,
+      7.0,
+      "Y"
+     ],
+     [
+      6.0,
+      7.0,
+      "Y"
+     ],
+     [
+      7.0,
+      8.0,
+      "Y"
+     ],
+     [
+      8.0,
+      8.0,
+      "Y"
+     ],
+     [
+      9.0,
+      9.0,
+      "Y"
+     ],
+     [
+      10.0,
+      10.0,
+      "Y"
+     ],
+     [
+      11.0,
+      11.0,
+      "Y"
+     ],
+     [
+      12.0,
+      12.0,
+      "Y"
+     ],
+     [
+      13.0,
+      13.0,
+      "Y"
+     ],
+     [
+      14.0,
+      14.0,
+      "Y"
+     ]
+    ],
+    "reported_locations": 15,
+    "status": "found_verified",
+    "weight": 15
+   }
+  }
+ },
+ "generated_at": "2026-10-27T15:49:05.770521+00:00",
+ "generation_id": "20261027T154905Z-cc2e1513b4e5",
+ "generator": "cultiv/_construction/_inset_tip_interface_run_test.py::test_witness[matchable_d5_ds15]",
+ "inputs": {
+  "bases": [
+   "X",
+   "Z"
+  ],
+  "canonicalize_circuit_errors": true,
+  "code": "matchable_d5_ds15",
+  "dcolor": 5,
+  "dont_explore_detection_event_sets_with_size_above": 3,
+  "dont_explore_edges_increasing_symptom_degree": false,
+  "dont_explore_edges_with_degree_above": 3,
+  "dsurface": 15,
+  "kind": "post_escape_matchable",
+  "noise": 0.001
+ },
+ "metrics_dir": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261027-095234-748f73/.collab/checks/20261028-004903-756781/pytest",
+ "schema_version": 1,
+ "source_fingerprint": {
+  "combined": "b2b2418f97e62bf1bb4f609f355047aea3ee02f4b9b14ff81108bb2fcb067108",
+  "files": {
+   "cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+   "cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+   "cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+   "cultiv/_construction/_injection_stage.py": "717598e69c042b3fb52f60d05c4d21ee168144bea95dbcfc7e77bfd5c8930c6d",
+   "cultiv/_construction/_inset_tip_interface.py": "8bf0e026fbec0ba5ad6d6953e169248c29b5f737ba3b28bb01a2a50f3dc2ddc4",
+   "cultiv/_construction/_inset_tip_interface_run_test.py": "cb8a58ffaad8f1efd094f8fcda1ec5637d0c3ccbbaefd234adee39748457af3a",
+   "cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+   "cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+   "cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+   "cultiv/_ic_packing.py": "7aab6dbb4af91bb7db3c767c6b20ce96827255ab56c3999dd4a137585a83cc1a",
+   "cultiv/_ic_packing_run_test.py": "f8e04e9f88de03f7d614273e2cf045001eb7aeadff5708774a089e8ebf5394b1",
+   "cultiv/_phase1_artifacts.py": "ec7b98373acd43ab1004012568fbfd0e135856d464170f23c0aab266b5e0fa2d",
+   "gen/_chunk/_builder.py": "5447287b72a42e2fbf426c37796ef01310aff25050e61c85683e943bacfd6a63",
+   "gen/_chunk/_chunk.py": "6f9323f0dddf26dd2f47c5b7dc6bbb10b42bf1b8633287428b065ee960e858a7",
+   "gen/_chunk/_chunk_compiler.py": "ea6c5e8f5bd972dc0a0abd9b00fd12510c033b4b6e2cfdbe07615ab01424d59e",
+   "gen/_chunk/_flow.py": "eccc2c112d607188edb6190a3cd77974d3043a580ee0c56046ab208abfc5b736",
+   "gen/_chunk/_patch.py": "91b75d6320b9a86fa0deead85d38c811f7d54d040d0b54c78709eac1d86930f9",
+   "gen/_chunk/_pauli_map.py": "557e67847c7885d04e563bdbc6624b9e252cf0d67e1ea43b28a8df6be7f7e5e4",
+   "gen/_chunk/_stabilizer_code.py": "32007a9c60349ac86b3d4138efb5ecb7b21d59411cd4f9e7f85e710d7d7b292b",
+   "gen/_chunk/_tile.py": "172c10c7165f26efc05db86a1f598279e90f01b89cb857f1d90fd8e7bc3ed440"
+  }
+ },
+ "status": "completed",
+ "status_lines": {
+  "inset15_production": "not_started",
+  "original_inward_d15_objective": "INCOMPLETE"
+ },
+ "versions": {
+  "chromobius": "1.1.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ }
+}

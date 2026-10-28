@@ -1,0 +1,278 @@
+{
+ "artifact": "packing_manifest",
+ "entries": [
+  {
+   "artifact": "geometry_d3",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093729Z-4ef028eb7044",
+   "generator": "cultiv/_patch_packing_run_test.py::test_geometry[d3]",
+   "name": "geometry_d3.json.gz",
+   "present": true,
+   "sha256": "2c5f2bb5265416b74596d5b737f66f7ae538c2defc920f917bb7df486ad169ec",
+   "status": "completed"
+  },
+  {
+   "artifact": "geometry_d5",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093822Z-a71172428b29",
+   "generator": "cultiv/_patch_packing_run_test.py::test_geometry[d5]",
+   "name": "geometry_d5.json.gz",
+   "present": true,
+   "sha256": "14849973adf667bdf1e04b74d91bb248340ec4a494c51041fd890dc2655b306c",
+   "status": "completed"
+  },
+  {
+   "name": "packing_layout_d3.svg",
+   "present": true,
+   "sha256": "ada464ca9ffb7aca03c391cd7ee8982048fa1654a63b714b87cc96ffd62d6021"
+  },
+  {
+   "name": "packing_layout_d5.svg",
+   "present": true,
+   "sha256": "c38ae5fa7e5da3a3cc3842f11e90f773a454624a00d80e9801b094d6d1bcffa2"
+  },
+  {
+   "artifact": "gate_3x3",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093624Z-db45006f09b1",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[3x3]",
+   "name": "gate_3x3.json",
+   "present": true,
+   "sha256": "ce4f224b50d90e7cc2d655042acbe1208e3cee0551d74481e20d266eb90f8e83",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_3x5",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093624Z-3522ad2bacd1",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[3x5]",
+   "name": "gate_3x5.json",
+   "present": true,
+   "sha256": "43383cc5c9f6fd4176a2c35384c0dc2805cc9fd71922d3194013c5d59b9ae20f",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_4x3",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093625Z-5167b8f6c132",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[4x3]",
+   "name": "gate_4x3.json",
+   "present": true,
+   "sha256": "f4c0f9cefdde862a73feb8af8c741578f90eb1720e2edf127f493a91125ed750",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_4x4",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093625Z-b3d2cc36abbe",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[4x4]",
+   "name": "gate_4x4.json",
+   "present": true,
+   "sha256": "b10d71fdd7c7761a45df73303b7711ab58a16ae9628351cbf4e913f11bfd6456",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_5x5",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093625Z-fc29c2290465",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[5x5]",
+   "name": "gate_5x5.json",
+   "present": true,
+   "sha256": "fe4b5d9d0ddb12b7d562306bf86ed2e29fd328c7e97a0626768c861fc5f98e64",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_5x7",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093625Z-54adf050413d",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[5x7]",
+   "name": "gate_5x7.json",
+   "present": true,
+   "sha256": "118b023e9d826fa7b1fe9e3c74f090122b25311785658beb36161e20e6e4da2f",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_6x6",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093625Z-4b6f46e5b98c",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[6x6]",
+   "name": "gate_6x6.json",
+   "present": true,
+   "sha256": "9a3b38895abe69b25d59b8a25528f699f14a0fa2f45e842860a822deb12c278e",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_6x7",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093625Z-752f9497d9ee",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[6x7]",
+   "name": "gate_6x7.json",
+   "present": true,
+   "sha256": "4e2887ecfec31e34edd6703e5bbd0d5fee38dcec95fb6cb35e87447ff5cdfefd",
+   "status": "completed"
+  },
+  {
+   "artifact": "gate_7x7",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093625Z-825a4d480fdd",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[7x7]",
+   "name": "gate_7x7.json",
+   "present": true,
+   "sha256": "c4ed0380482361513cd46d84bc4111bc91bec7bb1edba2f1b078f8d3adb7d05b",
+   "status": "completed"
+  },
+  {
+   "artifact": "candidates_5x5",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093626Z-1d25fdfd9e77",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_candidates[5x5]",
+   "name": "candidates_5x5.json",
+   "present": true,
+   "sha256": "4045447ed197ac159b75d13bda7cde8712b6881285e58e1532d8c3aa4fa62cec",
+   "status": "completed"
+  },
+  {
+   "artifact": "candidates_5x7",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093626Z-37534f3fca47",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_candidates[5x7]",
+   "name": "candidates_5x7.json",
+   "present": true,
+   "sha256": "78f6b7001093c2d6406ee27438326518bf8684ecbc90b63cd75878c010435672",
+   "status": "completed"
+  },
+  {
+   "artifact": "candidates_6x7",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093626Z-c46c7008def7",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_candidates[6x7]",
+   "name": "candidates_6x7.json",
+   "present": true,
+   "sha256": "8369375eef3da78d2b6f93b45caa378cae83ede1155a05c96caa497991a9acbd",
+   "status": "completed"
+  },
+  {
+   "artifact": "candidates_7x7",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093626Z-a629577838cf",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_candidates[7x7]",
+   "name": "candidates_7x7.json",
+   "present": true,
+   "sha256": "570ec72856ad4feaf7ab496ee65caa0c80a1983c415f9c704ddfbeadd34da13e",
+   "status": "completed"
+  },
+  {
+   "artifact": "protection_5x5",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093627Z-b46057c8c060",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_protection[5x5]",
+   "name": "protection_5x5.json",
+   "present": true,
+   "sha256": "fa16bed21104e1df8583c50d24d5144c4cbc3e408f838035efa26e250cbe0243",
+   "status": "completed"
+  },
+  {
+   "artifact": "protection_5x7",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093629Z-5f089e026d39",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_protection[5x7]",
+   "name": "protection_5x7.json",
+   "present": true,
+   "sha256": "ef9c8e03c597dcc9e7744f63043d8e742fb5ec83bd0487f697f26e8ef8bc9484",
+   "status": "completed"
+  },
+  {
+   "artifact": "negatives",
+   "fingerprint": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+   "generation_id": "20261028T093629Z-c4c6ad2d42cc",
+   "generator": "cultiv/_construction/_common_interface_run_test.py::test_negatives",
+   "name": "negatives.json",
+   "present": true,
+   "sha256": "f9e454aac758cbeab7f0c922bf9dc56d07054e4eb2e33e932a2fcd7a38fcca19",
+   "status": "completed"
+  }
+ ],
+ "generated_at": "2026-10-28T09:38:22.304629+00:00",
+ "generation_id": "20261028T093822Z-e012185bea9f",
+ "generator": "cultiv/_patch_packing_run_test.py::test_manifest",
+ "metrics_dir": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261028-171226-fe74dd/.collab/checks/20261028-183640-370450/pytest-packing",
+ "required_analyses": [
+  "geometry/d3",
+  "geometry/d5",
+  "gate/3x3",
+  "gate/3x5",
+  "gate/4x3",
+  "gate/4x4",
+  "gate/5x5",
+  "gate/5x7",
+  "gate/6x6",
+  "gate/6x7",
+  "gate/7x7",
+  "candidates/5x5/BR_c1",
+  "candidates/5x5/BR_fwd",
+  "candidates/5x5/H1",
+  "candidates/5x5/D1",
+  "candidates/5x7/BR_c1",
+  "candidates/5x7/BR_fwd",
+  "candidates/5x7/H1",
+  "candidates/5x7/D1",
+  "candidates/6x7/BR_c1",
+  "candidates/6x7/BR_fwd",
+  "candidates/6x7/H1",
+  "candidates/6x7/D1",
+  "candidates/7x7/BR_c1",
+  "candidates/7x7/BR_fwd",
+  "candidates/7x7/H1",
+  "candidates/7x7/D1",
+  "protection/5x5/D1",
+  "protection/5x5/BR_c1",
+  "protection/5x5/H1",
+  "protection/5x7/D1",
+  "protection/5x7/BR_c1",
+  "protection/5x7/H1",
+  "negatives/g3",
+  "negatives/slot_swap_probe",
+  "negatives/r7",
+  "negatives/g5"
+ ],
+ "schema_version": 1,
+ "source_fingerprint": {
+  "combined": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+  "files": {
+   "cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_common_interface_run_test.py": "91556002ca8152f0a02d3a9162a7d4213f78b163aa0326dbe4feea31313d95fe",
+   "cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+   "cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+   "cultiv/_construction/_injection_stage.py": "717598e69c042b3fb52f60d05c4d21ee168144bea95dbcfc7e77bfd5c8930c6d",
+   "cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+   "cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+   "cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+   "cultiv/_ic_packing.py": "7aab6dbb4af91bb7db3c767c6b20ce96827255ab56c3999dd4a137585a83cc1a",
+   "cultiv/_packing_artifacts.py": "538c100e4fad214265575df418a6ec2178691de771a7fe70c0d2e20b2a2985d0",
+   "cultiv/_patch_packing.py": "8744b831fcac20dfbedb827f4704c6672dc0fd42323a760622497fd0eec1fb58",
+   "cultiv/_patch_packing_run_test.py": "64c5beda1c76889da507cb15d38b89baff79cb15c84d94ad455aebd67378e1dc",
+   "gen/_chunk/_builder.py": "5447287b72a42e2fbf426c37796ef01310aff25050e61c85683e943bacfd6a63",
+   "gen/_chunk/_chunk.py": "6f9323f0dddf26dd2f47c5b7dc6bbb10b42bf1b8633287428b065ee960e858a7",
+   "gen/_chunk/_chunk_compiler.py": "ea6c5e8f5bd972dc0a0abd9b00fd12510c033b4b6e2cfdbe07615ab01424d59e",
+   "gen/_chunk/_flow.py": "eccc2c112d607188edb6190a3cd77974d3043a580ee0c56046ab208abfc5b736",
+   "gen/_chunk/_patch.py": "91b75d6320b9a86fa0deead85d38c811f7d54d040d0b54c78709eac1d86930f9",
+   "gen/_chunk/_pauli_map.py": "557e67847c7885d04e563bdbc6624b9e252cf0d67e1ea43b28a8df6be7f7e5e4",
+   "gen/_chunk/_stabilizer_code.py": "32007a9c60349ac86b3d4138efb5ecb7b21d59411cd4f9e7f85e710d7d7b292b",
+   "gen/_chunk/_tile.py": "172c10c7165f26efc05db86a1f598279e90f01b89cb857f1d90fd8e7bc3ed440"
+  }
+ },
+ "status_lines": {
+  "full_goal_complete": "false",
+  "next_stage_implementation_approved": "false",
+  "stage": "stage0_tools_geometry_certificates_classification"
+ },
+ "versions": {
+  "chromobius": "1.1.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ }
+}

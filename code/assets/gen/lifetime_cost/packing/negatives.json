@@ -1,0 +1,7404 @@
+{
+ "artifact": "negatives",
+ "data": {
+  "records": [
+   {
+    "execution_status": "completed",
+    "g3": {
+     "frame_removal": {
+      "flow_holds_without_frame": false,
+      "frame_size": 4,
+      "pass": true
+     },
+     "mpp_zz_preserves_xx": {
+      "mpp_ZZ": {
+       "has_flow_XX_to_XX": true,
+       "preserved": true
+      },
+      "pass": true,
+      "separate_MZ": {
+       "has_flow_XX_to_XX": false,
+       "preserved": false
+      }
+     },
+     "representative_change_3x3": {
+      "maps": {
+       "left": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "right": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       }
+      },
+      "pass": true
+     },
+     "sign_tamper": {
+      "genuine": true,
+      "pass": true,
+      "tampered": false
+     },
+     "single_qubit_H": {
+      "expected": {
+       "X": "Z",
+       "Y": "-Y",
+       "Z": "X"
+      },
+      "logical_map": {
+       "X": "Z",
+       "Y": "-Y",
+       "Z": "X"
+      },
+      "pass": true,
+      "y_plus_rejected": true
+     },
+     "transversal_H_3x3": {
+      "logical_map": {
+       "X": "Z",
+       "Y": "-Y",
+       "Z": "X"
+      },
+      "pass": true
+     }
+    },
+    "key": "negatives/g3"
+   },
+   {
+    "execution_status": "completed",
+    "key": "negatives/slot_swap_probe",
+    "probe": {
+     "expected": {
+      "fully_swapped": [
+       3,
+       3
+      ],
+      "left_slot_replaced": [
+       1,
+       3
+      ],
+      "standard": [
+       3,
+       3
+      ]
+     },
+     "negative_verdict": "single-slot replacement drops dX to 1: not a distance-preserving S_sync step",
+     "reproduces_operator_probe": true,
+     "rows": {
+      "fully_swapped": {
+       "brute_dX": 3,
+       "brute_dZ": 3,
+       "commuting": true,
+       "dX": 3,
+       "dZ": 3,
+       "k": 1
+      },
+      "left_slot_replaced": {
+       "brute_dX": 1,
+       "brute_dZ": 3,
+       "commuting": true,
+       "dX": 1,
+       "dZ": 3,
+       "k": 1
+      },
+      "standard": {
+       "brute_dX": 3,
+       "brute_dZ": 3,
+       "commuting": true,
+       "dX": 3,
+       "dZ": 3,
+       "k": 1
+      }
+     }
+    }
+   },
+   {
+    "execution_status": "completed",
+    "key": "negatives/r7",
+    "r7": {
+     "all_match": true,
+     "fixtures": {
+      "band_bell_prep_transfer": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [],
+        "q_removed": [],
+        "q_reset": [
+         [
+          1
+         ],
+         [
+          2
+         ]
+        ],
+        "touched": [
+         [
+          0
+         ],
+         [
+          1
+         ],
+         [
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": null,
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "band_bell_prep_transfer",
+       "fs_evidence_problems": [],
+       "input_tiles": [],
+       "legacy_plan09_ffix": false,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "reason": "footprint_changing",
+         "stage": 0,
+         "type": "R"
+        },
+        {
+         "family": "F_U",
+         "stage": 1,
+         "type": "U"
+        },
+        {
+         "family": null,
+         "reason": "non_whitelisted_op",
+         "stage": 2,
+         "type": "U"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "X"
+            ],
+            [
+             1,
+             "X"
+            ]
+           ],
+           "record": 0,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 3,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "Z"
+            ],
+            [
+             1,
+             "Z"
+            ]
+           ],
+           "record": 1,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 4,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified",
+        "footprint_changing",
+        "non_whitelisted_op"
+       ],
+       "region": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "resets": [
+          [
+           1,
+           "Z"
+          ],
+          [
+           2,
+           "Z"
+          ]
+         ],
+         "type": "R"
+        },
+        {
+         "gates": [
+          [
+           "H",
+           [
+            [
+             1
+            ]
+           ]
+          ]
+         ],
+         "type": "U"
+        },
+        {
+         "gates": [
+          [
+           "CX",
+           [
+            [
+             1
+            ],
+            [
+             2
+            ]
+           ]
+          ]
+         ],
+         "type": "U"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "X"
+           ],
+           [
+            1,
+            "X"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "Z"
+           ],
+           [
+            1,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "codex_fixed_data_teleport": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [],
+        "q_removed": [],
+        "q_reset": [],
+        "touched": [
+         [
+          0
+         ],
+         [
+          1
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": [
+         "code_changing_measurement_not_certified"
+        ],
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "codex_fixed_data_teleport",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": true,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "X"
+            ],
+            [
+             1,
+             "X"
+            ]
+           ],
+           "record": 2,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 0,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "Z"
+            ],
+            [
+             1,
+             "Z"
+            ]
+           ],
+           "record": 3,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 1,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified"
+       ],
+       "region": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "X"
+           ],
+           [
+            1,
+            "X"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "Z"
+           ],
+           [
+            1,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "codex_tile_declared_variant": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": {
+        "measurement_labels": [
+         "tile of C_1",
+         "tile of C_2"
+        ]
+       },
+       "derived": {
+        "outside_region": [],
+        "q_removed": [],
+        "q_reset": [],
+        "touched": [
+         [
+          0
+         ],
+         [
+          1
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": [
+         "code_changing_measurement_not_certified"
+        ],
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "codex_tile_declared_variant",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": true,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "X"
+            ],
+            [
+             1,
+             "X"
+            ]
+           ],
+           "record": 2,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 0,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "Z"
+            ],
+            [
+             1,
+             "Z"
+            ]
+           ],
+           "record": 3,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 1,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified"
+       ],
+       "region": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "X"
+           ],
+           [
+            1,
+            "X"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "Z"
+           ],
+           [
+            1,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "growth_removal_decl_false_empty": {
+       "channel_validity": "valid",
+       "declaration_consistent": false,
+       "declared": {
+        "q_removed": [],
+        "q_reset": []
+       },
+       "derived": {
+        "outside_region": [],
+        "q_removed": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "q_reset": [
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ],
+        "touched": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": false,
+        "reasons": [
+         "code_changing_measurement_not_certified",
+         "footprint_changing"
+        ],
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "growth_removal_decl_false_empty",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": false,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "reason": "footprint_changing",
+         "stage": 0,
+         "type": "R"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 8,
+           "records": [
+            0
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "X"
+            ],
+            [
+             1,
+             0,
+             "X"
+            ]
+           ],
+           "record": 9,
+           "records": [
+            1
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 10,
+           "records": [
+            2
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "X"
+            ],
+            [
+             0,
+             2,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             1,
+             2,
+             "X"
+            ]
+           ],
+           "record": 11,
+           "records": [
+            3
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 12,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 13,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 14,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 15,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 16,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 17,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 18,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 1,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ]
+           ],
+           "record": 19,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 20,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 21,
+           "records": [
+            0,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 2,
+         "type": "M"
+        },
+        {
+         "family": "F_S",
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 22,
+           "records": [
+            19,
+            2,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 23,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 24,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 25,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 26,
+           "records": [
+            15
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 27,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 28,
+           "records": [
+            17
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 29,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "stage": 3,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified",
+        "footprint_changing"
+       ],
+       "region": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "resets": [
+          [
+           3,
+           0,
+           "Z"
+          ],
+          [
+           3,
+           1,
+           "Z"
+          ],
+          [
+           3,
+           2,
+           "Z"
+          ]
+         ],
+         "type": "R"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "X"
+           ],
+           [
+            1,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "Z"
+           ],
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "X"
+           ],
+           [
+            0,
+            2,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            1,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            0,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "growth_removal_decl_false_relabelled": {
+       "channel_validity": "valid",
+       "declaration_consistent": false,
+       "declared": {
+        "measurement_labels": [
+         "tile",
+         "tile",
+         "tile",
+         "tile"
+        ],
+        "q_removed": [],
+        "q_reset": []
+       },
+       "derived": {
+        "outside_region": [],
+        "q_removed": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "q_reset": [
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ],
+        "touched": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": false,
+        "reasons": [
+         "code_changing_measurement_not_certified",
+         "footprint_changing"
+        ],
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "growth_removal_decl_false_relabelled",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": false,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "reason": "footprint_changing",
+         "stage": 0,
+         "type": "R"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 8,
+           "records": [
+            0
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "X"
+            ],
+            [
+             1,
+             0,
+             "X"
+            ]
+           ],
+           "record": 9,
+           "records": [
+            1
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 10,
+           "records": [
+            2
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "X"
+            ],
+            [
+             0,
+             2,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             1,
+             2,
+             "X"
+            ]
+           ],
+           "record": 11,
+           "records": [
+            3
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 12,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 13,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 14,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 15,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 16,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 17,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 18,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 1,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ]
+           ],
+           "record": 19,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 20,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 21,
+           "records": [
+            0,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 2,
+         "type": "M"
+        },
+        {
+         "family": "F_S",
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 22,
+           "records": [
+            19,
+            2,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 23,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 24,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 25,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 26,
+           "records": [
+            15
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 27,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 28,
+           "records": [
+            17
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 29,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "stage": 3,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified",
+        "footprint_changing"
+       ],
+       "region": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "resets": [
+          [
+           3,
+           0,
+           "Z"
+          ],
+          [
+           3,
+           1,
+           "Z"
+          ],
+          [
+           3,
+           2,
+           "Z"
+          ]
+         ],
+         "type": "R"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "X"
+           ],
+           [
+            1,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "Z"
+           ],
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "X"
+           ],
+           [
+            0,
+            2,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            1,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            0,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "growth_removal_decl_none": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [],
+        "q_removed": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "q_reset": [
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ],
+        "touched": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": true,
+        "reasons": [
+         "code_changing_measurement_not_certified",
+         "footprint_changing"
+        ],
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "growth_removal_decl_none",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": false,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "reason": "footprint_changing",
+         "stage": 0,
+         "type": "R"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 8,
+           "records": [
+            0
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "X"
+            ],
+            [
+             1,
+             0,
+             "X"
+            ]
+           ],
+           "record": 9,
+           "records": [
+            1
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 10,
+           "records": [
+            2
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "X"
+            ],
+            [
+             0,
+             2,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             1,
+             2,
+             "X"
+            ]
+           ],
+           "record": 11,
+           "records": [
+            3
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 12,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 13,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 14,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 15,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 16,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 17,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 18,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 1,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ]
+           ],
+           "record": 19,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 20,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 21,
+           "records": [
+            0,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 2,
+         "type": "M"
+        },
+        {
+         "family": "F_S",
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 22,
+           "records": [
+            19,
+            2,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 23,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 24,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 25,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 26,
+           "records": [
+            15
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 27,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 28,
+           "records": [
+            17
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 29,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "stage": 3,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified",
+        "footprint_changing"
+       ],
+       "region": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "resets": [
+          [
+           3,
+           0,
+           "Z"
+          ],
+          [
+           3,
+           1,
+           "Z"
+          ],
+          [
+           3,
+           2,
+           "Z"
+          ]
+         ],
+         "type": "R"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "X"
+           ],
+           [
+            1,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "Z"
+           ],
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "X"
+           ],
+           [
+            0,
+            2,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            1,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            0,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "growth_removal_decl_truthful": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": {
+        "q_removed": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "q_reset": [
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ]
+       },
+       "derived": {
+        "outside_region": [],
+        "q_removed": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "q_reset": [
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ],
+        "touched": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": true,
+        "reasons": [
+         "code_changing_measurement_not_certified",
+         "footprint_changing"
+        ],
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "growth_removal_decl_truthful",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": false,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "reason": "footprint_changing",
+         "stage": 0,
+         "type": "R"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 8,
+           "records": [
+            0
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "X"
+            ],
+            [
+             1,
+             0,
+             "X"
+            ]
+           ],
+           "record": 9,
+           "records": [
+            1
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 10,
+           "records": [
+            2
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "X"
+            ],
+            [
+             0,
+             2,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             1,
+             2,
+             "X"
+            ]
+           ],
+           "record": 11,
+           "records": [
+            3
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 12,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 13,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 14,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 15,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 16,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 17,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 18,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 1,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ]
+           ],
+           "record": 19,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 20,
+           "records": null,
+           "resets": null,
+           "sign": null
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 21,
+           "records": [
+            0,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 2,
+         "type": "M"
+        },
+        {
+         "family": "F_S",
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 22,
+           "records": [
+            19,
+            2,
+            20
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 23,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 24,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 25,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             3,
+             0,
+             "X"
+            ]
+           ],
+           "record": 26,
+           "records": [
+            15
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             0,
+             "Z"
+            ],
+            [
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 27,
+           "records": [
+            7
+           ],
+           "resets": [
+            [
+             0,
+             3,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             1,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ],
+            [
+             3,
+             1,
+             "X"
+            ],
+            [
+             3,
+             2,
+             "X"
+            ]
+           ],
+           "record": 28,
+           "records": [
+            17
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             3,
+             1,
+             "Z"
+            ],
+            [
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 29,
+           "records": [],
+           "resets": [
+            [
+             0,
+             3,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             3,
+             2,
+             "Z"
+            ]
+           ],
+           "sign": 1
+          }
+         ],
+         "stage": 3,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified",
+        "footprint_changing"
+       ],
+       "region": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "resets": [
+          [
+           3,
+           0,
+           "Z"
+          ],
+          [
+           3,
+           1,
+           "Z"
+          ],
+          [
+           3,
+           2,
+           "Z"
+          ]
+         ],
+         "type": "R"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "X"
+           ],
+           [
+            1,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "Z"
+           ],
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "X"
+           ],
+           [
+            0,
+            2,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            1,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            0,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            3,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            0,
+            "Z"
+           ],
+           [
+            3,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            2,
+            1,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ],
+           [
+            3,
+            1,
+            "X"
+           ],
+           [
+            3,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            3,
+            1,
+            "Z"
+           ],
+           [
+            3,
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "pos_bell_resource_remeasure": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [],
+        "q_removed": [],
+        "q_reset": [],
+        "touched": [
+         [
+          1
+         ],
+         [
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": null,
+        "sc_tc": [
+         "confined",
+         "certified"
+        ]
+       },
+       "fixture": "pos_bell_resource_remeasure",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": true,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": "F_S",
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             "X"
+            ],
+            [
+             2,
+             "X"
+            ]
+           ],
+           "record": 2,
+           "records": [
+            0
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             "Z"
+            ],
+            [
+             2,
+             "Z"
+            ]
+           ],
+           "record": 3,
+           "records": [
+            1
+           ],
+           "resets": [],
+           "sign": 1
+          }
+         ],
+         "stage": 0,
+         "type": "M"
+        }
+       ],
+       "reasons": [],
+       "region": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "paulis": [
+          [
+           [
+            1,
+            "X"
+           ],
+           [
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            "Z"
+           ],
+           [
+            2,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "certified"
+      },
+      "pos_representative_change_3x3": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [],
+        "q_removed": [],
+        "q_reset": [],
+        "touched": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          2,
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": null,
+        "sc_tc": [
+         "confined",
+         "certified"
+        ]
+       },
+       "fixture": "pos_representative_change_3x3",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": true,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": {
+        "g_t_S": [
+         {
+          "B": 1,
+          "L": 1,
+          "R": 1,
+          "T": 1
+         },
+         {
+          "B": 1,
+          "L": 1,
+          "R": 1,
+          "T": 1
+         }
+        ],
+        "scope": "recorded only; not a certification"
+       },
+       "per_stage": [
+        {
+         "family": "F_S",
+         "memberships": [
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             0,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 8,
+           "records": [
+            0
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "X"
+            ],
+            [
+             1,
+             0,
+             "X"
+            ]
+           ],
+           "record": 9,
+           "records": [
+            1
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             0,
+             "Z"
+            ],
+            [
+             0,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             0,
+             "Z"
+            ],
+            [
+             1,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 10,
+           "records": [
+            2
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             0,
+             1,
+             "X"
+            ],
+            [
+             0,
+             2,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             1,
+             2,
+             "X"
+            ]
+           ],
+           "record": 11,
+           "records": [
+            3
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             0,
+             "X"
+            ],
+            [
+             1,
+             1,
+             "X"
+            ],
+            [
+             2,
+             0,
+             "X"
+            ],
+            [
+             2,
+             1,
+             "X"
+            ]
+           ],
+           "record": 12,
+           "records": [
+            4
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             1,
+             "Z"
+            ],
+            [
+             1,
+             2,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ],
+            [
+             2,
+             2,
+             "Z"
+            ]
+           ],
+           "record": 13,
+           "records": [
+            5
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             1,
+             2,
+             "X"
+            ],
+            [
+             2,
+             2,
+             "X"
+            ]
+           ],
+           "record": 14,
+           "records": [
+            6
+           ],
+           "resets": [],
+           "sign": 1
+          },
+          {
+           "in_S_t": true,
+           "pauli": [
+            [
+             2,
+             0,
+             "Z"
+            ],
+            [
+             2,
+             1,
+             "Z"
+            ]
+           ],
+           "record": 15,
+           "records": [
+            7
+           ],
+           "resets": [],
+           "sign": 1
+          }
+         ],
+         "stage": 0,
+         "type": "M"
+        }
+       ],
+       "reasons": [],
+       "region": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "paulis": [
+          [
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            0,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "X"
+           ],
+           [
+            1,
+            0,
+            "X"
+           ]
+          ],
+          [
+           [
+            0,
+            0,
+            "Z"
+           ],
+           [
+            0,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            0,
+            "Z"
+           ],
+           [
+            1,
+            1,
+            "Z"
+           ]
+          ],
+          [
+           [
+            0,
+            1,
+            "X"
+           ],
+           [
+            0,
+            2,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            1,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            0,
+            "X"
+           ],
+           [
+            1,
+            1,
+            "X"
+           ],
+           [
+            2,
+            0,
+            "X"
+           ],
+           [
+            2,
+            1,
+            "X"
+           ]
+          ],
+          [
+           [
+            1,
+            1,
+            "Z"
+           ],
+           [
+            1,
+            2,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ],
+           [
+            2,
+            2,
+            "Z"
+           ]
+          ],
+          [
+           [
+            1,
+            2,
+            "X"
+           ],
+           [
+            2,
+            2,
+            "X"
+           ]
+          ],
+          [
+           [
+            2,
+            0,
+            "Z"
+           ],
+           [
+            2,
+            1,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "certified"
+      },
+      "pos_transversal_H_3x3": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [],
+        "q_removed": [],
+        "q_reset": [],
+        "touched": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          2,
+          2
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": null,
+        "sc_tc": [
+         "confined",
+         "certified"
+        ]
+       },
+       "fixture": "pos_transversal_H_3x3",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": true,
+       "logical_map": {
+        "X": "Z",
+        "Y": "-Y",
+        "Z": "X"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": {
+        "g_t_S": [
+         {
+          "B": 1,
+          "L": 1,
+          "R": 1,
+          "T": 1
+         },
+         {
+          "B": 1,
+          "L": 1,
+          "R": 1,
+          "T": 1
+         }
+        ],
+        "scope": "recorded only; not a certification"
+       },
+       "per_stage": [
+        {
+         "family": "F_U",
+         "stage": 0,
+         "type": "U"
+        }
+       ],
+       "reasons": [],
+       "region": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "gates": [
+          [
+           "H",
+           [
+            [
+             0,
+             0
+            ],
+            [
+             0,
+             1
+            ],
+            [
+             0,
+             2
+            ],
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             1
+            ],
+            [
+             1,
+             2
+            ],
+            [
+             2,
+             0
+            ],
+            [
+             2,
+             1
+            ],
+            [
+             2,
+             2
+            ]
+           ]
+          ]
+         ],
+         "type": "U"
+        }
+       ],
+       "transfer_certification": "certified"
+      },
+      "swap_inside_region": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [],
+        "q_removed": [],
+        "q_reset": [],
+        "touched": [
+         [
+          0
+         ],
+         [
+          1
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": [
+         "non_whitelisted_op"
+        ],
+        "sc_tc": [
+         "confined",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "swap_inside_region",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": false,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "reason": "non_whitelisted_op",
+         "stage": 0,
+         "type": "U"
+        }
+       ],
+       "reasons": [
+        "non_whitelisted_op"
+       ],
+       "region": [
+        [
+         0
+        ],
+        [
+         1
+        ]
+       ],
+       "spatial_confinement": "confined",
+       "stages": [
+        {
+         "gates": [
+          [
+           "SWAP",
+           [
+            [
+             0
+            ],
+            [
+             1
+            ]
+           ]
+          ]
+         ],
+         "type": "U"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      },
+      "zz_merge_teleport_other_patch": {
+       "channel_validity": "valid",
+       "declaration_consistent": true,
+       "declared": null,
+       "derived": {
+        "outside_region": [
+         [
+          1
+         ]
+        ],
+        "q_removed": [
+         [
+          0
+         ]
+        ],
+        "q_reset": [],
+        "touched": [
+         [
+          0
+         ],
+         [
+          1
+         ]
+        ]
+       },
+       "expected": {
+        "declaration_consistent": null,
+        "reasons": null,
+        "sc_tc": [
+         "region_violation",
+         "out_of_scope"
+        ]
+       },
+       "fixture": "zz_merge_teleport_other_patch",
+       "fs_evidence_problems": [],
+       "input_tiles": [
+        [
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "legacy_plan09_ffix": false,
+       "logical_map": {
+        "X": "X",
+        "Y": "Y",
+        "Z": "Z"
+       },
+       "matches_expectation": true,
+       "non_localization_diagnostic": "not_applicable",
+       "per_stage": [
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "Z"
+            ],
+            [
+             1,
+             "Z"
+            ]
+           ],
+           "record": 1,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 0,
+         "type": "M"
+        },
+        {
+         "family": null,
+         "memberships": [
+          {
+           "in_S_t": false,
+           "pauli": [
+            [
+             0,
+             "X"
+            ]
+           ],
+           "record": 2,
+           "records": null,
+           "resets": null,
+           "sign": null
+          }
+         ],
+         "reason": "code_changing_measurement_not_certified",
+         "stage": 1,
+         "type": "M"
+        }
+       ],
+       "reasons": [
+        "code_changing_measurement_not_certified",
+        "footprint_changing",
+        "spatial_confinement_violation"
+       ],
+       "region": [
+        [
+         0
+        ]
+       ],
+       "spatial_confinement": "region_violation",
+       "stages": [
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "Z"
+           ],
+           [
+            1,
+            "Z"
+           ]
+          ]
+         ],
+         "type": "M"
+        },
+        {
+         "paulis": [
+          [
+           [
+            0,
+            "X"
+           ]
+          ]
+         ],
+         "type": "M"
+        }
+       ],
+       "transfer_certification": "out_of_scope"
+      }
+     },
+     "fs_forgery_negative": {
+      "checks": {
+       "evidenced": true,
+       "gf2_coefficients": false,
+       "gf2_problem": "sum of the recorded factors differs from the measured operator",
+       "j": 0,
+       "signed_has_flow_membership": false,
+       "t": 0,
+       "tableau_auxiliary": true,
+       "tableau_expectations": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      },
+      "forged_membership": {
+       "in_S_t": true,
+       "pauli": [
+        [
+         0,
+         "Z"
+        ]
+       ],
+       "record": 1,
+       "records": [],
+       "resets": [],
+       "sign": 1
+      },
+      "genuine_family": null,
+      "genuine_tc": "out_of_scope",
+      "input_tiles": [
+       [
+        [
+         1,
+         "Z"
+        ]
+       ]
+      ],
+      "pass": true,
+      "problems": [
+       "F_S stage 0 record 1: (a) GF(2) coefficient check failed: sum of the recorded factors differs from the measured operator",
+       "F_S stage 0 record 1: (b) signed has_flow membership I -> s*P failed"
+      ],
+      "rejected_by_gf2": true,
+      "rejected_by_has_flow": true,
+      "stages": [
+       {
+        "paulis": [
+         [
+          [
+           0,
+           "Z"
+          ]
+         ]
+        ],
+        "type": "M"
+       }
+      ],
+      "tableau_alone_passes": true,
+      "verifier_rejects": true
+     },
+     "signature_has_no_declaration_parameters": true
+    }
+   },
+   {
+    "execution_status": "completed",
+    "g5": {
+     "all_rejected": true,
+     "drop_frame": {
+      "dem_generated": false,
+      "observable_values_seen": [
+       false,
+       true
+      ],
+      "rejected": true
+     },
+     "drop_input": {
+      "dem_generated": false,
+      "observable_values_seen": [
+       false,
+       true
+      ],
+      "rejected": true
+     },
+     "dup_logical_detector": {
+      "detector_fired_on_logical_injection": true,
+      "rejected": true
+     },
+     "genuine_passes": true
+    },
+    "key": "negatives/g5"
+   }
+  ],
+  "seconds": 0.15
+ },
+ "generated_at": "2026-10-28T09:36:29.617672+00:00",
+ "generation_id": "20261028T093629Z-c4c6ad2d42cc",
+ "generator": "cultiv/_construction/_common_interface_run_test.py::test_negatives",
+ "inputs": {
+  "fixtures": "plan-10 R5 G3/G5 and R7 fixtures",
+  "g5": {
+   "baseline_rounds_after_noise": 2,
+   "logical_injection": "verified minimum C_from logical of the anticommuting type at layer (c)",
+   "noise": 0.001,
+   "noise_channel": "DEPOLARIZE1",
+   "rounds_from": 2,
+   "rounds_to": 2,
+   "syndrome_injection": "single-qubit Pauli between the two C_from rounds (b1|b2)",
+   "tableau_seed0": 0,
+   "tableau_shots": 16,
+   "witness_inputs": {
+    "canonicalize_circuit_errors": true,
+    "dont_explore_detection_event_sets_with_size_above": 3,
+    "dont_explore_edges_increasing_symptom_degree": false,
+    "dont_explore_edges_with_degree_above": 3,
+    "noise": 0.001
+   }
+  }
+ },
+ "metrics_dir": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261028-171226-fe74dd/.collab/checks/20261028-183623-010682/pytest-packing",
+ "schema_version": 1,
+ "source_fingerprint": {
+  "combined": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+  "files": {
+   "cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_common_interface_run_test.py": "91556002ca8152f0a02d3a9162a7d4213f78b163aa0326dbe4feea31313d95fe",
+   "cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+   "cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+   "cultiv/_construction/_injection_stage.py": "717598e69c042b3fb52f60d05c4d21ee168144bea95dbcfc7e77bfd5c8930c6d",
+   "cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+   "cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+   "cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+   "cultiv/_ic_packing.py": "7aab6dbb4af91bb7db3c767c6b20ce96827255ab56c3999dd4a137585a83cc1a",
+   "cultiv/_packing_artifacts.py": "538c100e4fad214265575df418a6ec2178691de771a7fe70c0d2e20b2a2985d0",
+   "cultiv/_patch_packing.py": "8744b831fcac20dfbedb827f4704c6672dc0fd42323a760622497fd0eec1fb58",
+   "cultiv/_patch_packing_run_test.py": "64c5beda1c76889da507cb15d38b89baff79cb15c84d94ad455aebd67378e1dc",
+   "gen/_chunk/_builder.py": "5447287b72a42e2fbf426c37796ef01310aff25050e61c85683e943bacfd6a63",
+   "gen/_chunk/_chunk.py": "6f9323f0dddf26dd2f47c5b7dc6bbb10b42bf1b8633287428b065ee960e858a7",
+   "gen/_chunk/_chunk_compiler.py": "ea6c5e8f5bd972dc0a0abd9b00fd12510c033b4b6e2cfdbe07615ab01424d59e",
+   "gen/_chunk/_flow.py": "eccc2c112d607188edb6190a3cd77974d3043a580ee0c56046ab208abfc5b736",
+   "gen/_chunk/_patch.py": "91b75d6320b9a86fa0deead85d38c811f7d54d040d0b54c78709eac1d86930f9",
+   "gen/_chunk/_pauli_map.py": "557e67847c7885d04e563bdbc6624b9e252cf0d67e1ea43b28a8df6be7f7e5e4",
+   "gen/_chunk/_stabilizer_code.py": "32007a9c60349ac86b3d4138efb5ecb7b21d59411cd4f9e7f85e710d7d7b292b",
+   "gen/_chunk/_tile.py": "172c10c7165f26efc05db86a1f598279e90f01b89cb857f1d90fd8e7bc3ed440"
+  }
+ },
+ "status": "completed",
+ "status_lines": {
+  "full_goal_complete": "false",
+  "next_stage_implementation_approved": "false",
+  "stage": "stage0_tools_geometry_certificates_classification"
+ },
+ "versions": {
+  "chromobius": "1.1.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ }
+}

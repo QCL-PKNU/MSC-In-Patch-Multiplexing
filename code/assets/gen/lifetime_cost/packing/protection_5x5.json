@@ -1,0 +1,3324 @@
+{
+ "artifact": "protection_5x5",
+ "data": {
+  "records": [
+   {
+    "bases": {
+     "X": {
+      "checks": {
+       "check1_noiseless_determinism": {
+        "ok": true,
+        "shots": 16
+       },
+       "check2_logical_injection": {
+        "ok": true,
+        "weight": 5,
+        "witness": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ],
+         [
+          0,
+          3,
+          "Z"
+         ],
+         [
+          0,
+          4,
+          "Z"
+         ]
+        ]
+       },
+       "check3_syndrome_injection": {
+        "basis_of_expectation": "b2 detectors of C_from tiles anticommuting with the Pauli",
+        "expected_detectors": [
+         2
+        ],
+        "ok": true,
+        "pauli": [
+         [
+          0,
+          0,
+          "X"
+         ]
+        ],
+        "position": "between b1 and b2"
+       },
+       "check4_baseline": {
+        "graphlike_shortest": 5,
+        "message": null,
+        "noiseless_determinism": true,
+        "ok": true,
+        "static_bfs": 5
+       },
+       "circuit_sha256": "e5eada4b92c2dadca05affd3c7764c920ec9bf66687eaa60fff885fb815da307",
+       "detector_records": [
+        [
+         1,
+         25
+        ],
+        [
+         2,
+         26
+        ],
+        [
+         3,
+         27
+        ],
+        [
+         4,
+         28
+        ],
+        [
+         5,
+         29
+        ],
+        [
+         6,
+         30
+        ],
+        [
+         7,
+         31
+        ],
+        [
+         8,
+         32
+        ],
+        [
+         9,
+         33
+        ],
+        [
+         10,
+         34
+        ],
+        [
+         11,
+         35
+        ],
+        [
+         12,
+         36
+        ],
+        [
+         13,
+         37
+        ],
+        [
+         14,
+         38
+        ],
+        [
+         15,
+         39
+        ],
+        [
+         16,
+         40
+        ],
+        [
+         17,
+         41
+        ],
+        [
+         18,
+         42
+        ],
+        [
+         19,
+         43
+        ],
+        [
+         20,
+         44
+        ],
+        [
+         21,
+         45
+        ],
+        [
+         22,
+         46
+        ],
+        [
+         23,
+         47
+        ],
+        [
+         24,
+         48
+        ],
+        [
+         49,
+         73
+        ],
+        [
+         50,
+         74
+        ],
+        [
+         51,
+         75
+        ],
+        [
+         52,
+         76
+        ],
+        [
+         53,
+         77
+        ],
+        [
+         54,
+         78
+        ],
+        [
+         55,
+         79
+        ],
+        [
+         56,
+         80
+        ],
+        [
+         57,
+         81
+        ],
+        [
+         58,
+         82
+        ],
+        [
+         59,
+         83
+        ],
+        [
+         60,
+         84
+        ],
+        [
+         61,
+         85
+        ],
+        [
+         62,
+         86
+        ],
+        [
+         63,
+         87
+        ],
+        [
+         64,
+         88
+        ],
+        [
+         65,
+         89
+        ],
+        [
+         66,
+         90
+        ],
+        [
+         67,
+         91
+        ],
+        [
+         68,
+         92
+        ],
+        [
+         69,
+         93
+        ],
+        [
+         70,
+         94
+        ],
+        [
+         71,
+         95
+        ],
+        [
+         72,
+         96
+        ],
+        [
+         73,
+         97
+        ],
+        [
+         74,
+         98
+        ],
+        [
+         75,
+         99
+        ],
+        [
+         76,
+         100
+        ],
+        [
+         77,
+         101
+        ],
+        [
+         78,
+         102
+        ],
+        [
+         79,
+         103
+        ],
+        [
+         80,
+         104
+        ],
+        [
+         81,
+         105
+        ],
+        [
+         82,
+         106
+        ],
+        [
+         83,
+         107
+        ],
+        [
+         84,
+         108
+        ],
+        [
+         85,
+         109
+        ],
+        [
+         86,
+         110
+        ],
+        [
+         87,
+         111
+        ],
+        [
+         88,
+         112
+        ],
+        [
+         89,
+         113
+        ],
+        [
+         90,
+         114
+        ],
+        [
+         91,
+         115
+        ],
+        [
+         92,
+         116
+        ],
+        [
+         93,
+         117
+        ],
+        [
+         94,
+         118
+        ],
+        [
+         95,
+         119
+        ],
+        [
+         96,
+         120
+        ]
+       ],
+       "detectors": 72,
+       "info_syndrome_injection_at_c": {
+        "fired": [],
+        "note": "recorded only (no pass/fail)"
+       },
+       "observable_records": [
+        0,
+        25,
+        26,
+        33,
+        35,
+        43,
+        45,
+        56,
+        58,
+        60,
+        66,
+        68,
+        70,
+        121
+       ],
+       "r_in": 0,
+       "r_out": 121
+      },
+      "comparison": "degraded",
+      "comparison_evidence": {
+       "baseline_certified_lower_bound": 5,
+       "limits": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "transition_upper_bound": 1
+      },
+      "search": {
+       "inputs": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "meaning": "validated upper bound of the transition-window fault distance (ideal MPP, single layer)",
+       "reported_errors": 1,
+       "status": "found_verified",
+       "weight": 1,
+       "witness": [
+        [
+         0,
+         0,
+         "Z"
+        ]
+       ]
+      },
+      "static_distance_from": 5,
+      "static_distance_type": "Z",
+      "transition_graphlike_shortest": 1
+     },
+     "Z": {
+      "checks": {
+       "check1_noiseless_determinism": {
+        "ok": true,
+        "shots": 16
+       },
+       "check2_logical_injection": {
+        "ok": true,
+        "weight": 5,
+        "witness": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ],
+         [
+          4,
+          0,
+          "X"
+         ]
+        ]
+       },
+       "check3_syndrome_injection": {
+        "basis_of_expectation": "b2 detectors of C_from tiles anticommuting with the Pauli",
+        "expected_detectors": [
+         3
+        ],
+        "ok": true,
+        "pauli": [
+         [
+          0,
+          0,
+          "Z"
+         ]
+        ],
+        "position": "between b1 and b2"
+       },
+       "check4_baseline": {
+        "graphlike_shortest": 5,
+        "message": null,
+        "noiseless_determinism": true,
+        "ok": true,
+        "static_bfs": 5
+       },
+       "circuit_sha256": "8488ecbecaa9d53f1f25cf2d1422a7e979af6cae181920340c8059b84b7535d1",
+       "detector_records": [
+        [
+         1,
+         25
+        ],
+        [
+         2,
+         26
+        ],
+        [
+         3,
+         27
+        ],
+        [
+         4,
+         28
+        ],
+        [
+         5,
+         29
+        ],
+        [
+         6,
+         30
+        ],
+        [
+         7,
+         31
+        ],
+        [
+         8,
+         32
+        ],
+        [
+         9,
+         33
+        ],
+        [
+         10,
+         34
+        ],
+        [
+         11,
+         35
+        ],
+        [
+         12,
+         36
+        ],
+        [
+         13,
+         37
+        ],
+        [
+         14,
+         38
+        ],
+        [
+         15,
+         39
+        ],
+        [
+         16,
+         40
+        ],
+        [
+         17,
+         41
+        ],
+        [
+         18,
+         42
+        ],
+        [
+         19,
+         43
+        ],
+        [
+         20,
+         44
+        ],
+        [
+         21,
+         45
+        ],
+        [
+         22,
+         46
+        ],
+        [
+         23,
+         47
+        ],
+        [
+         24,
+         48
+        ],
+        [
+         49,
+         73
+        ],
+        [
+         50,
+         74
+        ],
+        [
+         51,
+         75
+        ],
+        [
+         52,
+         76
+        ],
+        [
+         53,
+         77
+        ],
+        [
+         54,
+         78
+        ],
+        [
+         55,
+         79
+        ],
+        [
+         56,
+         80
+        ],
+        [
+         57,
+         81
+        ],
+        [
+         58,
+         82
+        ],
+        [
+         59,
+         83
+        ],
+        [
+         60,
+         84
+        ],
+        [
+         61,
+         85
+        ],
+        [
+         62,
+         86
+        ],
+        [
+         63,
+         87
+        ],
+        [
+         64,
+         88
+        ],
+        [
+         65,
+         89
+        ],
+        [
+         66,
+         90
+        ],
+        [
+         67,
+         91
+        ],
+        [
+         68,
+         92
+        ],
+        [
+         69,
+         93
+        ],
+        [
+         70,
+         94
+        ],
+        [
+         71,
+         95
+        ],
+        [
+         72,
+         96
+        ],
+        [
+         73,
+         97
+        ],
+        [
+         74,
+         98
+        ],
+        [
+         75,
+         99
+        ],
+        [
+         76,
+         100
+        ],
+        [
+         77,
+         101
+        ],
+        [
+         78,
+         102
+        ],
+        [
+         79,
+         103
+        ],
+        [
+         80,
+         104
+        ],
+        [
+         81,
+         105
+        ],
+        [
+         82,
+         106
+        ],
+        [
+         83,
+         107
+        ],
+        [
+         84,
+         108
+        ],
+        [
+         85,
+         109
+        ],
+        [
+         86,
+         110
+        ],
+        [
+         87,
+         111
+        ],
+        [
+         88,
+         112
+        ],
+        [
+         89,
+         113
+        ],
+        [
+         90,
+         114
+        ],
+        [
+         91,
+         115
+        ],
+        [
+         92,
+         116
+        ],
+        [
+         93,
+         117
+        ],
+        [
+         94,
+         118
+        ],
+        [
+         95,
+         119
+        ],
+        [
+         96,
+         120
+        ]
+       ],
+       "detectors": 72,
+       "info_syndrome_injection_at_c": {
+        "fired": [],
+        "note": "recorded only (no pass/fail)"
+       },
+       "observable_records": [
+        0,
+        32,
+        34,
+        36,
+        42,
+        44,
+        46,
+        49,
+        50,
+        57,
+        59,
+        67,
+        69,
+        121
+       ],
+       "r_in": 0,
+       "r_out": 121
+      },
+      "comparison": "degraded",
+      "comparison_evidence": {
+       "baseline_certified_lower_bound": 5,
+       "limits": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "transition_upper_bound": 1
+      },
+      "search": {
+       "inputs": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "meaning": "validated upper bound of the transition-window fault distance (ideal MPP, single layer)",
+       "reported_errors": 1,
+       "status": "found_verified",
+       "weight": 1,
+       "witness": [
+        [
+         0,
+         0,
+         "X"
+        ]
+       ]
+      },
+      "static_distance_from": 5,
+      "static_distance_type": "X",
+      "transition_graphlike_shortest": 1
+     }
+    },
+    "channel": "D1",
+    "channel_validity": "valid",
+    "execution_status": "completed",
+    "key": "protection/5x5/D1",
+    "protection_comparison": "degraded",
+    "stages": [
+     {
+      "paulis": [
+       [
+        [
+         0,
+         1,
+         "Z"
+        ],
+        [
+         0,
+         2,
+         "Z"
+        ]
+       ],
+       [
+        [
+         0,
+         3,
+         "Z"
+        ],
+        [
+         0,
+         4,
+         "Z"
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         "X"
+        ],
+        [
+         1,
+         0,
+         "X"
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         "Z"
+        ],
+        [
+         0,
+         1,
+         "Z"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         1,
+         1,
+         "Z"
+        ]
+       ],
+       [
+        [
+         0,
+         1,
+         "X"
+        ],
+        [
+         0,
+         2,
+         "X"
+        ],
+        [
+         1,
+         1,
+         "X"
+        ],
+        [
+         1,
+         2,
+         "X"
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         "Z"
+        ],
+        [
+         0,
+         3,
+         "Z"
+        ],
+        [
+         1,
+         2,
+         "Z"
+        ],
+        [
+         1,
+         3,
+         "Z"
+        ]
+       ],
+       [
+        [
+         0,
+         3,
+         "X"
+        ],
+        [
+         0,
+         4,
+         "X"
+        ],
+        [
+         1,
+         3,
+         "X"
+        ],
+        [
+         1,
+         4,
+         "X"
+        ]
+       ],
+       [
+        [
+         1,
+         0,
+         "X"
+        ],
+        [
+         1,
+         1,
+         "X"
+        ],
+        [
+         2,
+         0,
+         "X"
+        ],
+        [
+         2,
+         1,
+         "X"
+        ]
+       ],
+       [
+        [
+         1,
+         1,
+         "Z"
+        ],
+        [
+         1,
+         2,
+         "Z"
+        ],
+        [
+         2,
+         1,
+         "Z"
+        ],
+        [
+         2,
+         2,
+         "Z"
+        ]
+       ],
+       [
+        [
+         1,
+         2,
+         "X"
+        ],
+        [
+         1,
+         3,
+         "X"
+        ],
+        [
+         2,
+         2,
+         "X"
+        ],
+        [
+         2,
+         3,
+         "X"
+        ]
+       ],
+       [
+        [
+         1,
+         3,
+         "Z"
+        ],
+        [
+         1,
+         4,
+         "Z"
+        ],
+        [
+         2,
+         3,
+         "Z"
+        ],
+        [
+         2,
+         4,
+         "Z"
+        ]
+       ],
+       [
+        [
+         1,
+         4,
+         "X"
+        ],
+        [
+         2,
+         4,
+         "X"
+        ]
+       ],
+       [
+        [
+         2,
+         0,
+         "X"
+        ],
+        [
+         3,
+         0,
+         "X"
+        ]
+       ],
+       [
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         1,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         1,
+         "Z"
+        ]
+       ],
+       [
+        [
+         2,
+         1,
+         "X"
+        ],
+        [
+         2,
+         2,
+         "X"
+        ],
+        [
+         3,
+         1,
+         "X"
+        ],
+        [
+         3,
+         2,
+         "X"
+        ]
+       ],
+       [
+        [
+         2,
+         2,
+         "Z"
+        ],
+        [
+         2,
+         3,
+         "Z"
+        ],
+        [
+         3,
+         2,
+         "Z"
+        ],
+        [
+         3,
+         3,
+         "Z"
+        ]
+       ],
+       [
+        [
+         2,
+         3,
+         "X"
+        ],
+        [
+         2,
+         4,
+         "X"
+        ],
+        [
+         3,
+         3,
+         "X"
+        ],
+        [
+         3,
+         4,
+         "X"
+        ]
+       ],
+       [
+        [
+         3,
+         0,
+         "X"
+        ],
+        [
+         3,
+         1,
+         "X"
+        ],
+        [
+         4,
+         0,
+         "X"
+        ],
+        [
+         4,
+         1,
+         "X"
+        ]
+       ],
+       [
+        [
+         3,
+         1,
+         "Z"
+        ],
+        [
+         3,
+         2,
+         "Z"
+        ],
+        [
+         4,
+         1,
+         "Z"
+        ],
+        [
+         4,
+         2,
+         "Z"
+        ]
+       ],
+       [
+        [
+         3,
+         2,
+         "X"
+        ],
+        [
+         3,
+         3,
+         "X"
+        ],
+        [
+         4,
+         2,
+         "X"
+        ],
+        [
+         4,
+         3,
+         "X"
+        ]
+       ],
+       [
+        [
+         3,
+         3,
+         "Z"
+        ],
+        [
+         3,
+         4,
+         "Z"
+        ],
+        [
+         4,
+         3,
+         "Z"
+        ],
+        [
+         4,
+         4,
+         "Z"
+        ]
+       ],
+       [
+        [
+         3,
+         4,
+         "X"
+        ],
+        [
+         4,
+         4,
+         "X"
+        ]
+       ],
+       [
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         1,
+         "Z"
+        ]
+       ],
+       [
+        [
+         4,
+         2,
+         "Z"
+        ],
+        [
+         4,
+         3,
+         "Z"
+        ]
+       ]
+      ],
+      "type": "M"
+     }
+    ],
+    "static_distance_columns": {
+     "C_from": {
+      "X": 5,
+      "Z": 5
+     },
+     "C_to": {
+      "X": 5,
+      "Z": 5
+     }
+    }
+   },
+   {
+    "bases": {
+     "X": {
+      "checks": {
+       "check1_noiseless_determinism": {
+        "ok": true,
+        "shots": 16
+       },
+       "check2_logical_injection": {
+        "ok": true,
+        "weight": 5,
+        "witness": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ],
+         [
+          0,
+          3,
+          "Z"
+         ],
+         [
+          0,
+          4,
+          "Z"
+         ]
+        ]
+       },
+       "check3_syndrome_injection": {
+        "basis_of_expectation": "b2 detectors of C_from tiles anticommuting with the Pauli",
+        "expected_detectors": [
+         2
+        ],
+        "ok": true,
+        "pauli": [
+         [
+          0,
+          0,
+          "X"
+         ]
+        ],
+        "position": "between b1 and b2"
+       },
+       "check4_baseline": {
+        "graphlike_shortest": 5,
+        "message": null,
+        "noiseless_determinism": true,
+        "ok": true,
+        "static_bfs": 5
+       },
+       "circuit_sha256": "5e672101f580b3326ef1d8b95f6ac521c6c412e7ca70c6843e2574e850201314",
+       "detector_records": [
+        [
+         1,
+         25
+        ],
+        [
+         2,
+         26
+        ],
+        [
+         3,
+         27
+        ],
+        [
+         4,
+         28
+        ],
+        [
+         5,
+         29
+        ],
+        [
+         6,
+         30
+        ],
+        [
+         7,
+         31
+        ],
+        [
+         8,
+         32
+        ],
+        [
+         9,
+         33
+        ],
+        [
+         10,
+         34
+        ],
+        [
+         11,
+         35
+        ],
+        [
+         12,
+         36
+        ],
+        [
+         13,
+         37
+        ],
+        [
+         14,
+         38
+        ],
+        [
+         15,
+         39
+        ],
+        [
+         16,
+         40
+        ],
+        [
+         17,
+         41
+        ],
+        [
+         18,
+         42
+        ],
+        [
+         19,
+         43
+        ],
+        [
+         20,
+         44
+        ],
+        [
+         21,
+         45
+        ],
+        [
+         22,
+         46
+        ],
+        [
+         23,
+         47
+        ],
+        [
+         24,
+         48
+        ],
+        [
+         53,
+         57
+        ],
+        [
+         49,
+         58
+        ],
+        [
+         50,
+         59
+        ],
+        [
+         27,
+         60
+        ],
+        [
+         28,
+         61
+        ],
+        [
+         29,
+         62
+        ],
+        [
+         30,
+         63
+        ],
+        [
+         33,
+         64
+        ],
+        [
+         34,
+         65
+        ],
+        [
+         35,
+         66
+        ],
+        [
+         36,
+         67
+        ],
+        [
+         54,
+         68
+        ],
+        [
+         55,
+         69
+        ],
+        [
+         37,
+         70
+        ],
+        [
+         38,
+         71
+        ],
+        [
+         39,
+         72
+        ],
+        [
+         40,
+         73
+        ],
+        [
+         43,
+         74
+        ],
+        [
+         44,
+         75
+        ],
+        [
+         45,
+         76
+        ],
+        [
+         46,
+         77
+        ],
+        [
+         51,
+         78
+        ],
+        [
+         52,
+         79
+        ],
+        [
+         56,
+         80
+        ],
+        [
+         57,
+         81
+        ],
+        [
+         58,
+         82
+        ],
+        [
+         59,
+         83
+        ],
+        [
+         60,
+         84
+        ],
+        [
+         61,
+         85
+        ],
+        [
+         62,
+         86
+        ],
+        [
+         63,
+         87
+        ],
+        [
+         64,
+         88
+        ],
+        [
+         65,
+         89
+        ],
+        [
+         66,
+         90
+        ],
+        [
+         67,
+         91
+        ],
+        [
+         68,
+         92
+        ],
+        [
+         69,
+         93
+        ],
+        [
+         70,
+         94
+        ],
+        [
+         71,
+         95
+        ],
+        [
+         72,
+         96
+        ],
+        [
+         73,
+         97
+        ],
+        [
+         74,
+         98
+        ],
+        [
+         75,
+         99
+        ],
+        [
+         76,
+         100
+        ],
+        [
+         77,
+         101
+        ],
+        [
+         78,
+         102
+        ],
+        [
+         79,
+         103
+        ],
+        [
+         80,
+         104
+        ]
+       ],
+       "detectors": 72,
+       "info_syndrome_injection_at_c": {
+        "fired": [
+         27
+        ],
+        "note": "recorded only (no pass/fail)"
+       },
+       "observable_records": [
+        0,
+        28,
+        30,
+        33,
+        35,
+        38,
+        40,
+        43,
+        45,
+        47,
+        48,
+        51,
+        54,
+        105
+       ],
+       "r_in": 0,
+       "r_out": 105
+      },
+      "comparison": "degraded",
+      "comparison_evidence": {
+       "baseline_certified_lower_bound": 5,
+       "limits": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "transition_upper_bound": 1
+      },
+      "search": {
+       "inputs": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "meaning": "validated upper bound of the transition-window fault distance (ideal MPP, single layer)",
+       "reported_errors": 1,
+       "status": "found_verified",
+       "weight": 1,
+       "witness": [
+        [
+         0,
+         0,
+         "Z"
+        ]
+       ]
+      },
+      "static_distance_from": 5,
+      "static_distance_type": "Z",
+      "transition_graphlike_shortest": 1
+     },
+     "Z": {
+      "checks": {
+       "check1_noiseless_determinism": {
+        "ok": true,
+        "shots": 16
+       },
+       "check2_logical_injection": {
+        "ok": true,
+        "weight": 5,
+        "witness": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ],
+         [
+          4,
+          0,
+          "X"
+         ]
+        ]
+       },
+       "check3_syndrome_injection": {
+        "basis_of_expectation": "b2 detectors of C_from tiles anticommuting with the Pauli",
+        "expected_detectors": [
+         0
+        ],
+        "ok": true,
+        "pauli": [
+         [
+          0,
+          0,
+          "Z"
+         ]
+        ],
+        "position": "between b1 and b2"
+       },
+       "check4_baseline": {
+        "graphlike_shortest": 5,
+        "message": null,
+        "noiseless_determinism": true,
+        "ok": true,
+        "static_bfs": 5
+       },
+       "circuit_sha256": "97ac8780f924bec435e6441c4895587bd59c7ac17cce4bddbc2faaea60ea48e1",
+       "detector_records": [
+        [
+         1,
+         25
+        ],
+        [
+         2,
+         26
+        ],
+        [
+         3,
+         27
+        ],
+        [
+         4,
+         28
+        ],
+        [
+         5,
+         29
+        ],
+        [
+         6,
+         30
+        ],
+        [
+         7,
+         31
+        ],
+        [
+         8,
+         32
+        ],
+        [
+         9,
+         33
+        ],
+        [
+         10,
+         34
+        ],
+        [
+         11,
+         35
+        ],
+        [
+         12,
+         36
+        ],
+        [
+         13,
+         37
+        ],
+        [
+         14,
+         38
+        ],
+        [
+         15,
+         39
+        ],
+        [
+         16,
+         40
+        ],
+        [
+         17,
+         41
+        ],
+        [
+         18,
+         42
+        ],
+        [
+         19,
+         43
+        ],
+        [
+         20,
+         44
+        ],
+        [
+         21,
+         45
+        ],
+        [
+         22,
+         46
+        ],
+        [
+         23,
+         47
+        ],
+        [
+         24,
+         48
+        ],
+        [
+         53,
+         57
+        ],
+        [
+         49,
+         58
+        ],
+        [
+         50,
+         59
+        ],
+        [
+         27,
+         60
+        ],
+        [
+         28,
+         61
+        ],
+        [
+         29,
+         62
+        ],
+        [
+         30,
+         63
+        ],
+        [
+         33,
+         64
+        ],
+        [
+         34,
+         65
+        ],
+        [
+         35,
+         66
+        ],
+        [
+         36,
+         67
+        ],
+        [
+         54,
+         68
+        ],
+        [
+         55,
+         69
+        ],
+        [
+         37,
+         70
+        ],
+        [
+         38,
+         71
+        ],
+        [
+         39,
+         72
+        ],
+        [
+         40,
+         73
+        ],
+        [
+         43,
+         74
+        ],
+        [
+         44,
+         75
+        ],
+        [
+         45,
+         76
+        ],
+        [
+         46,
+         77
+        ],
+        [
+         51,
+         78
+        ],
+        [
+         52,
+         79
+        ],
+        [
+         56,
+         80
+        ],
+        [
+         57,
+         81
+        ],
+        [
+         58,
+         82
+        ],
+        [
+         59,
+         83
+        ],
+        [
+         60,
+         84
+        ],
+        [
+         61,
+         85
+        ],
+        [
+         62,
+         86
+        ],
+        [
+         63,
+         87
+        ],
+        [
+         64,
+         88
+        ],
+        [
+         65,
+         89
+        ],
+        [
+         66,
+         90
+        ],
+        [
+         67,
+         91
+        ],
+        [
+         68,
+         92
+        ],
+        [
+         69,
+         93
+        ],
+        [
+         70,
+         94
+        ],
+        [
+         71,
+         95
+        ],
+        [
+         72,
+         96
+        ],
+        [
+         73,
+         97
+        ],
+        [
+         74,
+         98
+        ],
+        [
+         75,
+         99
+        ],
+        [
+         76,
+         100
+        ],
+        [
+         77,
+         101
+        ],
+        [
+         78,
+         102
+        ],
+        [
+         79,
+         103
+        ],
+        [
+         80,
+         104
+        ]
+       ],
+       "detectors": 72,
+       "info_syndrome_injection_at_c": {
+        "fired": [],
+        "note": "recorded only (no pass/fail)"
+       },
+       "observable_records": [
+        0,
+        32,
+        42,
+        49,
+        53,
+        105
+       ],
+       "r_in": 0,
+       "r_out": 105
+      },
+      "comparison": "degraded",
+      "comparison_evidence": {
+       "baseline_certified_lower_bound": 5,
+       "limits": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "transition_upper_bound": 1
+      },
+      "search": {
+       "inputs": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "meaning": "validated upper bound of the transition-window fault distance (ideal MPP, single layer)",
+       "reported_errors": 1,
+       "status": "found_verified",
+       "weight": 1,
+       "witness": [
+        [
+         0,
+         4,
+         "X"
+        ]
+       ]
+      },
+      "static_distance_from": 5,
+      "static_distance_type": "X",
+      "transition_graphlike_shortest": 1
+     }
+    },
+    "channel": "BR_c1",
+    "channel_validity": "valid",
+    "execution_status": "completed",
+    "key": "protection/5x5/BR_c1",
+    "protection_comparison": "degraded",
+    "schedule": "parity_aware_valid_cuts",
+    "stages": [
+     {
+      "paulis": [
+       [
+        [
+         0,
+         3,
+         "Z"
+        ],
+        [
+         0,
+         4,
+         "Z"
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         "X"
+        ],
+        [
+         1,
+         0,
+         "X"
+        ]
+       ],
+       [
+        [
+         3,
+         4,
+         "X"
+        ],
+        [
+         4,
+         4,
+         "X"
+        ]
+       ],
+       [
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         1,
+         "Z"
+        ]
+       ]
+      ],
+      "type": "M"
+     },
+     {
+      "paulis": [
+       [
+        [
+         0,
+         1,
+         "Z"
+        ],
+        [
+         0,
+         2,
+         "Z"
+        ]
+       ],
+       [
+        [
+         1,
+         4,
+         "X"
+        ],
+        [
+         2,
+         4,
+         "X"
+        ]
+       ],
+       [
+        [
+         2,
+         0,
+         "X"
+        ],
+        [
+         3,
+         0,
+         "X"
+        ]
+       ],
+       [
+        [
+         4,
+         2,
+         "Z"
+        ],
+        [
+         4,
+         3,
+         "Z"
+        ]
+       ]
+      ],
+      "type": "M"
+     }
+    ],
+    "static_distance_columns": {
+     "C_from": {
+      "X": 5,
+      "Z": 5
+     },
+     "C_to": {
+      "X": 5,
+      "Z": 5
+     }
+    },
+    "user_scope": "stage0_comparison_investigation_only"
+   },
+   {
+    "bases": {
+     "X": {
+      "checks": {
+       "check1_noiseless_determinism": {
+        "ok": true,
+        "shots": 16
+       },
+       "check2_logical_injection": {
+        "ok": true,
+        "weight": 5,
+        "witness": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ],
+         [
+          0,
+          3,
+          "Z"
+         ],
+         [
+          0,
+          4,
+          "Z"
+         ]
+        ]
+       },
+       "check3_syndrome_injection": {
+        "basis_of_expectation": "b2 detectors of C_from tiles anticommuting with the Pauli",
+        "expected_detectors": [
+         2
+        ],
+        "ok": true,
+        "pauli": [
+         [
+          0,
+          0,
+          "X"
+         ]
+        ],
+        "position": "between b1 and b2"
+       },
+       "check4_baseline": {
+        "graphlike_shortest": 5,
+        "message": null,
+        "noiseless_determinism": true,
+        "ok": true,
+        "static_bfs": 5
+       },
+       "circuit_sha256": "5648a79dac6e24a64a4e9b620e00e0eecf013a9d06a5484d5c3d3fcb76020a16",
+       "detector_records": [
+        [
+         1,
+         25
+        ],
+        [
+         2,
+         26
+        ],
+        [
+         3,
+         27
+        ],
+        [
+         4,
+         28
+        ],
+        [
+         5,
+         29
+        ],
+        [
+         6,
+         30
+        ],
+        [
+         7,
+         31
+        ],
+        [
+         8,
+         32
+        ],
+        [
+         9,
+         33
+        ],
+        [
+         10,
+         34
+        ],
+        [
+         11,
+         35
+        ],
+        [
+         12,
+         36
+        ],
+        [
+         13,
+         37
+        ],
+        [
+         14,
+         38
+        ],
+        [
+         15,
+         39
+        ],
+        [
+         16,
+         40
+        ],
+        [
+         17,
+         41
+        ],
+        [
+         18,
+         42
+        ],
+        [
+         19,
+         43
+        ],
+        [
+         20,
+         44
+        ],
+        [
+         21,
+         45
+        ],
+        [
+         22,
+         46
+        ],
+        [
+         23,
+         47
+        ],
+        [
+         24,
+         48
+        ],
+        [
+         25,
+         49
+        ],
+        [
+         26,
+         50
+        ],
+        [
+         27,
+         51
+        ],
+        [
+         28,
+         52
+        ],
+        [
+         29,
+         53
+        ],
+        [
+         30,
+         54
+        ],
+        [
+         31,
+         55
+        ],
+        [
+         32,
+         56
+        ],
+        [
+         33,
+         57
+        ],
+        [
+         34,
+         58
+        ],
+        [
+         35,
+         59
+        ],
+        [
+         36,
+         60
+        ],
+        [
+         37,
+         61
+        ],
+        [
+         38,
+         62
+        ],
+        [
+         39,
+         63
+        ],
+        [
+         40,
+         64
+        ],
+        [
+         41,
+         65
+        ],
+        [
+         42,
+         66
+        ],
+        [
+         43,
+         67
+        ],
+        [
+         44,
+         68
+        ],
+        [
+         45,
+         69
+        ],
+        [
+         46,
+         70
+        ],
+        [
+         47,
+         71
+        ],
+        [
+         48,
+         72
+        ],
+        [
+         49,
+         73
+        ],
+        [
+         50,
+         74
+        ],
+        [
+         51,
+         75
+        ],
+        [
+         52,
+         76
+        ],
+        [
+         53,
+         77
+        ],
+        [
+         54,
+         78
+        ],
+        [
+         55,
+         79
+        ],
+        [
+         56,
+         80
+        ],
+        [
+         57,
+         81
+        ],
+        [
+         58,
+         82
+        ],
+        [
+         59,
+         83
+        ],
+        [
+         60,
+         84
+        ],
+        [
+         61,
+         85
+        ],
+        [
+         62,
+         86
+        ],
+        [
+         63,
+         87
+        ],
+        [
+         64,
+         88
+        ],
+        [
+         65,
+         89
+        ],
+        [
+         66,
+         90
+        ],
+        [
+         67,
+         91
+        ],
+        [
+         68,
+         92
+        ],
+        [
+         69,
+         93
+        ],
+        [
+         70,
+         94
+        ],
+        [
+         71,
+         95
+        ],
+        [
+         72,
+         96
+        ]
+       ],
+       "detectors": 72,
+       "info_syndrome_injection_at_c": {
+        "fired": [
+         26
+        ],
+        "note": "recorded only (no pass/fail)"
+       },
+       "observable_records": [
+        0,
+        97
+       ],
+       "r_in": 0,
+       "r_out": 97
+      },
+      "comparison": "not_determined_within_limits",
+      "comparison_evidence": {
+       "baseline_certified_lower_bound": 5,
+       "limits": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "transition_upper_bound": 5
+      },
+      "search": {
+       "inputs": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "meaning": "validated upper bound of the transition-window fault distance (ideal MPP, single layer)",
+       "reported_errors": 5,
+       "status": "found_verified",
+       "weight": 5,
+       "witness": [
+        [
+         0,
+         0,
+         "Z"
+        ],
+        [
+         0,
+         1,
+         "Z"
+        ],
+        [
+         0,
+         2,
+         "Z"
+        ],
+        [
+         0,
+         3,
+         "Z"
+        ],
+        [
+         0,
+         4,
+         "Z"
+        ]
+       ]
+      },
+      "static_distance_from": 5,
+      "static_distance_type": "Z",
+      "transition_graphlike_shortest": 5
+     },
+     "Z": {
+      "checks": {
+       "check1_noiseless_determinism": {
+        "ok": true,
+        "shots": 16
+       },
+       "check2_logical_injection": {
+        "ok": true,
+        "weight": 5,
+        "witness": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ],
+         [
+          4,
+          0,
+          "X"
+         ]
+        ]
+       },
+       "check3_syndrome_injection": {
+        "basis_of_expectation": "b2 detectors of C_from tiles anticommuting with the Pauli",
+        "expected_detectors": [
+         3
+        ],
+        "ok": true,
+        "pauli": [
+         [
+          0,
+          0,
+          "Z"
+         ]
+        ],
+        "position": "between b1 and b2"
+       },
+       "check4_baseline": {
+        "graphlike_shortest": 5,
+        "message": null,
+        "noiseless_determinism": true,
+        "ok": true,
+        "static_bfs": 5
+       },
+       "circuit_sha256": "c8a1420b7f7dc3fc9c987df360ea59bc6da6d8f8a620a4d770279ee2ed8cbbb2",
+       "detector_records": [
+        [
+         1,
+         25
+        ],
+        [
+         2,
+         26
+        ],
+        [
+         3,
+         27
+        ],
+        [
+         4,
+         28
+        ],
+        [
+         5,
+         29
+        ],
+        [
+         6,
+         30
+        ],
+        [
+         7,
+         31
+        ],
+        [
+         8,
+         32
+        ],
+        [
+         9,
+         33
+        ],
+        [
+         10,
+         34
+        ],
+        [
+         11,
+         35
+        ],
+        [
+         12,
+         36
+        ],
+        [
+         13,
+         37
+        ],
+        [
+         14,
+         38
+        ],
+        [
+         15,
+         39
+        ],
+        [
+         16,
+         40
+        ],
+        [
+         17,
+         41
+        ],
+        [
+         18,
+         42
+        ],
+        [
+         19,
+         43
+        ],
+        [
+         20,
+         44
+        ],
+        [
+         21,
+         45
+        ],
+        [
+         22,
+         46
+        ],
+        [
+         23,
+         47
+        ],
+        [
+         24,
+         48
+        ],
+        [
+         25,
+         49
+        ],
+        [
+         26,
+         50
+        ],
+        [
+         27,
+         51
+        ],
+        [
+         28,
+         52
+        ],
+        [
+         29,
+         53
+        ],
+        [
+         30,
+         54
+        ],
+        [
+         31,
+         55
+        ],
+        [
+         32,
+         56
+        ],
+        [
+         33,
+         57
+        ],
+        [
+         34,
+         58
+        ],
+        [
+         35,
+         59
+        ],
+        [
+         36,
+         60
+        ],
+        [
+         37,
+         61
+        ],
+        [
+         38,
+         62
+        ],
+        [
+         39,
+         63
+        ],
+        [
+         40,
+         64
+        ],
+        [
+         41,
+         65
+        ],
+        [
+         42,
+         66
+        ],
+        [
+         43,
+         67
+        ],
+        [
+         44,
+         68
+        ],
+        [
+         45,
+         69
+        ],
+        [
+         46,
+         70
+        ],
+        [
+         47,
+         71
+        ],
+        [
+         48,
+         72
+        ],
+        [
+         49,
+         73
+        ],
+        [
+         50,
+         74
+        ],
+        [
+         51,
+         75
+        ],
+        [
+         52,
+         76
+        ],
+        [
+         53,
+         77
+        ],
+        [
+         54,
+         78
+        ],
+        [
+         55,
+         79
+        ],
+        [
+         56,
+         80
+        ],
+        [
+         57,
+         81
+        ],
+        [
+         58,
+         82
+        ],
+        [
+         59,
+         83
+        ],
+        [
+         60,
+         84
+        ],
+        [
+         61,
+         85
+        ],
+        [
+         62,
+         86
+        ],
+        [
+         63,
+         87
+        ],
+        [
+         64,
+         88
+        ],
+        [
+         65,
+         89
+        ],
+        [
+         66,
+         90
+        ],
+        [
+         67,
+         91
+        ],
+        [
+         68,
+         92
+        ],
+        [
+         69,
+         93
+        ],
+        [
+         70,
+         94
+        ],
+        [
+         71,
+         95
+        ],
+        [
+         72,
+         96
+        ]
+       ],
+       "detectors": 72,
+       "info_syndrome_injection_at_c": {
+        "fired": [
+         27
+        ],
+        "note": "recorded only (no pass/fail)"
+       },
+       "observable_records": [
+        0,
+        97
+       ],
+       "r_in": 0,
+       "r_out": 97
+      },
+      "comparison": "not_determined_within_limits",
+      "comparison_evidence": {
+       "baseline_certified_lower_bound": 5,
+       "limits": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "transition_upper_bound": 5
+      },
+      "search": {
+       "inputs": {
+        "canonicalize_circuit_errors": true,
+        "dont_explore_detection_event_sets_with_size_above": 3,
+        "dont_explore_edges_increasing_symptom_degree": false,
+        "dont_explore_edges_with_degree_above": 3,
+        "noise": 0.001
+       },
+       "meaning": "validated upper bound of the transition-window fault distance (ideal MPP, single layer)",
+       "reported_errors": 5,
+       "status": "found_verified",
+       "weight": 5,
+       "witness": [
+        [
+         0,
+         0,
+         "Y"
+        ],
+        [
+         1,
+         0,
+         "Y"
+        ],
+        [
+         2,
+         0,
+         "X"
+        ],
+        [
+         3,
+         0,
+         "X"
+        ],
+        [
+         4,
+         0,
+         "X"
+        ]
+       ]
+      },
+      "static_distance_from": 5,
+      "static_distance_type": "X",
+      "transition_graphlike_shortest": 5
+     }
+    },
+    "channel": "H1",
+    "channel_validity": "valid",
+    "execution_status": "completed",
+    "key": "protection/5x5/H1",
+    "protection_comparison": "not_determined_within_limits",
+    "stages": [
+     {
+      "gates": [
+       [
+        "H",
+        [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ],
+         [
+          0,
+          3
+         ],
+         [
+          0,
+          4
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ],
+         [
+          1,
+          3
+         ],
+         [
+          1,
+          4
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          2,
+          3
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          1
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          3,
+          3
+         ],
+         [
+          3,
+          4
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          4,
+          3
+         ],
+         [
+          4,
+          4
+         ]
+        ]
+       ]
+      ],
+      "type": "U"
+     }
+    ],
+    "static_distance_columns": {
+     "C_from": {
+      "X": 5,
+      "Z": 5
+     },
+     "C_to": {
+      "X": 5,
+      "Z": 5
+     }
+    }
+   }
+  ],
+  "seconds": 0.82
+ },
+ "generated_at": "2026-10-28T09:36:27.863666+00:00",
+ "generation_id": "20261028T093627Z-b46057c8c060",
+ "generator": "cultiv/_construction/_common_interface_run_test.py::test_protection[5x5]",
+ "inputs": {
+  "H": 5,
+  "W": 5,
+  "brute_force_max_n": 16,
+  "channels": [
+   "D1",
+   "BR_c1",
+   "H1"
+  ],
+  "code_types": [
+   [
+    "A",
+    "standard"
+   ],
+   [
+    "A",
+    "exchanged"
+   ],
+   [
+    "B",
+    "exchanged"
+   ],
+   [
+    "B",
+    "standard"
+   ]
+  ],
+  "g5": {
+   "baseline_rounds_after_noise": 2,
+   "logical_injection": "verified minimum C_from logical of the anticommuting type at layer (c)",
+   "noise": 0.001,
+   "noise_channel": "DEPOLARIZE1",
+   "rounds_from": 2,
+   "rounds_to": 2,
+   "syndrome_injection": "single-qubit Pauli between the two C_from rounds (b1|b2)",
+   "tableau_seed0": 0,
+   "tableau_shots": 16,
+   "witness_inputs": {
+    "canonicalize_circuit_errors": true,
+    "dont_explore_detection_event_sets_with_size_above": 3,
+    "dont_explore_edges_increasing_symptom_degree": false,
+    "dont_explore_edges_with_degree_above": 3,
+    "noise": 0.001
+   }
+  },
+  "origin_uv": [
+   0,
+   0
+  ],
+  "s_sync": {
+   "BR_c1": [
+    "A",
+    "exchanged",
+    "standard"
+   ],
+   "BR_fwd": [
+    "A",
+    "standard",
+    "exchanged"
+   ]
+  },
+  "size": "5x5"
+ },
+ "metrics_dir": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261028-171226-fe74dd/.collab/checks/20261028-183623-010682/pytest-packing",
+ "schema_version": 1,
+ "source_fingerprint": {
+  "combined": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+  "files": {
+   "cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_common_interface_run_test.py": "91556002ca8152f0a02d3a9162a7d4213f78b163aa0326dbe4feea31313d95fe",
+   "cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+   "cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+   "cultiv/_construction/_injection_stage.py": "717598e69c042b3fb52f60d05c4d21ee168144bea95dbcfc7e77bfd5c8930c6d",
+   "cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+   "cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+   "cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+   "cultiv/_ic_packing.py": "7aab6dbb4af91bb7db3c767c6b20ce96827255ab56c3999dd4a137585a83cc1a",
+   "cultiv/_packing_artifacts.py": "538c100e4fad214265575df418a6ec2178691de771a7fe70c0d2e20b2a2985d0",
+   "cultiv/_patch_packing.py": "8744b831fcac20dfbedb827f4704c6672dc0fd42323a760622497fd0eec1fb58",
+   "cultiv/_patch_packing_run_test.py": "64c5beda1c76889da507cb15d38b89baff79cb15c84d94ad455aebd67378e1dc",
+   "gen/_chunk/_builder.py": "5447287b72a42e2fbf426c37796ef01310aff25050e61c85683e943bacfd6a63",
+   "gen/_chunk/_chunk.py": "6f9323f0dddf26dd2f47c5b7dc6bbb10b42bf1b8633287428b065ee960e858a7",
+   "gen/_chunk/_chunk_compiler.py": "ea6c5e8f5bd972dc0a0abd9b00fd12510c033b4b6e2cfdbe07615ab01424d59e",
+   "gen/_chunk/_flow.py": "eccc2c112d607188edb6190a3cd77974d3043a580ee0c56046ab208abfc5b736",
+   "gen/_chunk/_patch.py": "91b75d6320b9a86fa0deead85d38c811f7d54d040d0b54c78709eac1d86930f9",
+   "gen/_chunk/_pauli_map.py": "557e67847c7885d04e563bdbc6624b9e252cf0d67e1ea43b28a8df6be7f7e5e4",
+   "gen/_chunk/_stabilizer_code.py": "32007a9c60349ac86b3d4138efb5ecb7b21d59411cd4f9e7f85e710d7d7b292b",
+   "gen/_chunk/_tile.py": "172c10c7165f26efc05db86a1f598279e90f01b89cb857f1d90fd8e7bc3ed440"
+  }
+ },
+ "status": "completed",
+ "status_lines": {
+  "full_goal_complete": "false",
+  "next_stage_implementation_approved": "false",
+  "stage": "stage0_tools_geometry_certificates_classification"
+ },
+ "versions": {
+  "chromobius": "1.1.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ }
+}

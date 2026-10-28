@@ -1,0 +1,1233 @@
+{
+ "artifact": "gate_4x3",
+ "data": {
+  "records": [
+   {
+    "H": 3,
+    "W": 4,
+    "codes": {
+     "A/exchanged": {
+      "check": {
+       "k": 1,
+       "logical_problems": [],
+       "n": 12,
+       "n_tiles": 11,
+       "noncommuting_pairs": 0,
+       "rank": 11,
+       "valid_k1": true
+      },
+      "distances": {
+       "X": {
+        "brute_force": 4,
+        "graphlike": true,
+        "lower_bound": 4,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 4,
+        "upper_bound": 4,
+        "value": 4,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          3,
+          0
+         ]
+        ],
+        "witness_verified": true
+       },
+       "Z": {
+        "brute_force": 3,
+        "graphlike": true,
+        "lower_bound": 3,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 3,
+        "upper_bound": 3,
+        "value": 3,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "witness_verified": true
+       }
+      },
+      "n_tiles": 11,
+      "name": "4x3:A/exchanged"
+     },
+     "A/standard": {
+      "check": {
+       "k": 1,
+       "logical_problems": [],
+       "n": 12,
+       "n_tiles": 11,
+       "noncommuting_pairs": 0,
+       "rank": 11,
+       "valid_k1": true
+      },
+      "distances": {
+       "X": {
+        "brute_force": 3,
+        "graphlike": true,
+        "lower_bound": 3,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 3,
+        "upper_bound": 3,
+        "value": 3,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "witness_verified": true
+       },
+       "Z": {
+        "brute_force": 4,
+        "graphlike": true,
+        "lower_bound": 4,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 4,
+        "upper_bound": 4,
+        "value": 4,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          3,
+          0
+         ]
+        ],
+        "witness_verified": true
+       }
+      },
+      "n_tiles": 11,
+      "name": "4x3:A/standard"
+     },
+     "B/exchanged": {
+      "check": {
+       "k": 1,
+       "logical_problems": [],
+       "n": 12,
+       "n_tiles": 11,
+       "noncommuting_pairs": 0,
+       "rank": 11,
+       "valid_k1": true
+      },
+      "distances": {
+       "X": {
+        "brute_force": 4,
+        "graphlike": true,
+        "lower_bound": 4,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 4,
+        "upper_bound": 4,
+        "value": 4,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          3,
+          0
+         ]
+        ],
+        "witness_verified": true
+       },
+       "Z": {
+        "brute_force": 3,
+        "graphlike": true,
+        "lower_bound": 3,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 3,
+        "upper_bound": 3,
+        "value": 3,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "witness_verified": true
+       }
+      },
+      "n_tiles": 11,
+      "name": "4x3:B/exchanged"
+     },
+     "B/standard": {
+      "check": {
+       "k": 1,
+       "logical_problems": [],
+       "n": 12,
+       "n_tiles": 11,
+       "noncommuting_pairs": 0,
+       "rank": 11,
+       "valid_k1": true
+      },
+      "distances": {
+       "X": {
+        "brute_force": 3,
+        "graphlike": true,
+        "lower_bound": 3,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 3,
+        "upper_bound": 3,
+        "value": 3,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          0,
+          1
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "witness_verified": true
+       },
+       "Z": {
+        "brute_force": 4,
+        "graphlike": true,
+        "lower_bound": 4,
+        "max_checks_per_qubit": 2,
+        "method": "graphlike_bfs_shortest_odd_cycle",
+        "status": "exact",
+        "stim_graphlike": 4,
+        "upper_bound": 4,
+        "value": 4,
+        "witness": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          3,
+          0
+         ]
+        ],
+        "witness_verified": true
+       }
+      },
+      "n_tiles": 11,
+      "name": "4x3:B/standard"
+     }
+    },
+    "common_pair": {
+     "A_standard": {
+      "X_D_commutes_all": true,
+      "X_D_nontrivial": false,
+      "Z_D_commutes_all": true,
+      "Z_D_nontrivial": true
+     },
+     "B_exchanged": {
+      "X_D_commutes_all": true,
+      "X_D_nontrivial": true,
+      "Z_D_commutes_all": true,
+      "Z_D_nontrivial": false
+     },
+     "X_D_Z_D_anticommute": false,
+     "common_logical_pair": false,
+     "odd_by_odd": false,
+     "oracle_expectation": "odd x odd => common pair (Codex review-05 F1); even dims: computed value recorded"
+    },
+    "execution_status": "completed",
+    "h1_map": {
+     "expected": {
+      "X": "Z",
+      "Y": "-Y",
+      "Z": "X"
+     },
+     "logical_map": {
+      "X": "Z",
+      "Y": "-Y",
+      "Z": "X"
+     },
+     "reproduced": true
+    },
+    "key": "gate/4x3",
+    "make_surface_code_equivalence": {
+     "equal": true,
+     "make_surface_code_tiles": 11,
+     "rect_code_tiles": 11
+    },
+    "n": 12,
+    "s_sync": {
+     "BR_c1": {
+      "K": {
+       "B": 2,
+       "L": 1,
+       "R": 2,
+       "T": 2
+      },
+      "T": 2,
+      "all_steps_commuting_k1": false,
+      "endpoint_from_equal": true,
+      "endpoint_to_equal": true,
+      "literal_formula_comparison": {
+       "T_alt": 2,
+       "T_literal": null,
+       "alt_channel": {
+        "T": 2,
+        "channel_validity": "algebraically_invalid",
+        "distance_status": "not_applicable",
+        "logical_map": {
+         "X": "Z"
+        },
+        "min_dX": null,
+        "min_dZ": null,
+        "steps": [
+         {
+          "dX": 4,
+          "dX_status": "exact",
+          "dZ": 3,
+          "dZ_status": "exact",
+          "k": 1,
+          "noncommuting_pairs": 0,
+          "t": 0
+         },
+         {
+          "distance_status": "not_applicable",
+          "k": 3,
+          "noncommuting_pairs": 0,
+          "t": 1,
+          "tiles_added": 1,
+          "tiles_removed": 3
+         },
+         {
+          "dX": 3,
+          "dX_status": "exact",
+          "dZ": 4,
+          "dZ_status": "exact",
+          "k": 1,
+          "noncommuting_pairs": 0,
+          "t": 2,
+          "tiles_added": 4,
+          "tiles_removed": 2
+         }
+        ],
+        "validity_reasons": [
+         "code 1: k=3"
+        ]
+       },
+       "alt_schedule": "parity_aware_valid_cuts",
+       "classification": "literal_undefined_odd_delta",
+       "formula": "c_s(t) = c_s^from + sign*2*floor(t*K_s/T), K_s = |Delta_s|/2, T = max_s K_s",
+       "literal_channel": {
+        "not_evaluated": "K_s = Delta/2 is not an integer on T,B"
+       },
+       "literal_steps": null,
+       "scope": "comparison investigation only (user decision): neither schedule is adopted; no no-transfer certification",
+       "sides": {
+        "B": {
+         "K_alt": 2,
+         "K_literal": "undefined_odd_delta",
+         "alt_positions": [
+          0,
+          2,
+          3
+         ],
+         "changes": true,
+         "delta": 3,
+         "literal_cuts": null,
+         "literal_cuts_fit_run_rule": null,
+         "n_slots": 3
+        },
+        "L": {
+         "K_alt": 1,
+         "K_literal": 1,
+         "alt_positions": [
+          0,
+          2
+         ],
+         "changes": true,
+         "delta": 2,
+         "literal_cuts": [
+          0,
+          2
+         ],
+         "literal_cuts_fit_run_rule": [
+          true,
+          true
+         ],
+         "n_slots": 2
+        },
+        "R": {
+         "K_alt": 2,
+         "K_literal": 1,
+         "alt_positions": [
+          0,
+          1,
+          2
+         ],
+         "changes": true,
+         "delta": 2,
+         "literal_cuts": [
+          0,
+          2
+         ],
+         "literal_cuts_fit_run_rule": [
+          true,
+          true
+         ],
+         "n_slots": 2
+        },
+        "T": {
+         "K_alt": 2,
+         "K_literal": "undefined_odd_delta",
+         "alt_positions": [
+          0,
+          1,
+          3
+         ],
+         "changes": true,
+         "delta": 3,
+         "literal_cuts": null,
+         "literal_cuts_fit_run_rule": null,
+         "n_slots": 3
+        }
+       }
+      },
+      "schedule": {
+       "H": 3,
+       "K": {
+        "B": 2,
+        "L": 1,
+        "R": 2,
+        "T": 2
+       },
+       "T": 2,
+       "W": 4,
+       "colouring": "A",
+       "from": "exchanged",
+       "plan": {
+        "B": {
+         "changes": true,
+         "grow": "X",
+         "order": [
+          2,
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          2,
+          3
+         ],
+         "shrink": "Z",
+         "start": "end adjacent to clockwise-next side L"
+        },
+        "L": {
+         "changes": true,
+         "grow": "Z",
+         "order": [
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          2
+         ],
+         "shrink": "X",
+         "start": "end adjacent to clockwise-next side T"
+        },
+        "R": {
+         "changes": true,
+         "grow": "Z",
+         "order": [
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          1,
+          2
+         ],
+         "shrink": "X",
+         "start": "end adjacent to clockwise-next side B"
+        },
+        "T": {
+         "changes": true,
+         "grow": "X",
+         "order": [
+          2,
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          1,
+          3
+         ],
+         "shrink": "Z",
+         "start": "end adjacent to clockwise-next side R"
+        }
+       },
+       "rect": [
+        0,
+        3,
+        0,
+        2
+       ],
+       "to": "standard"
+      },
+      "schedule_label": "parity_aware_valid_cuts",
+      "steps": [
+       {
+        "check": {
+         "k": 1,
+         "logical_problems": [],
+         "n": 12,
+         "n_tiles": 11,
+         "noncommuting_pairs": 0,
+         "rank": 11,
+         "valid_k1": true
+        },
+        "cuts": {
+         "B": 0,
+         "L": 0,
+         "R": 0,
+         "T": 0
+        },
+        "distances": {
+         "X": {
+          "brute_force": 4,
+          "graphlike": true,
+          "lower_bound": 4,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 4,
+          "upper_bound": 4,
+          "value": 4,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            1,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            3,
+            0
+           ]
+          ],
+          "witness_verified": true
+         },
+         "Z": {
+          "brute_force": 3,
+          "graphlike": true,
+          "lower_bound": 3,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 3,
+          "upper_bound": 3,
+          "value": 3,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            0,
+            1
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "witness_verified": true
+         }
+        },
+        "n_tiles": 11,
+        "t": 0
+       },
+       {
+        "check": {
+         "k": 3,
+         "logical_problems": [],
+         "n": 12,
+         "n_tiles": 9,
+         "noncommuting_pairs": 0,
+         "rank": 9,
+         "valid_k1": false
+        },
+        "cuts": {
+         "B": 2,
+         "L": 0,
+         "R": 1,
+         "T": 1
+        },
+        "distances": "not_applicable",
+        "n_tiles": 9,
+        "t": 1,
+        "tiles_added": 1,
+        "tiles_removed": 3
+       },
+       {
+        "check": {
+         "k": 1,
+         "logical_problems": [],
+         "n": 12,
+         "n_tiles": 11,
+         "noncommuting_pairs": 0,
+         "rank": 11,
+         "valid_k1": true
+        },
+        "cuts": {
+         "B": 3,
+         "L": 2,
+         "R": 2,
+         "T": 3
+        },
+        "distances": {
+         "X": {
+          "brute_force": 3,
+          "graphlike": true,
+          "lower_bound": 3,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 3,
+          "upper_bound": 3,
+          "value": 3,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            0,
+            1
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "witness_verified": true
+         },
+         "Z": {
+          "brute_force": 4,
+          "graphlike": true,
+          "lower_bound": 4,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 4,
+          "upper_bound": 4,
+          "value": 4,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            1,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            3,
+            0
+           ]
+          ],
+          "witness_verified": true
+         }
+        },
+        "n_tiles": 11,
+        "t": 2,
+        "tiles_added": 4,
+        "tiles_removed": 2
+       }
+      ],
+      "user_scope": "stage0_comparison_investigation_only",
+      "within_region": true
+     },
+     "BR_fwd": {
+      "K": {
+       "B": 2,
+       "L": 2,
+       "R": 1,
+       "T": 2
+      },
+      "T": 2,
+      "all_steps_commuting_k1": false,
+      "endpoint_from_equal": true,
+      "endpoint_to_equal": true,
+      "literal_formula_comparison": {
+       "T_alt": 2,
+       "T_literal": null,
+       "alt_channel": {
+        "T": 2,
+        "channel_validity": "algebraically_invalid",
+        "distance_status": "not_applicable",
+        "logical_map": {
+         "Z": "X"
+        },
+        "min_dX": null,
+        "min_dZ": null,
+        "steps": [
+         {
+          "dX": 3,
+          "dX_status": "exact",
+          "dZ": 4,
+          "dZ_status": "exact",
+          "k": 1,
+          "noncommuting_pairs": 0,
+          "t": 0
+         },
+         {
+          "distance_status": "not_applicable",
+          "k": 3,
+          "noncommuting_pairs": 0,
+          "t": 1,
+          "tiles_added": 1,
+          "tiles_removed": 3
+         },
+         {
+          "dX": 4,
+          "dX_status": "exact",
+          "dZ": 3,
+          "dZ_status": "exact",
+          "k": 1,
+          "noncommuting_pairs": 0,
+          "t": 2,
+          "tiles_added": 4,
+          "tiles_removed": 2
+         }
+        ],
+        "validity_reasons": [
+         "code 1: k=3"
+        ]
+       },
+       "alt_schedule": "parity_aware_valid_cuts",
+       "classification": "literal_undefined_odd_delta",
+       "formula": "c_s(t) = c_s^from + sign*2*floor(t*K_s/T), K_s = |Delta_s|/2, T = max_s K_s",
+       "literal_channel": {
+        "not_evaluated": "K_s = Delta/2 is not an integer on T,B"
+       },
+       "literal_steps": null,
+       "scope": "comparison investigation only (user decision): neither schedule is adopted; no no-transfer certification",
+       "sides": {
+        "B": {
+         "K_alt": 2,
+         "K_literal": "undefined_odd_delta",
+         "alt_positions": [
+          0,
+          1,
+          3
+         ],
+         "changes": true,
+         "delta": 3,
+         "literal_cuts": null,
+         "literal_cuts_fit_run_rule": null,
+         "n_slots": 3
+        },
+        "L": {
+         "K_alt": 2,
+         "K_literal": 1,
+         "alt_positions": [
+          0,
+          1,
+          2
+         ],
+         "changes": true,
+         "delta": 2,
+         "literal_cuts": [
+          0,
+          2
+         ],
+         "literal_cuts_fit_run_rule": [
+          true,
+          true
+         ],
+         "n_slots": 2
+        },
+        "R": {
+         "K_alt": 1,
+         "K_literal": 1,
+         "alt_positions": [
+          0,
+          2
+         ],
+         "changes": true,
+         "delta": 2,
+         "literal_cuts": [
+          0,
+          2
+         ],
+         "literal_cuts_fit_run_rule": [
+          true,
+          true
+         ],
+         "n_slots": 2
+        },
+        "T": {
+         "K_alt": 2,
+         "K_literal": "undefined_odd_delta",
+         "alt_positions": [
+          0,
+          2,
+          3
+         ],
+         "changes": true,
+         "delta": 3,
+         "literal_cuts": null,
+         "literal_cuts_fit_run_rule": null,
+         "n_slots": 3
+        }
+       }
+      },
+      "schedule": {
+       "H": 3,
+       "K": {
+        "B": 2,
+        "L": 2,
+        "R": 1,
+        "T": 2
+       },
+       "T": 2,
+       "W": 4,
+       "colouring": "A",
+       "from": "standard",
+       "plan": {
+        "B": {
+         "changes": true,
+         "grow": "Z",
+         "order": [
+          2,
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          1,
+          3
+         ],
+         "shrink": "X",
+         "start": "end adjacent to clockwise-next side L"
+        },
+        "L": {
+         "changes": true,
+         "grow": "X",
+         "order": [
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          1,
+          2
+         ],
+         "shrink": "Z",
+         "start": "end adjacent to clockwise-next side T"
+        },
+        "R": {
+         "changes": true,
+         "grow": "X",
+         "order": [
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          2
+         ],
+         "shrink": "Z",
+         "start": "end adjacent to clockwise-next side B"
+        },
+        "T": {
+         "changes": true,
+         "grow": "Z",
+         "order": [
+          2,
+          1,
+          0
+         ],
+         "positions": [
+          0,
+          2,
+          3
+         ],
+         "shrink": "X",
+         "start": "end adjacent to clockwise-next side R"
+        }
+       },
+       "rect": [
+        0,
+        3,
+        0,
+        2
+       ],
+       "to": "exchanged"
+      },
+      "schedule_label": "parity_aware_valid_cuts",
+      "steps": [
+       {
+        "check": {
+         "k": 1,
+         "logical_problems": [],
+         "n": 12,
+         "n_tiles": 11,
+         "noncommuting_pairs": 0,
+         "rank": 11,
+         "valid_k1": true
+        },
+        "cuts": {
+         "B": 0,
+         "L": 0,
+         "R": 0,
+         "T": 0
+        },
+        "distances": {
+         "X": {
+          "brute_force": 3,
+          "graphlike": true,
+          "lower_bound": 3,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 3,
+          "upper_bound": 3,
+          "value": 3,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            0,
+            1
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "witness_verified": true
+         },
+         "Z": {
+          "brute_force": 4,
+          "graphlike": true,
+          "lower_bound": 4,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 4,
+          "upper_bound": 4,
+          "value": 4,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            1,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            3,
+            0
+           ]
+          ],
+          "witness_verified": true
+         }
+        },
+        "n_tiles": 11,
+        "t": 0
+       },
+       {
+        "check": {
+         "k": 3,
+         "logical_problems": [],
+         "n": 12,
+         "n_tiles": 9,
+         "noncommuting_pairs": 0,
+         "rank": 9,
+         "valid_k1": false
+        },
+        "cuts": {
+         "B": 1,
+         "L": 1,
+         "R": 0,
+         "T": 2
+        },
+        "distances": "not_applicable",
+        "n_tiles": 9,
+        "t": 1,
+        "tiles_added": 1,
+        "tiles_removed": 3
+       },
+       {
+        "check": {
+         "k": 1,
+         "logical_problems": [],
+         "n": 12,
+         "n_tiles": 11,
+         "noncommuting_pairs": 0,
+         "rank": 11,
+         "valid_k1": true
+        },
+        "cuts": {
+         "B": 3,
+         "L": 2,
+         "R": 2,
+         "T": 3
+        },
+        "distances": {
+         "X": {
+          "brute_force": 4,
+          "graphlike": true,
+          "lower_bound": 4,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 4,
+          "upper_bound": 4,
+          "value": 4,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            1,
+            0
+           ],
+           [
+            2,
+            0
+           ],
+           [
+            3,
+            0
+           ]
+          ],
+          "witness_verified": true
+         },
+         "Z": {
+          "brute_force": 3,
+          "graphlike": true,
+          "lower_bound": 3,
+          "max_checks_per_qubit": 2,
+          "method": "graphlike_bfs_shortest_odd_cycle",
+          "status": "exact",
+          "stim_graphlike": 3,
+          "upper_bound": 3,
+          "value": 3,
+          "witness": [
+           [
+            0,
+            0
+           ],
+           [
+            0,
+            1
+           ],
+           [
+            0,
+            2
+           ]
+          ],
+          "witness_verified": true
+         }
+        },
+        "n_tiles": 11,
+        "t": 2,
+        "tiles_added": 4,
+        "tiles_removed": 2
+       }
+      ],
+      "user_scope": "stage0_comparison_investigation_only",
+      "within_region": true
+     }
+    },
+    "size": "4x3",
+    "xz_flip_identity": {
+     "B_exchanged_equals_xzflip_A_standard": true,
+     "tiles": 11
+    }
+   }
+  ],
+  "seconds": 0.02
+ },
+ "generated_at": "2026-10-28T09:36:25.019473+00:00",
+ "generation_id": "20261028T093625Z-5167b8f6c132",
+ "generator": "cultiv/_construction/_common_interface_run_test.py::test_gate[4x3]",
+ "inputs": {
+  "H": 3,
+  "W": 4,
+  "brute_force_max_n": 16,
+  "code_types": [
+   [
+    "A",
+    "standard"
+   ],
+   [
+    "A",
+    "exchanged"
+   ],
+   [
+    "B",
+    "exchanged"
+   ],
+   [
+    "B",
+    "standard"
+   ]
+  ],
+  "origin_uv": [
+   0,
+   0
+  ],
+  "s_sync": {
+   "BR_c1": [
+    "A",
+    "exchanged",
+    "standard"
+   ],
+   "BR_fwd": [
+    "A",
+    "standard",
+    "exchanged"
+   ]
+  },
+  "size": "4x3"
+ },
+ "metrics_dir": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261028-171226-fe74dd/.collab/checks/20261028-183623-010682/pytest-packing",
+ "schema_version": 1,
+ "source_fingerprint": {
+  "combined": "70253d80a22f7de9223bd29fb50b600a1d6b76087b7daa0f32c5155da9e17313",
+  "files": {
+   "cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_common_interface_run_test.py": "91556002ca8152f0a02d3a9162a7d4213f78b163aa0326dbe4feea31313d95fe",
+   "cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+   "cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+   "cultiv/_construction/_injection_stage.py": "717598e69c042b3fb52f60d05c4d21ee168144bea95dbcfc7e77bfd5c8930c6d",
+   "cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+   "cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+   "cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+   "cultiv/_ic_packing.py": "7aab6dbb4af91bb7db3c767c6b20ce96827255ab56c3999dd4a137585a83cc1a",
+   "cultiv/_packing_artifacts.py": "538c100e4fad214265575df418a6ec2178691de771a7fe70c0d2e20b2a2985d0",
+   "cultiv/_patch_packing.py": "8744b831fcac20dfbedb827f4704c6672dc0fd42323a760622497fd0eec1fb58",
+   "cultiv/_patch_packing_run_test.py": "64c5beda1c76889da507cb15d38b89baff79cb15c84d94ad455aebd67378e1dc",
+   "gen/_chunk/_builder.py": "5447287b72a42e2fbf426c37796ef01310aff25050e61c85683e943bacfd6a63",
+   "gen/_chunk/_chunk.py": "6f9323f0dddf26dd2f47c5b7dc6bbb10b42bf1b8633287428b065ee960e858a7",
+   "gen/_chunk/_chunk_compiler.py": "ea6c5e8f5bd972dc0a0abd9b00fd12510c033b4b6e2cfdbe07615ab01424d59e",
+   "gen/_chunk/_flow.py": "eccc2c112d607188edb6190a3cd77974d3043a580ee0c56046ab208abfc5b736",
+   "gen/_chunk/_patch.py": "91b75d6320b9a86fa0deead85d38c811f7d54d040d0b54c78709eac1d86930f9",
+   "gen/_chunk/_pauli_map.py": "557e67847c7885d04e563bdbc6624b9e252cf0d67e1ea43b28a8df6be7f7e5e4",
+   "gen/_chunk/_stabilizer_code.py": "32007a9c60349ac86b3d4138efb5ecb7b21d59411cd4f9e7f85e710d7d7b292b",
+   "gen/_chunk/_tile.py": "172c10c7165f26efc05db86a1f598279e90f01b89cb857f1d90fd8e7bc3ed440"
+  }
+ },
+ "status": "completed",
+ "status_lines": {
+  "full_goal_complete": "false",
+  "next_stage_implementation_approved": "false",
+  "stage": "stage0_tools_geometry_certificates_classification"
+ },
+ "versions": {
+  "chromobius": "1.1.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ }
+}

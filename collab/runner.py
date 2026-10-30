@@ -222,11 +222,11 @@ def confirmed_check_policy(root):
 
 
 def validate_runtime_migration(root, state, migration):
-    """Accept only an explicitly recorded runner update; never rebaseline research data."""
+    """Reuse unchanged control files or accept a recorded runner update, never research data."""
     if set(migration) != {'before', 'after'} or migration['before'] != state['protected']:
         raise StopRun('Runtime migration does not match the recorded control baseline')
     before, after = migration['before'], migration['after']
-    if set(before) != set(after) or {k for k in before if before[k] != after[k]} != {'collab/runner.py'}:
+    if set(before) != set(after) or {k for k in before if before[k] != after[k]} - {'collab/runner.py'}:
         raise StopRun('Runtime migration may update only collab/runner.py')
     if any(protected_hashes(p) != after for p in (root, Path(state['worktree']))):
         raise StopRun('Runtime migration fingerprints do not match both checkouts')

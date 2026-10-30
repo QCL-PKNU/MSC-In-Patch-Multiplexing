@@ -7,10 +7,13 @@ pending cell -> best -> integration, comparing the final cell and the best); eve
 (plan-12 set, F1-1..6, F2-1..4, F3-1..5, I-1..9) and file-level tampering must be rejected;
 ``packing_stage1/`` (impl-01, superseded) is unchanged and not verified; the Stage-0 inventory still
 verifies.  Per-phase seconds are written next to the metrics file (``stage1_artifact_problems.json``).
+``test_stage1_science_digest_record`` records provenance-free science digests of the inventory
+(``stage1_science_digests.json``) for the before/after regeneration comparison; not part of the metric.
 """
 
 import collections
 import copy
+import hashlib
 import json
 import os
 import shutil
@@ -303,6 +306,50 @@ def doc_facts() -> dict:
             'r6_source_units': len(src), 'r6_source_min_weight_range': [min(weights), max(weights)] if weights else None,
             'best': best}
     return out
+
+
+ENVELOPE_SCIENCE_KEYS = ('schema_version', 'artifact', 'status', 'status_lines', 'inputs')
+MANIFEST_ENTRY_SCIENCE_KEYS = ('name', 'present', 'artifact', 'status')
+
+
+def _digest(x) -> str:
+    return hashlib.sha256(sa.p1.dumps(x).encode()).hexdigest()
+
+
+def science_digests(directory=sa.STAGE1_DIR) -> dict:
+    """Science digests of the inventory and the manifest.  Only the existing provenance / volatile fields are
+    excluded: envelope generated_at, generation_id, generator, metrics_dir, versions, source_fingerprint;
+    manifest entry sha256, generation_id, generator, fingerprint; inside data the ``sa._strip`` rule.  SVGs
+    are compared byte for byte.  A missing or unreadable file raises."""
+    directory = Path(directory)
+    files = {}
+    for name in sa.inventory():
+        if name.endswith('.svg'):
+            files[name] = {'sha256': sa.p1.sha256_file(directory / name)}
+            continue
+        payload = sa.p1.read_artifact(directory / name)
+        data = sa._strip(payload['data'])
+        files[name] = {'sha256': _digest(dict({k: payload[k] for k in ENVELOPE_SCIENCE_KEYS}, data=data)),
+                       'data_keys': {k: _digest(v) for k, v in data.items()}}
+    man = sa.p1.read_artifact(directory / sa.MANIFEST_NAME)
+    files[sa.MANIFEST_NAME] = {'sha256': _digest({
+        'schema_version': man['schema_version'], 'artifact': man['artifact'], 'status_lines': man['status_lines'],
+        'summary': man['summary'],
+        'entries': [{k: e.get(k) for k in MANIFEST_ENTRY_SCIENCE_KEYS} for e in man['entries']]})}
+    h = hashlib.sha256()
+    for name in sorted(files):
+        h.update(name.encode())
+        h.update(files[name]['sha256'].encode())
+    return {'combined': h.hexdigest(), 'n_files': len(files), 'files': files}
+
+
+def test_stage1_science_digest_record():
+    """Recorded only (follow-up 2026-10-30, R4): the digests before and after a regeneration are compared."""
+    dig = science_digests()
+    assert dig['n_files'] == len(sa.inventory()) + 1
+    if os.environ.get('COLLAB_METRICS_FILE'):
+        Path(os.environ['COLLAB_METRICS_FILE']).with_name('stage1_science_digests.json').write_text(
+            json.dumps(dig, indent=1, sort_keys=True) + '\n')
 
 
 def test_stage1_artifact_contract(tmp_path):

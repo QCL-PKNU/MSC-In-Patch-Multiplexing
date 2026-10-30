@@ -4,13 +4,16 @@ Live recomputation of the fast fixtures (gate fixtures H, M(Z), CE2 misdesignati
 failures (b)/(c) and the plan-10 negatives, 3-qubit R3/R5, propagation regressions, h3 and (m1)-(m3),
 R2 extraction regressions, R14 primitive controls, OPP tampering) plus checks of the generated
 ``packing_stage1_r2/`` evidence (R2 records, real-cell R3/R5 controls, best-path R14/R15 with signed Y
-and Delta, all superdense closures, path counts and membership).
+and Delta, all superdense closures, path counts and membership).  The full-check selection regression
+(follow-up 2026-10-30) shows that elapsed time beyond the former 90 s budget never skips a required check.
 """
 
 import collections
 import copy
+import inspect
 import json
 import os
+import time
 from pathlib import Path
 
 from cultiv import _packed_contract as pc
@@ -240,6 +243,57 @@ def test_transfer_diagnostics():
         if r.get('status') == 'completed' and r.get('transfer_cert') != cert.TRANSFER_CERT:
             probs.append(f'{r["id"]}: transfer_cert')
     _record('stage1_transfer_diagnostic_mismatch_count', probs)
+
+
+def test_full_check_selection_ignores_elapsed_time(monkeypatch):
+    """Follow-up 2026-10-30 (code-review-04 F1): with a fake clock advancing 100 s per full check, every
+    required full check still runs; only segment evidence and the first passing path of a class stop it."""
+    clock = {'now': 1000.0}
+
+    def read():
+        clock['now'] += 1.0
+        return clock['now']
+
+    for fn in ('time', 'monotonic', 'perf_counter'):
+        monkeypatch.setattr(time, fn, read)
+    ids = [pn.pid_str(p) for p in pn.path_ids(0)[:7]]
+    assert all(pn.pid_str(pn.pid_parse(s)) == s for s in ids)
+    a0, a1, a2, a3, d1, d2, d3 = ids
+    rows = [{'id': pid, 'membership': cls, 'n_steps': n}
+            for pid, cls, n in ((a0, 'A', 0), (a1, 'A', 1), (a2, 'A', 2), (a3, 'A', 3),
+                                (d1, 'D', 1), (d2, 'D', 2), (d3, 'D', 3))]
+    with_segment_evidence = {a0}
+    verdict = {a1: 'fail', a2: 'fail', a3: 'fail', d1: 'pass', d2: 'pass', d3: 'pass'}
+    calls = []
+
+    def full_checks(cell, pid, b, *, stage, window=None):
+        pid_s = pn.pid_str(pid)
+        calls.append((pid_s, stage, clock['now']))
+        clock['now'] += 100.0
+        return {'path': pid_s, 'stage': stage, 'verdict': verdict[pid_s]}
+
+    def derive_row(r, segs, chk, b, ctx, *, seg_errs=None):
+        if chk is None:
+            ev = [{'source': 'segment_propagation'}] if r['id'] in with_segment_evidence else []
+            return {'evidence_errors': [], 'evidence': ev}
+        ok = chk['stage'] == 'all' and chk['verdict'] == 'pass'
+        return {'evidence_errors': [], 'evidence': [], 'technical': 'pass' if ok else 'fail:R4'}
+
+    monkeypatch.setattr(pn, 'full_checks', full_checks)
+    monkeypatch.setattr(sa, 'derive_row', derive_row)
+    t_start = time.time()
+    checked = pn.required_full_checks(None, rows, {}, {'X': 3, 'Z': 3}, {})
+    assert [(p, s) for p, s, _ in calls] == [(a1, 'window'), (a2, 'window'), (a3, 'window'),
+                                             (d1, 'window'), (d1, 'all')]
+    at = {(p, s): t for p, s, t in calls}
+    assert at[(a2, 'window')] - t_start > 90 and at[(a3, 'window')] - t_start > 90
+    assert set(checked) == {a1, a2, a3, d1}
+    skipped = {r['id']: r['full_checks_skipped'] for r in rows if 'full_checks_skipped' in r}
+    assert skipped == {d2: 'full checks not run after the first passing path',
+                       d3: 'full checks not run after the first passing path'}
+    assert 'budget' not in json.dumps([rows, checked])
+    assert not hasattr(pn, 'FULL_CHECK_BUDGET_S')
+    assert 'full_budget_s' not in inspect.signature(pn.evaluate_cell).parameters
 
 
 def _best_record(d, env, c, cls=None):

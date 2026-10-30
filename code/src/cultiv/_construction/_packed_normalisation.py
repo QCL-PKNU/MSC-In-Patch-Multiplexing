@@ -570,7 +570,6 @@ TECHNICAL_PRIORITY = ('tool_failure', 'not_evaluated:input_contract', 'fail:R4',
 CELL_STATUSES = ('candidate_validated', 'candidate_failed_within_family', 'unresolved', 'unresolved:input_contract')
 ADOPTION = {'A': 'not_adopted_pending_certification', 'D': 'pending_user', 'D_bulk': 'pending_user',
             'alpha_comparison': 'pending_user'}
-FULL_CHECK_BUDGET_S = 90.0        # per cell; paths whose full checks did not run are not_determined (R9 7)
 
 
 def seg_scand(seg: dict[str, Any]) -> list[dict[str, Any]]:
@@ -884,8 +883,33 @@ def _certificates(win: dict[str, Any]) -> dict[str, Any]:
     return {k: v.get('certificate') for k, v in ev.items() if v.get('exists') is False}
 
 
-def evaluate_cell(d: int, env: str, c: int, *, r2: dict[str, Any] | None = None,
-                  full_budget_s: float = FULL_CHECK_BUDGET_S) -> dict[str, Any]:
+def required_full_checks(cell: Cell, rows: list[dict[str, Any]], segs_by_key: dict[str, Any], b: dict[str, int],
+                         seg_errs: dict[str, Any]) -> dict[str, Any]:
+    """Full checks of the paths without any segment-level evidence (window first, then everything), per class
+    in ``order_key`` order.  Elapsed time never skips a required check: a path is skipped only when it has
+    segment evidence (or evidence errors) or follows the first passing path of its class."""
+    checked: dict[str, Any] = {}
+    for cls in sorted({r['membership'] for r in rows}):
+        selected = None
+        for r in sorted((r for r in rows if r['membership'] == cls), key=order_key):
+            pre = sa.derive_row(r, segs_by_key, None, b, None, seg_errs=seg_errs)
+            if pre['evidence_errors'] or any(it['source'] in ('segment_construction', 'segment_propagation')
+                                             for it in pre['evidence']):
+                continue
+            if selected is not None:
+                r['full_checks_skipped'] = 'full checks not run after the first passing path'
+                continue
+            chk = full_checks(cell, pid_parse(r['id']), b, stage='window')
+            if chk['verdict'] == 'pass':
+                chk = full_checks(cell, pid_parse(r['id']), b, stage='all', window=chk)
+            checked[r['id']] = chk
+            if sa.derive_row(r, segs_by_key, chk, b, lambda r=r: path_ctx(cell, pid_parse(r['id'])),
+                             seg_errs=seg_errs)['technical'] == 'pass':
+                selected = r['id']
+    return checked
+
+
+def evaluate_cell(d: int, env: str, c: int, *, r2: dict[str, Any] | None = None) -> dict[str, Any]:
     """plan-12 R9: per-path technical verdicts from evidence (priority order TECHNICAL_PRIORITY)."""
     import time
     t0 = time.time()
@@ -966,28 +990,7 @@ def evaluate_cell(d: int, env: str, c: int, *, r2: dict[str, Any] | None = None,
     t2 = time.time()
     segs_by_key = out['segments']
     seg_errs = {k: sa.window_record_errors(s, 'segment') for k, s in segs_by_key.items()}
-    checked: dict[str, Any] = {}
-    # full checks of the paths without any segment-level evidence (window first, then everything)
-    for cls in sorted({r['membership'] for r in rows}):
-        selected = None
-        for r in sorted((r for r in rows if r['membership'] == cls), key=order_key):
-            pre = sa.derive_row(r, segs_by_key, None, b, None, seg_errs=seg_errs)
-            if pre['evidence_errors'] or any(it['source'] in ('segment_construction', 'segment_propagation')
-                                             for it in pre['evidence']):
-                continue
-            if selected is not None:
-                r['full_checks_skipped'] = 'full checks not run after the first passing path'
-                continue
-            if time.time() - t2 > full_budget_s:
-                r['full_checks_skipped'] = 'full checks not run (cell time budget)'
-                continue
-            chk = full_checks(cell, pid_parse(r['id']), b, stage='window')
-            if chk['verdict'] == 'pass':
-                chk = full_checks(cell, pid_parse(r['id']), b, stage='all', window=chk)
-            checked[r['id']] = chk
-            if sa.derive_row(r, segs_by_key, chk, b, lambda r=r: path_ctx(cell, pid_parse(r['id'])),
-                             seg_errs=seg_errs)['technical'] == 'pass':
-                selected = r['id']
+    checked = required_full_checks(cell, rows, segs_by_key, b, seg_errs)
     # the full window of every class best path (plan-14 F2), whatever its segment evidence
     best_ids = [r['id'] for r in class_best(rows).values() if r['id'] not in checked and 'schedule' in r]
     for pid_s, chk in zip(best_ids, parallel_map(_full_checks_job, [(d, env, c, p, b, 'window', None) for p in best_ids])):

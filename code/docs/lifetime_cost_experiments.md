@@ -821,7 +821,8 @@ under (p1)–(p3).  Values from the final cells and the manifest summary of `pac
   square_b c1/c2), 1–12 (square_b c3); b = 15 (requirement X̄ ≥ b_Z, Z̄ ≥ b_X).
 * tool_failure: 0 paths, 0 windows.  Full checks: every class best path has a stage-'all' record
   (window, R5, R14, R15, R10, R3, slices) from its best file; no other path needed a full check
-  (all have segment evidence first), so no verdict depends on the full-check time budget.
+  (all have segment evidence first).  The full-check selection (`required_full_checks`) is not limited
+  by elapsed time: only segment evidence and the first passing path of a class stop it.
 * Best-path full windows (`stage1_best_*`) confirm the degradation independently with the same
   S_cand; G_tool passes in all of them, R5 terminal equality holds for every logical-keeping best path
   (and fails for the information-losing rect c2/c3 best path, whose verdict is fail:R4).
@@ -964,6 +965,10 @@ D_bulk are computed candidates with `adoption = pending_user`.
 | `pytest-packing` generator nodes after the code-review-03 repairs (contract + r2 + 24 cells; 12 best, 12 slices, 18 OPP; remaining 6 OPP + fixtures + manifest) | passed (the middle call was interrupted after its nodes were written; the rest completed in the last call) | 1011.2; —; 142.3 |
 | `pytest-packing`: 3 Stage-0 + 2 Stage-1 acceptance files (+ 3 fixed), after the code-review-03 repairs | 16 passed, 12 metrics 0 | 629.2 (artifact test phases: pure regeneration 127.3, genuine verify 300.8 — every OPP path and every window's m3 evidence now recomputed —, semantic forgeries 37.7, four file-level tamper verifies 18.8–20.2 each) |
 | `pytest`: seven existing targets (+ 3 fixed), after the code-review-03 repairs | 93 passed, 23 metrics 0 | 284.6 |
+| follow-up (code-review-04 F1, full-check time limit removed): science digests before the source change (`.collab/checks/20261030-214722-264697`) and after the regeneration (`.collab/checks/20261030-223341-023524`), `_stage1_artifacts_test.py::test_stage1_science_digest_record` | equal: combined `883040ea…a6b3`, all 78 files (76 JSON rewritten, 2 SVG byte-identical) | 15.3; 15.3 |
+| follow-up generator nodes: contract + r2 + 24 cells; 12 best; 12 slices + fixtures ‖ 24 OPP (2 concurrent); manifest | passed | 1042.7; 433.6; 1154.6 ‖ 387.7; 5.4 |
+| follow-up `pytest-packing`: 3 Stage-0 + 2 Stage-1 acceptance files (+ 3 fixed; `.collab/checks/20261030-223413-503208`) | 18 passed, 12 metrics 0 | 669.1 (pure regeneration 121.9, genuine verify 327.3, semantic forgeries 40.1) |
+| follow-up `pytest`: seven existing targets (+ 3 fixed; `.collab/checks/20261030-224601-151079`) | 93 passed, 23 metrics 0 | 273.5 |
 
 Before the runtime repair the artifact acceptance alone took 242.3 s (the serial recheck of the three
 d3 rect cells took 206 s), above the plan's 200 s stop-and-ask threshold; the user answered "기준
@@ -985,9 +990,9 @@ integrated into the final cell; OPP evidence for every d3 path with valid segmen
 classified (input contract; no best evidence exists for it).  Hypotheses that remain hypotheses:
 whether any normalisation outside the approved family keeps b (the d3 failures are of this family:
 every cell has 60–69 degraded window units with witnesses of weight 1–13 < 15); topological
-obstruction for c2/c3; whether the d5 amendment of §10.1 changes the d5 picture.  The full-check stage has a
-per-cell time budget (90 s) that would turn unchecked paths into `not_determined`; it was not reached
-in this inventory.  Follow-ups (each needs its own approved plan or user decision): the d5 input
+obstruction for c2/c3; whether the d5 amendment of §10.1 changes the d5 picture.  The full-check stage
+records elapsed time but does not skip a required path because time has elapsed (the former per-cell
+limit was removed on 2026-10-30; it had never been reached in this inventory).  Follow-ups (each needs its own approved plan or user decision): the d5 input
 contract amendment, the no-transfer certification, user adoption decisions for D / D_bulk / α, a
 normalisation family that keeps the post-Escape protection (not proposed here), Stage 2 (physical
 schedule, packed sampler, lifetime cost) and Stage 3 (neighbour-patch operations).

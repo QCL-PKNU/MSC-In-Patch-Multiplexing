@@ -563,3 +563,431 @@ transition windows are `degraded` (verified weight-1 undetected logical errors a
 property of BR_c1, BR_fwd, D1 and of both S_sync schedules is **not verified**
 (only F_U/F_S compositions are certified); the full-process fault distance is
 unknown; Stage 1–3 metrics have no production check yet.
+
+## 10. Stage 1 — candidate-circuit validation of the packed normalisation (collab plan-12, round 2; verdict/evidence repairs plan-14–16)
+
+```
+stage: stage1_candidate_circuit_validation
+scope_change: candidate_validation_first_no_transfer_followup
+              (user-approved proposal sha256 a5be91154abb2f25db05d79ec0e8ecb36b2b65c44d68165ea2ed8695884b7d53)
+no_transfer_certification: unresolved_followup
+adopted_candidates: none
+full_goal_complete: false
+stage2_implementation_approved: false
+input_contract: k1_contract_kept; cells violating it are unresolved:input_contract pending the user decision
+superseded_artifacts: packing_stage1/ (impl-01) superseded, preserved unmodified, excluded from verify
+```
+
+User decision (2026-10-29): "후보 회로 검증부터 진행, 비운반 인증은 후속 해결".  Stage 1
+validates concrete candidate circuits for every cell (dcolor 3/5 × envelopes rect 16×17
+(−1,−1), square 17×17 (−2,−1), square 17×17 (−1,−1) × winners c0..c3 = 24 cells), keeping
+the paper IC corners, the winner's own original grafted Escape (Y production, unchanged) and
+the common output P*(E).  No-transfer certification is a separate unresolved follow-up and
+not a completion gate here.  **비운반 미인증은 불가능성이나 도구 실패가 아니다.**
+**채택된 후보 없음, 전체 목표 미달성.**  User answer to code-review-01: "기존 기준 유지, 실제
+출력 규명 후 d5 판단" — the k = 1 input contract is kept; no subsystem/gauge interpretation is
+adopted.
+
+**Withdrawn (impl-01).**  The impl-01 conclusion "all 24 cells candidate_failed_within_family"
+(artifacts `packing_stage1/`, kept byte-for-byte, no longer verified) is withdrawn.  Reasons
+(code-review-01 F1–F7): d5 was evaluated by reading the static k = 2 tile code as a gauge code
+(not the approved k = 1 contract); the conditional rank/detector/preparation checks were not a
+mandatory gate for every judged window; the protection windows measured extra tile rounds that the
+gate/R14/R15 circuits did not contain; the Y-frame and closure checks were unsigned; per-path OPP
+evidence was not stored; non-exact upper bounds could become R6 failures; h3 and the candidate slice
+diagnostics were missing.  Every result below is from the round-2 inventory.
+
+Sources: `cultiv/_packed_contract.py` (R1/R2/R8 h3/R10), `cultiv/_construction/_packed_certification.py`
+(R4–R7 tools), `cultiv/_construction/_packed_normalisation.py` (R3/R9, propagation, parallel
+evaluation), `cultiv/_construction/_packed_realisation.py` (R14/R15, R2 extraction),
+`cultiv/_stage1_artifacts.py` (R11).  Artifacts: `code/assets/gen/lifetime_cost/packing_stage1_r2/`
+(closed inventory of 78 files: contract, R2 extraction, 24 cells, 12 best-path, 12 slice and 24 OPP
+files for d3, fixtures, 2 layout SVGs, manifest; fingerprint = the Stage-0 21 files + 6 Stage-1
+sources).  Generators: `_construction/_packed_normalisation_run_test.py::test_contract`, `::test_r2`,
+`::test_cell[…]`, `::test_best[…]`, `::test_slices[…]`, `::test_opp[…]`, `::test_fixtures`,
+`::test_manifest`.  Acceptance (check `pytest-packing`, six Stage-1 metrics, all 0):
+`_construction/_packed_normalisation_test.py`, `_stage1_artifacts_test.py`.  Stage-0 sources, tests
+and artifacts are unchanged.
+
+### 10.1 Common output contract and winner inputs (R1, R2)
+
+| envelope | reserved (formula) | P* dX/dZ (exact, witness re-verified, = Stim) | G_hw unit edges | H4E2E inside / non-unit edges |
+|---|---|---|---|---|
+| rect 16×17 (−1,−1) | 578 (578) | 17 / 16 | 1088 | yes / 0 (d3 and d5) |
+| square 17×17 (−2,−1) | 613 (613) | 17 / 17 | 1156 | yes / 0 |
+| square 17×17 (−1,−1) | 613 (613) | 17 / 17 | 1156 | yes / 0 |
+
+P*(E) = `rect_code(E, A, standard)`: L/R faces Z-type slots, T/B X-type; X_L = X on column
+u0, Z_L = Z on row v0; one ancilla per tile centre; idle reserved sites are never cost.  H4E2E u
+ranges are [−1, 14.5] (d3) and [−1.5, 14.5] (d5): both dcolors need the data columns u ∈ [−1, 14];
+a square has one spare column at u = −2 or u = 15, so both tied origins are evaluated to the end.
+Minimality is the Stage-0 family/domain result only, not a code distance.
+
+W_c (all 8 = Stage-0 `winner_code3`).  Conflict classes against T15 (a/b/c/d/e): d3
+4/4/5/4/7, d5 12/12/16/12/20; against P*(rect) d3 5/6/5/51/6 (c1: e = 13), d5 14/16/14/57/16
+(c1: e = 25).
+
+**R2 actual Escape output** (`stage1_r2_escape_outputs.json.gz`; harness: reference qubit R,
+noiseless MPP of every code1a tile and X_R X̄_cc, Z_R Z̄_cc; body = the unmodified Y-production
+Escape chunks of the corner; TableauSimulator, 2 seeds, seed independent for all 8):
+
+| (d, c) | Q0 | k_tile | rank S_act / k_act | S_tile ⊂ S_act | extra generators of S_act | entangled outside Q0 | designated pair valid | evaluated with k = 1 contract |
+|---|---|---|---|---|---|---|---|---|
+| d3 c0–c3 | 226 | 1 | 225 / 1 | yes (225/225) | 0 | none | yes | yes (S_act = S_tile) |
+| d5 c0–c3 | 229 | 2 | 228 / 1 | yes (227/227) | 1, Z type | none | yes | **no → unresolved:input_contract** |
+
+For d5 the Escape body fixes one more Z-type operator than the static tile code: its value is the
+parity of body records (c0: 17 records, the first at body record 1046 and the rest in the final
+rounds; c1: 3 records), it is not re-measured by the final chunk alone, and with it the actual output
+has k_act = 1 with the designated logical pair as its logical pair (actual logical weights 15–16).
+So the extra degree of freedom of the static d5 tile code is *not* a free gauge qubit after the
+Escape: it is a stabilizer whose sign is carried by records.  Under the kept contract (k_tile = 1
+and S_act = S_tile) the 12 d5 cells are `unresolved:input_contract`; no path is classified and the
+verifier rejects any verdict on them.  **Contract amendment for the user's decision (not
+adopted):** evaluate d5 with the actual output group S_act = ⟨S_tile, g_c⟩ (k = 1) as the input
+code, where g_c is the extra Z generator valued by the listed body records; every normalisation
+path must then keep g_c (or measure it into its record frame), and b must be recomputed on S_act.
+Regressions: an outside qubit entangled by the body (CX 0→2) is detected (S(Q0 ∪ R) = 1, pair
+invalid); a body measurement fixing an extra stabilizer of a k_tile = 2 code gives k_act = 1 and
+S_act ≠ S_tile.  Acceptance recomputation (code review F4): the whole contract artifact (P* of the
+3 envelopes × 2 dcolors, winner records, reserved ledgers, h2, h3) and the eight Escape output
+extractions are recomputed by the generator payload functions and compared field by field with the
+stored artifacts; every cell's R2 record must equal the recomputed extraction, and an R2 artifact
+missing one of the eight (dcolor, corner) records is rejected.
+
+b (d3, all four winners): exact static distance of W_c = 15/15 (graphlike BFS = Stim, witness
+re-verified); the baseline window (W_c → W_c, 2 rounds) reproduces 15/15 exactly.
+
+### 10.2 Candidate family, S_cand and counts (R3)
+
+REG (20 = order × width × ρσ), GROW / GROW_deferred (sim, seq), BR / BR_B (8 = CW/CCW × sync/seq
+× odd first/last, perimeter cuts moved by 2 slots), DIRECT.  Paths: c0 80, c1 1040, c2/c3 720 each
+(2560 per (d, E), 15 360 total).  Membership A / D / D_bulk is recomputed by regenerating the path
+id and comparing the stage list exactly (a Bell measurement inserted or the order reversed gives
+`none`); it is a family label, never a no-transfer argument.
+
+S_cand (one operation list per path, `Cell.path_schedule`): every step's R/M stages followed by its
+code's tile rounds as explicit M stages (r_mid = r_end = 2); the path list equals the concatenation
+of the segment lists.  R4/R5/R6 windows, R14 and R15 report the hash and n_meas they consumed and R3
+compares them (d3 best paths: all equal, e.g. rect c0 n_meas 1073).  Controls: in the 3-qubit fixture
+dropping the 2nd-round M(Z_bZ_c) gives an R3 mismatch (4 vs 3) while R5 passes (⟨Z_aZ_b, Z_bZ_c⟩,
+rank 2); on d3 rect c0 dropping the last tile measurement of the final round gives one R3 mismatch
+(1073 vs 1072) and R5 passes.
+
+α (transversal H on the colour code around the Escape) is a comparison record only (`adoption =
+deferred_by_user`): its signed flows give the logical map H (X↔Z) for d3 and d5; γ appears only as
+negative-control fixtures; h2 (the BR_B output (B, standard)) is recorded: valid k = 1, distances
+17/16 (rect), 17/17 (squares), 240/256 bulk tiles differ from P*.
+
+**h3 static seam diagnostic (R8)** (`stage1_contract.json.gz`, static stabilizer level only): the
+hand fixture (P = 2×2, N = 2×2 at u 3–4, gap column u = 2, M = 5×2) reproduces the plan sets
+(removed {Z(3,0)Z(3,1)}, 4 added tiles, |T_M| = 9, n = 10, k = 1, Π(added X)·X̄_P·X̄_N = product of
+P's X tiles); the malformed seams are rejected ((m1) X-initialised gap fails criterion 3, (m2) a
+missing Z seam tile gives k = 2, (m3) N in colouring B removes 3 non-face tiles).  (a) P*(E) with a
+standard neighbour on each face (3 E × 4 faces = 12 records): no non-commuting pair, k(P) = k(N) =
+k(M) = 1, criteria 3–5 hold, n_nonface_removed = 0 and removed/added/keep equal the expected formulas
+in all 12.  (b) the (B, standard) output against the same neighbours is recorded without expectations:
+criterion 3 fails in all 12 and 263–264 (rect) / 280 (squares) non-face tiles are removed.
+
+### 10.3 Tools (R4–R6)
+
+* Fast CSS tracker (X/Z sectors as GF(2) masks, signs only in records); Choi harness with a
+  noiseless reference qubit (input tiles, X_R X_L, Z_R Z_L measured noiselessly; the two reference
+  generators never pivot, so no detector contains r_x/r_z).
+* Logical preservation (R4) at the body end τ_B (after the last S_cand operation, before the
+  harness terminal measurements), without collapse: correlation matrix C (rows X_R, Z_R; columns
+  the designated X̄, Ȳ, Z̄ of the output) and the reference entropy S(R), each by m1 (tracker
+  membership), m2 (TableauSimulator peeks, 2 seeds) and m3 (signed flows X_in/Z_in → X̄/Ȳ/Z̄ by an
+  independent GF(2) solver over `flow_generators` + signed `has_flow`; an absent flow carries a
+  verified certificate row).  Classification: identity; information_loss (S(R) = 0);
+  non_identity_unitary (S(R) = 1, a different one-to-one map, e.g. H); output_mismatch (S(R) = 1,
+  information outside the designated pair).  Stim 1.14.0 `flow_generators()` gives wrong record
+  indices for fused multi-product MPP instructions, so every solver circuit has one measurement per
+  instruction plus TICK.
+* Gates (R6): G_tool (i) M_B − #random_B = rank(body projection of [D; O_present; T_rel]), (ii) D
+  independent, (iii) all independent, (iv) preparation group and tableau signs, (v) noiseless parities
+  (D, O_present 0; T_rel the tracker-predicted sign; reference sample + 2 TableauSimulator seeds),
+  (vi) C/S(R) agree across m1/m2/m3, (vii) first terminal determinism = C[X][X̄] and O_present bases
+  = {b : C[b][b̄] = 1}; a failure is `tool_failure` and the window is never used for a verdict or
+  pruning.  The verifier (code review F1) requires every item's fields and re-derives each item's
+  result from its stored quantities ((i) ok ⇔ M_B − random_B = rank_body and D / O_present / T_rel
+  equal the window record; (iv) ok ⇔ tracker group and tableau signs; (vi) C_m3 and m3_problems from
+  the m3 evidence, ok ⇔ m1 = m2 = m3 agreement; (vii) from the terminal record and C) and then `ok` /
+  `failed` from the items; a summary that hides a failed or missing item is an evidence error.  The
+  m3 evidence of every analysed window (segment units and full windows) is re-checked on the actual
+  window circuit: each absent flow's certificate rows annihilate every `flow_generators()` vector
+  and hit the target flow, each present flow holds with its stored sign and records (signed
+  `has_flow`) and fails with the opposite sign.  The record-space ranks, preparation signs and
+  noiseless parities are not re-simulated by the verifier; their stored results are checked for
+  consistency.  G_lp: a non-identity class is fail:R4 (distances not applicable).  G_obs: two independent
+  observables, then d_win.  T_rel are relations made deterministic by the sequential terminal
+  measurements (not emitted as DETECTOR/OBSERVABLE).
+* M2 window: ideal measurements, X_ERROR + Z_ERROR per active qubit per slice (after the
+  preparation, between rounds, after every reset stage).  d_win exact only for a graphlike DEM (stim
+  shortest graphlike error = own BFS); witnesses are re-injected (probability-1 errors: no detector,
+  observable flips).  fail:R6 needs a re-injected witness below b or an exact value below b; a
+  non-exact upper bound ≥ b is `not_determined`.  Criterion X̄ ≥ b_Z and Z̄ ≥ b_X with b = 15/15; this
+  is not a circuit-level fault distance.
+* Propagation segment → path: only information_loss (R4) and a verified below-b witness on a
+  G_lp/G_obs window (R6), each with (p1) G_tool passed, (p2) the actual tracked group at the segment
+  start (R included) equal to ⟨tiles(c_prev), X_R X̄_prev, Z_R Z̄_prev⟩ with no cross generators, and
+  (p3) every qubit outside data(c_prev) reset before its first use.  non_identity_unitary and
+  output_mismatch are never propagated (the full window decides).
+* Fixture results (all as fixed in the plan, harness rounds 0): H → G_tool passes, C = {X→Z̄, Z→X̄},
+  S(R) = 1, M_B 2, random 1, O_present 0, T_rel 1, fail:R4(non_identity_unitary); M(Z) → S(R) 0,
+  M_B 3, random 2, D 0, O_present {Z}, information_loss, classical correlation [Z]; CE2 bell code with
+  M(X0X1), M(Z0Z1) → output_mismatch; plus M(X1X2), M(Z1Z2) → identity; deleted DETECTOR, deleted X
+  observable, duplicate detector, missing preparation MPP and dependent observable → tool_failure;
+  propagation [CE2, restoration] not pruned (full window identity), [M(Z), any] propagated with
+  (p1)–(p3), a (p3) violation not propagated.  Kept regressions: 1-qubit identity (M_B 2, random 0,
+  rank 2); ⟨Z0⟩ → M(X0)M(Z0) no detector; 1-qubit H d_win = 1 (stim = BFS = exhaustive); 2×2 window
+  exhaustive = BFS = stim = 2; Stage-0 single-layer model: D1 and BR_c1 at 5×5/5×7 give weight 1
+  (matches §9.5).
+* Parallel evaluation: the per-unit segment windows, per-path OPP rows, slice diagnostics and the
+  best-path full checks run in 8 spawned worker processes (`parallel_map`); each job is a
+  deterministic function of its arguments and the sources, and results are reassembled in job order.
+* Verdict derivation (R9, plan-14–16; `_stage1_artifacts.derive_row` / `derive_full_verdict`, shared
+  by the generator and the verifier, never reading a stored verdict).  Stage 1: every performed
+  check record must have its status-specific fields and no evidence error (window records, the R3
+  consumer hashes, R14 via `r14_check`, R15 via `r15_check`, propagation items with (p1)–(p3), the
+  row R2/Pa fields); any error makes the path `tool_failure` and the valid scientific items are
+  kept as `secondary`.  Stage 2: the representative verdict is the highest of the valid items in the
+  order tool_failure > not_evaluated:input_contract > fail:R4 > fail:R5 > fail:R6 > fail:R14 >
+  fail:R15 > fail:R2 > fail:Pa > not_determined > pass; the others stay in `secondary`.  `pass` needs
+  a stage-'all' full check (window, R5, R14, R15, R3) plus R2 and Pa, all passing.
+* Two terminal paths of a cell (plan-16).  (A) evaluable (the 12 d3 cells): `evaluate_cell` writes
+  a pending cell (`integration = pending_best`); the best node computes the class best paths' full
+  checks (`best_path_evidence`), writes `stage1_best_*` and then the final cell by the pure
+  `integrate_cell` (`integration = final`, `integration_path = best_integrated`,
+  `integrated_best_generation_id` = the best file's generation id), which re-derives every row with the
+  best evidence and recomputes classes and aggregates.  (B) input contract violated (the 12 d5 cells):
+  no best exists; the cell node writes the final cell directly (`integration_path =
+  input_contract_not_applicable`, an explicit reason, `integrated_best_generation_id = null`, no
+  classes / full checks, every path `not_evaluated:input_contract`).  The verifier decides the
+  terminal path from the R2 record and rejects a pending cell, a mismatched id, a swapped path, a d5
+  cell with classes or an id, and a d3 cell without its best file.
+* Pure recheck (R11): for d3 rect c0/c1/c2 the acceptance test recomputes pending cell → best →
+  integration with `final_cell_pipeline` (reading only the separately verified R2 artifact, never the
+  stored cell or best) and compares the whole final cell and the whole best with the stored files,
+  excluding only `timing`, `seconds`, `generated_at`, per-phase second keys (`*_s`) and the
+  provenance id `integrated_best_generation_id` (checked separately by the integration check).
+* User Q2 comparison (not a criterion): the original Escape growth transition (colour code → hybrid
+  code with the Escape's own reset-basis rule) in the same M2 window gives d_win 3/3 (d3) and 5/5
+  (d5) for all four corners (non-graphlike, verified upper bounds), equal to the colour-code static
+  distance; the post-Escape criterion b = 15/15 is not replaced by this comparison.
+
+### 10.4 Results per cell (R9; all within the approved family only)
+
+| status | cells |
+|---|---|
+| `candidate_failed_within_family` (every path an evidence-based fail) | the 12 d3 cells |
+| `unresolved:input_contract` (no path classified; §10.1) | the 12 d5 cells |
+| `candidate_validated` | none |
+
+No d3 path is `tool_failure`, `not_determined` or `pass`; this is a result for the approved
+family only, not a general impossibility, and says nothing about d5.  All 24 final cells have
+`integration = final`: the 12 d3 cells `best_integrated` (id = their best file's generation id), the
+12 d5 cells `input_contract_not_applicable` (no best, every path `not_evaluated:input_contract`).
+
+Unit of the counts: paths of one cell, each counted once by its representative verdict (R9
+priority); "propagated" counts paths whose representative item is a segment result propagated
+under (p1)–(p3).  Values from the final cells and the manifest summary of `packing_stage1_r2/`.
+
+| d3 cell | paths | representative verdicts | propagated | best-ordered path (class) | its representative / secondary | full window X̄ / Z̄ (b 15/15) |
+|---|---|---|---|---|---|---|
+| rect c0 | 80 | fail:R6 80 | 80 | A1 REG(tip_first, all, XX) + GROW sim (A) | fail:R6 (segment) / fail:R6 full window | 15 / 12 exact |
+| rect c1 | 1040 | fail:R4 80, fail:R5 800, fail:R6 160 | 240 | A1 REG + GROW sim + BR_before CCW sync first (D) | fail:R6 (segment) / fail:R6 full window, fail:R6 segment | 7 / 7 exact |
+| rect c2, c3 | 720 | fail:R4 80, fail:R5 640 | 80 | A1 REG + GROW sim + DIRECT (D_bulk) | fail:R4 information_loss (segment) / fail:R4 full window, fail:R6 segment | information_loss (not applicable) |
+| square_a c0 | 80 | fail:R6 80 | 80 | A2 REG(tip_first, all, nb nb) + GROW sim (A) | fail:R6 (segment) / fail:R14, fail:R6 full window | 13 / 14 witnessed upper bounds |
+| square_a c1 | 1040 | fail:R5 480, fail:R6 560 | 560 | A1 REG + GROW sim + BR_after CW sync first (D) | fail:R6 (segment) / fail:R6 full window, fail:R6 segment | 9 / 9 witnessed upper bounds |
+| square_a c2, c3 | 720 | fail:R5 320, fail:R6 400 | 400 | A1 REG + GROW sim + BR_B CCW sync first (D_bulk) | fail:R6 (segment) / fail:R6 full window, fail:R6 segment | 9 / 9 witnessed upper bounds |
+| square_b c0 | 80 | fail:R6 80 | 80 | A1 REG(tip_first, all, XX) + GROW sim (A) | fail:R6 (segment) / fail:R6 full window | 15 / 12 witnessed upper bounds |
+| square_b c1 | 1040 | fail:R5 480, fail:R6 560 | 560 | A1 REG + GROW sim + BR_after CCW sync first (D) | fail:R6 (segment) / fail:R6 full window, fail:R6 segment | 9 / 9 witnessed upper bounds |
+| square_b c2, c3 | 720 | fail:R5 320, fail:R6 400 | 400 | A1 REG + GROW sim + BR_B CW sync first (D_bulk) | fail:R6 (segment) / fail:R6 full window, fail:R6 segment | 9 / 9 witnessed upper bounds |
+
+* fail:R5 is in every case `construction_invalid`: a BR / BR_B step violates the run rule (e.g.
+  rect c1 "side L: slots 1,2 active with bases Z,X").
+* fail:R4 (rect c1/c2/c3, 80 paths each) is in every case `information_loss` propagated from the one
+  segment unit per cell whose window loses the logical (multi-propagation, plan-14).  The plan-12
+  inventory reported these 80 paths per cell as fail:R6; with the R9 priority (fail:R4 > fail:R6)
+  the information loss is now representative and the R6 item is kept in `secondary` (e.g. the rect
+  c2/c3 best path: representative fail:R4 segment propagation; secondary fail:R4 full window and
+  fail:R6 segment).  The full window of that path (DIRECT on 16×17) is independently
+  `information_loss`.  Paths with a non_identity_unitary or output_mismatch result: 0.
+* Window units per cell (62–81): 60–69 `degraded` (each with a re-injected below-b witness; each is
+  the fail:R6 source of some path), 0–4 `protected`, 0–4 `not_determined`, 0–12 construction-invalid,
+  0–1 information_loss.  Range of the per-unit minimum witness weight over a cell's source units:
+  11–12 (rect c0, square_b c0), 11–13 (square_a c0, rect c2/c3), 1–13 (rect c1, square_a c1/c2/c3,
+  square_b c1/c2), 1–12 (square_b c3); b = 15 (requirement X̄ ≥ b_Z, Z̄ ≥ b_X).
+* tool_failure: 0 paths, 0 windows.  Full checks: every class best path has a stage-'all' record
+  (window, R5, R14, R15, R10, R3, slices) from its best file; no other path needed a full check
+  (all have segment evidence first), so no verdict depends on the full-check time budget.
+* Best-path full windows (`stage1_best_*`) confirm the degradation independently with the same
+  S_cand; G_tool passes in all of them, R5 terminal equality holds for every logical-keeping best path
+  (and fails for the information-losing rect c2/c3 best path, whose verdict is fail:R4).
+
+Fields per path: `membership`, `technical` ∈ {pass, fail:<requirement>, not_determined,
+tool_failure, not_evaluated:input_contract}, `transfer_cert` = unresolved_followup, `adoption` ∈
+{not_adopted_pending_certification (A), pending_user (D, D_bulk, α)}, `overall_goal` =
+not_achieved.  A (d, E) common output would be `common_output_candidates_validated` only if all four
+corners were candidate_validated (none is).  Slice diagnostics (recorded only, never a criterion) are
+stored for the 60–69 fail:R6 source units of every d3 cell (representative or secondary items of the
+final cell) and for every logical-keeping best path.
+
+### 10.5 Physical realisation (R14) and the actual Escape junction (R15)
+
+R14 (whole S_cand, including the intermediate tile rounds): centre-ancilla primitives (X: RX, CX
+a→q, MX; Z: R, CX q→a, M) reproduce measure, prepare (post-sign), non-destructive and ancilla flows
+with unit G_hw edges; the primitive negatives (sign error, missing edge, wrong CX direction, ancilla on
+data) are rejected.  Occupancy (plan-16): `resource_violations(initial_live_data, stages, centres,
+env_sites)` starts from the actual winner input W_c.data, adds a qubit at its reset and removes it at a
+single-qubit measurement, and reports per multi-qubit record `ancilla_is_live_data`,
+`ancilla_reused_in_stage`, `non_unit_edge` and `outside_E` with {stage, record, kind, site};
+`compile_gate_stages` calls the same function, and the verifier's `r14_check` recomputes it with
+W_c.data (never the S_cand code metadata).  Regressions on one 2×2 Z tile with centre (0.5, 0.5):
+O-1 (four data) 0 violations, O-2 (centre also live) 1 `ancilla_is_live_data`, O-3 (centre live, then
+measured singly) 0, O-4 (centre reset before the tile) 1; the compiled gate stages give the same
+violations in all four.  The verifier recomputes the per-record primitive failures (basis and offsets
+from the path's S_cand and centre map) and the violations; the controls R14-a … l are rejected:
+deleted logical flows, a flipped stored boolean, `physical_ok = false` without failures, a passing
+pattern listed as a failure, a wrong `records_checked`, a wrong not-applicable reason, a changed record
+number, a failure pattern replaced by another record's, an emptied failure list together with its
+boolean, a duplicate failure, a dropped violation and a violation moved to another record.  Every best path: records checked = gate records = n_meas (e.g. rect c0 1073
+records, 271 ancillas, 1022 edges) and the gate circuit's data-only flow space equals the ideal MPP
+circuit's (rect c0 rank 1537) with a signed sample.  **The square_a c0 best path (A2: REG(tip_first,
+all, nb nb) + GROW sim) fails R14** (valid candidate result, no evidence error): 26 `non_unit_edge`
+violations and 10 primitive failures (records whose basis/offset pattern is not a unit-edge
+centre-ancilla primitive); its
+representative verdict stays fail:R6 (R9 priority) and fail:R14 is in `secondary`.  Every other d3
+best path has `physical_ok = true` (0 violations, 0 primitive failures).  Superdense tiles
+of W_c (12 flows per d3 winner, 37 per d5 winner): for every superdense pair the dependency closure
+is extracted by a backward Pauli pass of each pair flow through the actual code3 round chunk; it
+reproduces every pair flow with the chunk's own sign, the sign-flipped flow fails, and dropping one
+dependent gate is rejected — all 8 winners.  The closures reach 3–10 ancillas beyond the pair (the
+flows pass through the CX gates of overlapping opposite-type checks); the impl-01 pair-only
+extraction missed these gates and did not reproduce 2 of 12 flows per d3 winner (e.g. the prepare
+flow `1 → X·rec[6]` of the tile whose output support differs from its input support).
+
+R15 (every logical-keeping d3 best path; d3 rect c0: 225 actual `a` records, 2040 body records, N =
+1073 normalisation records with 1581 detectors): the compiled Escape with `mpp_end_chunk` equals
+`gen.compile_chunks_into_circuit(chunks, add_mpp_boundaries=True)` exactly; the actual `a` records
+of W_c initialise the detector tracker of N (DEM with allow_gauge_detectors=False is deterministic,
+noiseless samples 0 for 2 seeds); the minimum-weight W_c logicals injected at the B/N boundary fire
+no detector and flip the observable; a single syndrome error fires a detector; `a` offset, a dropped
+`a` record and input re-initialisation are rejected.  On B‖N the signed Y flow holds and its sign
+flip fails; the difference Δ between the solver Y frame and F_Y(B) ⊕ F_X(N) ⊕ F_Z(N) lies in the
+span of the emitted DETECTORs and its deterministic parity equals the signed sign difference
+(reference sample and TableauSimulator); the four negatives (constant sign flip, preparation-record
+mismapping, parity outside the detector span, dropped emitted records) are rejected.  The rect c2/c3
+best paths lose the logical (DIRECT on 16×17, full window `information_loss`): their gate circuits pass
+R14 (`physical_ok = true`), and R15 is `not_applicable` with the reason recomputed from the window
+classification (no Y junction exists); the path verdict is fail:R4.  `r15_check` separates evidence
+errors (tool failure: missing keys or an empty record, a schedule mismatch, `logical lost` on an
+identity window, a non-rejected negative control, a not-applicable reason that differs from the
+recomputed classification) from a valid candidate result fail:R15 (non-deterministic DEM, non-zero
+noiseless samples, broken error continuity, absent X/Z flow, unsigned Y, Δ not ok).  Δ is re-derived
+from its own evidence (code review F2): `parity_matches_sign` ⇔ the compiler-frame sign is ±1 and the
+sampled parities are exactly {0} (sign +1) or {1} (sign −1); `ok` ⇔ `in_detector_span` and
+`parity_matches_sign`; a contradiction is an evidence error.  Controls: R15-a/b/e/f/g (negatives
+emptied, a Y negative deleted, a syndrome control deleted, a wrong reason, an identity window marked
+not_applicable) and R15-i/j/k/l (Δ out of span / parity mismatch / parities changed with ok kept true,
+ok false with passing details) are evidence errors; R15-c/d/h (DEM not deterministic, the injected
+logical not flipping the observable, Δ outside the detector span with ok false) give fail:R15 with no
+evidence error and are rejected because the stored verdict or secondary list differs from the
+re-derivation.  This is
+noiseless gate logic, not a Stage-2 schedule.
+
+R10 (d3 rect c0 best path): cumulative activated positions 543, all inside E; identity holds; no
+extra ×4, no cost.
+
+### 10.6 No-transfer: diagnostics only (R7)
+
+History: I(R:K), RES, RT/Lemma T, S and ANC were each refuted as no-transfer criteria by
+counterexamples; none is used.  OPP proves only that the eigenvalue of the product O_L = L_K ⊗ F_L
+equals the input logical value without records; it does not claim L_K alone, the location of the
+information, no-transfer or the absence of re-encoding.  Per-path evidence (`stage1_opp_d3_*`,
+every d3 path with valid segments, on its S_cand): the coordinate sets Q0, T_R, T_M1, K, F (stored
+once per distinct value) and the reset basis of every F position, and per basis either L_K, F_L,
+O_L with its S_0 combination coefficients (α) or the certificate rows of the infeasible GF(2)
+system, plus signed
+`has_flow(L_K → O_L, [])` and the failure of its sign flip.  The verifier checks the path list of
+every part (ids and order = the regenerated path list; status `not_evaluated_invalid_segment` exactly
+for the paths whose cell row has an invalid segment, `completed` otherwise) and, for **every**
+completed path, first the stored algebra (L_K ⊆ K, F_L ⊆ F with its reset basis, O_L = L_K ⊗ F_L,
+L_K = L_in · ∏ α tiles, sign fields, non-empty certificate rows) and then a recomputation on the
+path's actual S_cand (sets, the GF(2) system with its solution or certificate rows, and the signed
+`has_flow` and its sign flip on the ideal circuit); every stored field must equal the recomputation
+(code review F3; before, only one path per file was recomputed).  Rejected: an L_K qubit, an F_L
+Pauli, the O_L sign or certificate rows changed; on non-first completed paths of actual parts: the
+certificate rows of a stored infeasible basis replaced (the first such path of the d3 rect parts, e.g.
+`stage1_opp_d3_rect_c1_p0` paths[16] `A1|REG:tip_first,1,nbnb|GROW:sim|DIRECT`, X basis, 31 rows),
+α changed on the last completed feasible path of rect c0 p0, a deleted path, a completed path
+relabelled not-evaluated, and an extra forged field.  Fixtures (expectations fixed by hand,
+all reproduced; K = Q0 \ (T_R ∪ T_M1), F = T_R \ T_M1):
+
+| fixture | K | F | OPP (X/Z) | Pa |
+|---|---|---|---|---|
+| CE1: R_Z(1), R_X(2), M(X0X1X2), M(Z0Z1Z2) | {0} | {1,2} | ✓/✓ (X0X2, Z0Z1) | ✓ — logical recoverable from {1,2} |
+| CE2: fixed-data teleport (Stage-0 fixture unchanged) | {0,1,2} | ∅ | ✓/✓ (X0X1X2, Z0Z1Z2) | ✓ |
+| tile-declared teleport variant | {0,1,2} | ∅ | ✓/✓ | ✓ |
+| reviewer 4-qubit | {0} | {1,2,3} | ✓/✗ | ✓ |
+| entanglement swapping | ∅ | {2} | ✗/✗ | ✗ |
+| collar merge/split | {0} | ∅ | ✗/✓ | ✓ |
+| in-channel resource teleport | {0} | {1,2} | ✗/✓ | ✓ |
+| grow-then-shrink move = γ (measurement form) | cols 1,2 | col 3 | ✓/✗ | ✗ |
+| SWAP; Bell prep + CX; γ (SWAP form, 2×2) | Q0 / {0} / Q0 | ∅ / {1,2} / column u=2 | ✓/✓ | ✗ (multi-qubit U) |
+| 3×3→3×4 growth; representative change; product-only growth (3×3 grown down) | Q0 | new column / ∅ / new row | ✓/✓ | ✓ |
+
+CE1 and CE2 pass OPP and Pa although the logical becomes recoverable elsewhere: OPP, Pa, Pb and
+membership do not exclude transfer.  `transfer_cert = unresolved_followup` for every path; the
+artifact verifier rejects any other value, `instance`/`adopted` labels, failures citing the
+missing proof, tool failures classified as scientific failures and `overall_goal = achieved`.
+
+Cases: A (own-corner IC → winner selection / loser reset → own-corner original grafted Escape →
+local normalisation and outer extension) is the reviewed family (membership A); B (moving the
+winner before Escape) is structurally excluded (every Stage-1 channel starts after the original
+Escape at the winner's corner); C (measurement-mediated move to another subsystem while the patch
+stays connected) cannot be excluded in general by the present diagnostics (CE1/CE2) — it belongs
+to the certification follow-up; D (in-place boundary variants: BR, boundary-only DIRECT) and
+D_bulk are computed candidates with `adoption = pending_user`.
+
+### 10.7 Validation and timing (measured 2026-10-30)
+
+| run (`./collab.sh check …`) | result | seconds |
+|---|---|---|
+| `pytest-packing` generator nodes (contract + r2; 24 cells; 12 best; 12 slices; 24 OPP; fixtures; manifest), 12 calls, 2–3 concurrent | passed | 3–243 per call; every node then asserted < 240 (assertion removed in the code-review-03 repairs; node times are recorded only) |
+| `pytest-packing`: `_stage1_artifacts_test.py` alone (+ 3 fixed), plan-12 recheck (stored-cell based) | 5 passed | 99.4 (genuine verify 85.3, of which recheck 13.2 / 37.1 / 14.6 and OPP semantic 18.1) |
+| `pytest-packing`: `_stage1_artifacts_test.py` alone (+ 3 fixed), plan-16 pure recheck | 5 passed | 262.2 |
+| `pytest-packing`: `_packed_normalisation_test.py` alone (+ 3 fixed), plan-16 | 9 passed | 20.8 |
+| `pytest-packing`: 3 Stage-0 + 2 Stage-1 acceptance files (+ 3 fixed), plan-16 final | 16 passed, 12 metrics 0 | 288.2 (artifact test phases: pure regeneration 127.7, genuine verify 22.5, semantic forgeries 39.1, four file-level tamper verifies 15–16 each) |
+| `pytest`: seven existing targets (+ 3 fixed), plan-16 worktree | 93 passed, 23 metrics 0 | 267.4 |
+| `pytest-packing` generator nodes after the code-review-03 repairs (contract + r2 + 24 cells; 12 best, 12 slices, 18 OPP; remaining 6 OPP + fixtures + manifest) | passed (the middle call was interrupted after its nodes were written; the rest completed in the last call) | 1011.2; —; 142.3 |
+| `pytest-packing`: 3 Stage-0 + 2 Stage-1 acceptance files (+ 3 fixed), after the code-review-03 repairs | 16 passed, 12 metrics 0 | 629.2 (artifact test phases: pure regeneration 127.3, genuine verify 300.8 — every OPP path and every window's m3 evidence now recomputed —, semantic forgeries 37.7, four file-level tamper verifies 18.8–20.2 each) |
+| `pytest`: seven existing targets (+ 3 fixed), after the code-review-03 repairs | 93 passed, 23 metrics 0 | 284.6 |
+
+Before the runtime repair the artifact acceptance alone took 242.3 s (the serial recheck of the three
+d3 rect cells took 206 s), above the plan's 200 s stop-and-ask threshold; the user answered "기준
+유지, 병목 보완 후 계속".  The repair parallelises the deterministic per-unit evaluations (§10.3); no
+check, criterion or recheck was removed.  The plan-16 pure recheck recomputes pending cell → best →
+integration for the three cells (serial measurement for rect c1: evaluate 44 s, best 36 s,
+integration 0.3 s), which raised the artifact test to about 262 s; under the operator-confirmed
+operating policy of 2026-10-30 the 200/240/300 s figures are recorded only and are no longer stop
+conditions.  A measured alternative (the three cells' pipelines in three concurrent processes: 91 s
+versus 134 s for the batched pipeline) was not adopted; the recheck scope is unchanged.
+
+### 10.8 Limits and follow-ups
+
+Statements are ideal-measurement M2 window results and noiseless gate logic; no circuit-level
+fault distance, schedule, hook error, decoder or cost is claimed.  What was performed: every d3 path
+has segment evidence (a construction-invalid unit or a propagated segment result); the full window,
+R5, R14, R15, R10, R3 and slices were run on the best-ordered path of every (cell, class) and
+integrated into the final cell; OPP evidence for every d3 path with valid segments.  d5 was not
+classified (input contract; no best evidence exists for it).  Hypotheses that remain hypotheses:
+whether any normalisation outside the approved family keeps b (the d3 failures are of this family:
+every cell has 60–69 degraded window units with witnesses of weight 1–13 < 15); topological
+obstruction for c2/c3; whether the d5 amendment of §10.1 changes the d5 picture.  The full-check stage has a
+per-cell time budget (90 s) that would turn unchecked paths into `not_determined`; it was not reached
+in this inventory.  Follow-ups (each needs its own approved plan or user decision): the d5 input
+contract amendment, the no-transfer certification, user adoption decisions for D / D_bulk / α, a
+normalisation family that keeps the post-Escape protection (not proposed here), Stage 2 (physical
+schedule, packed sampler, lifetime cost) and Stage 3 (neighbour-patch operations).

@@ -1,0 +1,9908 @@
+{
+ "artifact": "stage1_fixtures",
+ "data": {
+  "alpha_comparison": {
+   "d3": {
+    "X_maps_to_Z_type_operator": true,
+    "X_to_X_identity_flow": false,
+    "Z_maps_to_X_type_operator": true,
+    "adoption": "deferred_by_user",
+    "dcolor": 3,
+    "logical_map": "H (X<->Z)",
+    "scope": "comparison only (user Q1); not a candidate path"
+   },
+   "d5": {
+    "X_maps_to_Z_type_operator": true,
+    "X_to_X_identity_flow": false,
+    "Z_maps_to_X_type_operator": true,
+    "adoption": "deferred_by_user",
+    "dcolor": 5,
+    "logical_map": "H (X<->Z)",
+    "scope": "comparison only (user Q1); not a candidate path"
+   }
+  },
+  "escape_growth_comparison": {
+   "d3/c0": {
+    "corner": 0,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 3,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 219,
+    "n_new_tiles": 221,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   },
+   "d3/c1": {
+    "corner": 1,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 3,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 219,
+    "n_new_tiles": 221,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   },
+   "d3/c2": {
+    "corner": 2,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 3,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 219,
+    "n_new_tiles": 221,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   },
+   "d3/c3": {
+    "corner": 3,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 3,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 3,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 219,
+    "n_new_tiles": 221,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   },
+   "d5/c0": {
+    "corner": 0,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 5,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 210,
+    "n_new_tiles": 214,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   },
+   "d5/c1": {
+    "corner": 1,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 5,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 210,
+    "n_new_tiles": 214,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   },
+   "d5/c2": {
+    "corner": 2,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 5,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 210,
+    "n_new_tiles": 214,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   },
+   "d5/c3": {
+    "corner": 3,
+    "d_win": {
+     "X": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     },
+     "Z": {
+      "status": "upper_bound_only",
+      "value": 5,
+      "witness_verified": true
+     }
+    },
+    "dcolor": 5,
+    "graphlike": false,
+    "k_steps": [
+     1
+    ],
+    "n_new_qubits": 210,
+    "n_new_tiles": 214,
+    "scope": "comparison measurement only (user Q2); not a criterion",
+    "static_colour_code": {
+     "X": null,
+     "Z": null
+    },
+    "status": "completed"
+   }
+  },
+  "gamma_negative_controls": [
+   "gamma_measurement_one_slot_move",
+   "gamma_swap_one_slot_move"
+  ],
+  "membership_controls": {
+   "bell_measurement_inserted": "none",
+   "genuine": "A",
+   "ok": true,
+   "stages_reordered": "none"
+  },
+  "r14_controls": {
+   "all_negative_rejected": true,
+   "all_positive_ok": true,
+   "negatives": {
+    "ancilla_on_data": {
+     "ok": false,
+     "violations_detected": true
+    },
+    "missing_edge": {
+     "ancilla_flow": true,
+     "measure_flow": false,
+     "non_destructive": false,
+     "ok": false,
+     "prepare_flow": false,
+     "unit_edges": true
+    },
+    "sign_error": {
+     "ancilla_flow": true,
+     "measure_flow": true,
+     "non_destructive": false,
+     "ok": false,
+     "prepare_flow": false,
+     "unit_edges": true
+    },
+    "wrong_direction": {
+     "ancilla_flow": true,
+     "measure_flow": false,
+     "non_destructive": true,
+     "ok": false,
+     "prepare_flow": false,
+     "unit_edges": true
+    }
+   },
+   "positives": {
+    "X4": {
+     "ancilla_flow": true,
+     "measure_flow": true,
+     "non_destructive": true,
+     "ok": true,
+     "prepare_flow": true,
+     "unit_edges": true
+    },
+    "Z2_slot": {
+     "ancilla_flow": true,
+     "measure_flow": true,
+     "non_destructive": true,
+     "ok": true,
+     "prepare_flow": true,
+     "unit_edges": true
+    },
+    "Z4": {
+     "ancilla_flow": true,
+     "measure_flow": true,
+     "non_destructive": true,
+     "ok": true,
+     "prepare_flow": true,
+     "unit_edges": true
+    }
+   }
+  },
+  "r6_regressions": {
+   "exhaustive_2x2": {
+    "exhaustive": {
+     "X": 2,
+     "Z": 2
+    },
+    "mechanisms": 12,
+    "ok": true,
+    "stim_bfs": {
+     "X": 2,
+     "Z": 2
+    }
+   },
+   "identity_1q": {
+    "detectors": 0,
+    "ok": true,
+    "rank": {
+     "M_B": 2,
+     "detectors_independent": true,
+     "equation_holds": true,
+     "information_loss_branch": false,
+     "n_detectors": 0,
+     "n_observables": 2,
+     "observables_independent": true,
+     "random_B": 0,
+     "rank_D": 0,
+     "rank_D_O": 2,
+     "rank_body_projection": 2
+    }
+   },
+   "single_qubit_H": {
+    "obs0": {
+     "bfs": 1,
+     "exhaustive": 1,
+     "stim": 1
+    },
+    "obs1": {
+     "bfs": 1,
+     "exhaustive": 1,
+     "stim": 1
+    },
+    "ok": true
+   },
+   "stage0_reproduction": {
+    "ok": true,
+    "rows_m2_model_recorded_only": {
+     "5x5/BR_c1": {
+      "X": {
+       "status": "exact",
+       "value": 3
+      },
+      "Z": {
+       "status": "exact",
+       "value": 3
+      }
+     },
+     "5x5/D1": {
+      "X": {
+       "status": "exact",
+       "value": 1
+      },
+      "Z": {
+       "status": "exact",
+       "value": 1
+      }
+     },
+     "5x7/BR_c1": {
+      "X": {
+       "status": "exact",
+       "value": 3
+      },
+      "Z": {
+       "status": "exact",
+       "value": 3
+      }
+     },
+     "5x7/D1": {
+      "X": {
+       "status": "exact",
+       "value": 1
+      },
+      "Z": {
+       "status": "exact",
+       "value": 1
+      }
+     }
+    },
+    "rows_stage0_model": {
+     "5x5/BR_c1": {
+      "X": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      },
+      "Z": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      }
+     },
+     "5x5/D1": {
+      "X": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      },
+      "Z": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      }
+     },
+     "5x7/BR_c1": {
+      "X": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      },
+      "Z": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      }
+     },
+     "5x7/D1": {
+      "X": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      },
+      "Z": {
+       "status": "exact",
+       "value": 1,
+       "witness_verified": true
+      }
+     }
+    },
+    "stage0_values": "D1 / BR_c1 transition windows (single layer): verified weight 1"
+   },
+   "z0_then_mx_mz": {
+    "detectors": 0,
+    "ok": true,
+    "x0_error_fired": []
+   }
+  },
+  "r7": {
+   "all_match": true,
+   "fixtures": {
+    "CE1_reviewer_F1": {
+     "F": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "K": [
+      [
+       0
+      ]
+     ],
+     "L_K_alone_X": false,
+     "Q0": [
+      [
+       0
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "K": [
+       [
+        0
+       ]
+      ],
+      "opp": true,
+      "pa": true
+     },
+     "fixture": "CE1_reviewer_F1",
+     "input_code": {
+      "data": [
+       [
+        0
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "1q",
+      "rect": null,
+      "tiles": []
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": "final group <X0X1, Z0Z1Z2>; X_out ~ X1X2 and Z_out ~ Z2 live on {1,2}: OPP and Pa pass anyway",
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [
+        [
+         2
+        ]
+       ],
+       "L_K": [
+        [
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": false,
+       "O_L_weight": 2,
+       "feasible": true,
+       "n_rows": 4,
+       "n_vars": 2
+      },
+      "Z": {
+       "F_L": [
+        [
+         1
+        ]
+       ],
+       "L_K": [
+        [
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": false,
+       "O_L_weight": 2,
+       "feasible": true,
+       "n_rows": 4,
+       "n_vars": 2
+      },
+      "method": "css_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       1,
+       2
+      ],
+      "K": [
+       0
+      ],
+      "Q0": [
+       0
+      ],
+      "T_M1": [],
+      "T_R": [
+       1,
+       2
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [
+         [
+          2,
+          "X"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [
+         [
+          1,
+          "Z"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        1,
+        "X"
+       ],
+       [
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        2,
+        "Z"
+       ]
+      ],
+      "name": "CE1-out",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         1,
+         "Z"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "resets": [
+        [
+         2,
+         "X"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "CE2_reviewer_F2_fixed_data_teleport": {
+     "F": [],
+     "K": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "L_K_alone_X": true,
+     "Q0": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [],
+     "expected": {
+      "F": [],
+      "K": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "opp": true,
+      "pa": true
+     },
+     "fixture": "CE2_reviewer_F2_fixed_data_teleport",
+     "input_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "bell-resource",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": "Stage-0 fixture unchanged; O_X = X0X1X2, O_Z = Z0Z1Z2; the plan-08 claim K={0} is withdrawn",
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [],
+       "L_K": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 4,
+       "n_vars": 2
+      },
+      "Z": {
+       "F_L": [],
+       "L_K": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 4,
+       "n_vars": 2
+      },
+      "method": "css_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [],
+      "K": [
+       0,
+       1,
+       2
+      ],
+      "Q0": [
+       0,
+       1,
+       2
+      ],
+      "T_M1": [],
+      "T_R": [],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        2,
+        "Z"
+       ]
+      ],
+      "name": "codex-S2",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "bell_prep_cx_teleport": {
+     "F": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "K": [
+      [
+       0
+      ]
+     ],
+     "Q0": [
+      [
+       0
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "K": [
+       [
+        0
+       ]
+      ],
+      "opp": true,
+      "pa": false
+     },
+     "fixture": "bell_prep_cx_teleport",
+     "input_code": {
+      "data": [
+       [
+        0
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "bellprep-in",
+      "rect": null,
+      "tiles": []
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_general": {
+      "F": [
+       1,
+       2
+      ],
+      "K": [
+       0
+      ],
+      "Q0": [
+       0
+      ],
+      "T_M1": [],
+      "T_R": [
+       1,
+       2
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [
+         [
+          1,
+          "Z"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        2,
+        "Z"
+       ]
+      ],
+      "name": "bellprep-out",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": true,
+      "pa": false
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         1,
+         "Z"
+        ],
+        [
+         2,
+         "Z"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "gates": [
+        [
+         "H",
+         [
+          [
+           1
+          ]
+         ]
+        ]
+       ],
+       "type": "U"
+      },
+      {
+       "gates": [
+        [
+         "CX",
+         [
+          [
+           1
+          ],
+          [
+           2
+          ]
+         ]
+        ]
+       ],
+       "type": "U"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "collar_merge_split": {
+     "F": [],
+     "K": [
+      [
+       0
+      ]
+     ],
+     "L_K_alone_X": null,
+     "Q0": [
+      [
+       0
+      ]
+     ],
+     "T_M1": [
+      [
+       1
+      ]
+     ],
+     "T_R": [
+      [
+       1
+      ]
+     ],
+     "expected": {
+      "F": [],
+      "K": [
+       [
+        0
+       ]
+      ],
+      "opp": false,
+      "opp_X": false,
+      "opp_Z": true,
+      "pa": true
+     },
+     "fixture": "collar_merge_split",
+     "input_code": {
+      "data": [
+       [
+        0
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "1q",
+      "rect": null,
+      "tiles": []
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": false,
+     "opp_X": false,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "certificate_verified": true,
+       "feasible": false,
+       "infeasibility_certificate_rows": 1,
+       "n_rows": 1,
+       "n_vars": 0
+      },
+      "Z": {
+       "F_L": [],
+       "L_K": [
+        [
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 1,
+       "feasible": true,
+       "n_rows": 1,
+       "n_vars": 0
+      },
+      "method": "css_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [],
+      "K": [
+       0
+      ],
+      "Q0": [
+       0
+      ],
+      "T_M1": [
+       1
+      ],
+      "T_R": [
+       1
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "certificate_verified": true,
+        "feasible": false,
+        "infeasibility_certificate_rows": 1
+       },
+       "Z": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "collar-out",
+      "rect": null,
+      "tiles": []
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         1,
+         "X"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "entanglement_swapping": {
+     "F": [
+      [
+       2
+      ]
+     ],
+     "K": [],
+     "L_K_alone_X": null,
+     "Q0": [
+      [
+       0
+      ]
+     ],
+     "T_M1": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "T_R": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        2
+       ]
+      ],
+      "K": [],
+      "opp": false,
+      "pa": false
+     },
+     "fixture": "entanglement_swapping",
+     "input_code": {
+      "data": [
+       [
+        0
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "1q",
+      "rect": null,
+      "tiles": []
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": false,
+     "opp_X": false,
+     "opp_Z": false,
+     "opp_css_fast": {
+      "X": {
+       "certificate_verified": true,
+       "feasible": false,
+       "infeasibility_certificate_rows": 1,
+       "n_rows": 5,
+       "n_vars": 1
+      },
+      "Z": {
+       "certificate_verified": true,
+       "feasible": false,
+       "infeasibility_certificate_rows": 1,
+       "n_rows": 5,
+       "n_vars": 0
+      },
+      "method": "css_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       2
+      ],
+      "K": [],
+      "Q0": [
+       0
+      ],
+      "T_M1": [
+       0,
+       1
+      ],
+      "T_R": [
+       1,
+       2
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "certificate_verified": true,
+        "feasible": false,
+        "infeasibility_certificate_rows": 1
+       },
+       "Z": {
+        "certificate_verified": true,
+        "feasible": false,
+        "infeasibility_certificate_rows": 1
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        2,
+        "Z"
+       ]
+      ],
+      "name": "swap-out",
+      "rect": null,
+      "tiles": []
+     },
+     "pa": {
+      "G": [
+       0
+      ],
+      "G_in_category_c": null,
+      "erasure_correctable": false,
+      "multi_qubit_U": false,
+      "pa": false
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         1,
+         "X"
+        ],
+        [
+         2,
+         "X"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "gamma_measurement_one_slot_move": {
+     "F": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "K": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "L_K_alone_X": true,
+     "Q0": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "T_M1": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "T_R": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "K": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "opp": false,
+      "opp_X": true,
+      "opp_Z": false,
+      "pa": false
+     },
+     "fixture": "gamma_measurement_one_slot_move",
+     "input_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "3x3:A/standard",
+      "rect": [
+       0,
+       2,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": "gamma (one-slot move), measurement form; negative control only",
+     "opp": false,
+     "opp_X": true,
+     "opp_Z": false,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [],
+       "L_K": [
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 19,
+       "n_vars": 8
+      },
+      "Z": {
+       "certificate_verified": true,
+       "feasible": false,
+       "infeasibility_certificate_rows": 3,
+       "n_rows": 18,
+       "n_vars": 11
+      },
+      "method": "css_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "K": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "Q0": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "T_M1": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "T_R": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "certificate_verified": true,
+        "feasible": false,
+        "infeasibility_certificate_rows": 3
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        1,
+        0,
+        "X"
+       ],
+       [
+        1,
+        1,
+        "X"
+       ],
+       [
+        1,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ],
+       [
+        3,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "shifted 3x3",
+      "rect": [
+       1,
+       3,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         -0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         1.5
+        ],
+        "p": [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         3.5,
+         1.5
+        ],
+        "p": [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "G_in_category_c": null,
+      "erasure_correctable": false,
+      "multi_qubit_U": false,
+      "pa": false
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         1,
+         "Z"
+        ],
+        [
+         3,
+         2,
+         "Z"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          0,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "gamma_swap_one_slot_move": {
+     "F": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "K": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "Q0": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "opp": true,
+      "pa": false
+     },
+     "fixture": "gamma_swap_one_slot_move",
+     "input_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "2x2:A/standard",
+      "rect": [
+       0,
+       1,
+       0,
+       1
+      ],
+      "tiles": [
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": "gamma (one-slot move) SWAP form on a 2x2 instance; negative control only",
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_general": {
+      "F": [
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "Q0": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "T_M1": [],
+      "T_R": [
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          0,
+          1,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "lx": [
+       [
+        1,
+        0,
+        "X"
+       ],
+       [
+        1,
+        1,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "shifted 2x2",
+      "rect": [
+       1,
+       2,
+       0,
+       1
+      ],
+      "tiles": [
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": true,
+      "pa": false
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         1,
+         "Z"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "gates": [
+        [
+         "SWAP",
+         [
+          [
+           1,
+           0
+          ],
+          [
+           2,
+           0
+          ]
+         ]
+        ],
+        [
+         "SWAP",
+         [
+          [
+           1,
+           1
+          ],
+          [
+           2,
+           1
+          ]
+         ]
+        ]
+       ],
+       "type": "U"
+      },
+      {
+       "gates": [
+        [
+         "SWAP",
+         [
+          [
+           0,
+           0
+          ],
+          [
+           1,
+           0
+          ]
+         ]
+        ],
+        [
+         "SWAP",
+         [
+          [
+           0,
+           1
+          ],
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ],
+       "type": "U"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "grow_then_shrink_move": {
+     "F": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "K": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "L_K_alone_X": true,
+     "Q0": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "T_M1": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "T_R": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "K": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "opp": false,
+      "opp_X": true,
+      "opp_Z": false,
+      "pa": false
+     },
+     "fixture": "grow_then_shrink_move",
+     "input_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "3x3:A/standard",
+      "rect": [
+       0,
+       2,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": false,
+     "opp_X": true,
+     "opp_Z": false,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [],
+       "L_K": [
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 19,
+       "n_vars": 8
+      },
+      "Z": {
+       "certificate_verified": true,
+       "feasible": false,
+       "infeasibility_certificate_rows": 3,
+       "n_rows": 18,
+       "n_vars": 11
+      },
+      "method": "css_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "K": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "Q0": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "T_M1": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "T_R": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "certificate_verified": true,
+        "feasible": false,
+        "infeasibility_certificate_rows": 3
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        1,
+        0,
+        "X"
+       ],
+       [
+        1,
+        1,
+        "X"
+       ],
+       [
+        1,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ],
+       [
+        3,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "shifted 3x3",
+      "rect": [
+       1,
+       3,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         -0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         1.5
+        ],
+        "p": [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         3.5,
+         1.5
+        ],
+        "p": [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "G_in_category_c": null,
+      "erasure_correctable": false,
+      "multi_qubit_U": false,
+      "pa": false
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         1,
+         "Z"
+        ],
+        [
+         3,
+         2,
+         "Z"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          0,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "growth_3x3_to_3x4": {
+     "F": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "K": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "L_K_alone_X": true,
+     "Q0": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "opp": true,
+      "pa": true
+     },
+     "fixture": "growth_3x3_to_3x4",
+     "input_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "3x3:A/standard",
+      "rect": [
+       0,
+       2,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [],
+       "L_K": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 13,
+       "n_vars": 10
+      },
+      "Z": {
+       "F_L": [
+        [
+         3,
+         0
+        ]
+       ],
+       "L_K": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": false,
+       "O_L_weight": 4,
+       "feasible": true,
+       "n_rows": 14,
+       "n_vars": 12
+      },
+      "method": "css_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "Q0": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "T_M1": [],
+      "T_R": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [
+         [
+          3,
+          0,
+          "Z"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ],
+       [
+        3,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "3x4 grown",
+      "rect": [
+       0,
+       3,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         -0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         1.5
+        ],
+        "p": [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         3.5,
+         1.5
+        ],
+        "p": [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         1,
+         "Z"
+        ],
+        [
+         3,
+         2,
+         "Z"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          3,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          0,
+          "Z"
+         ],
+         [
+          3,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          2,
+          1,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ],
+         [
+          3,
+          1,
+          "X"
+         ],
+         [
+          3,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          3,
+          1,
+          "Z"
+         ],
+         [
+          3,
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "in_channel_resource_teleport": {
+     "F": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "K": [
+      [
+       0
+      ]
+     ],
+     "L_K_alone_X": null,
+     "Q0": [
+      [
+       0
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "K": [
+       [
+        0
+       ]
+      ],
+      "opp": false,
+      "opp_X": false,
+      "opp_Z": true,
+      "pa": true
+     },
+     "fixture": "in_channel_resource_teleport",
+     "input_code": {
+      "data": [
+       [
+        0
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "1q",
+      "rect": null,
+      "tiles": []
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": false,
+     "opp_X": false,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "certificate_verified": true,
+       "feasible": false,
+       "infeasibility_certificate_rows": 2,
+       "n_rows": 5,
+       "n_vars": 1
+      },
+      "Z": {
+       "F_L": [
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "L_K": [
+        [
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": false,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 5,
+       "n_vars": 3
+      },
+      "method": "css_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       1,
+       2
+      ],
+      "K": [
+       0
+      ],
+      "Q0": [
+       0
+      ],
+      "T_M1": [],
+      "T_R": [
+       1,
+       2
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "certificate_verified": true,
+        "feasible": false,
+        "infeasibility_certificate_rows": 2
+       },
+       "Z": {
+        "F_L": [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        2,
+        "Z"
+       ]
+      ],
+      "name": "ict-out",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         1,
+         "Z"
+        ],
+        [
+         2,
+         "Z"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "product_only_growth_down": {
+     "F": [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       2,
+       -1
+      ]
+     ],
+     "K": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "L_K_alone_X": false,
+     "Q0": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       2,
+       -1
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        0,
+        -1
+       ],
+       [
+        1,
+        -1
+       ],
+       [
+        2,
+        -1
+       ]
+      ],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "opp": true,
+      "pa": true
+     },
+     "fixture": "product_only_growth_down",
+     "input_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "3x3:A/standard",
+      "rect": [
+       0,
+       2,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": "the measured Z slot Z(0,-1)Z(0,0) overlaps L_K = X col 0 and F_L = X(0,-1) once each: only the product O_L is preserved; the checker claims nothing about L_K alone",
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [
+        [
+         0,
+         -1
+        ]
+       ],
+       "L_K": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": false,
+       "O_L_weight": 4,
+       "feasible": true,
+       "n_rows": 14,
+       "n_vars": 12
+      },
+      "Z": {
+       "F_L": [],
+       "L_K": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 13,
+       "n_vars": 10
+      },
+      "method": "css_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       [
+        0,
+        -1
+       ],
+       [
+        1,
+        -1
+       ],
+       [
+        2,
+        -1
+       ]
+      ],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "Q0": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "T_M1": [],
+      "T_R": [
+       [
+        0,
+        -1
+       ],
+       [
+        1,
+        -1
+       ],
+       [
+        2,
+        -1
+       ]
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [
+         [
+          0,
+          -1,
+          "X"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          -1,
+          "X"
+         ],
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        -1
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        -1
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        -1,
+        "X"
+       ],
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        -1,
+        "Z"
+       ],
+       [
+        1,
+        -1,
+        "Z"
+       ],
+       [
+        2,
+        -1,
+        "Z"
+       ]
+      ],
+      "name": "3x3 grown down",
+      "rect": [
+       0,
+       2,
+       -1,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          -1,
+          "Z"
+         ],
+         [
+          0,
+          0,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          -1,
+          "X"
+         ],
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          -1,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         -1.5
+        ],
+        "p": [
+         [
+          1,
+          -1,
+          "X"
+         ],
+         [
+          2,
+          -1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         -0.5
+        ],
+        "p": [
+         [
+          1,
+          -1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          -1,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "product_pair": {
+      "F_L": [
+       [
+        0,
+        -1,
+        "X"
+       ]
+      ],
+      "F_L_anticommutes_with_it": true,
+      "L_K": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "L_K_anticommutes_with_it": true,
+      "O_L_commutes_with_it": true,
+      "measurement_in_channel": true,
+      "product_flow_holds": true,
+      "record_claims_L_K_alone": false
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         0,
+         -1,
+         "X"
+        ],
+        [
+         1,
+         -1,
+         "X"
+        ],
+        [
+         2,
+         -1,
+         "X"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          -1,
+          "Z"
+         ],
+         [
+          0,
+          0,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          -1,
+          "X"
+         ],
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          -1,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          -1,
+          "X"
+         ],
+         [
+          2,
+          -1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          -1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          -1,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "representative_change_3x3": {
+     "F": [],
+     "K": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "L_K_alone_X": true,
+     "Q0": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [],
+     "expected": {
+      "F": [],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "opp": true,
+      "pa": true
+     },
+     "fixture": "representative_change_3x3",
+     "input_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        0,
+        "X"
+       ],
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "3x3:A/standard",
+      "rect": [
+       0,
+       2,
+       0,
+       2
+      ],
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [],
+       "L_K": [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 10,
+       "n_vars": 8
+      },
+      "Z": {
+       "F_L": [],
+       "L_K": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 10,
+       "n_vars": 8
+      },
+      "method": "css_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [],
+      "K": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "Q0": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "T_M1": [],
+      "T_R": [],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          0,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "lx": [
+       [
+        2,
+        0,
+        "X"
+       ],
+       [
+        2,
+        1,
+        "X"
+       ],
+       [
+        2,
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        0,
+        "Z"
+       ],
+       [
+        1,
+        0,
+        "Z"
+       ],
+       [
+        2,
+        0,
+        "Z"
+       ]
+      ],
+      "name": "3x3 right-column X_L",
+      "rect": null,
+      "tiles": [
+       {
+        "m": [
+         -0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         -0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         0.5
+        ],
+        "p": [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         0.5,
+         1.5
+        ],
+        "p": [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         0.5
+        ],
+        "p": [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         1.5
+        ],
+        "p": [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ]
+       },
+       {
+        "m": [
+         1.5,
+         2.5
+        ],
+        "p": [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": [
+         2.5,
+         0.5
+        ],
+        "p": [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "paulis": [
+        [
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          0,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "X"
+         ],
+         [
+          1,
+          0,
+          "X"
+         ]
+        ],
+        [
+         [
+          0,
+          0,
+          "Z"
+         ],
+         [
+          0,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          0,
+          "Z"
+         ],
+         [
+          1,
+          1,
+          "Z"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "X"
+         ],
+         [
+          0,
+          2,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          1,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          0,
+          "X"
+         ],
+         [
+          1,
+          1,
+          "X"
+         ],
+         [
+          2,
+          0,
+          "X"
+         ],
+         [
+          2,
+          1,
+          "X"
+         ]
+        ],
+        [
+         [
+          1,
+          1,
+          "Z"
+         ],
+         [
+          1,
+          2,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ],
+         [
+          2,
+          2,
+          "Z"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "X"
+         ],
+         [
+          2,
+          2,
+          "X"
+         ]
+        ],
+        [
+         [
+          2,
+          0,
+          "Z"
+         ],
+         [
+          2,
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "reviewer_4qubit": {
+     "F": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ],
+     "K": [
+      [
+       0
+      ]
+     ],
+     "L_K_alone_X": false,
+     "Q0": [
+      [
+       0
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ],
+     "expected": {
+      "F": [
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ]
+      ],
+      "K": [
+       [
+        0
+       ]
+      ],
+      "opp": false,
+      "opp_X": true,
+      "opp_Z": false,
+      "pa": true
+     },
+     "fixture": "reviewer_4qubit",
+     "input_code": {
+      "data": [
+       [
+        0
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "1q",
+      "rect": null,
+      "tiles": []
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": false,
+     "opp_X": true,
+     "opp_Z": false,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [
+        [
+         3
+        ]
+       ],
+       "L_K": [
+        [
+         0
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": false,
+       "O_L_weight": 2,
+       "feasible": true,
+       "n_rows": 6,
+       "n_vars": 5
+      },
+      "Z": {
+       "certificate_verified": true,
+       "feasible": false,
+       "infeasibility_certificate_rows": 2,
+       "n_rows": 5,
+       "n_vars": 1
+      },
+      "method": "css_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [
+       1,
+       2,
+       3
+      ],
+      "K": [
+       0
+      ],
+      "Q0": [
+       0
+      ],
+      "T_M1": [],
+      "T_R": [
+       1,
+       2,
+       3
+      ],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [
+         [
+          3,
+          "X"
+         ]
+        ],
+        "L_K": [
+         [
+          0,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": false,
+        "O_L": [
+         [
+          0,
+          "X"
+         ],
+         [
+          3,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "certificate_verified": true,
+        "feasible": false,
+        "infeasibility_certificate_rows": 2
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": false,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ],
+       [
+        3
+       ]
+      ],
+      "lx": [
+       [
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        2,
+        "Z"
+       ],
+       [
+        3,
+        "Z"
+       ]
+      ],
+      "name": "rev4-out",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ],
+         [
+          3,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          3,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "resets": [
+        [
+         1,
+         "X"
+        ],
+        [
+         2,
+         "X"
+        ],
+        [
+         3,
+         "X"
+        ]
+       ],
+       "type": "R"
+      },
+      {
+       "paulis": [
+        [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          3,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "swap": {
+     "F": [],
+     "K": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "Q0": [
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [],
+     "expected": {
+      "F": [],
+      "K": [
+       [
+        0
+       ],
+       [
+        1
+       ]
+      ],
+      "opp": true,
+      "pa": false
+     },
+     "fixture": "swap",
+     "input_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "swap-in",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_general": {
+      "F": [],
+      "K": [
+       0,
+       1
+      ],
+      "Q0": [
+       0,
+       1
+      ],
+      "T_M1": [],
+      "T_R": [],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          1,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          1,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ]
+      ],
+      "lx": [
+       [
+        1,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        1,
+        "Z"
+       ]
+      ],
+      "name": "swap-out",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": true,
+      "pa": false
+     },
+     "stages": [
+      {
+       "gates": [
+        [
+         "SWAP",
+         [
+          [
+           0
+          ],
+          [
+           1
+          ]
+         ]
+        ]
+       ],
+       "type": "U"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    },
+    "tile_declared_teleport_variant": {
+     "F": [],
+     "K": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "L_K_alone_X": true,
+     "Q0": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "T_M1": [],
+     "T_R": [],
+     "expected": {
+      "F": [],
+      "K": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "opp": true,
+      "pa": true
+     },
+     "fixture": "tile_declared_teleport_variant",
+     "input_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        0,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        0,
+        "Z"
+       ]
+      ],
+      "name": "codex-relabelled-input",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "matches_expectation": true,
+     "membership": "none",
+     "note": null,
+     "opp": true,
+     "opp_X": true,
+     "opp_Z": true,
+     "opp_css_fast": {
+      "X": {
+       "F_L": [],
+       "L_K": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 4,
+       "n_vars": 2
+      },
+      "Z": {
+       "F_L": [],
+       "L_K": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ]
+       ],
+       "L_K_alone_commutes_with_every_measurement": true,
+       "O_L_weight": 3,
+       "feasible": true,
+       "n_rows": 4,
+       "n_vars": 2
+      },
+      "method": "css_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "opp_css_has_flow": true,
+     "opp_css_matches_general": true,
+     "opp_general": {
+      "F": [],
+      "K": [
+       0,
+       1,
+       2
+      ],
+      "Q0": [
+       0,
+       1,
+       2
+      ],
+      "T_M1": [],
+      "T_R": [],
+      "does_not_claim": [
+       "the value of L_K alone",
+       "the location of the information",
+       "no-transfer",
+       "absence of re-encoding"
+      ],
+      "logicals": {
+       "X": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ],
+         [
+          2,
+          "X"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       },
+       "Z": {
+        "F_L": [],
+        "L_K": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "L_K_alone_commutes_with_every_measurement": true,
+        "O_L": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ],
+         [
+          2,
+          "Z"
+         ]
+        ],
+        "feasible": true,
+        "has_flow_empty_measurements": true
+       }
+      },
+      "method": "symplectic_gf2",
+      "opp": true,
+      "proves": "the eigenvalue of the product O_L = L_K \u2297 F_L equals the input logical value without measurement records"
+     },
+     "output_code": {
+      "data": [
+       [
+        0
+       ],
+       [
+        1
+       ],
+       [
+        2
+       ]
+      ],
+      "lx": [
+       [
+        2,
+        "X"
+       ]
+      ],
+      "lz": [
+       [
+        2,
+        "Z"
+       ]
+      ],
+      "name": "codex-S2",
+      "rect": null,
+      "tiles": [
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       },
+       {
+        "m": null,
+        "p": [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       }
+      ]
+     },
+     "pa": {
+      "G": [],
+      "G_in_category_c": null,
+      "erasure_correctable": true,
+      "multi_qubit_U": false,
+      "pa": true
+     },
+     "stages": [
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "X"
+         ],
+         [
+          1,
+          "X"
+         ]
+        ]
+       ],
+       "type": "M"
+      },
+      {
+       "paulis": [
+        [
+         [
+          0,
+          "Z"
+         ],
+         [
+          1,
+          "Z"
+         ]
+        ]
+       ],
+       "type": "M"
+      }
+     ],
+     "transfer_cert": "unresolved_followup"
+    }
+   },
+   "statement": "OPP/Pa/Pb/membership are diagnostics; CE1 and CE2 pass OPP and Pa although the logical is recoverable elsewhere, so they do not certify no-transfer",
+   "transfer_cert": "unresolved_followup"
+  },
+  "superdense_extraction": {
+   "d3/c0": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 3,
+     "n_ops": 24,
+     "n_tile_flows_in_closure": 6
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 3,
+     "n_ops": 25,
+     "n_tile_flows_in_closure": 6
+    },
+    "tile_flags": [
+     "basis=Z",
+     "cycle=superdense-boundary-edge"
+    ]
+   },
+   "d3/c1": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 2,
+     "n_ops": 22,
+     "n_tile_flows_in_closure": 3
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 2,
+     "n_ops": 23,
+     "n_tile_flows_in_closure": 3
+    },
+    "tile_flags": [
+     "basis=Z",
+     "cycle=superdense"
+    ]
+   },
+   "d3/c2": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 2,
+     "n_ops": 22,
+     "n_tile_flows_in_closure": 3
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 2,
+     "n_ops": 23,
+     "n_tile_flows_in_closure": 3
+    },
+    "tile_flags": [
+     "basis=Z",
+     "cycle=superdense"
+    ]
+   },
+   "d3/c3": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 2,
+     "n_ops": 19,
+     "n_tile_flows_in_closure": 3
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 2,
+     "n_ops": 20,
+     "n_tile_flows_in_closure": 3
+    },
+    "tile_flags": [
+     "basis=X",
+     "cycle=superdense"
+    ]
+   },
+   "d5/c0": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 3,
+     "n_ops": 24,
+     "n_tile_flows_in_closure": 6
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 3,
+     "n_ops": 25,
+     "n_tile_flows_in_closure": 6
+    },
+    "tile_flags": [
+     "basis=Z",
+     "cycle=superdense-boundary-edge"
+    ]
+   },
+   "d5/c1": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 2,
+     "n_ops": 22,
+     "n_tile_flows_in_closure": 3
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 2,
+     "n_ops": 23,
+     "n_tile_flows_in_closure": 3
+    },
+    "tile_flags": [
+     "basis=Z",
+     "cycle=superdense"
+    ]
+   },
+   "d5/c2": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 2,
+     "n_ops": 22,
+     "n_tile_flows_in_closure": 3
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 2,
+     "n_ops": 23,
+     "n_tile_flows_in_closure": 3
+    },
+    "tile_flags": [
+     "basis=Z",
+     "cycle=superdense"
+    ]
+   },
+   "d5/c3": {
+    "negative_missing_dependent_gate": {
+     "dropped_a_gate": true,
+     "flows_reproduced": false,
+     "n_ancillas": 2,
+     "n_ops": 19,
+     "n_tile_flows_in_closure": 3
+    },
+    "ok": true,
+    "positive": {
+     "dropped_a_gate": false,
+     "flows_reproduced": true,
+     "n_ancillas": 2,
+     "n_ops": 20,
+     "n_tile_flows_in_closure": 3
+    },
+    "tile_flags": [
+     "basis=X",
+     "cycle=superdense"
+    ]
+   }
+  }
+ },
+ "generated_at": "2026-10-29T03:10:38.856411+00:00",
+ "generation_id": "20261029T031038Z-7d11c1581ae2",
+ "generator": "_packed_normalisation_run_test.py::test_fixtures",
+ "inputs": {
+  "dsurface": 15,
+  "envelopes": {
+   "rect": [
+    -1,
+    -1,
+    16,
+    17
+   ],
+   "square_a": [
+    -2,
+    -1,
+    17,
+    17
+   ],
+   "square_b": [
+    -1,
+    -1,
+    17,
+    17
+   ]
+  },
+  "escape": {
+   "basis": "Y",
+   "r_end": 5,
+   "r_growing": "dcolor"
+  },
+  "fixtures": [
+   "CE1_reviewer_F1",
+   "CE2_reviewer_F2_fixed_data_teleport",
+   "bell_prep_cx_teleport",
+   "collar_merge_split",
+   "entanglement_swapping",
+   "gamma_measurement_one_slot_move",
+   "gamma_swap_one_slot_move",
+   "grow_then_shrink_move",
+   "growth_3x3_to_3x4",
+   "in_channel_resource_teleport",
+   "product_only_growth_down",
+   "representative_change_3x3",
+   "reviewer_4qubit",
+   "swap",
+   "tile_declared_teleport_variant"
+  ],
+  "noise_model": "M2: ideal measurements, X_ERROR+Z_ERROR per active qubit per slice",
+  "noise_p": 0.001,
+  "rounds": {
+   "end": 2,
+   "mid": 2,
+   "start": 2
+  }
+ },
+ "metrics_dir": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261029-011225-94798c/.collab/checks/20261029-121027-710913/pytest-packing",
+ "schema_version": 1,
+ "source_fingerprint": {
+  "combined": "dee084a313b51c7e55c4d2c30b51139656214a3c10f00802181ae09daf3f51c5",
+  "files": {
+   "cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_common_interface_run_test.py": "91556002ca8152f0a02d3a9162a7d4213f78b163aa0326dbe4feea31313d95fe",
+   "cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+   "cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+   "cultiv/_construction/_injection_stage.py": "717598e69c042b3fb52f60d05c4d21ee168144bea95dbcfc7e77bfd5c8930c6d",
+   "cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+   "cultiv/_construction/_packed_certification.py": "c188e888fb431f4abdb9f5df1b8e20aea26dfa5949d025cbe7d6e7073bfa8526",
+   "cultiv/_construction/_packed_normalisation.py": "529fe50f2ff2dd985320a06be60c809e60383f8bbe4f198b0d0d9a487ba043e0",
+   "cultiv/_construction/_packed_normalisation_run_test.py": "00f48e13150059e97f4f3ce2d0f7fd9922f8d48d2c32adb5e3d0b8bb71809d0d",
+   "cultiv/_construction/_packed_realisation.py": "ddf038cded27dbbb49a903d764feeedbeb24c7029bbb64b037f302945dcae804",
+   "cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+   "cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+   "cultiv/_ic_packing.py": "7aab6dbb4af91bb7db3c767c6b20ce96827255ab56c3999dd4a137585a83cc1a",
+   "cultiv/_packed_contract.py": "cb80731aec2ee4cc9e0dbc343c3740be2f9714d5f845ffdc6b7ec9e9ee556891",
+   "cultiv/_packing_artifacts.py": "538c100e4fad214265575df418a6ec2178691de771a7fe70c0d2e20b2a2985d0",
+   "cultiv/_patch_packing.py": "8744b831fcac20dfbedb827f4704c6672dc0fd42323a760622497fd0eec1fb58",
+   "cultiv/_patch_packing_run_test.py": "64c5beda1c76889da507cb15d38b89baff79cb15c84d94ad455aebd67378e1dc",
+   "cultiv/_stage1_artifacts.py": "33b5726cb6d04d2c50650e0d5a8a032865f0d5136611dc57b86b15488c59ccd3",
+   "gen/_chunk/_builder.py": "5447287b72a42e2fbf426c37796ef01310aff25050e61c85683e943bacfd6a63",
+   "gen/_chunk/_chunk.py": "6f9323f0dddf26dd2f47c5b7dc6bbb10b42bf1b8633287428b065ee960e858a7",
+   "gen/_chunk/_chunk_compiler.py": "ea6c5e8f5bd972dc0a0abd9b00fd12510c033b4b6e2cfdbe07615ab01424d59e",
+   "gen/_chunk/_flow.py": "eccc2c112d607188edb6190a3cd77974d3043a580ee0c56046ab208abfc5b736",
+   "gen/_chunk/_patch.py": "91b75d6320b9a86fa0deead85d38c811f7d54d040d0b54c78709eac1d86930f9",
+   "gen/_chunk/_pauli_map.py": "557e67847c7885d04e563bdbc6624b9e252cf0d67e1ea43b28a8df6be7f7e5e4",
+   "gen/_chunk/_stabilizer_code.py": "32007a9c60349ac86b3d4138efb5ecb7b21d59411cd4f9e7f85e710d7d7b292b",
+   "gen/_chunk/_tile.py": "172c10c7165f26efc05db86a1f598279e90f01b89cb857f1d90fd8e7bc3ed440"
+  }
+ },
+ "status": "completed",
+ "status_lines": {
+  "adopted_candidates": "none",
+  "full_goal_complete": "false",
+  "no_transfer_certification": "unresolved_followup",
+  "scope_change": "candidate_validation_first_no_transfer_followup (user-approved proposal sha256 a5be91154abb2f25db05d79ec0e8ecb36b2b65c44d68165ea2ed8695884b7d53)",
+  "stage": "stage1_candidate_circuit_validation",
+  "stage2_implementation_approved": "false"
+ },
+ "versions": {
+  "chromobius": "1.1.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ }
+}

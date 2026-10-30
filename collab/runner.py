@@ -177,6 +177,62 @@ def protected_hashes(base):
     return out
 
 
+def operating_policy(options):
+    value = options.get('operating_policy', {})
+    if not isinstance(value, dict):
+        raise StopRun('Operating policy must be an explicit object')
+    if value:
+        expected = {'unlimited_checks', 'unlimited_rounds', 'notifications_only',
+                    'user_instruction', 'operator_notes'}
+        if (not isinstance(value, dict) or set(value) != expected or
+                any(value[k] is not True for k in ('unlimited_checks', 'unlimited_rounds', 'notifications_only')) or
+                not isinstance(value['user_instruction'], str) or not value['user_instruction'].strip() or
+                not isinstance(value['operator_notes'], str)):
+            raise StopRun('Invalid explicitly authorized operating policy')
+    return value
+
+
+def round_limit_reached(options, key, used):
+    return not operating_policy(options).get('unlimited_rounds') and used >= options[key]
+
+
+def confirmed_check_policy(root):
+    """Manual checks inherit only a confirmed policy bound to this exact checkout."""
+    state_path = os.environ.get('COLLAB_OPERATING_STATE')
+    link = Path(root) / '.collab/operating-policy-link.json'
+    if not state_path and link.exists():
+        state_path = json.loads(link.read_text())['state_path']
+    if not state_path:
+        return {}, None
+    path = Path(state_path).resolve()
+    if path.name != 'state.json' or path.parent.parent.name != 'runs' or path.parent.parent.parent.name != '.collab':
+        raise StopRun('Invalid operating-policy state location')
+    state = json.loads(path.read_text())
+    original = path.parents[3]
+    worktree = Path(state['worktree']).resolve()
+    if Path(root).resolve() != worktree or state['id'] != path.parent.name:
+        raise StopRun('Operating policy belongs to another checkout')
+    approved = state.get('execution_approval')
+    execution.verify_confirmation(approved, approved.get('sha256') if approved else None)
+    if approved['limits'] != state['options']:
+        raise StopRun('Operating policy differs from confirmed execution')
+    if any(protected_hashes(p) != state['protected'] for p in (original, worktree)):
+        raise StopRun('Control files changed after operating-policy approval')
+    return operating_policy(state['options']), path.parent / 'STOP'
+
+
+def validate_runtime_migration(root, state, migration):
+    """Accept only an explicitly recorded runner update; never rebaseline research data."""
+    if set(migration) != {'before', 'after'} or migration['before'] != state['protected']:
+        raise StopRun('Runtime migration does not match the recorded control baseline')
+    before, after = migration['before'], migration['after']
+    if set(before) != set(after) or {k for k in before if before[k] != after[k]} != {'collab/runner.py'}:
+        raise StopRun('Runtime migration may update only collab/runner.py')
+    if any(protected_hashes(p) != after for p in (root, Path(state['worktree']))):
+        raise StopRun('Runtime migration fingerprints do not match both checkouts')
+    return after
+
+
 def validate_plan(plan, worktree, project=None):
     validate(plan, PLAN)
     ids = [r["id"] for r in plan["requirements"]]
@@ -401,6 +457,9 @@ class CLI:
         self.lease_fd = lease_fd
         self.env = self.project.environment(worktree)
         self.execution_approval = execution_approval
+        self.runtime = operating_policy(options)
+        if self.runtime:
+            self.env['COLLAB_OPERATING_STATE'] = str(run_dir / 'state.json')
         self.deadline = (time.monotonic() + options["wall_timeout"]
                          if options["wall_timeout"] is not None else float("inf"))
 
@@ -410,7 +469,10 @@ class CLI:
                       reported_subtotal_usd=execution.reported_total(self.run_dir),
                       cost_note='Reported subtotal excludes unreported and in-flight costs; unknown is not zero.',
                       message='계획 작업이 계속 진행 중입니다. 시간·비용 상한으로 중단하지 않습니다. 필요하면 ./collab.sh stop으로 중단할 수 있습니다.')
-        if self.project.data.get('continuation_watch'):
+        if self.runtime.get('notifications_only'):
+            notice['kind'] = 'progress_only'
+            notice['message'] = '사용자 승인으로 시간·회차 한도 없이 계속합니다. 진행 상황을 보고하며 중단 요청은 계속 유효합니다.'
+        elif self.project.data.get('continuation_watch'):
             notice['kind'] = 'continuation_required'
             notice['message'] = '장시간 작업입니다. 현재 상황을 사용자에게 알리고 속행 여부를 물으세요. 현재 호출은 완료할 수 있지만 답변 전 다음 단계는 시작하지 않습니다.'
             pending = continuation_question(self.run_dir)
@@ -446,6 +508,8 @@ class CLI:
             execution.verify_confirmation(approved, approved.get('sha256') if approved else None)
         except ValueError as exc:
             raise NeedsUser(str(exc)) from exc
+        if approved['limits'] != self.options:
+            raise NeedsUser('Runtime options differ from the confirmed execution proposal')
         watch = self.project.data.get('planning_watch')
         if watch != approved.get('planning_watch'):
             raise NeedsUser('Planning notification policy requires matching execution confirmation')
@@ -615,7 +679,7 @@ class CLI:
                 command, env = prepare_check(self.project, self.worktree, plan['validation_checks'], command, sub, criteria)
                 code = execute(command["argv"], cwd=command["cwd"], env=env, prompt="",
                                stdout=sub / "stdout.log", stderr=sub / "stderr.log",
-                               timeout=min(command["timeout"], self.timeout("test_timeout")),
+                               timeout=None if self.runtime.get('unlimited_checks') else min(command["timeout"], self.timeout("test_timeout")),
                                stop_file=self.run_dir / "STOP", lease_fd=self.lease_fd)
                 numerical = numeric_result(sub, criteria) if code == 0 else []
                 passed = code == 0 and all(c['passed'] for c in numerical)
@@ -683,6 +747,9 @@ class Workflow:
                    "previous_code_review": self.s.get("code_review"), "check_results": self.s.get("tests")}
         context["previous_controller_feedback"] = self.s.get("controller_feedback")
         context['task_classification'] = optimization.classification(self.s['options'])
+        runtime = operating_policy(self.s['options'])
+        if runtime:
+            context['operator_confirmed_operating_policy'] = runtime
         if stage in ('plan_review', 'code_review'):
             context['source_access'] = (
                 'Use MCP server collab_source tools read_file, list_directory, search_file for independent '
@@ -698,7 +765,15 @@ class Workflow:
                                     for name in ('AGENTS.md', 'CLAUDE.md', 'collab/WORKFLOW.md')
                                     if (self.worktree / name).is_file()}
         context['protection_policy'] = {k: self.project.data[k] for k in ('protected_paths', 'test_patterns', 'research_paths')}
-        return (instructions[stage] + "\nRead AGENTS.md. This controller owns handoff/status records; do not edit HANDOFF.md. "
+        runtime_instruction = (
+            '\nThe operator-confirmed operating policy supersedes historical time/round limits only: '
+            '200-second acceptance, 240-second generation, 300-second checks and implementation-attempt caps '
+            'are no longer acceptance or pause conditions. Record elapsed times, but do not stop or weaken '
+            'validation to meet a runtime target. Thirty-minute notices are informational under the latest '
+            'actual user instruction. All scientific criteria, required tests, independent review, protection '
+            'rules and substantive research/plan-approval gates remain in force. Do not re-ask about these '
+            'already-authorized runtime/round changes.\n' if runtime else '')
+        return (instructions[stage] + runtime_instruction + "\nRead AGENTS.md. This controller owns handoff/status records; do not edit HANDOFF.md. "
                 "Use ./collab.sh check <id> for validation, including in plan steps. "
                 "Declare exact existing test paths and reasons in test_changes; otherwise they are immutable. "
                 "For any physical/statistical assumption change set research_change=true and specify research_validation "
@@ -842,7 +917,7 @@ class Workflow:
                 self.check_worktree()
                 phase = self.s["phase"]
                 if phase == "plan":
-                    if self.s["plan_round"] >= self.s["options"]["max_plan_rounds"]:
+                    if round_limit_reached(self.s['options'], 'max_plan_rounds', self.s['plan_round']):
                         self.ask("controller", phase, [{"question": "계획 검토 반복 한도에 도달했습니다. 범위를 조정할까요, 추가 검토를 진행할까요?", "reason": "두 모델이 아직 합의하지 않았습니다. REPORT.md에 양측 의견이 있습니다.", "options": ["범위 또는 기준 조정", "검토 횟수를 늘려 계속", "작업 종료"]}])
                     plan = self.call("claude", phase, PLAN)
                     self.s["plan"] = plan
@@ -880,7 +955,7 @@ class Workflow:
                     if (self.project.data['require_plan_approval'] or self.s['plan']['research_change'] or self.s['plan']['test_changes']) and (
                             self.s.get('user_plan_approval') != execution.canonical_hash(self.s['plan'])):
                         raise NeedsUser('Actual user plan approval is required before implementation')
-                    if self.s["code_round"] >= self.s["options"]["max_code_rounds"]:
+                    if round_limit_reached(self.s['options'], 'max_code_rounds', self.s['code_round']):
                         self.ask("controller", phase, [{"question": "구현 검토 반복 한도에 도달했습니다. 추가 수정 방향을 결정해 주세요.", "reason": "검증 또는 리뷰에 미해결 사항이 있습니다. REPORT.md를 확인해 주세요.", "options": ["범위 또는 기준 조정", "수정 횟수를 늘려 계속", "작업 종료"]}])
                     self.s["report"] = self.call("claude", phase, REPORT)
                     self.s["code_round"] += 1
@@ -1089,7 +1164,9 @@ def write_report(folder, state):
     if watch:
         lines += [f"계획·계획 검토: 호출/무출력/전체 시간에 의한 강제 중단 없음. {watch['notify_interval']}초마다 상태 알림. 비용 기록 유지.", ""]
     continuation = state.get('config', {}).get('continuation_watch')
-    if continuation:
+    if operating_policy(state.get('options', {})).get('notifications_only'):
+        lines += ['사용자 승인 운영 정책: 검사·계획·구현 회차 상한 없음. 장시간 알림은 보고용이며 시간만으로 중단하지 않음. 과학 기준·필수 검사·보호 정책·독립 검토 유지.', '']
+    elif continuation:
         lines += [f"모든 모델 단계: {continuation['notify_interval']}초마다 진행 상황과 속행 여부 확인. 답변 전 다음 단계 시작 금지.", '']
     notice_path = folder / 'latest-notification.json'
     if notice_path.exists():
@@ -1252,6 +1329,7 @@ def cli_check(root, ids, targets):
     """Run configured checks: default IDs are required checks; targets need one target check."""
     try:
         project = Project.load(root)
+        runtime, stop_file = confirmed_check_policy(root)
     except ConfigError as exc:
         print(f"collab: {exc}", file=sys.stderr)
         return 2
@@ -1297,7 +1375,8 @@ def cli_check(root, ids, targets):
             command, env = prepare_check(project, root, requests, command, sub)
             code = execute(command["argv"], cwd=command["cwd"], env=env, prompt="",
                            stdout=sub / "stdout.log", stderr=sub / "stderr.log",
-                           timeout=min(command["timeout"], remaining))
+                           timeout=None if runtime.get('unlimited_checks') else min(command["timeout"], remaining),
+                           stop_file=stop_file)
         except subprocess.TimeoutExpired:
             print(f"[{command['id']}] 시간 초과 — 로그: {sub}", file=sys.stderr)
             _print_check_tails(sub)
@@ -1365,6 +1444,10 @@ def main(argv=None):
     proceed.add_argument('run_id', nargs='?', default='latest')
     proceed.add_argument('--request-id', required=True)
     proceed.add_argument('--answer-file', type=Path, required=True)
+    runtime = commands.add_parser('operating-policy', help='Apply an explicitly authorized runtime-only controller amendment; never starts a model')
+    runtime.add_argument('run_id')
+    runtime.add_argument('--authority-file', type=Path, required=True)
+    runtime.add_argument('--migration-file', type=Path, required=True)
     for name in ["status", "report", "questions", "stop"]:
         command = commands.add_parser(name)
         command.add_argument("run_id", nargs="?", default="latest")
@@ -1374,6 +1457,42 @@ def main(argv=None):
     commands.add_parser("doctor", help="Diagnose configuration and prerequisites")
     args = parser.parse_args(argv)
     try:
+        if args.command == 'operating-policy':
+            with lock(ROOT):
+                folder, state = find_run(ROOT, args.run_id)
+                if state.get('active_call') or state['status'] == 'running':
+                    raise StopRun('Stop the active controller before changing operating policy')
+                authority = json.loads(args.authority_file.read_text())
+                runtime = operating_policy({'operating_policy': authority})
+                if not runtime:
+                    raise StopRun('An explicit actual user instruction is required')
+                after = validate_runtime_migration(ROOT, state, json.loads(args.migration_file.read_text()))
+                project = Project(ROOT, state['config'])
+                if project.sha256 != state['config_sha256']:
+                    raise StopRun('Configuration drift cannot be accepted by a runtime amendment')
+                policy.check_protections(ROOT, Path(state['worktree']), state, project)
+                previous = state.get('execution_approval') or state.get('execution_proposal')
+                overrides = {k: previous[k] for k in ('models', 'max_cost_usd', 'allow_unknown_cost', 'allow_unverified_codex_model')}
+                options = dict(state['options'], operating_policy=runtime)
+                proposal = execution.proposal(project, options, overrides)
+                if previous['models'] != proposal['models'] or previous['cli'] != proposal['cli']:
+                    raise StopRun('Runtime amendment cannot change models or CLI identity')
+                if (folder / 'before-operating-policy-state.json').exists():
+                    raise StopRun('An operating-policy backup already exists; do not overwrite its history')
+                (Path(state['worktree']) / '.collab').mkdir(parents=True, exist_ok=True)
+                save(folder / 'before-operating-policy-state.json', state)
+                state['protected'] = after
+                state['options'] = options
+                state['execution_proposal'] = proposal
+                state.pop('execution_approval', None)
+                state.setdefault('decision_history', []).append({'operating_policy': runtime,
+                    'authority_file': str(args.authority_file), 'migration_file': str(args.migration_file)})
+                execution_question(state)
+                save(folder / 'state.json', state)
+                save(Path(state['worktree']) / '.collab/operating-policy-link.json', {'state_path': str(folder / 'state.json')})
+                write_report(folder, state)
+                print(json.dumps(proposal, ensure_ascii=False, indent=2))
+            return 0
         if args.command == 'continue':
             folder, state = find_run(ROOT, args.run_id)
             pending = continuation_question(folder)

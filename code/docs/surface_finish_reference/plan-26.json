@@ -1,0 +1,521 @@
+{
+  "ready": true,
+  "summary": "## §0 목적·확정 기준(사용자 답변 09·10·12·14·최신 범위; 변경 없음)\n각 승자 셀 (d,c) ∈ {3,5}×{c0..c3}의 실제 grafted 출력 W_c(`_packed_contract.winner_code`, corner-c Escape 직후 matchable code)를 실행 가능한 변환으로 보통 surface-code 패치 O_c로 마무리하고, 승자 결정 전에 고정된 위쪽 이웃 N_T와 선언된 비파괴 논리 ZZ merge/split(IF-3)을 네 승자 모두에서 같은 외부 연산으로 수행한다. 보호: 최종 코드·변환·접합 창 모두 정적 모델과 명시 현상론 모델에서 정확 논리 X/Z 거리 ≥15; P3 게이트 수준 증거 별도. dcolor별 완성 외곽 (W_d,H_d) 동일, 원점·지지·내부 회로는 승자별. 접합 실패는 설계 거부, 준비 수용은 기존 규칙만, 접합 postselection 없음, N_T reset·재준비·이동 없음, T 생성 회계 분리. **사용자 답변 14(2026-11-05)**: 현상론 ≥15 인증의 최종 시간 경계는 시험 하네스에서만 최종 코드 syndrome까지 이상적으로 닫고 그 가정을 명시한다(생산·디코더 입력·내부 경계·준비 수용·새 postselection에는 넣지 않음). 구현 시작 승인(답변 12)은 유지되며 본 계획은 그 범위 + 답변 14 안에 있다.\n\n## §1 입력 계약(R1; Codex F1 반영: g_c signed 상수)\n- W_c: D_G(d3 226, d5 229), T_G, A_G, bbox(D_G), `corner_type(c)`.\n- **H_esc**: 기존 `escape_output_record(d,c)`를 **지지집합·기록 후보 추출기**로 재사용(code1a 타일·논리 쌍·참조 R 준비 → Escape 본체 → W_c 위 S_act, k_act, extra 생성자의 pauli·body_records·input_tile_records). 이 함수와 `_solve_ps`·`output_extraction`은 위상을 추적하지 않으므로 부호 상수는 주지 않는다.\n- **신규 signed 어댑터(`_surface_finish.py`)**: 각 extra 생성자 g_c에 대해 관계 g_c = (−1)^{b ⊕ a·r}(r = 입력 타일 기록 + 본체 기록 벡터, a = 계수, b = 상수)을 완성: b는 하네스 없는 code1 접두사 회로에서 signed `has_flow(1 → (−1)^b g_c, measurements = r 집합)`로 결정하고 반대 부호 flow가 실패함을 독립 검사; `TableauSimulator` 2 seed 샘플의 기록 패리티와 g_c 기대값으로 교차 확인. d3는 extra 없음(S_act = S_tile)을 같은 어댑터로 확인. 생산 Π_c에서는 r의 입력 타일 기록을 compiler `open_flows`의 실제 최신 기록 a(W_c 타일)와 본체 기록으로 사상해 변환 tracker를 signed로 초기화.\n- H_conv(변환 전용 Choi; S_act + signed 기록으로 준비)와 H_esc 구분 기록. 연결 경로 R15 검사(DEM 결정성, 무노이즈 0, 논리 주입 flip, syndrome 검출, a offset·삭제·재초기화 거부) + 분기 인증서(모든 허용 분기의 관계식).\n- 음성 fixture: 부호만 반전한 toy(k_tile=2 코드에서 본체가 Z형 추가 안정자를 −1로 고정) → 어댑터가 b=1을 내고 b=0 flow 거부; 입력 타일 기록이 비자명한 분기(입력 타일 측정값 랜덤 분기 2^k 전수)에서 g_c 값 관계 성립; 하네스 뒤바뀜 거부; 외부 얽힘·유형 불일치 거부. Y 프록시 라벨 분리, 상류 T 충실도 미인증.\n\n## §2 변환 가족·공동 치수·묶음 선택(R2; F3 반영: 구간 증인 전파)\n- T_c(e,o) 36 × REG 20(`reg` 미수정 호출) × r_conv ∈ {2,15} = 1440/승자; 치수 (15+e_u,15+e_v) ∈ {15,16,17}² 목적함수 순; N_T는 치수에서만 결정.\n- 묶음 B(d,(W,H)) = {c ↦ (변환, 정규화, seam)}; 묶음 adopted ⇔ 네 승자 체인 전부 인증(§4 항등, §5 C_pre·C_full ≥15, §6 실행·decoder_complete, §8 계측기, 점유).\n- **구간 증인의 체인 제거 규칙(F3)**: 구간 창(단일 세그먼트)에서 검증된 <15 증인 w는 그대로 체인 제거 근거가 아니다. 제거는 (i) w의 오류 위치(slice·Pauli)와 측정 flip을 실제 연결 몸체(C_pre 또는 C_full 전체 회로)의 같은 명령에 사상하고 재주입해 **전체 창의 검출기가 모두 침묵하고 대상 관측량이 뒤집힘**을 확인한 경우(transfer_verified; 가중치는 보존)에만 허용. 사상 실패·후속 라운드 검출·관측량 미반전이면 w는 screening 정보로만 기록하고 체인은 unresolved로 유지(최소성 판정에 failed로 쓰지 않음). Stage-1 p1–p3는 보조 조건으로 기록만. fixture: \"구간에서는 미검출이지만 다음 라운드에서 검출되는 데이터+측정 flip 오류\"가 체인을 제거하지 않고 치수를 failed로 만들지 않음; 진짜 전파되는 증인(공간적 논리 오류)은 제거됨.\n- 탐색 순서: 치수마다 승자별 (1) 변환 후보 구간 창 → transfer_verified 증인만 제거, (2) 생존 × 정규화 후보 동일 규칙, (3) 생존 체인을 (라운드, 피크 활성) 순으로 C_pre → seam 전수 → C_full 평가, 첫 전부 합격에서 종료. 치수 상태 failed(모든 체인 검증 실패)/unresolved/adopted; 최소성은 더 작은 모든 치수가 failed일 때만, 아니면 minimality_undetermined. 음성 n1–n4(치수 불일치, 다른 원점 허용, N_T 사후 이동, unresolved→failed 위조).\n\n## §3 N_T 고정 기하·시간 사상(F4 반영)\n- N_T = `rect_code(0,14,v_N,v_N+14,'A','standard')`, v_N = 16+e_v*(d); gap_c ∈ {1..1+e_v*}. 생산 회로에서 t=0(IC 시작)부터 6층 라운드(RX/RZ, CX×4 [1j,1,−1,−1j], MX/MZ)를 TICK 층 단위로 블록 스트림에 병합(층 수가 다른 블록 구간에는 N_T 층을 그대로 이어 붙이고 블록만 idle; 부분 라운드 허용).\n- **시간 사상 객체 TimeMap(d,c)**: 각 생산 경계(B_prep, B_conv, 병합 시작)에서 N_T의 (완료 라운드 수, 현재 층 위상 φ ∈ {0..5}, 미완료 측정 기록 목록, 누적 대기 층 수 = 이전 실패 시도(t1/t2 폐기)의 층 수 포함)를 기록. 재시도 시 N_T 라운드는 재시작·반올림하지 않고 이어진다. fixture: B_prep에서 φ≠0인 경우 N_T 라운드가 재시작·반올림되지 않음(기록 인덱스 연속·검출기 쌍 연속); 실패 시도 뒤 성공 시 누적 대기와 N_T 검출기 연속성 유지(지속성).\n- 증명 회로에서만 R_N Choi 준비를 t=0에 둔다.\n\n## §4 이상 인증 도구(R3; 변경 없음)\n항등 인증(변환·정규화·유지; identity만 채택, G_tool(i)–(vii)); IF-3 계측기 인증(보정 후 tracked 군 = ⟨Z_RP Z̄_P, Z_RN Z̄_N, X_RP X_RN X̄_P X̄_N, (−1)^m Z_RP Z_RN⟩, S(R_P R_N)=1); 분기 인증서·오류 응답 분리.\n\n## §5 현상론 창 `_pheno_window.py`(R4; 사용자 답변 14·F2·F4 반영)\n- 모델 P2 = 활성 데이터 slice당 X/Z_ERROR(p) + 모든 몸체 측정 flip(p). P1 = 정적.\n- **시간 경계(답변 14)**: 창 끝 = 마지막 노이즈 라운드 후 **시험 하네스의 이상 종단 닫기**: (i) 최종 코드(O_c; C_full은 O_c와 N_T 각각)의 모든 타일을 무노이즈 MPP로 측정해 마지막 노이즈 라운드 기록과 비교하는 종단 검출기, (ii) 참조 논리 MPP(X_R X̄, Z_R Z̄; C_full은 O1–O4). 인증 가정 명시: \"종단에서 잔여 데이터 syndrome은 이상적으로 관측된다(생산에서는 후속 유지 라운드가 이를 담당)\". 이 MPP는 생산 회로·디코더 입력·내부 경계(B_prep, B_conv)·준비 수용·postselection에 넣지 않는다. 종단 논리 관측량과 syndrome 닫기는 역할·signed 기록 사상을 구분해 기록.\n- **독립 fixture(F2)**: 3×3 창에서 마지막 slice의 X_q(출력 Z̄와 반가환) + 그 Z syndrome 측정 flip 조합: 논리-only 종단에서는 가중치 2 미검출 논리 flip, syndrome 닫기 종단에서는 종단 검출기 발화 → 두 규약의 차이를 숨기지 않고 보고. 인증값은 syndrome 닫기 규약(사용자 선택)으로 판정하고 논리-only 규약의 값은 정보로 함께 보고.\n- 시작 경계: t=0 N_T Choi 준비 + TimeMap의 실제 층 수(부분 라운드·누적 대기 포함)만큼 노이즈 메모리; 블록 S_act(signed) 준비는 B_prep(선언 경계). 합성 규칙: 내부 하네스 없음.\n- 거리 경로 (a)/(b)/(c), 상태 exact/certified_ge15/failed/unresolved, 재주입(Pauli·측정 flip), g_c 부호 toy, B_conv 횡단·초기 N_T 오류 검출 fixture: plan-25와 동일.\n\n## §6 실제 스케줄 회로·층 스케줄러·디코딩(R5; TimeMap 추가)\nplan-25 §6 유지(충돌 없는 층 스케줄러·기본 노이즈 적용 성공 fixture, 세 경계, construction_unavailable, 준비 마스크 판정 A/B·(r) 비채택·policy_adopted, 디코더 d1–d4, sampler API, t1–t4, 주입 표, P3). 추가: `SurfaceFinishSampler`는 TimeMap을 산출·검증하고(N_T 기록 연속성, 재시도 누적), 재시도 reset은 블록에만 적용.\n\n## §7 정규화(R9; 변경 없음)\nGROW_E → BR_E(4 방향 × 6 case 일반식 표, δ 규칙, 384 도메인 → D1 → D2) → CUT(원점 유지) → RECOLOUR 선택; post-ALIGN/MOVE 제외; 축소 fixture 4×6행.\n\n## §8 IF-3(R8; 종단 규약 반영)\n계측기·R_seam·typed seam 전수·D1·P1(M_c)·m 유도·C_split: plan-25와 동일. C_pre/C_full 관측량 O1 = Z_RP Z̄_P, O2 = Z_RN Z̄_N, O3 = X_RP X_RN X̄_P X̄_N, O4 = 종단 MPP(Z_RP Z_RN) ⊕ m_corrected; 종단은 §5 규약(O_c·N_T 타일 syndrome 닫기 + 참조 MPP). 음성 대조 8종 유지.\n\n## §9 원장·아티팩트·완료\n원장은 §6 층 일정 + TimeMap(부분 라운드·누적 대기 포함)에서 계산. 아티팩트에 endpoint_assumption(규약·두 값), signed_extra_generators(b·a·r·검사), witness_transfer_log, time_maps 추가. 완료식: plan-25와 동일.\n\n## 단계\nS0 입력 계약(signed g_c 어댑터) → S1 현상론 창(종단 규약·fixture) → S2 변환·항등(c0 d3) → S3 전 셀 구간 창·치수 표 → S4 회로·층 스케줄러·TimeMap·준비 마스크 감사 → S5 출력 성질 → S6 정규화 → S7 IF-3·디코딩(c0 d3) → S8 묶음 탐색(증인 전송 검증 포함)·C_pre/C_full·주입 표 → S9 원장 → S10 아티팩트·문서·회귀.",
+  "requirements": [
+    {
+      "id": "R1",
+      "requirement": "변환 입력 계약 `_surface_finish.py`(§1): H_esc = `escape_output_record` 지지·기록 후보 추출; 신규 signed 어댑터로 g_c = (−1)^{b⊕a·r} 완성(b는 signed has_flow, 반대 부호 거부, 2 seed 교차), 입력 타일 기록 포함 생산 기록 사상; H_conv 구분; 연결 경로 R15 검사·분기 인증서; D_G/T_G/A_G/bbox; corner_type; Y 프록시 라벨.",
+      "acceptance": "`surface_finish_input_contract_mismatch_count==0`: 8셀 S_act·g_c (b,a,r) == 저장, 반대 부호 flow 실패, 부호 반전 toy에서 b=1, 비자명 입력 기록 분기 전수 일치, d3 extra 없음, H_conv 준비군 == signed S_act, 연결 경로 R15 검사, 하네스 뒤바뀜 거부, 유형 표, 음성 3종."
+    },
+    {
+      "id": "R2",
+      "requirement": "변환 가족·공동 치수·묶음 선택(§2): 1440/승자, 치수 9개 목적함수 순, 묶음 정의, 구간 증인 전송 검증(transfer_verified만 제거, 그 외 screening·unresolved 유지), 체인 평가 순서, 치수 상태·최소성 규칙, bundle_search_log·witness_transfer_log, 점유, 음성 n1–n4.",
+      "acceptance": "`surface_finish_certificate_tool_mismatch_count` 항목에 포함(R3): 후보 수 공식, 탐색 결정성, 증인 전송 fixture(다음 라운드 검출되는 데이터+측정 flip 오류는 제거하지 않고 치수를 failed로 만들지 않음; 공간 논리 오류는 전송 검증 후 제거), 치수 상태 유도, n1–n4."
+    },
+    {
+      "id": "R3",
+      "requirement": "이상 항등 인증(§4; 변환·정규화·유지에만): CssState+flow_generators+signed has_flow, C/S(R) m1=m2=m3, identity만 채택, Ȳ 부호, 분기 인증서·k≤12 전수·오류 응답 분리, G_tool(i)–(vii).",
+      "acceptance": "`surface_finish_certificate_tool_mismatch_count==0`: H→non_identity_unitary, M(Z)→information_loss, CE2→output_mismatch, 복원→identity, tool_failure 3종, Ȳ 부호 거부, 분기 toy 전수, 오류 응답 toy, R2 항목."
+    },
+    {
+      "id": "R4",
+      "requirement": "현상론 창 `_pheno_window.py`(§5): P2 모델, 종단 규약 = 시험 하네스 이상 코드 syndrome 닫기 + 참조 MPP(생산·디코더·내부 경계 미적용, 가정 명시), 논리-only 규약 값 병행 보고, 시작 경계(t=0 N_T + TimeMap 층 수, B_prep 선언 경계), 합성 규칙, 경로 (a)/(b)/(c), 상태 4종, 재주입, g_c 부호, 횝단·초기 N_T 오류 대조.",
+      "acceptance": "`pheno_window_tool_mismatch_count==0`: H d=1, 2×2 전수=BFS=Stim=2, 측정 flip toy, 분해 하한 toy, 거리 5 L≤5≤U, 재주입 양·음성, 상한만 불합격, g_c toy, 합성 fixture(내부 MPP 0), **종단 규약 fixture: 마지막 slice X_q + Z syndrome flip이 논리-only 종단에서 가중치 2 미검출 논리, syndrome 닫기 종단에서 종단 검출기 발화; 종단 MPP가 생산 회로·디코더 DEM에 없음**, TimeMap 층 수 == 생산 일정, B_conv 횝단·초기 N_T 오류 검출."
+    },
+    {
+      "id": "R5",
+      "requirement": "실제 스케줄 회로·층 스케줄러·세 경계·TimeMap·P3 `_surface_finish_circuit.py` + 디코딩 `_surface_finish_decode.py`(§3·§6): 충돌 없는 층, 기본 노이즈 모델 적용 성공, N_T 층 병합(부분 라운드, 재시작·반올림 없음), TimeMap(완료 라운드·층 위상·미완료 기록·누적 재시도 대기), 종단 MPP 없음, 세 경계, gen 왕복, construction_unavailable, 준비 마스크 판정 A/B·(r) 비채택·policy_adopted, 디코더 d1–d4, 독립 정답, sampler API, t1–t4, N_T 지속성, 주입 표, P3 표; 기존 sampler 미수정.",
+      "acceptance": "`surface_finish_circuit_tool_mismatch_count==0`(층 스케줄러 fixture, chunk.verify, 종단 MPP 부재, 세 경계, mpp_end 대조, 음성 6종, DEM 사영, 주입 표, P3 표, gen 왕복, **TimeMap fixture: B_prep 층 위상 φ≠0에서 N_T 기록·검출기 연속, 실패 시도 후 성공 시 누적 대기·연속성 유지, 재시작 회로 거부**) 및 `surface_finish_decode_tool_mismatch_count==0`(판정 A/B, (r) 비채택, 동결 == from_task, 버려진 기전 0 + 음성, 독립 정답, 참조 유출 거부, N_T 지속성 + 음성 2종, frame 손계산, 인덱스 사상)."
+    },
+    {
+      "id": "R6",
+      "requirement": "아티팩트·문서·회귀 `_surface_finish_artifacts.py`(§9): 인벤토리·fingerprint·판정식·digest; preparation_mask_contract, branch_certificates, rot_case_tables, common_size_table, bundle_search_log, witness_transfer_log, instrument_certificates, endpoint_assumption(두 규약 값), signed_extra_generators, time_maps, coverage; 기존 35 지표 보존.",
+      "acceptance": "`surface_finish_artifact_verify_mismatch_count==0`: 재생성 == 저장, 위조 거부 6종(판정 바꾸기, 치수 불일치 adopted, (r) 존재 policy_adopted, 미해결 complete_scoped, unresolved→failed 최소성, 논리-only 값으로 인증 표기), 금지 라벨. research_validation 45개 0."
+    },
+    {
+      "id": "R7",
+      "requirement": "출력 패치 성질 `_surface_finish_output.py`: 실제 안정자·기록 부호, k=1, 논리 프레임, 경계, 유지 idle chunk, 판독 호환, 치수 == (W_d,H_d).",
+      "acceptance": "`surface_finish_output_property_mismatch_count==0`: 3×3·5×5 fixture, 음성 4종, 유형 표, idle chunk 구조."
+    },
+    {
+      "id": "R8",
+      "requirement": "IF-3 `_surface_finish_interface.py`(§3·§8): N_T 기하·TimeMap 일정, typed seam 전수·D1·P1(M_c), 계측기 인증, m 유도·분기 인증서, C_split, C_pre/C_full(§5 종단 규약)·O1–O4, 음성 8종, 커버리지.",
+      "acceptance": "`surface_finish_interface_tool_mismatch_count==0`: 3×3 두 패치 gap 1·2 toy m·보정·계측기 군, seam≠ZZ, X̄X̄ 병합·추가 Z̄·보정 누락 거부, colouring k≠1, N_T 이동 거부, postselection 거부, 분기 전수, O1–O4·준비 시 Z_RPZ_RN 미측정, C_full 종단이 O_c·N_T syndrome 닫기 포함."
+    },
+    {
+      "id": "R9",
+      "requirement": "정규화 `_surface_finish_normalise.py`(§7): GROW_E, BR_E 일반화, CUT(원점 유지), RECOLOUR; post-ALIGN/MOVE 제외; 4 방향 × 6 case, δ 규칙, D0/D1/D2, 384 도메인, 단계별 인증, 점유 거부.",
+      "acceptance": "`surface_finish_normalisation_tool_mismatch_count==0`: 축소 fixture 3×7 N/S·7×3 W/E 각 6행, 15×15 검산, 제외 조합, δ 규칙, RECOLOUR 2×3, 후보 수 384, 점유 거부, CUT 원점 유지, 음성 4종."
+    },
+    {
+      "id": "R10",
+      "requirement": "리소스 원장 `_surface_finish_resources.py`(§9): 층 일정 + TimeMap 입력, E_fin/E_peak/N_T/seam, 피크 활성·재사용·라운드·부분 라운드·누적 대기·활성 큐빗-라운드·재시도, 기준선 449/485/510, 이중 계산 없음.",
+      "acceptance": "`surface_finish_resource_ledger_mismatch_count==0`: 3×3 toy 원장(층 일정·부분 라운드), 정체성, 기준선 449, 일정→원장 결정성, 재시도 누적 대기·N_T 별도 계상."
+    }
+  ],
+  "steps": [
+    "S0 입력 계약(signed g_c 어댑터)(R1). 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_test.py`.",
+    "S1 현상론 창(종단 규약·합성)(R4). 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_pheno_window_test.py`.",
+    "S2 변환 가족·항등 인증·점유(R2·R3), c0 d3. 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_test.py`.",
+    "S3 전 셀 변환 구간 창·치수 표: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_run_test.py` (`::test_cell[...]`).",
+    "S4 회로·층 스케줄러·TimeMap·세 경계·P3·준비 마스크 감사(R5). 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_circuit_test.py`.",
+    "S5 출력 성질(R7). 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_output_test.py`.",
+    "S6 정규화(R9), c1 d3부터. 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_normalise_test.py`.",
+    "S7 IF-3 계측기·typed seam·디코딩·N_T, c0 d3(R5·R8). 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_interface_test.py --target code/src/cultiv/_construction/_surface_finish_decode_test.py`.",
+    "S8 묶음 탐색(증인 전송 검증 포함)·C_pre/C_full·주입 표·준비 계약: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_run_test.py` (`::test_bundle[...]`, `::test_connected_window[...]`, `::test_preparation_mask[...]`).",
+    "S9 리소스 원장(R10). 검증: `./collab.sh check pytest-packing --target code/src/cultiv/_surface_finish_resources_test.py`.",
+    "S10 아티팩트·문서·회귀(R6): `./collab.sh check pytest-packing --target code/src/cultiv/_surface_finish_artifacts_test.py`; 기존 7개: `./collab.sh check pytest --target code/src/cultiv/_decoding/_shared_qubit_sampler_test.py --target code/src/cultiv/_decoding/_lifetime_sampler_test.py --target code/src/cultiv/_lifetime_cost_test.py --target code/src/cultiv/make_lifetime_plot_test.py --target code/src/cultiv/_ic_packing_test.py --target code/src/cultiv/_construction/_inset_tip_interface_test.py --target code/src/cultiv/_phase1_artifacts_test.py`; 최종: `./collab.sh check pytest-packing` 에 validation_checks의 14개 대상을 각각 `--target <경로>`로 지정해 한 호출."
+  ],
+  "validation_checks": [
+    {
+      "id": "pytest",
+      "targets": [
+        "code/src/cultiv/_decoding/_shared_qubit_sampler_test.py",
+        "code/src/cultiv/_decoding/_lifetime_sampler_test.py",
+        "code/src/cultiv/_lifetime_cost_test.py",
+        "code/src/cultiv/make_lifetime_plot_test.py",
+        "code/src/cultiv/_ic_packing_test.py",
+        "code/src/cultiv/_construction/_inset_tip_interface_test.py",
+        "code/src/cultiv/_phase1_artifacts_test.py"
+      ]
+    },
+    {
+      "id": "pytest-packing",
+      "targets": [
+        "code/src/cultiv/_patch_packing_test.py",
+        "code/src/cultiv/_construction/_common_interface_gate_test.py",
+        "code/src/cultiv/_packing_artifacts_test.py",
+        "code/src/cultiv/_construction/_packed_normalisation_test.py",
+        "code/src/cultiv/_stage1_artifacts_test.py",
+        "code/src/cultiv/_construction/_surface_finish_test.py",
+        "code/src/cultiv/_construction/_pheno_window_test.py",
+        "code/src/cultiv/_construction/_surface_finish_circuit_test.py",
+        "code/src/cultiv/_construction/_surface_finish_output_test.py",
+        "code/src/cultiv/_construction/_surface_finish_normalise_test.py",
+        "code/src/cultiv/_construction/_surface_finish_interface_test.py",
+        "code/src/cultiv/_construction/_surface_finish_decode_test.py",
+        "code/src/cultiv/_surface_finish_resources_test.py",
+        "code/src/cultiv/_surface_finish_artifacts_test.py"
+      ]
+    }
+  ],
+  "risks": [
+    "d3 Stage-1에서 REG 가족은 데이터 오류 창에서 15 미만 증인(rect c0 15/12)을 보였다. 본 가족도 ≥15를 못 넘으면 치수 상태 failed/unresolved로 정직 보고되며 완료가 아니다.",
+    "구간 증인의 전송 검증이 실패하면 체인이 unresolved로 남아 연결 창 평가 수가 커지고 치수·최소성이 미확정으로 남을 수 있다(계산 비용 실측 기록).",
+    "준비 마스크 (r) 분류 시 policy_adopted 불가; 증거 표 제시 후 사용자 결정 전까지 부분.",
+    "exchanged 승자는 ROT 작업공간(추가 공간 제안) 필요; N 방향은 점유 필터로 제거; BR_E 단계 거리<15면 변형 실패.",
+    "종단 syndrome 닫기 규약은 시험 하네스의 선언 가정이며 생산에서는 후속 유지 라운드가 그 역할을 한다; 논리-only 규약의 저가중 증인은 숨기지 않고 병행 보고한다. B_prep 선언 경계도 가정이며 연결 주입 표·P3로 보완.",
+    "비-graphlike 창의 분해 하한 L<15는 unresolved; 유한 거리는 논리 오류 0을 보장하지 않음; 상류 T·E2E·T 충실도 미인증; gen chunk NotImplementedError → construction_unavailable; fingerprint 미수정."
+  ],
+  "test_changes": [],
+  "research_change": true,
+  "research_validation": [
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_input_contract_mismatch_count",
+      "baseline_source": "결정적 동일성: 8셀 S_act·g_c (b,a,r) == 저장, 반대 부호 flow 실패, 부호 반전 toy b=1, 비자명 입력 기록 분기 전수, H_conv == signed S_act, R15 검사, 하네스 뒤바뀜 거부, 유형 표, 음성 3종",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_certificate_tool_mismatch_count",
+      "baseline_source": "결정적 동일성: 분류 fixture 4종·tool_failure 3종·Ȳ 부호·분기 전수·오류 응답·후보 수·탐색 결정성·증인 전송 fixture(비전파/전파)·치수 상태·n1–n4",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "pheno_window_tool_mismatch_count",
+      "baseline_source": "결정적 동일성: H d=1, 2×2 전수=BFS=Stim=2, 측정 flip toy, 분해 하한 toy, 거리 5 L≤5≤U, 재주입 양·음성, 상한만 불합격, g_c toy, 합성 fixture, 종단 규약 fixture(논리-only 가중치 2 vs syndrome 닫기 검출; 생산·DEM 미포함), TimeMap 층 수, 횝단·초기 N_T 오류 검출",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_circuit_tool_mismatch_count",
+      "baseline_source": "결정적 동일성: 층 스케줄러 fixture, chunk.verify, 종단 MPP 부재, 세 경계, mpp_end 대조, 음성 6종, DEM 사영, 주입 표, P3 표, gen 왕복, TimeMap fixture(층 위상 연속·재시도 누적·재시작 거부)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_decode_tool_mismatch_count",
+      "baseline_source": "결정적 동일성: 판정 A o/r/u, 판정 B B1/B2/B3, (r) 비채택, 동결 == from_task, 버려진 기전 0 + 음성, 독립 정답, 참조 유출 거부, N_T 지속성 + 음성 2종, frame 손계산, 인덱스 사상",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_output_property_mismatch_count",
+      "baseline_source": "결정적 동일성: 3×3·5×5 fixture, 음성 4종, 유형 표, idle chunk 구조",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_normalisation_tool_mismatch_count",
+      "baseline_source": "결정적 동일성: 3×7 N/S·7×3 W/E 각 6행, 15×15 검산, 제외 조합, δ 규칙, RECOLOUR 2×3, 후보 수 384, 점유 거부, CUT 원점 유지, 음성 4종",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_interface_tool_mismatch_count",
+      "baseline_source": "결정적 동일성: 3×3 두 패치 gap 1·2 m·보정·계측기 군, seam≠ZZ, X̄X̄·추가 Z̄·보정 누락 거부, colouring k≠1, N_T 이동 거부, postselection 거부, 분기 전수, O1–O4·Z_RPZ_RN 미측정, C_full 종단 syndrome 닫기",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_resource_ledger_mismatch_count",
+      "baseline_source": "결정적 동일성: 3×3 toy 원장(층 일정·부분 라운드), 정체성, 기준선 449, 일정→원장 결정성, 재시도 누적 대기·N_T 별도 계상",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_artifact_verify_mismatch_count",
+      "baseline_source": "결정적 동일성: 재생성 == 저장, 위조 거부 6종, 금지 라벨, digest",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_baseline_reconfirmation_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_stage_set_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_candidate_minimality_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_code_compatibility_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "common_interface_gate_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_common_interface_gate_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_artifact_verify_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_packing_artifacts_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_output_contract_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_channel_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_transition_tool_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_transfer_diagnostic_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_physical_realisation_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_artifact_verify_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_stage1_artifacts_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_logical_error_hidden_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_logical_error_hidden_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_logical_error_hidden_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_logical_error_hidden_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "boundary_error_visibility_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "boundary_error_visibility_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "e2e_flow_response_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "e2e_flow_response_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "suffix_record_reference_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "suffix_record_reference_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "escape_outside_support_frame_change_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "escape_outside_support_frame_change_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "decoder_dem_projection_mismatch_terms_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "decoder_dem_projection_mismatch_terms_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_layer_alignment_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_activated_set_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_postselection_rule_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_record_consistency_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_store_roundtrip_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "fig15_cost_integral_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_cost_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_packing_geometry_mismatch_count",
+      "baseline_source": "기존 지표 보존(_ic_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_packing_resource_count_mismatch_count",
+      "baseline_source": "기존 지표 보존(_ic_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "tip_interface_search_selfcheck_mismatch_count",
+      "baseline_source": "기존 지표 보존(_inset_tip_interface_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    }
+  ],
+  "feedback_response": "## 사용자 답변 14(2026-11-05) 반영\n현상론 ≥15 인증의 최종 시간 경계를 시험 하네스에서만 최종 코드 syndrome까지 이상적으로 닫는 규약으로 확정했습니다(§5). 이 종단 MPP는 생산 회로·디코더 입력·내부 경계(B_prep, B_conv)·준비 수용·새 postselection에 넣지 않으며, 인증 가정(\"종단 잔여 syndrome은 이상 관측; 생산에서는 후속 유지 라운드 담당\")을 아티팩트·문서에 명시합니다. 종단 논리·참조 관측량과 syndrome 닫기는 역할과 signed 기록 사상을 구분합니다. 검토가 요청한 마지막 데이터 오류 + syndrome 측정 flip fixture를 추가해 두 규약의 차이를 숨기지 않고 보고하며, 논리-only 규약의 값도 정보로 병행 기록합니다. 답변 12의 구현 시작 승인 범위(전 8셀, dcolor별 동일 완성 치수·비공통 원점, 고정 이웃 연산, T 보존, ≥15, 추가 샷 폐기 없음, 기존 모델·설정) 안에 있습니다.\n\n## Codex 검토(plan-25) F1–F4\n- **F1(major, 수용)**: `extra_generator_records`(`_packed_realisation.py:788–796`)·`_solve_ps`(1244–1274)·`output_extraction`의 `_sym` 변환은 위상을 추적하지 않으므로 부호 상수를 주지 않습니다. 기존 함수는 지지집합·기록 후보 추출기로만 재사용하고, 신규 signed 어댑터에서 g_c = (−1)^{b ⊕ a·r}의 b를 하네스 없는 code1 접두사 회로의 signed `has_flow`로 결정하며 반대 부호 flow가 실패함을 독립 검사하고 2 seed 샘플로 교차 확인합니다. 입력 타일 기록을 포함해 생산 기록(`open_flows` a·본체 기록)으로 사상하고, 부호만 반전한 toy와 비자명 입력 기록 분기 전수 fixture를 추가했습니다. 랭크 일치는 signed 인증이 아님을 명시했습니다.\n- **F2(major, 수용; 사용자 결정으로 해소)**: 위 §5 규약과 fixture로 반영했습니다.\n- **F3(major, 수용)**: `p2_state`·`p3_static`·`propagation`(`_packed_normalisation.py:588–622, 848–874`)은 종단 syndrome이나 후속 검출기 응답을 검사하지 않으므로 측정 flip으로 숨긴 잔여 syndrome을 배제하지 못합니다. 구간 증인으로 체인을 제거하려면 증인의 오류 위치·측정 flip을 실제 연결 몸체의 같은 명령에 사상·재주입해 전체 창의 검출기 침묵과 대상 관측량 반전을 확인(transfer_verified)해야 하며, 그 외는 screening 정보로만 두고 체인을 unresolved로 유지해 최소성 판정에 쓰지 않습니다. \"구간에서는 미검출이지만 다음 라운드에서 검출되는 데이터+측정 flip 오류\"가 체인 제거·failed 판정을 일으키지 않는 fixture를 넣었습니다. p1–p3는 보조 기록입니다.\n- **F4(minor, 수용)**: N_T 대기를 정수 라운드 대신 TimeMap(완료 라운드, 층 위상 φ, 미완료 측정 기록, 누적 재시도 대기 층 수)으로 표현하고, 층 단위 병합에서 부분 라운드를 허용하며 B_prep에서 재시작·반올림하지 않습니다. 재시도 뒤 성공 시 N_T 기록·검출기 연속성과 누적 대기를 검사하는 fixture를 R5에, 부분 라운드·누적 대기를 원장에 반영하는 fixture를 R10에 추가했습니다.\n\n## 보존\n사용자 답변 09·10·12·14의 기준, 공동 치수·비공통 원점, 고정 외부 연결 A, 접합 postselection 없음, N_T 불변, 준비 마스크 판정 A/B·(r) 비채택, 계측기 인증 분리, 4 방향 ROT 표, 층 스케줄러, 45 지표.\n\n## 이견\n없습니다. 구현 승인이 아니며 Codex 독립 검토 후 기존 시작 승인 범위 내이면 `resume --implement` 게이트로 진행합니다.",
+  "open_questions": []
+}

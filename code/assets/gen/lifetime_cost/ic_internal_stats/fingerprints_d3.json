@@ -1,0 +1,3598 @@
+{
+ "cells": {
+  "p0": {
+   "cert": {
+    "packed": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       19
+      ],
+      [
+       20
+      ],
+      [
+       21
+      ],
+      [
+       22
+      ],
+      [
+       23
+      ],
+      [
+       24
+      ],
+      [
+       25
+      ],
+      [
+       26
+      ],
+      [
+       27
+      ],
+      [
+       5,
+       6,
+       28
+      ],
+      [
+       32
+      ],
+      [
+       33
+      ],
+      [
+       28,
+       34
+      ],
+      [
+       35
+      ],
+      [
+       36
+      ],
+      [
+       37
+      ],
+      [
+       12,
+       13,
+       29
+      ],
+      [
+       38
+      ],
+      [
+       39
+      ],
+      [
+       29,
+       40
+      ],
+      [
+       41
+      ],
+      [
+       42
+      ],
+      [
+       43
+      ],
+      [
+       19,
+       20,
+       30
+      ],
+      [
+       44
+      ],
+      [
+       45
+      ],
+      [
+       30,
+       46
+      ],
+      [
+       47
+      ],
+      [
+       48
+      ],
+      [
+       49
+      ],
+      [
+       26,
+       27,
+       31
+      ],
+      [
+       50
+      ],
+      [
+       51
+      ],
+      [
+       31,
+       52
+      ],
+      [
+       53
+      ],
+      [
+       54
+      ],
+      [
+       55
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       29,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       30,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       31,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single0": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single1": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single2": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single3": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    }
+   },
+   "cert_sha256": {
+    "packed": "af4b287974ee81d05a15675c4cc72ee7dfa1095f01b8a988aac617255f50a31f",
+    "single0": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single1": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single2": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single3": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85"
+   },
+   "harness": {
+    "packed": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       29,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       30,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       31,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single0": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single1": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single2": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single3": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    }
+   },
+   "harness_sha256": {
+    "packed": "5ef108899c29e768236956de676809dacc06ba030c70d9af935903a434af6bf0",
+    "single0": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single1": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single2": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single3": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f"
+   },
+   "noise": 0.0001,
+   "preconditions": {
+    "C0_rows": {
+     "noiseless/IC0": true,
+     "noiseless/IC1": true,
+     "noiseless/IC2": true,
+     "noiseless/IC3": true,
+     "noisy/IC0": true,
+     "noisy/IC1": true,
+     "noisy/IC2": true,
+     "noisy/IC3": true
+    },
+    "C1": {
+     "padding_activation": 0,
+     "violations": {}
+    },
+    "C2": {
+     "cross_ic_mechanisms": 0,
+     "mismatch_terms": 0,
+     "noiseless_detectors_fired": 0,
+     "noiseless_deterministic": true
+    },
+    "end_mpp": {
+     "end_mpp": 0,
+     "mpp_total": 0
+    },
+    "masks": {
+     "0": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "1": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "2": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "3": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     }
+    },
+    "production_path": {
+     "equal": true,
+     "key": [
+      3,
+      1,
+      3,
+      0
+     ],
+     "shots": 256,
+     "stored_text_equal": true
+    },
+    "round_trip": {
+     "packed": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single0": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single1": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single2": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single3": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     }
+    },
+    "spectator_basis": "C0 (exact projection identity) and C1 (disjoint supports)",
+    "spectator_ledger": {
+     "packed.non_ic_idle_noise": 69700,
+     "packed.other_ic_annotation": 192,
+     "packed.other_ic_op": 8052,
+     "single.non_ic_idle_noise": 71996
+    }
+   },
+   "streams": {
+    "packed": {
+     "file": "stim_streams/d3_p0_packed.stim.gz",
+     "n_detectors": 56,
+     "n_measurements": 56,
+     "num_qubits": 485,
+     "sha256": "7ffec2e8e78aeac6b399cdcab65e7e0f9fef89b10d2c526f69d5d61d93c8dbd0"
+    },
+    "single0": {
+     "file": "stim_streams/d3_p0_single0.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "be6e19678b2473fda249c0f0015de0020aa89705c0f5fe9e270f860ef427c90d"
+    },
+    "single1": {
+     "file": "stim_streams/d3_p0_single1.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "973311108e84867b98f51d0b86f3a090ae87ff1db74ac3c5e4c03234b3aadff9"
+    },
+    "single2": {
+     "file": "stim_streams/d3_p0_single2.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "1645d3a473665f733023b69bf1ecc49e05b193c3d5b5fbd553020895a3a4e1f4"
+    },
+    "single3": {
+     "file": "stim_streams/d3_p0_single3.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "b8a063ad53e5824eb6deb24970f29f3d32c4583869f7792586d1c86079f96313"
+    }
+   }
+  },
+  "p1": {
+   "cert": {
+    "packed": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       19
+      ],
+      [
+       20
+      ],
+      [
+       21
+      ],
+      [
+       22
+      ],
+      [
+       23
+      ],
+      [
+       24
+      ],
+      [
+       25
+      ],
+      [
+       26
+      ],
+      [
+       27
+      ],
+      [
+       5,
+       6,
+       28
+      ],
+      [
+       32
+      ],
+      [
+       33
+      ],
+      [
+       28,
+       34
+      ],
+      [
+       35
+      ],
+      [
+       36
+      ],
+      [
+       37
+      ],
+      [
+       12,
+       13,
+       29
+      ],
+      [
+       38
+      ],
+      [
+       39
+      ],
+      [
+       29,
+       40
+      ],
+      [
+       41
+      ],
+      [
+       42
+      ],
+      [
+       43
+      ],
+      [
+       19,
+       20,
+       30
+      ],
+      [
+       44
+      ],
+      [
+       45
+      ],
+      [
+       30,
+       46
+      ],
+      [
+       47
+      ],
+      [
+       48
+      ],
+      [
+       49
+      ],
+      [
+       26,
+       27,
+       31
+      ],
+      [
+       50
+      ],
+      [
+       51
+      ],
+      [
+       31,
+       52
+      ],
+      [
+       53
+      ],
+      [
+       54
+      ],
+      [
+       55
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       29,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       30,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       31,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single0": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single1": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single2": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single3": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    }
+   },
+   "cert_sha256": {
+    "packed": "af4b287974ee81d05a15675c4cc72ee7dfa1095f01b8a988aac617255f50a31f",
+    "single0": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single1": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single2": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single3": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85"
+   },
+   "harness": {
+    "packed": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       29,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       30,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       31,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single0": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single1": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single2": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single3": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    }
+   },
+   "harness_sha256": {
+    "packed": "5ef108899c29e768236956de676809dacc06ba030c70d9af935903a434af6bf0",
+    "single0": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single1": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single2": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single3": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f"
+   },
+   "noise": 0.0005,
+   "preconditions": {
+    "C0_rows": {
+     "noiseless/IC0": true,
+     "noiseless/IC1": true,
+     "noiseless/IC2": true,
+     "noiseless/IC3": true,
+     "noisy/IC0": true,
+     "noisy/IC1": true,
+     "noisy/IC2": true,
+     "noisy/IC3": true
+    },
+    "C1": {
+     "padding_activation": 0,
+     "violations": {}
+    },
+    "C2": {
+     "cross_ic_mechanisms": 0,
+     "mismatch_terms": 0,
+     "noiseless_detectors_fired": 0,
+     "noiseless_deterministic": true
+    },
+    "end_mpp": {
+     "end_mpp": 0,
+     "mpp_total": 0
+    },
+    "masks": {
+     "0": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "1": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "2": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "3": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     }
+    },
+    "production_path": {
+     "equal": true,
+     "key": [
+      3,
+      1,
+      3,
+      1
+     ],
+     "shots": 256,
+     "stored_text_equal": true
+    },
+    "round_trip": {
+     "packed": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single0": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single1": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single2": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single3": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     }
+    },
+    "spectator_basis": "C0 (exact projection identity) and C1 (disjoint supports)",
+    "spectator_ledger": {
+     "packed.non_ic_idle_noise": 69700,
+     "packed.other_ic_annotation": 192,
+     "packed.other_ic_op": 8052,
+     "single.non_ic_idle_noise": 71996
+    }
+   },
+   "streams": {
+    "packed": {
+     "file": "stim_streams/d3_p1_packed.stim.gz",
+     "n_detectors": 56,
+     "n_measurements": 56,
+     "num_qubits": 485,
+     "sha256": "a0c76c13c4f6ce73878e48963ccf941dec65dfd067f78ea9c4b069818429c077"
+    },
+    "single0": {
+     "file": "stim_streams/d3_p1_single0.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "3c263cbbd835c0fe913ad39ad2507726e05867762dcb9b36caabd41f52d18365"
+    },
+    "single1": {
+     "file": "stim_streams/d3_p1_single1.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "3f18fefe28e5dab51c536a8f7439e970163a03622f9b7b8c60fe007015067774"
+    },
+    "single2": {
+     "file": "stim_streams/d3_p1_single2.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "933bffb8621e0d0e9e07290ff5d39ba14590775b3a8e074dce9cd62646c7b3f6"
+    },
+    "single3": {
+     "file": "stim_streams/d3_p1_single3.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "0fd2c39c4197f26fce7cf532ad2350cdf3859d6297a61cbb9f82f4cb0dbb97e8"
+    }
+   }
+  },
+  "p2": {
+   "cert": {
+    "packed": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ],
+      [
+       14
+      ],
+      [
+       15
+      ],
+      [
+       16
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       19
+      ],
+      [
+       20
+      ],
+      [
+       21
+      ],
+      [
+       22
+      ],
+      [
+       23
+      ],
+      [
+       24
+      ],
+      [
+       25
+      ],
+      [
+       26
+      ],
+      [
+       27
+      ],
+      [
+       5,
+       6,
+       28
+      ],
+      [
+       32
+      ],
+      [
+       33
+      ],
+      [
+       28,
+       34
+      ],
+      [
+       35
+      ],
+      [
+       36
+      ],
+      [
+       37
+      ],
+      [
+       12,
+       13,
+       29
+      ],
+      [
+       38
+      ],
+      [
+       39
+      ],
+      [
+       29,
+       40
+      ],
+      [
+       41
+      ],
+      [
+       42
+      ],
+      [
+       43
+      ],
+      [
+       19,
+       20,
+       30
+      ],
+      [
+       44
+      ],
+      [
+       45
+      ],
+      [
+       30,
+       46
+      ],
+      [
+       47
+      ],
+      [
+       48
+      ],
+      [
+       49
+      ],
+      [
+       26,
+       27,
+       31
+      ],
+      [
+       50
+      ],
+      [
+       51
+      ],
+      [
+       31,
+       52
+      ],
+      [
+       53
+      ],
+      [
+       54
+      ],
+      [
+       55
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       29,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       30,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       31,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single0": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single1": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single2": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single3": {
+     "A": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      [
+       5,
+       6,
+       7
+      ],
+      [
+       8
+      ],
+      [
+       9
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11
+      ],
+      [
+       12
+      ],
+      [
+       13
+      ]
+     ],
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    }
+   },
+   "cert_sha256": {
+    "packed": "af4b287974ee81d05a15675c4cc72ee7dfa1095f01b8a988aac617255f50a31f",
+    "single0": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single1": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single2": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85",
+    "single3": "b0834e732258a5d4e2b85c48779d1abc52d70519ec9d53fba3ab172a927fdf85"
+   },
+   "harness": {
+    "packed": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       28,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37
+      ],
+      [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       29,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43
+      ],
+      [
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       30,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ],
+      [
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       31,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single0": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single1": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single2": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    },
+    "single3": {
+     "masks": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "meas_positions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ]
+     ],
+     "postselection": "pass_c = no detector of mask_c fired (production _corner_pass OR rule)"
+    }
+   },
+   "harness_sha256": {
+    "packed": "5ef108899c29e768236956de676809dacc06ba030c70d9af935903a434af6bf0",
+    "single0": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single1": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single2": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f",
+    "single3": "1e9e679dd0489f460df1129c97661a061b672b75503c907c669e496c5948245f"
+   },
+   "noise": 0.001,
+   "preconditions": {
+    "C0_rows": {
+     "noiseless/IC0": true,
+     "noiseless/IC1": true,
+     "noiseless/IC2": true,
+     "noiseless/IC3": true,
+     "noisy/IC0": true,
+     "noisy/IC1": true,
+     "noisy/IC2": true,
+     "noisy/IC3": true
+    },
+    "C1": {
+     "padding_activation": 0,
+     "violations": {}
+    },
+    "C2": {
+     "cross_ic_mechanisms": 0,
+     "mismatch_terms": 0,
+     "noiseless_detectors_fired": 0,
+     "noiseless_deterministic": true
+    },
+    "end_mpp": {
+     "end_mpp": 0,
+     "mpp_total": 0
+    },
+    "masks": {
+     "0": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "1": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "2": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     },
+     "3": {
+      "certified_equals_production": true,
+      "meas_positions_equal_meas_global": true,
+      "production_equals_C1_owner": true,
+      "reference_all_detectors": true
+     }
+    },
+    "production_path": {
+     "equal": true,
+     "key": [
+      3,
+      1,
+      3,
+      2
+     ],
+     "shots": 256,
+     "stored_text_equal": true
+    },
+    "round_trip": {
+     "packed": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single0": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single1": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single2": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     },
+     "single3": {
+      "exact_equal": false,
+      "sampling_content_problems": [],
+      "text_fixpoint": true
+     }
+    },
+    "spectator_basis": "C0 (exact projection identity) and C1 (disjoint supports)",
+    "spectator_ledger": {
+     "packed.non_ic_idle_noise": 69700,
+     "packed.other_ic_annotation": 192,
+     "packed.other_ic_op": 8052,
+     "single.non_ic_idle_noise": 71996
+    }
+   },
+   "streams": {
+    "packed": {
+     "file": "stim_streams/d3_p2_packed.stim.gz",
+     "n_detectors": 56,
+     "n_measurements": 56,
+     "num_qubits": 485,
+     "sha256": "15956cb70fa9a0db08723b23edfe293a568d80b3742c40c0d4c279e701987bce"
+    },
+    "single0": {
+     "file": "stim_streams/d3_p2_single0.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "a6ea24f9e646867147db225e8a3e1021c2b058a8b2281f9e8727efa4efd11a91"
+    },
+    "single1": {
+     "file": "stim_streams/d3_p2_single1.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "2203eb5a73502366d91234fa55e1d0aae5e513b757d0b0623361bd5a517a8d6b"
+    },
+    "single2": {
+     "file": "stim_streams/d3_p2_single2.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "3f5592113f405a9515e1bcfcbcc9f2a1744d2c55f974f62645bd04b0f6b1d214"
+    },
+    "single3": {
+     "file": "stim_streams/d3_p2_single3.stim.gz",
+     "n_detectors": 14,
+     "n_measurements": 14,
+     "num_qubits": 454,
+     "sha256": "2c94b1b97800b3732a04bab08746dc71f13777ee1aa567dd78f5635ac3534ba9"
+    }
+   }
+  }
+ },
+ "cost": {
+  "C_per_attempt": 2344,
+  "activated_union_equals_supports": true,
+  "convention": "IC-only, end-of-block convention: K_c = sum over TICK blocks of the R / RX-ledger activated qubit count of IC c at the block end (qubit x TICK-block); C = sum_c K_c per packed attempt; all four ICs run to the end (failed ICs continue); not a device time, not an E2E cost",
+  "n_blocks": 42,
+  "reserved_site_blocks": 3528,
+  "reserved_sites": 84,
+  "rows": {
+   "0": {
+    "K": 586,
+    "activated_per_block": [
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "active": 15,
+    "final_activated": 15,
+    "ledgers_equal": true,
+    "n_blocks": 42,
+    "reserved": 21,
+    "single_equal": true,
+    "used_equals_support": true
+   },
+   "1": {
+    "K": 586,
+    "activated_per_block": [
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "active": 15,
+    "final_activated": 15,
+    "ledgers_equal": true,
+    "n_blocks": 42,
+    "reserved": 21,
+    "single_equal": true,
+    "used_equals_support": true
+   },
+   "2": {
+    "K": 586,
+    "activated_per_block": [
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "active": 15,
+    "final_activated": 15,
+    "ledgers_equal": true,
+    "n_blocks": 42,
+    "reserved": 21,
+    "single_equal": true,
+    "used_equals_support": true
+   },
+   "3": {
+    "K": 586,
+    "activated_per_block": [
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "active": 15,
+    "final_activated": 15,
+    "ledgers_equal": true,
+    "n_blocks": 42,
+    "reserved": 21,
+    "single_equal": true,
+    "used_equals_support": true
+   }
+  }
+ },
+ "dcolor": 3,
+ "problems": [],
+ "strip": {
+  "packed": {
+   "file": "stim_streams/d3_strip_packed.stim.gz",
+   "n_detectors": 56,
+   "n_measurements": 56,
+   "num_qubits": 485,
+   "sha256": "1b06c99b601b209c2ca2579f7a4aad8d5e1af42be03bf0458c39b2bac22a5553"
+  },
+  "single0": {
+   "file": "stim_streams/d3_strip_single0.stim.gz",
+   "n_detectors": 14,
+   "n_measurements": 14,
+   "num_qubits": 454,
+   "sha256": "9056d11b9fb91b45aa109a6dd769fbfc080d4063588414a168e29efe1e978437"
+  },
+  "single1": {
+   "file": "stim_streams/d3_strip_single1.stim.gz",
+   "n_detectors": 14,
+   "n_measurements": 14,
+   "num_qubits": 454,
+   "sha256": "61ec3f7f8bc9df2d38d6f14d369a07599f98c657afde4332f5c1b4bae896fda7"
+  },
+  "single2": {
+   "file": "stim_streams/d3_strip_single2.stim.gz",
+   "n_detectors": 14,
+   "n_measurements": 14,
+   "num_qubits": 454,
+   "sha256": "776bac64eed64f7b0f725449d0d23a0682d3a9162dd1248f5e7166a55242cbfa"
+  },
+  "single3": {
+   "file": "stim_streams/d3_strip_single3.stim.gz",
+   "n_detectors": 14,
+   "n_measurements": 14,
+   "num_qubits": 454,
+   "sha256": "7cd52acd48c792632b3d77057093eb9f1d1e03aa036df3ab70109b69584b4a8f"
+  }
+ },
+ "versions": {
+  "machine": "x86_64",
+  "numpy": "1.26.4",
+  "platform": "Linux-5.19.0-1010-nvidia-lowlatency-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "stim": "1.14.0"
+ }
+}

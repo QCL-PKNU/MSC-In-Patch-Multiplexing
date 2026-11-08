@@ -1,0 +1,96 @@
+{
+ "dcolor": 5,
+ "generated_at": "2026-11-08T20:27:39+0900",
+ "prereg_sha256": "25898776b714fdcaed7f8ff73b1583714047db7f9aa72087aee50c6f8a049421",
+ "rows": {
+  "packed": {
+   "all_pass_shots": 1024,
+   "dem_mechanisms": 0,
+   "detector_fires": 0,
+   "passes_per_ic": [
+    1024,
+    1024,
+    1024,
+    1024
+   ],
+   "shots": 1024,
+   "spawn_key": [
+    2,
+    5,
+    0,
+    0
+   ],
+   "stim_seed": 4131221783602691012,
+   "stream_sha256": "deac5678037b861fb10796a4cf8e8f898a55e84669883c8cbc17899f232ed432"
+  },
+  "single0": {
+   "all_pass_shots": 1024,
+   "dem_mechanisms": 0,
+   "detector_fires": 0,
+   "passes_per_ic": [
+    1024
+   ],
+   "shots": 1024,
+   "spawn_key": [
+    2,
+    5,
+    1,
+    0
+   ],
+   "stim_seed": 6779210708281689023,
+   "stream_sha256": "71e57134ff8b545cc846b17850ee4418955f2b2ab9c7372ab9192848d14ab2cf"
+  },
+  "single1": {
+   "all_pass_shots": 1024,
+   "dem_mechanisms": 0,
+   "detector_fires": 0,
+   "passes_per_ic": [
+    1024
+   ],
+   "shots": 1024,
+   "spawn_key": [
+    2,
+    5,
+    2,
+    0
+   ],
+   "stim_seed": 5024687072862429761,
+   "stream_sha256": "32846ad4d51f95727f62d1adaeb052483bbf95ce1b89db94f4c03badb01ae9bc"
+  },
+  "single2": {
+   "all_pass_shots": 1024,
+   "dem_mechanisms": 0,
+   "detector_fires": 0,
+   "passes_per_ic": [
+    1024
+   ],
+   "shots": 1024,
+   "spawn_key": [
+    2,
+    5,
+    3,
+    0
+   ],
+   "stim_seed": 7795554995596842854,
+   "stream_sha256": "d11d545c7b0bf3588a8efad6f88b8dc0511a017fd53cb3866b60341a989a3cfd"
+  },
+  "single3": {
+   "all_pass_shots": 1024,
+   "dem_mechanisms": 0,
+   "detector_fires": 0,
+   "passes_per_ic": [
+    1024
+   ],
+   "shots": 1024,
+   "spawn_key": [
+    2,
+    5,
+    4,
+    0
+   ],
+   "stim_seed": 2900038215092020638,
+   "stream_sha256": "0e4cbd39795fb2ccddd101ce07265a06b2a08b08b12e9bb6847900a6bf97b0e3"
+  }
+ },
+ "shots_total": 5120
+}

@@ -1,0 +1,151 @@
+{
+ "epochs": [
+  {
+   "basis": "sampling behaviour of the stored data is attested by byte-identical re-generation of every approved batch under the current code and environment, not by digest equality",
+   "config_sha256": "58adf840ac0bf8104c23cadf353d8ae4c4fead278201ce68b5a080397e75e3dc",
+   "full_replay": {
+    "batches": 910,
+    "bytes_mismatch": 0,
+    "detector_mismatch_shots": 0,
+    "pass_mismatch_shots": 0,
+    "shots": 9318400
+   },
+   "history": {
+    "5d30fc1f05b1ce9eab1625658bf8e190baa5d87dabc167ffb56f59b144628b6d": "pilot and all 18 analysis generations (every stored manifest); later edits before this attestation: dp_stats / ds_stats sparse display flags and render_tables text (module ce1e1c25...), then the integrity / provenance / shot-ledger changes of the code review; none of these edits changed a function of SAMPLING_FUNCTIONS other than the shot-ledger line of simulate",
+    "d828bea3d8a8dcb67cf424a3a4c39ebde10bf2c551cab842bc733f92ce0efbad": "registration (S5, preregistration.json); edits that followed touched only record_mapping_controls (R2 alias selection: records_before_detectors, mixed-ownership ordering, C1 record-partition categories)"
+   },
+   "module_sha256": "4f3b6c6223b345fb61600200f68626fb09bf73bbdcad40fbfa0c1589d804fcf9",
+   "note": "code review: execution identity, integrity and provenance attestation",
+   "preregistration_sha256": "25898776b714fdcaed7f8ff73b1583714047db7f9aa72087aee50c6f8a049421",
+   "recorded_at": "2026-11-08T21:09:44+0900",
+   "sampling_code_sha256": "12b0b8be5675aa3cb8874172babb131a867bcc64da8d35d8778efe564c10d2b8",
+   "sampling_functions": [
+    "seed_sequence",
+    "stim_seed",
+    "as_circuit",
+    "stream_text",
+    "simulate",
+    "pass_bits",
+    "guard_stream",
+    "guard_mapping",
+    "mapping_digest",
+    "run_stream",
+    "encode",
+    "decode",
+    "load_stream",
+    "batch_key"
+   ],
+   "stored_module_hashes": {
+    "5d30fc1f05b1ce9eab1625658bf8e190baa5d87dabc167ffb56f59b144628b6d": 910,
+    "d828bea3d8a8dcb67cf424a3a4c39ebde10bf2c551cab842bc733f92ce0efbad": 1
+   },
+   "versions": {
+    "machine": "x86_64",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.19.0-1010-nvidia-lowlatency-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "scipy": "1.17.1",
+    "stim": "1.14.0"
+   },
+   "zero_control_rerun_identical": true
+  },
+  {
+   "basis": "sampling behaviour of the stored data is attested by byte-identical re-generation of every approved batch under the current code and environment, not by digest equality",
+   "config_sha256": "58adf840ac0bf8104c23cadf353d8ae4c4fead278201ce68b5a080397e75e3dc",
+   "full_replay": {
+    "batches": 910,
+    "bytes_mismatch": 0,
+    "detector_mismatch_shots": 0,
+    "pass_mismatch_shots": 0,
+    "shots": 9318400
+   },
+   "history": {
+    "5d30fc1f05b1ce9eab1625658bf8e190baa5d87dabc167ffb56f59b144628b6d": "pilot and all 18 analysis generations (every stored manifest); later edits before this attestation: dp_stats / ds_stats sparse display flags and render_tables text (module ce1e1c25...), then the integrity / provenance / shot-ledger changes of code review 1 (module 4f3b6c62..., attested) and the write-path source check / interrupted-commit pre-verification of code review 2; none of these edits changed a function of SAMPLING_FUNCTIONS other than the shot-ledger line of simulate (behavioural equality is attested by full byte replay, not by digests)",
+    "d828bea3d8a8dcb67cf424a3a4c39ebde10bf2c551cab842bc733f92ce0efbad": "registration (S5, preregistration.json); edits that followed touched only record_mapping_controls (R2 alias selection: records_before_detectors, mixed-ownership ordering, C1 record-partition categories)"
+   },
+   "module_sha256": "23bb9534fa81d680143e1e884468a0c490d112bbb3fe3d2cee0b5e1c9e11ad57",
+   "note": "code review: execution identity, integrity and provenance attestation",
+   "preregistration_sha256": "25898776b714fdcaed7f8ff73b1583714047db7f9aa72087aee50c6f8a049421",
+   "recorded_at": "2026-11-08T21:42:55+0900",
+   "sampling_code_sha256": "12b0b8be5675aa3cb8874172babb131a867bcc64da8d35d8778efe564c10d2b8",
+   "sampling_functions": [
+    "seed_sequence",
+    "stim_seed",
+    "as_circuit",
+    "stream_text",
+    "simulate",
+    "pass_bits",
+    "guard_stream",
+    "guard_mapping",
+    "mapping_digest",
+    "run_stream",
+    "encode",
+    "decode",
+    "load_stream",
+    "batch_key"
+   ],
+   "stored_module_hashes": {
+    "5d30fc1f05b1ce9eab1625658bf8e190baa5d87dabc167ffb56f59b144628b6d": 910,
+    "d828bea3d8a8dcb67cf424a3a4c39ebde10bf2c551cab842bc733f92ce0efbad": 1
+   },
+   "versions": {
+    "machine": "x86_64",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.19.0-1010-nvidia-lowlatency-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "scipy": "1.17.1",
+    "stim": "1.14.0"
+   },
+   "zero_control_rerun_identical": true
+  },
+  {
+   "basis": "sampling behaviour of the stored data is attested by byte-identical re-generation of every approved batch under the current code and environment, not by digest equality",
+   "config_sha256": "58adf840ac0bf8104c23cadf353d8ae4c4fead278201ce68b5a080397e75e3dc",
+   "full_replay": {
+    "batches": 910,
+    "bytes_mismatch": 0,
+    "detector_mismatch_shots": 0,
+    "pass_mismatch_shots": 0,
+    "shots": 9318400
+   },
+   "history": {
+    "5d30fc1f05b1ce9eab1625658bf8e190baa5d87dabc167ffb56f59b144628b6d": "pilot and all 18 analysis generations (every stored manifest); later edits before this attestation: dp_stats / ds_stats sparse display flags and render_tables text (module ce1e1c25...), then the integrity / provenance / shot-ledger changes of code review 1 (module 4f3b6c62..., attested) and the write-path source check / interrupted-commit pre-verification of code review 2 (module 23bb9534..., attested) and the registered-source first-run rule of code review 3; none of these edits changed a function of SAMPLING_FUNCTIONS other than the shot-ledger line of simulate (behavioural equality is attested by full byte replay, not by digests)",
+    "d828bea3d8a8dcb67cf424a3a4c39ebde10bf2c551cab842bc733f92ce0efbad": "registration (S5, preregistration.json); edits that followed touched only record_mapping_controls (R2 alias selection: records_before_detectors, mixed-ownership ordering, C1 record-partition categories)"
+   },
+   "module_sha256": "7cfd25cada5a9c24697d2f2de18c58f9ed24ec2c0ee224c45123ef9e9bf6d866",
+   "note": "code review: execution identity, integrity and provenance attestation",
+   "preregistration_sha256": "25898776b714fdcaed7f8ff73b1583714047db7f9aa72087aee50c6f8a049421",
+   "recorded_at": "2026-11-08T22:11:52+0900",
+   "sampling_code_sha256": "12b0b8be5675aa3cb8874172babb131a867bcc64da8d35d8778efe564c10d2b8",
+   "sampling_functions": [
+    "seed_sequence",
+    "stim_seed",
+    "as_circuit",
+    "stream_text",
+    "simulate",
+    "pass_bits",
+    "guard_stream",
+    "guard_mapping",
+    "mapping_digest",
+    "run_stream",
+    "encode",
+    "decode",
+    "load_stream",
+    "batch_key"
+   ],
+   "stored_module_hashes": {
+    "5d30fc1f05b1ce9eab1625658bf8e190baa5d87dabc167ffb56f59b144628b6d": 910,
+    "d828bea3d8a8dcb67cf424a3a4c39ebde10bf2c551cab842bc733f92ce0efbad": 1
+   },
+   "versions": {
+    "machine": "x86_64",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.19.0-1010-nvidia-lowlatency-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "scipy": "1.17.1",
+    "stim": "1.14.0"
+   },
+   "zero_control_rerun_identical": true
+  }
+ ]
+}

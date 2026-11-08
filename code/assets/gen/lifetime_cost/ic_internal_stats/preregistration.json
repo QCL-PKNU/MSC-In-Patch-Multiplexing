@@ -1,0 +1,106 @@
+{
+ "module_sha256": "d828bea3d8a8dcb67cf424a3a4c39ebde10bf2c551cab842bc733f92ce0efbad",
+ "preregistration": {
+  "cost": "IC-only, end-of-block convention: K_c = sum over TICK blocks of the R / RX-ledger activated qubit count of IC c at the block end (qubit x TICK-block); C = sum_c K_c per packed attempt; all four ICs run to the end (failed ICs continue); not a device time, not an E2E cost",
+  "estimates": {
+   "D_P": "influence function incl. covariance, Wald",
+   "D_S": "variance sum, Wald (outside the family)",
+   "Delta_c": "Newcombe hybrid score",
+   "MDE": "Delta and delta only; z = Phi^-1(1 - 0.01/144), power 0.8; approximate; undefined at pi in {0,1}",
+   "delta_ij": "influence-function SE (denominator n), Wald 95%",
+   "intervals": "individual (not simultaneous); no equivalence test",
+   "phi": "undefined when the denominator is 0",
+   "pi_c, any_pass": "Wilson 95%",
+   "sparse": "display only (min 2x2 cell < 5)",
+   "zero_SE": "interval undefined"
+  },
+  "event": {
+   "label": "Clifford-substituted (unitary inject: S / S_DAG) model-circuit event of the B_open IC prefix; no quantitative relation to a physical T acceptance or fidelity is claimed",
+   "no_postselection_on": "B_read end MPP, observables, winner selection, early abort",
+   "packed": "production e2e_ic_instructions (B_open); pass_c = no detector of e2e_ic_det_per_corner[c] fired",
+   "single": "reference_open(paper_placement(d, c), noise_strength=p)['noisy']; pass = no detector fired"
+  },
+  "matrix": {
+   "analysis_shots_total": 9216000,
+   "batch_shots": 10240,
+   "batches_per_stream_per_seed": 10,
+   "construction": "dsurface=15 context, basis=Y, inject_style=unitary, r_growing=dcolor, r_end=5, skip_layer_optimization=True, uniform depolarising noise",
+   "dcolors": [
+    3,
+    5
+   ],
+   "noise": [
+    0.0001,
+    0.0005,
+    0.001
+   ],
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "shots_per_stream_per_seed": 102400,
+   "streams": [
+    "packed",
+    "single0",
+    "single1",
+    "single2",
+    "single3"
+   ]
+  },
+  "pilot": {
+   "aggregated": false,
+   "dcolors": [
+    3,
+    5
+   ],
+   "noise": 0.001,
+   "shots_per_attempt": 102400,
+   "shots_per_stream": 10240
+  },
+  "plan": "plan-04 (mutually reviewed, user-approved); internal d3 / d5 IC follow-up only",
+  "rng": {
+   "allowed_reuse": "replay of stored keys (not stored as data); namespace 7 on re-aggregation",
+   "entropy": 20261108,
+   "namespaces": {
+    "0": "analysis (d, p_index, seed, stream, batch, attempt)",
+    "1": "pilot (d, stream, batch, attempt)",
+    "2": "p=0 control (d, stream, attempt)",
+    "3": "verification fixtures (fixture_id, ...)",
+    "7": "conditional randomisation (d, p_index)"
+   },
+   "regeneration": "an excluded generation is preserved and the target is regenerated with attempt + 1",
+   "seed_sequence": "numpy SeedSequence(entropy, spawn_key=(ns, ...))",
+   "stim_seed": "generate_state(1, uint64)[0] & (2**63 - 1)",
+   "uniqueness": "keys and stim seeds unique over every stored generation (excluded included)"
+  },
+  "tests": {
+   "D_P": "two-sided; integer statistic |N_0000 n^3 - prod_c (n - k_c)|; conditional randomisation",
+   "Delta_c": "Fisher exact two-sided (scipy) on [[packed pass, fail], [single pass, fail]]",
+   "X2": "upper tail; integer statistic S = sum_{M_p>0} O_p^2 (L / M_p), M_p = prod_c (k_c or n - k_c), L = lcm M_p; conditional randomisation",
+   "alpha": 0.01,
+   "delta_ij": "Fisher exact two-sided (scipy) on the packed IC i x IC j 2x2 table (H0: OR = 1)",
+   "family": "per (d, p) cell: Delta_c x4, delta_ij x6, X2, D^P; 6 cells; seeds 0..2 pooled",
+   "family_size": 72,
+   "interpretation": "any flag stops interpretation and is reported to the user; non-rejection never implies independence or equivalence; flags are results, not acceptance conditions",
+   "procedure": "Holm FWER",
+   "randomisation": {
+    "B": 99999,
+    "H0": "four IC pass indicators mutually independent, shots i.i.d.",
+    "conditional_constant_label": "structural sufficient conditions only (X2: <= 1 non-constant column; D^P: some k_c = n or <= 1 non-constant column)",
+    "conditioning": "observed column sums k_c",
+    "constant_columns": "fixed at their value; the other columns are randomised",
+    "p_value": "(1 + #{T* >= T}) / (B + 1)",
+    "sampler": "sequential hypergeometric 16-pattern tables (numpy Generator.hypergeometric)"
+   }
+  },
+  "zero_control": {
+   "expectation": "DEM mechanisms 0, every shot passes",
+   "shots_per_stream": 1024,
+   "shots_total": 10240,
+   "streams": "strip_stochastic of every stream (noise channels and flip arguments removed)"
+  }
+ },
+ "registered_at": "2026-11-08T20:25:34+0900",
+ "sha256": "25898776b714fdcaed7f8ff73b1583714047db7f9aa72087aee50c6f8a049421"
+}

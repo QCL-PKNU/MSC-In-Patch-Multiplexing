@@ -1,0 +1,69 @@
+{
+  "approved": true,
+  "scope_preserved": true,
+  "summary": "내부 IC 마일스톤을 승인합니다. 남은 F1이 기존 R/RX 활성 원장 적용, 열린 출력 유지 fixture, 실제 tick별 대조로 해소됐습니다. 최신 컨트롤러 tests-05는 102 passed, 439.54초이며 신규 10개·보존 23개 지표 모두 0입니다. 승인은 고정 paper 배치와 선언 모델의 내부 마일스톤에 한정합니다. 외곽 초안의 과학적 수용이나 외곽 목표 완료를 승인하지 않습니다. 읽기 전용 검토 경과 약 30초이며 추가 검사는 실행하지 않았습니다.",
+  "coverage": [
+    {
+      "id": "I0",
+      "satisfied": true,
+      "evidence": "최신 기준 커밋 diff는 비어 있으며 신규 파일 목록을 확인했습니다. 기존 생산 소스·추적 테스트·보호 경로 변경이 없고, 외곽 40개 파일의 시작 해시 대조가 tests-05에서 통과했습니다. 외곽은 보류·미완료로 유지됩니다."
+    },
+    {
+      "id": "I1",
+      "satisfied": true,
+      "evidence": "_ic_internal_packing.py:238–345의 실제 컴파일·공통 인덱스 빌더와 1400–1463의 검증을 확인했습니다. paper 출력 동일성, 지역 인덱스 겹침 매핑, 실제 rec 제어 거부, 부분 배치, 겹침 및 비코너 Escape 거부가 통과했습니다."
+    },
+    {
+      "id": "I2",
+      "satisfied": true,
+      "evidence": "1051–1167,1603–1691에서 두 경계의 상세 실행 감사와 기존 R/RX 원장 대조를 수행합니다. 재생성 JSON의 B_open 최종 활성 수는 코너당 d3 15, d5 42이며 합집합은 60/168입니다. 열린 출력 fixture는 idle 구간에서도 활성 [2,2,2,2,2]를 유지합니다. 이전 F1이 해소됐습니다."
+    },
+    {
+      "id": "I3",
+      "satisfied": true,
+      "evidence": "662–702의 정확 투영 비교와 식별자·블록·a·b 행 저장을 확인했습니다. 테스트는 32개 투영 행과 구문 관계의 참조 일치를 검사합니다. 구문 오프셋은 기대 패리티와, 열린 observable 조각은 논리 인증과 구분됩니다."
+    },
+    {
+      "id": "I4",
+      "satisfied": true,
+      "evidence": "350–447의 자기 지지 B_read 참조, 고정 인자 B_open 참조와 독립 분할 검증을 유지합니다. 부분 교차 연산 거부, spectator 원장, 측정 수·TICK·판정 마스크·소유 완전성 검사가 최신 체크에서 통과했습니다."
+    },
+    {
+      "id": "I5",
+      "satisfied": true,
+      "evidence": "708–783의 구조 검사는 교차 gate/noise·기록 소유·패딩 활성·tick 중복을 확인합니다. MPP 중복 예외는 B_read 시험 경계로 제한되며, 내부 및 B_open 중복 MPP 음성 대조도 통과했습니다."
+    },
+    {
+      "id": "I6",
+      "satisfied": true,
+      "evidence": "810–852에서 같은 경계의 detector DEM을 확률 포함 다중집합으로 비교하고 무잡음 결정성을 확인합니다. 교차 기전과 투영 불일치 지표가 모두 0이며 결과는 진단으로 한정됩니다."
+    },
+    {
+      "id": "I7",
+      "satisfied": true,
+      "evidence": "462–475의 확률 요소 제거와 860–938의 전수 TICK×활성 위치×Pauli 주입 경로를 유지합니다. 자기 응답·다른 IC의 무응답·경계 frame·주입 적용·무주입 열 검사가 통과했고 응답 불일치 지표는 0입니다."
+    },
+    {
+      "id": "I8",
+      "satisfied": true,
+      "evidence": "_ic_internal_packing_test.py:215–239는 N1–N12 및 추가 N3b/N3c의 필수 검출기를 명시적으로 검사합니다. 물리 Pauli와 오류 주입의 역할 구분, 결과 반전·기록 변경·reset·loser-only 대조가 모두 통과했습니다."
+    },
+    {
+      "id": "I9",
+      "satisfied": true,
+      "evidence": "_ic_internal_packing.py:1170–1184는 guard를 C0/C1/C3와 패딩 비활성에서 유도하고 실패를 unresolved로 남깁니다. 최소성은 고정 지지의 F_support/F_rect에 한정되며 하드웨어 crosstalk 부재를 주장하지 않습니다."
+    },
+    {
+      "id": "I10",
+      "satisfied": true,
+      "evidence": "JSON·SVG 4개가 존재하며 두 JSON의 소스 해시는 현재 001d4870…와 일치합니다. 수정된 활성 계열과 진단 구분을 직접 확인했습니다. 1328–1357의 재유도·지문·SVG 검증 및 테스트의 위조 거부가 tests-05에서 통과했습니다."
+    },
+    {
+      "id": "I11",
+      "satisfied": true,
+      "evidence": "tests-05/00-pytest의 실제 결과는 102 passed와 보존 지표 23개 모두 0입니다. 기존 성공 샷 집계·승자 Escape 인계·오류 연속성·수명 원장 회귀를 유지했으며 기존 테스트 수정은 없습니다."
+    }
+  ],
+  "findings": [],
+  "open_questions": []
+}

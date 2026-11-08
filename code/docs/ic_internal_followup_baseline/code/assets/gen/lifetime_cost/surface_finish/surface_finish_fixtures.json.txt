@@ -1,0 +1,7500 @@
+{
+ "artifact": "surface_finish_fixtures",
+ "data": {
+  "adapter_toys": {
+   "external_entanglement": {
+    "entangled_outside": [
+     2
+    ],
+    "ok": true,
+    "pair_valid": false
+   },
+   "input_record_branches": {
+    "b": 0,
+    "branches": 4,
+    "nontrivial_branches": 3,
+    "ok": true,
+    "relation_holds_on": 4
+   },
+   "k_tile_2_toy": {
+    "b": 0,
+    "k_act": 1,
+    "k_tile": 2,
+    "n_extra": 1,
+    "ok": true
+   },
+   "ok": true,
+   "sign_flipped_toy": {
+    "b": 1,
+    "cross_check_label": "stim has_flow (256 randomized trials) and tableau seeds: cross-checks only",
+    "exact": "opposite_sign",
+    "has_flow_b": true,
+    "has_flow_cross_check_agrees": true,
+    "method": "exact_backward_propagation",
+    "ok": true,
+    "opposite_sign_rejected": true,
+    "tableau_cross": true,
+    "tableau_expectations": [
+     -1,
+     -1
+    ]
+   },
+   "type_table": {
+    "computed": {
+     "0": [
+      "A",
+      "standard"
+     ],
+     "1": [
+      "A",
+      "exchanged"
+     ],
+     "2": [
+      "B",
+      "exchanged"
+     ],
+     "3": [
+      "B",
+      "exchanged"
+     ]
+    },
+    "forged_rejected": true,
+    "ok": true
+   }
+  },
+  "bundle_negatives": {
+   "all_ok": true,
+   "n1_dimension_mismatch": {
+    "rejected": true
+   },
+   "n2_origins_differ_allowed": {
+    "allowed": true
+   },
+   "n3_neighbour_moved": {
+    "rejected": true
+   },
+   "n4_forged_minimality": {
+    "genuine": "minimality_undetermined",
+    "rejected": true
+   }
+  },
+  "certificate": {
+   "branch_toy": {
+    "certificate": {
+     "branches": 8,
+     "independent_outcomes": 3,
+     "nonzero_detector_parities": 0,
+     "nonzero_observable_parities": 0,
+     "ok": true
+    },
+    "forged_relation_fails_on": 4,
+    "ok": true
+   },
+   "error_response": {
+    "expected_tiles": 2,
+    "fired": [
+     0,
+     2
+    ],
+    "ok": true
+   },
+   "gate_fixtures": {
+    "all_ok": true,
+    "checks": {
+     "CE2_misdesignation": true,
+     "CE2_restoration": true,
+     "H": true,
+     "M_Z": true,
+     "R3_three_qubit_negative": true,
+     "R5_three_qubit_negative": true,
+     "R5_three_qubit_positive": true,
+     "b_detector_deleted": true,
+     "c_observable_X_deleted": true,
+     "dependent_observable": true,
+     "duplicate_detector": true,
+     "preparation_mpp_missing": true,
+     "propagation_CE2_then_restore": true,
+     "propagation_MZ_then_any": true,
+     "propagation_p3_violation": true,
+     "two_qubit_positive": true
+    }
+   },
+   "ok": true,
+   "y_sign": {
+    "flipped_rejected": true,
+    "has_flow": true,
+    "ok": true
+   }
+  },
+  "chunk_verify": {
+   "3x3": {
+    "n_flows": 16,
+    "n_layers": 6,
+    "ok": true,
+    "reason": null,
+    "verify_ok": true,
+    "wrong_flow_rejected": true
+   },
+   "5x5": {
+    "n_flows": 48,
+    "n_layers": 6,
+    "ok": true,
+    "reason": null,
+    "verify_ok": true,
+    "wrong_flow_rejected": true
+   }
+  },
+  "circuit_negatives": {
+   "colliding_layer": {
+    "rejected": true
+   },
+   "harness_records_detected": {
+    "production": 0,
+    "rejected": true,
+    "with_harness": 1
+   },
+   "ok": true,
+   "production_terminal_mpp": {
+    "count": 0,
+    "ok": true
+   },
+   "record_count_changed": {
+    "rejected": true
+   },
+   "restart_rejected": {
+    "rejected": true
+   },
+   "role_conflict": {
+    "rejected": true
+   },
+   "terminal_mpp_detected": {
+    "count": 1,
+    "rejected": true
+   }
+  },
+  "crossing": {
+   "crossing_error": {
+    "detector_labels": [
+     "body:s2:13",
+     "body:s2:14",
+     "body:s2:17"
+    ],
+    "detectors_fired": [
+     33,
+     34,
+     37
+    ],
+    "observables_flipped": [
+     2
+    ]
+   },
+   "early_neighbour_error": {
+    "detector_labels": [
+     "N_wait:s1:0",
+     "N_wait:s1:2"
+    ],
+    "detectors_fired": [
+     8,
+     10
+    ],
+    "observables_flipped": []
+   },
+   "ok": true
+  },
+  "decode": {
+   "audit": {
+    "audit_ok": true,
+    "clean": {
+     "counts": {
+      "matchable": 2
+     },
+     "dropped_new_region": 0,
+     "dropped_total": 0,
+     "n_mechanisms": 2
+    },
+    "d2_negative_rejected": true,
+    "d4_negative_rejected": true,
+    "ok": true,
+    "three_detector_mixed": {
+     "counts": {
+      "dropped_unknown_parts": 1
+     },
+     "dropped_new_region": 1,
+     "dropped_total": 1,
+     "n_mechanisms": 1
+    }
+   },
+   "b1_b4": {
+    "B1": {
+     "gate": false,
+     "good": true,
+     "idle_good": true,
+     "idle_op_rejected": true,
+     "neighbour_op_in_reset_layer": true,
+     "reset": false,
+     "rev": false,
+     "undeclared_op_in_reset_layer_rejected": true
+    },
+    "B4": {
+     "good": true,
+     "idle_good": true,
+     "rev": false
+    },
+    "ok": true
+   },
+   "frame": {
+    "O1_strip_records": [],
+    "gf2": {
+     "consistent": true,
+     "empty_set_solves": false,
+     "given_sites": [
+      [
+       2,
+       3
+      ]
+     ],
+     "given_sites_in_strip": true,
+     "given_sites_solve": true,
+     "n_equations": 12,
+     "n_strip": 3,
+     "rule": "H_Z(lx + S) in span{H_Z t: t X tile of P or N}"
+    },
+    "ok": true,
+    "strip_correction_records": [
+     42
+    ],
+    "strip_sites": [
+     [
+      2,
+      3
+     ]
+    ],
+    "x_logical_vertical": true
+   },
+   "independent_answer": {
+    "n_detectors": 20,
+    "ok": true,
+    "rows": [
+     {
+      "actual_flip": 1,
+      "detectors": 1,
+      "hand": 1,
+      "predicted": 1,
+      "qubit": [
+       0,
+       0
+      ]
+     },
+     {
+      "actual_flip": 0,
+      "detectors": 2,
+      "hand": 0,
+      "predicted": 0,
+      "qubit": [
+       0,
+       1
+      ]
+     },
+     {
+      "actual_flip": 0,
+      "detectors": 1,
+      "hand": 0,
+      "predicted": 0,
+      "qubit": [
+       0,
+       2
+      ]
+     },
+     {
+      "actual_flip": 1,
+      "detectors": 1,
+      "hand": 1,
+      "predicted": 1,
+      "qubit": [
+       1,
+       0
+      ]
+     },
+     {
+      "actual_flip": 0,
+      "detectors": 2,
+      "hand": 0,
+      "predicted": 0,
+      "qubit": [
+       1,
+       1
+      ]
+     },
+     {
+      "actual_flip": 0,
+      "detectors": 1,
+      "hand": 0,
+      "predicted": 0,
+      "qubit": [
+       1,
+       2
+      ]
+     },
+     {
+      "actual_flip": 1,
+      "detectors": 1,
+      "hand": 1,
+      "predicted": 1,
+      "qubit": [
+       2,
+       0
+      ]
+     },
+     {
+      "actual_flip": 0,
+      "detectors": 2,
+      "hand": 0,
+      "predicted": 0,
+      "qubit": [
+       2,
+       1
+      ]
+     },
+     {
+      "actual_flip": 0,
+      "detectors": 1,
+      "hand": 0,
+      "predicted": 0,
+      "qubit": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "judgements": {
+    "judgement_A": {
+     "classes": {
+      "0": "o",
+      "1": "r",
+      "2": "u"
+     },
+     "ok": true
+    },
+    "judgement_B": {
+     "B1": true,
+     "B1_negative_rejected": true,
+     "B2": true,
+     "B3_negative_count": 1,
+     "B3_prep_only": 0,
+     "ok": true
+    },
+    "ok": true,
+    "r_not_adopted": {
+     "ok": true,
+     "policy_cell": false
+    }
+   },
+   "ledger": {
+    "changed_probability_rejected": {
+     "ok": true
+    },
+    "component_clean": {
+     "ok": true
+    },
+    "component_tamper_rejected": {
+     "ok": true
+    },
+    "dropped_mechanism_rejected": {
+     "ok": true
+    },
+    "ok": true,
+    "positive": {
+     "accounting": true,
+     "classes_ok": true,
+     "logical_only": 1,
+     "ok": true
+    },
+    "undecomposable_rejected": {
+     "ok": true
+    }
+   },
+   "ok": true,
+   "pkeep": {
+    "conditional_history": {
+     "diagnostic_difference": true,
+     "ok": true,
+     "production": 0,
+     "production_U": 0,
+     "t0": 1
+    },
+    "f1_p3": {
+     "cancelling_pair": {
+      "detectors_fired": 0,
+      "observable_flipped": true,
+      "status": "upper_bound_reinjected",
+      "weight": 2
+     },
+     "conflicts": 1,
+     "ok": true,
+     "projected_claim_rejected": true,
+     "single_h": {
+      "detectors_fired": 1,
+      "observable_flipped": true,
+      "status": "not_an_upper_bound",
+      "weight": 1
+     }
+    },
+    "fixture_only_available": {
+     "cell_source_positive": true,
+     "fixture_source_available": false,
+     "load_audit_skipped_available": false,
+     "ok": true,
+     "t0_as_production_available": false,
+     "without_ledger_available": false
+    },
+    "inherited_undecomposable": {
+     "N0": 1,
+     "U": 1,
+     "available": false,
+     "certificate_tampered_rejected": true,
+     "inherited_skipped_rejected": true,
+     "load_audit_skip_rejected": true,
+     "n0_omitted_rejected": true,
+     "ok": true
+    },
+    "legacy": {
+     "accepted_shots": 488,
+     "different_rule_detected": true,
+     "ok": true,
+     "same_dem": true,
+     "same_postselection": true,
+     "same_predictions": true,
+     "seed": 0,
+     "shots": 512
+    },
+    "new_region_single_fault": {
+     "corrected": 107,
+     "logical_error": 0,
+     "n_new_detector_mechanisms": 107,
+     "ok": true
+    },
+    "ok": true,
+    "p2_colour": {
+     "A": [
+      1
+     ],
+     "A_nodes_kept": true,
+     "hidden_A_U": 3,
+     "hidden_A_all_nodes": false,
+     "ok": true,
+     "production_U": 0
+    },
+    "parallel_conflict": {
+     "boundary_alternative": {
+      "loser_status": "global",
+      "ok": true,
+      "read_failures": 0
+     },
+     "conflict_as_pass_rejected": true,
+     "from_dem_load_rejected": true,
+     "gcand_certificate_reuse_rejected": true,
+     "minimal": {
+      "U": 1,
+      "conflicts": 1,
+      "loser_status": "U",
+      "ok": true,
+      "reason": "parallel_obs_conflict:observable_unreachable"
+     },
+     "ok": true
+    },
+    "rgb": {
+     "coordinate_forgery_rejected": true,
+     "coordinates_deleted_U": 1,
+     "ok": true,
+     "own_only_U": 1,
+     "virtual_degree_zero": true,
+     "with_boundary_pair": "global"
+    },
+    "two_detector_logical": {
+     "edge": [
+      [
+       0,
+       1,
+       1,
+       0.05,
+       2.9444389791664403
+      ]
+     ],
+     "gap_forgery_rejected": true,
+     "ok": true,
+     "predicted": 1
+    }
+   },
+   "sampler": {
+    "ok": true,
+    "t1_new_region_mask_refused": {
+     "ok": true
+    },
+    "t3_restart_rejected": {
+     "ok": true
+    },
+    "t4_guard": {
+     "ok": true
+    },
+    "t4_matching_positive": {
+     "expected": 0,
+     "ok": true,
+     "pkeep_U": 0,
+     "predicted": 0
+    },
+    "t4_without_decoder_refused": {
+     "ok": true
+    }
+   }
+  },
+  "interface_branches": {
+   "branches": 1024,
+   "independent_outcomes": 10,
+   "nonzero_detector_parities": 0,
+   "nonzero_observable_parities": 0,
+   "ok": true
+  },
+  "interface_negatives": {
+   "all_rejected": true,
+   "colouring_mismatch": {
+    "k": 1,
+    "noncommuting": 8,
+    "rejected": true
+   },
+   "extra_zp": {
+    "entropy": 0,
+    "rejected": true
+   },
+   "m_sign_wrong": {
+    "branches": 1024,
+    "flipped_parity_one_on": 1024,
+    "rejected": true
+   },
+   "neighbour_moved": {
+    "rejected": true,
+    "same_allowed": true
+   },
+   "positive": {
+    "certificate_ok": true,
+    "m_formula_ok": true
+   },
+   "positive_ok": true,
+   "postselection": {
+    "rejected": true
+   },
+   "seam_product_not_zz": {
+    "rejected": true
+   },
+   "split_correction_omitted": {
+    "branches": 1024,
+    "genuine_nonzero_parities": 0,
+    "gf2_independent": {
+     "consistent": true,
+     "empty_set_solves": false,
+     "given_sites": [
+      [
+       1,
+       2
+      ]
+     ],
+     "given_sites_in_strip": true,
+     "given_sites_solve": true,
+     "n_equations": 6,
+     "n_strip": 2,
+     "rule": "H_Z(lx + S) in span{H_Z t: t X tile of P or N}"
+    },
+    "rejected": true,
+    "strip_records": [
+     20
+    ],
+    "tampered_nonzero_parities": 512
+   },
+   "xx_merge": {
+    "Z_RP_Z_RN": true,
+    "rejected": true
+   }
+  },
+  "normalisation": {
+   "checks": {
+    "certification": true,
+    "cut_origin": true,
+    "delta": true,
+    "domain": true,
+    "exclusions": true,
+    "k1_criterion": true,
+    "negatives": true,
+    "odd_axis": true,
+    "odd_semantics": true,
+    "recolour": true,
+    "rid_grammar": true,
+    "tables": true
+   },
+   "cut_origin": {
+    "final_rect": [
+     0,
+     2,
+     0,
+     2
+    ],
+    "ok": true,
+    "rid": "Nb|BR:sync,CCW,first|r2|keep",
+    "status": "constructed"
+   },
+   "cw_constructed": [],
+   "delta_rule": {
+    "Ea": {
+     "chosen": [],
+     "cuts": [
+      0,
+      2,
+      8,
+      13
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Eb": {
+     "chosen": [
+      -1
+     ],
+     "cuts": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ]
+     ],
+     "valid": true
+    },
+    "Ec": {
+     "chosen": [
+      -1
+     ],
+     "cuts": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ]
+     ],
+     "valid": true
+    },
+    "Ed": {
+     "chosen": [],
+     "cuts": [
+      0,
+      2,
+      10,
+      13
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Ee": {
+     "chosen": [],
+     "cuts": [
+      0,
+      2,
+      5,
+      13
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Na": {
+     "chosen": [],
+     "cuts": [
+      0,
+      6,
+      11,
+      14
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Nb": {
+     "chosen": [
+      -1
+     ],
+     "cuts": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ]
+     ],
+     "valid": true
+    },
+    "Nc": {
+     "chosen": [
+      -1
+     ],
+     "cuts": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ]
+     ],
+     "valid": true
+    },
+    "Nd": {
+     "chosen": [],
+     "cuts": [
+      0,
+      8,
+      11,
+      14
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Ne": {
+     "chosen": [],
+     "cuts": [
+      0,
+      3,
+      11,
+      14
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Sa": {
+     "chosen": [
+      0
+     ],
+     "cuts": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ]
+     ],
+     "valid": true
+    },
+    "Sb": {
+     "chosen": [],
+     "cuts": [
+      3,
+      6,
+      8,
+      14
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Sc": {
+     "chosen": [],
+     "cuts": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Sd": {
+     "chosen": [
+      0
+     ],
+     "cuts": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ]
+     ],
+     "valid": true
+    },
+    "Se": {
+     "chosen": [],
+     "cuts": [
+      3,
+      6,
+      8,
+      10
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Wa": {
+     "chosen": [],
+     "cuts": [
+      8,
+      10,
+      16,
+      21
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "Wb": {
+     "chosen": [
+      -1
+     ],
+     "cuts": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ]
+     ],
+     "valid": true
+    },
+    "Wc": {
+     "chosen": [
+      -1
+     ],
+     "cuts": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "reason": null,
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ]
+     ],
+     "valid": true
+    },
+    "Wd": {
+     "chosen": [],
+     "cuts": [
+      8,
+      10,
+      18,
+      21
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0
+      ],
+      [
+       -1
+      ],
+      [
+       1
+      ]
+     ],
+     "valid": false
+    },
+    "We": {
+     "chosen": [],
+     "cuts": [
+      8,
+      10,
+      13,
+      21
+     ],
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "tried": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "valid": false
+    }
+   },
+   "domain_counts": {
+    "D0": 768,
+    "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+    "D1_per_direction": {
+     "E": 32,
+     "S": 32,
+     "W": 32
+    },
+    "D1_per_variant": {
+     "seq,CCW,first": {
+      "constructed": 24,
+      "construction_invalid": 48,
+      "occupancy_rejected": 24
+     },
+     "seq,CCW,last": {
+      "constructed": 24,
+      "construction_invalid": 48,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,first": {
+      "constructed": 0,
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,last": {
+      "constructed": 0,
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,first": {
+      "constructed": 24,
+      "construction_invalid": 48,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,last": {
+      "constructed": 24,
+      "construction_invalid": 48,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,first": {
+      "constructed": 0,
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,last": {
+      "constructed": 0,
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     }
+    },
+    "D1_valid": 96,
+    "D2_distinct": 48,
+    "dedup_of": {
+     "Eb|BR:seq,CCW,last|r15|keep": "Eb|BR:seq,CCW,first|r15|keep",
+     "Eb|BR:seq,CCW,last|r15|recolour": "Eb|BR:seq,CCW,first|r15|recolour",
+     "Eb|BR:seq,CCW,last|r2|keep": "Eb|BR:seq,CCW,first|r2|keep",
+     "Eb|BR:seq,CCW,last|r2|recolour": "Eb|BR:seq,CCW,first|r2|recolour",
+     "Eb|BR:sync,CCW,last|r15|keep": "Eb|BR:sync,CCW,first|r15|keep",
+     "Eb|BR:sync,CCW,last|r15|recolour": "Eb|BR:sync,CCW,first|r15|recolour",
+     "Eb|BR:sync,CCW,last|r2|keep": "Eb|BR:sync,CCW,first|r2|keep",
+     "Eb|BR:sync,CCW,last|r2|recolour": "Eb|BR:sync,CCW,first|r2|recolour",
+     "Ec|BR:seq,CCW,last|r15|keep": "Ec|BR:seq,CCW,first|r15|keep",
+     "Ec|BR:seq,CCW,last|r15|recolour": "Ec|BR:seq,CCW,first|r15|recolour",
+     "Ec|BR:seq,CCW,last|r2|keep": "Ec|BR:seq,CCW,first|r2|keep",
+     "Ec|BR:seq,CCW,last|r2|recolour": "Ec|BR:seq,CCW,first|r2|recolour",
+     "Ec|BR:sync,CCW,last|r15|keep": "Ec|BR:sync,CCW,first|r15|keep",
+     "Ec|BR:sync,CCW,last|r15|recolour": "Ec|BR:sync,CCW,first|r15|recolour",
+     "Ec|BR:sync,CCW,last|r2|keep": "Ec|BR:sync,CCW,first|r2|keep",
+     "Ec|BR:sync,CCW,last|r2|recolour": "Ec|BR:sync,CCW,first|r2|recolour",
+     "Sa|BR:seq,CCW,last|r15|keep": "Sa|BR:seq,CCW,first|r15|keep",
+     "Sa|BR:seq,CCW,last|r15|recolour": "Sa|BR:seq,CCW,first|r15|recolour",
+     "Sa|BR:seq,CCW,last|r2|keep": "Sa|BR:seq,CCW,first|r2|keep",
+     "Sa|BR:seq,CCW,last|r2|recolour": "Sa|BR:seq,CCW,first|r2|recolour",
+     "Sa|BR:sync,CCW,last|r15|keep": "Sa|BR:sync,CCW,first|r15|keep",
+     "Sa|BR:sync,CCW,last|r15|recolour": "Sa|BR:sync,CCW,first|r15|recolour",
+     "Sa|BR:sync,CCW,last|r2|keep": "Sa|BR:sync,CCW,first|r2|keep",
+     "Sa|BR:sync,CCW,last|r2|recolour": "Sa|BR:sync,CCW,first|r2|recolour",
+     "Sd|BR:seq,CCW,last|r15|keep": "Sd|BR:seq,CCW,first|r15|keep",
+     "Sd|BR:seq,CCW,last|r15|recolour": "Sd|BR:seq,CCW,first|r15|recolour",
+     "Sd|BR:seq,CCW,last|r2|keep": "Sd|BR:seq,CCW,first|r2|keep",
+     "Sd|BR:seq,CCW,last|r2|recolour": "Sd|BR:seq,CCW,first|r2|recolour",
+     "Sd|BR:sync,CCW,last|r15|keep": "Sd|BR:sync,CCW,first|r15|keep",
+     "Sd|BR:sync,CCW,last|r15|recolour": "Sd|BR:sync,CCW,first|r15|recolour",
+     "Sd|BR:sync,CCW,last|r2|keep": "Sd|BR:sync,CCW,first|r2|keep",
+     "Sd|BR:sync,CCW,last|r2|recolour": "Sd|BR:sync,CCW,first|r2|recolour",
+     "Wb|BR:seq,CCW,last|r15|keep": "Wb|BR:seq,CCW,first|r15|keep",
+     "Wb|BR:seq,CCW,last|r15|recolour": "Wb|BR:seq,CCW,first|r15|recolour",
+     "Wb|BR:seq,CCW,last|r2|keep": "Wb|BR:seq,CCW,first|r2|keep",
+     "Wb|BR:seq,CCW,last|r2|recolour": "Wb|BR:seq,CCW,first|r2|recolour",
+     "Wb|BR:sync,CCW,last|r15|keep": "Wb|BR:sync,CCW,first|r15|keep",
+     "Wb|BR:sync,CCW,last|r15|recolour": "Wb|BR:sync,CCW,first|r15|recolour",
+     "Wb|BR:sync,CCW,last|r2|keep": "Wb|BR:sync,CCW,first|r2|keep",
+     "Wb|BR:sync,CCW,last|r2|recolour": "Wb|BR:sync,CCW,first|r2|recolour",
+     "Wc|BR:seq,CCW,last|r15|keep": "Wc|BR:seq,CCW,first|r15|keep",
+     "Wc|BR:seq,CCW,last|r15|recolour": "Wc|BR:seq,CCW,first|r15|recolour",
+     "Wc|BR:seq,CCW,last|r2|keep": "Wc|BR:seq,CCW,first|r2|keep",
+     "Wc|BR:seq,CCW,last|r2|recolour": "Wc|BR:seq,CCW,first|r2|recolour",
+     "Wc|BR:sync,CCW,last|r15|keep": "Wc|BR:sync,CCW,first|r15|keep",
+     "Wc|BR:sync,CCW,last|r15|recolour": "Wc|BR:sync,CCW,first|r15|recolour",
+     "Wc|BR:sync,CCW,last|r2|keep": "Wc|BR:sync,CCW,first|r2|keep",
+     "Wc|BR:sync,CCW,last|r2|recolour": "Wc|BR:sync,CCW,first|r2|recolour"
+    },
+    "rejections": {
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 2 (w": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 10 (": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 12 (": 16,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 4 (w": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (wa": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 10 (w": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 12 (w": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 4 (wa": 16,
+     "construction_invalid:GROW_E lost a logical": 96,
+     "construction_invalid:no delta pair keeps the run rule and k =": 288,
+     "occupancy_rejected:workspace intersects the fixed neighbour": 192
+    }
+   },
+   "excluded": {
+    "E": {
+     "(X,Z,X)": 6,
+     "(Z,Z,Z)": 2
+    },
+    "N": {
+     "(X,X,X)": 2,
+     "(Z,X,Z)": 6
+    },
+    "S": {
+     "(X,X,X)": 2,
+     "(Z,X,Z)": 6
+    },
+    "W": {
+     "(X,Z,X)": 6,
+     "(Z,Z,Z)": 2
+    }
+   },
+   "full_spot_checks": {
+    "N": {
+     "equal": true,
+     "got": {
+      "_end": [
+       30,
+       44,
+       74,
+       88
+      ],
+      "e": [
+       0,
+       [
+        "d",
+        15
+       ],
+       [
+        "dp",
+        59
+       ],
+       74
+      ]
+     },
+     "want": {
+      "_end": [
+       30,
+       44,
+       74,
+       88
+      ],
+      "e": [
+       0,
+       [
+        "d",
+        15
+       ],
+       [
+        "dp",
+        59
+       ],
+       74
+      ]
+     }
+    },
+    "W": {
+     "equal": true,
+     "got": {
+      "_end": [
+       58,
+       88,
+       102,
+       132
+      ],
+      "d": [
+       44,
+       58,
+       102,
+       [
+        "dp",
+        117
+       ]
+      ]
+     },
+     "want": {
+      "_end": [
+       58,
+       88,
+       102,
+       132
+      ],
+      "d": [
+       44,
+       58,
+       102,
+       [
+        "dp",
+        117
+       ]
+      ]
+     }
+    }
+   },
+   "k1_criterion_exhaustive": {
+    "N": {
+     "agreement": true,
+     "configurations": 647,
+     "disagreements": 0,
+     "k1": 34,
+     "k1_with_interior_cut": 32,
+     "p": 16
+    },
+    "W": {
+     "agreement": true,
+     "configurations": 647,
+     "disagreements": 0,
+     "k1": 34,
+     "k1_with_interior_cut": 32,
+     "p": 16
+    }
+   },
+   "negatives": {
+    "H_map": {
+     "map": {
+      "X": "Z",
+      "Y": "-Y",
+      "Z": "X"
+     },
+     "rejected": true
+    },
+    "colour_rule": {
+     "rejected": true
+    },
+    "k1_criterion": {
+     "criterion_on_start": true,
+     "k": null,
+     "rejected": true
+    },
+    "logical_loss": {
+     "rejected": true
+    },
+    "wrong_end_cuts": {
+     "case": "Nb|BR:sync,CCW,first|r2|keep",
+     "end_cuts": [
+      7,
+      9,
+      15,
+      17
+     ],
+     "rejected": true
+    }
+   },
+   "odd_axis": {
+    "even_distance_merged": [
+     "Nb|sync,CCW",
+     "Nb|seq,CCW",
+     "Nc|sync,CCW",
+     "Nc|seq,CCW",
+     "Sa|sync,CCW",
+     "Sa|seq,CCW",
+     "Sd|sync,CCW",
+     "Sd|seq,CCW",
+     "Wb|sync,CCW",
+     "Wb|seq,CCW",
+     "Wc|sync,CCW",
+     "Wc|seq,CCW",
+     "Eb|sync,CCW",
+     "Eb|seq,CCW",
+     "Ec|sync,CCW",
+     "Ec|seq,CCW"
+    ],
+    "exactly_one_by_run_rule": [],
+    "first_last_differ": [],
+    "ok": true,
+    "pairs": 96,
+    "problems": []
+   },
+   "odd_semantics": {
+    "implementation": {
+     "ok": true,
+     "rows": [
+      {
+       "d": 5,
+       "end": 6,
+       "got": {
+        "first": [
+         1,
+         2,
+         4,
+         6
+        ],
+        "last": [
+         1,
+         3,
+         5,
+         6
+        ]
+       },
+       "ok": true,
+       "sense": "CW",
+       "start": 1,
+       "want": {
+        "first": [
+         1,
+         2,
+         4,
+         6
+        ],
+        "last": [
+         1,
+         3,
+         5,
+         6
+        ]
+       }
+      },
+      {
+       "d": 5,
+       "end": 0,
+       "got": {
+        "first": [
+         5,
+         4,
+         2,
+         0
+        ],
+        "last": [
+         5,
+         3,
+         1,
+         0
+        ]
+       },
+       "ok": true,
+       "sense": "CCW",
+       "start": 5,
+       "want": {
+        "first": [
+         5,
+         4,
+         2,
+         0
+        ],
+        "last": [
+         5,
+         3,
+         1,
+         0
+        ]
+       }
+      },
+      {
+       "d": 6,
+       "end": 8,
+       "got": {
+        "first": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "last": [
+         2,
+         4,
+         6,
+         8
+        ]
+       },
+       "ok": true,
+       "sense": "CW",
+       "start": 2,
+       "want": {
+        "first": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "last": [
+         2,
+         4,
+         6,
+         8
+        ]
+       }
+      },
+      {
+       "d": 5,
+       "end": 3,
+       "got": {
+        "first": [
+         38,
+         39,
+         1,
+         3
+        ],
+        "last": [
+         38,
+         0,
+         2,
+         3
+        ]
+       },
+       "ok": true,
+       "sense": "CW",
+       "start": 38,
+       "want": {
+        "first": [
+         38,
+         39,
+         1,
+         3
+        ],
+        "last": [
+         38,
+         0,
+         2,
+         3
+        ]
+       }
+      }
+     ]
+    },
+    "label_only_negative": {
+     "ok": false,
+     "rows": [
+      {
+       "d": 5,
+       "end": 6,
+       "got": {
+        "first": [
+         1,
+         3,
+         5,
+         6
+        ],
+        "last": [
+         1,
+         3,
+         5,
+         6
+        ]
+       },
+       "ok": false,
+       "sense": "CW",
+       "start": 1,
+       "want": {
+        "first": [
+         1,
+         2,
+         4,
+         6
+        ],
+        "last": [
+         1,
+         3,
+         5,
+         6
+        ]
+       }
+      },
+      {
+       "d": 5,
+       "end": 0,
+       "got": {
+        "first": [
+         5,
+         3,
+         1,
+         0
+        ],
+        "last": [
+         5,
+         3,
+         1,
+         0
+        ]
+       },
+       "ok": false,
+       "sense": "CCW",
+       "start": 5,
+       "want": {
+        "first": [
+         5,
+         4,
+         2,
+         0
+        ],
+        "last": [
+         5,
+         3,
+         1,
+         0
+        ]
+       }
+      },
+      {
+       "d": 6,
+       "end": 8,
+       "got": {
+        "first": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "last": [
+         2,
+         4,
+         6,
+         8
+        ]
+       },
+       "ok": true,
+       "sense": "CW",
+       "start": 2,
+       "want": {
+        "first": [
+         2,
+         4,
+         6,
+         8
+        ],
+        "last": [
+         2,
+         4,
+         6,
+         8
+        ]
+       }
+      },
+      {
+       "d": 5,
+       "end": 3,
+       "got": {
+        "first": [
+         38,
+         0,
+         2,
+         3
+        ],
+        "last": [
+         38,
+         0,
+         2,
+         3
+        ]
+       },
+       "ok": false,
+       "sense": "CW",
+       "start": 38,
+       "want": {
+        "first": [
+         38,
+         39,
+         1,
+         3
+        ],
+        "last": [
+         38,
+         0,
+         2,
+         3
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "ok": true,
+   "recolour_2x3": {
+    "distances_A": {
+     "X": 3,
+     "Z": 2
+    },
+    "distances_B": {
+     "X": 3,
+     "Z": 2
+    },
+    "logical_map": {
+     "X": "X",
+     "Y": "Y",
+     "Z": "Z"
+    },
+    "n_tiles_measured": 5
+   },
+   "reduced_certification": {
+    "Eb|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Eb"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 3,
+       "dZ": 5,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 3,
+       "dZ": 7,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "failed",
+     "window": {
+      "0": [
+       "failed",
+       1
+      ],
+      "1": [
+       "failed",
+       1
+      ]
+     }
+    },
+    "Ec|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Ec"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 3,
+       "dZ": 5,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 3,
+       "dZ": 7,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "unresolved",
+     "window": {
+      "0": [
+       "exact",
+       1
+      ],
+      "1": [
+       "exact",
+       1
+      ]
+     }
+    },
+    "Nb|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Nb"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 5,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 7,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "failed",
+     "window": {
+      "0": [
+       "failed",
+       1
+      ],
+      "1": [
+       "failed",
+       1
+      ]
+     }
+    },
+    "Nc|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Nc"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 5,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 7,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "failed",
+     "window": {
+      "0": [
+       "failed",
+       1
+      ],
+      "1": [
+       "failed",
+       1
+      ]
+     }
+    },
+    "Sa|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Sa"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 5,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 7,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "failed",
+     "window": {
+      "0": [
+       "failed",
+       1
+      ],
+      "1": [
+       "failed",
+       1
+      ]
+     }
+    },
+    "Sd|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Sd"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 5,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 7,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "failed",
+     "window": {
+      "0": [
+       "failed",
+       1
+      ],
+      "1": [
+       "failed",
+       1
+      ]
+     }
+    },
+    "Wb|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Wb"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 3,
+       "dZ": 5,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 3,
+       "dZ": 7,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "failed",
+     "window": {
+      "0": [
+       "failed",
+       1
+      ],
+      "1": [
+       "failed",
+       1
+      ]
+     }
+    },
+    "Wc|sync,CCW,first": {
+     "identity": "identity",
+     "p1": true,
+     "p1_rows": [
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "GROW_E:Wc"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "BR_E:t1"
+      },
+      {
+       "dX": 3,
+       "dZ": 5,
+       "k": null,
+       "label": "BR_E:t2"
+      },
+      {
+       "dX": 3,
+       "dZ": 7,
+       "k": null,
+       "label": "BR_E:t3"
+      },
+      {
+       "dX": 3,
+       "dZ": 3,
+       "k": null,
+       "label": "CUT"
+      }
+     ],
+     "result": "failed",
+     "window": {
+      "0": [
+       "failed",
+       1
+      ],
+      "1": [
+       "failed",
+       1
+      ]
+     }
+    }
+   },
+   "reduced_constructions": {
+    "Ea|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ea|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ea|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ea|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ea|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ea|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ea|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ea|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Eb|seq,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       10
+      ],
+      [
+       14,
+       2,
+       4,
+       10
+      ],
+      [
+       12,
+       2,
+       4,
+       10
+      ],
+      [
+       10,
+       2,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "6db6673486f7718f73bfe1df7857e828328e897c447063b8b189a130ef586271",
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Eb|seq,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       10
+      ],
+      [
+       14,
+       2,
+       4,
+       10
+      ],
+      [
+       12,
+       2,
+       4,
+       10
+      ],
+      [
+       10,
+       2,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "6db6673486f7718f73bfe1df7857e828328e897c447063b8b189a130ef586271",
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Eb|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Eb|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Eb|sync,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       10
+      ],
+      [
+       14,
+       0,
+       2,
+       8
+      ],
+      [
+       12,
+       0,
+       2,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "e3a3a578ca74313b0d8c80d77dd1c9e45d3a8bc53b8c063291795290cd3915b7",
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Eb|sync,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       10
+      ],
+      [
+       14,
+       0,
+       2,
+       8
+      ],
+      [
+       12,
+       0,
+       2,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "e3a3a578ca74313b0d8c80d77dd1c9e45d3a8bc53b8c063291795290cd3915b7",
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Eb|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Eb|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Ec|seq,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       8
+      ],
+      [
+       14,
+       2,
+       4,
+       8
+      ],
+      [
+       12,
+       2,
+       4,
+       8
+      ],
+      [
+       10,
+       2,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "31e2f040a536ac9fc059b4c278ad392a36c36cd20ec0e07845e0127db27fbba1",
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Ec|seq,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       8
+      ],
+      [
+       14,
+       2,
+       4,
+       8
+      ],
+      [
+       12,
+       2,
+       4,
+       8
+      ],
+      [
+       10,
+       2,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       4,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "31e2f040a536ac9fc059b4c278ad392a36c36cd20ec0e07845e0127db27fbba1",
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Ec|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Ec|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Ec|sync,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       8
+      ],
+      [
+       14,
+       0,
+       2,
+       8
+      ],
+      [
+       12,
+       0,
+       2,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "acc6fbdd6108180f08224f6c0275b0f4a57e06afdb5aa8956ae95d0d2d1dd862",
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Ec|sync,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       4,
+       8
+      ],
+      [
+       14,
+       0,
+       2,
+       8
+      ],
+      [
+       12,
+       0,
+       2,
+       8
+      ],
+      [
+       10,
+       0,
+       2,
+       8
+      ]
+     ],
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "acc6fbdd6108180f08224f6c0275b0f4a57e06afdb5aa8956ae95d0d2d1dd862",
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Ec|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Ec|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 4 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Ed|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ed|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ed|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ed|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ed|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ed|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ed|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ed|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ee|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ef|seq,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Ef|seq,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Ef|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Ef|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Ef|sync,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Ef|sync,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Ef|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Ef|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      2,
+      8,
+      10,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Na|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Na|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Na|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Na|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Na|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Na|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Na|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Na|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nb|seq,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       8,
+       14
+      ],
+      [
+       14,
+       2,
+       8,
+       12
+      ],
+      [
+       14,
+       0,
+       8,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "eb33456d2ff1f355477d9a4cc4a26ded5416e1d5f5fedafbfea73caaa58b0914",
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      2,
+      6
+     ]
+    },
+    "Nb|seq,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       8,
+       14
+      ],
+      [
+       14,
+       2,
+       8,
+       12
+      ],
+      [
+       14,
+       0,
+       8,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "eb33456d2ff1f355477d9a4cc4a26ded5416e1d5f5fedafbfea73caaa58b0914",
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      2,
+      6
+     ]
+    },
+    "Nb|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      6,
+      2
+     ]
+    },
+    "Nb|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      6,
+      2
+     ]
+    },
+    "Nb|sync,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       8,
+       14
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "ce1977983becbf6f30e493d5f66af46e61138df896d3fd8cf4d318625751987d",
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      2,
+      6
+     ]
+    },
+    "Nb|sync,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       8,
+       14
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "ce1977983becbf6f30e493d5f66af46e61138df896d3fd8cf4d318625751987d",
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      2,
+      6
+     ]
+    },
+    "Nb|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      6,
+      2
+     ]
+    },
+    "Nb|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      6,
+      2
+     ]
+    },
+    "Nc|seq,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       6,
+       14
+      ],
+      [
+       14,
+       2,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 6,
+     "reason": null,
+     "stage_sha": "f97c31b029e075cf6b9c0d168abfc2be84f1aacaf2dfc897f15b35a4a533f469",
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      0,
+      6
+     ]
+    },
+    "Nc|seq,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       6,
+       14
+      ],
+      [
+       14,
+       2,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 6,
+     "reason": null,
+     "stage_sha": "f97c31b029e075cf6b9c0d168abfc2be84f1aacaf2dfc897f15b35a4a533f469",
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      0,
+      6
+     ]
+    },
+    "Nc|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      8,
+      2
+     ]
+    },
+    "Nc|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      8,
+      2
+     ]
+    },
+    "Nc|sync,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       6,
+       14
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "95dcf7591db25f2d9153034120d6aa1884acff2c4008ba0e29d1debf93d159ba",
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      0,
+      6
+     ]
+    },
+    "Nc|sync,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       2,
+       6,
+       14
+      ],
+      [
+       14,
+       0,
+       6,
+       12
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "95dcf7591db25f2d9153034120d6aa1884acff2c4008ba0e29d1debf93d159ba",
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      2,
+      0,
+      6
+     ]
+    },
+    "Nc|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      8,
+      2
+     ]
+    },
+    "Nc|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      2,
+      6,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      6,
+      8,
+      2
+     ]
+    },
+    "Nd|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nd|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nd|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nd|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nd|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nd|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nd|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nd|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Ne|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Nf|seq,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Nf|seq,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Nf|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Nf|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Nf|sync,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Nf|sync,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Nf|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Nf|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Sa|seq,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       6,
+       8,
+       10
+      ],
+      [
+       14,
+       6,
+       8,
+       10
+      ],
+      [
+       14,
+       4,
+       8,
+       10
+      ],
+      [
+       14,
+       2,
+       8,
+       10
+      ],
+      [
+       14,
+       0,
+       8,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 8,
+     "reason": null,
+     "stage_sha": "e956a2b0ac9cf3e9f96865ce4f9bf735e616797cef32b56226de250c0cbffabe",
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      2
+     ]
+    },
+    "Sa|seq,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       6,
+       8,
+       10
+      ],
+      [
+       14,
+       6,
+       8,
+       10
+      ],
+      [
+       14,
+       4,
+       8,
+       10
+      ],
+      [
+       14,
+       2,
+       8,
+       10
+      ],
+      [
+       14,
+       0,
+       8,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       10
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 8,
+     "reason": null,
+     "stage_sha": "e956a2b0ac9cf3e9f96865ce4f9bf735e616797cef32b56226de250c0cbffabe",
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      2
+     ]
+    },
+    "Sa|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      6
+     ]
+    },
+    "Sa|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      6
+     ]
+    },
+    "Sa|sync,CCW,first": {
+     "br_cuts": [
+      [
+       0,
+       6,
+       8,
+       10
+      ],
+      [
+       14,
+       4,
+       6,
+       8
+      ],
+      [
+       14,
+       2,
+       6,
+       8
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "a334df3b8b8dabffc75c3f2b579ebf2ae669b9b3cc39141df048468ce6dbd5fc",
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      2
+     ]
+    },
+    "Sa|sync,CCW,last": {
+     "br_cuts": [
+      [
+       0,
+       6,
+       8,
+       10
+      ],
+      [
+       14,
+       4,
+       6,
+       8
+      ],
+      [
+       14,
+       2,
+       6,
+       8
+      ],
+      [
+       14,
+       0,
+       6,
+       8
+      ]
+     ],
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "a334df3b8b8dabffc75c3f2b579ebf2ae669b9b3cc39141df048468ce6dbd5fc",
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      2
+     ]
+    },
+    "Sa|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      6
+     ]
+    },
+    "Sa|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 0 pos 2 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      10
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      6
+     ]
+    },
+    "Sb|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sb|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sb|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sb|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sb|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sb|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sb|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sb|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sc|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sd|seq,CCW,first": {
+     "br_cuts": [
+      [
+       6,
+       8,
+       10,
+       14
+      ],
+      [
+       4,
+       8,
+       10,
+       14
+      ],
+      [
+       2,
+       8,
+       10,
+       14
+      ],
+      [
+       0,
+       8,
+       10,
+       14
+      ],
+      [
+       0,
+       6,
+       10,
+       14
+      ],
+      [
+       0,
+       6,
+       8,
+       14
+      ]
+     ],
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "766eaa8f56005009932e1f0a0d541f0a3b4d3446c6a2706e07ea7ac107282373",
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Sd|seq,CCW,last": {
+     "br_cuts": [
+      [
+       6,
+       8,
+       10,
+       14
+      ],
+      [
+       4,
+       8,
+       10,
+       14
+      ],
+      [
+       2,
+       8,
+       10,
+       14
+      ],
+      [
+       0,
+       8,
+       10,
+       14
+      ],
+      [
+       0,
+       6,
+       10,
+       14
+      ],
+      [
+       0,
+       6,
+       8,
+       14
+      ]
+     ],
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "766eaa8f56005009932e1f0a0d541f0a3b4d3446c6a2706e07ea7ac107282373",
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Sd|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 10 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Sd|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 10 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Sd|sync,CCW,first": {
+     "br_cuts": [
+      [
+       6,
+       8,
+       10,
+       14
+      ],
+      [
+       4,
+       6,
+       8,
+       14
+      ],
+      [
+       2,
+       6,
+       8,
+       14
+      ],
+      [
+       0,
+       6,
+       8,
+       14
+      ]
+     ],
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "e603249e0a56efb27a9a54b2093fe2d8ba4827f137ed2d1ee6f775c492e08961",
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Sd|sync,CCW,last": {
+     "br_cuts": [
+      [
+       6,
+       8,
+       10,
+       14
+      ],
+      [
+       4,
+       6,
+       8,
+       14
+      ],
+      [
+       2,
+       6,
+       8,
+       14
+      ],
+      [
+       0,
+       6,
+       8,
+       14
+      ]
+     ],
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "e603249e0a56efb27a9a54b2093fe2d8ba4827f137ed2d1ee6f775c492e08961",
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Sd|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 10 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Sd|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      8,
+      14,
+      16,
+      22
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 10 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      6,
+      8,
+      10,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Se|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Se|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Se|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Se|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Se|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Se|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Se|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Se|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Sf|seq,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Sf|seq,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Sf|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Sf|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Sf|sync,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Sf|sync,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Sf|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Sf|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      6,
+      8,
+      14,
+      16
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      0,
+      6,
+      8,
+      14
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Wa|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wa|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wa|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wa|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wa|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wa|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wa|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wa|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wb|seq,CCW,first": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       2
+      ],
+      [
+       6,
+       10,
+       12,
+       2
+      ],
+      [
+       4,
+       10,
+       12,
+       2
+      ],
+      [
+       2,
+       10,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "fe353c2dc23a9c108eb935a4894305ca075954da68b5f546506dea5b1908452e",
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Wb|seq,CCW,last": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       2
+      ],
+      [
+       6,
+       10,
+       12,
+       2
+      ],
+      [
+       4,
+       10,
+       12,
+       2
+      ],
+      [
+       2,
+       10,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "fe353c2dc23a9c108eb935a4894305ca075954da68b5f546506dea5b1908452e",
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Wb|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Wb|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Wb|sync,CCW,first": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       2
+      ],
+      [
+       6,
+       8,
+       10,
+       0
+      ],
+      [
+       4,
+       8,
+       10,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "b52f49de6942501c9a27498d701ffbbe80278865c1d4e7f3622a965e4bcff967",
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Wb|sync,CCW,last": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       2
+      ],
+      [
+       6,
+       8,
+       10,
+       0
+      ],
+      [
+       4,
+       8,
+       10,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "b52f49de6942501c9a27498d701ffbbe80278865c1d4e7f3622a965e4bcff967",
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      2
+     ]
+    },
+    "Wb|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Wb|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      6
+     ]
+    },
+    "Wc|seq,CCW,first": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       0
+      ],
+      [
+       6,
+       10,
+       12,
+       0
+      ],
+      [
+       4,
+       10,
+       12,
+       0
+      ],
+      [
+       2,
+       10,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "3614ce4b5d4c3ce1667481d14dda9a1657ba35bbdbb925520d8e3551cbaa8085",
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Wc|seq,CCW,last": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       0
+      ],
+      [
+       6,
+       10,
+       12,
+       0
+      ],
+      [
+       4,
+       10,
+       12,
+       0
+      ],
+      [
+       2,
+       10,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       12,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 7,
+     "reason": null,
+     "stage_sha": "3614ce4b5d4c3ce1667481d14dda9a1657ba35bbdbb925520d8e3551cbaa8085",
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Wc|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Wc|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Wc|sync,CCW,first": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       0
+      ],
+      [
+       6,
+       8,
+       10,
+       0
+      ],
+      [
+       4,
+       8,
+       10,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "51d6061ca31bda6b5eaadcb866256ffab325e30ed33d82cdcca5ef3e05e3f293",
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Wc|sync,CCW,last": {
+     "br_cuts": [
+      [
+       8,
+       10,
+       12,
+       0
+      ],
+      [
+       6,
+       8,
+       10,
+       0
+      ],
+      [
+       4,
+       8,
+       10,
+       0
+      ],
+      [
+       2,
+       8,
+       10,
+       0
+      ]
+     ],
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": 5,
+     "reason": null,
+     "stage_sha": "51d6061ca31bda6b5eaadcb866256ffab325e30ed33d82cdcca5ef3e05e3f293",
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "constructed",
+     "walk_distances": [
+      6,
+      2,
+      2,
+      0
+     ]
+    },
+    "Wc|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=first cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Wc|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "BR_E: run rule: odd=last cut 1 pos 12 (walk index 1, sense CW)",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      12,
+      16
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      6,
+      8
+     ]
+    },
+    "Wd|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wd|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wd|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wd|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wd|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wd|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wd|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wd|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|seq,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|seq,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|seq,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|seq,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|sync,CCW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|sync,CCW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|sync,CW,first": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "We|sync,CW,last": {
+     "br_cuts": null,
+     "end": null,
+     "n_steps": null,
+     "reason": "no delta pair keeps the run rule and k = 1",
+     "stage_sha": null,
+     "start": null,
+     "status": "construction_invalid",
+     "walk_distances": null
+    },
+    "Wf|seq,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Wf|seq,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Wf|seq,CW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Wf|seq,CW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Wf|sync,CCW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Wf|sync,CCW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      6,
+      2,
+      6,
+      2
+     ]
+    },
+    "Wf|sync,CW,first": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    },
+    "Wf|sync,CW,last": {
+     "br_cuts": null,
+     "end": [
+      10,
+      16,
+      18,
+      24
+     ],
+     "n_steps": null,
+     "reason": "GROW_E lost a logical",
+     "stage_sha": null,
+     "start": [
+      8,
+      10,
+      16,
+      18
+     ],
+     "status": "construction_invalid",
+     "walk_distances": [
+      2,
+      6,
+      2,
+      6
+     ]
+    }
+   },
+   "reduced_tables": {
+    "E": {
+     "equal": true,
+     "got": {
+      "_end": [
+       2,
+       8,
+       10,
+       16
+      ],
+      "a": [
+       0,
+       2,
+       8,
+       [
+        "dp",
+        13
+       ]
+      ],
+      "b": [
+       0,
+       2,
+       [
+        "d",
+        5
+       ],
+       10
+      ],
+      "c": [
+       0,
+       2,
+       [
+        "d",
+        5
+       ],
+       8
+      ],
+      "d": [
+       0,
+       2,
+       10,
+       [
+        "dp",
+        13
+       ]
+      ],
+      "e": [
+       0,
+       2,
+       [
+        "d",
+        5
+       ],
+       [
+        "dp",
+        13
+       ]
+      ],
+      "f": [
+       0,
+       2,
+       8,
+       10
+      ]
+     },
+     "p": 16,
+     "want": {
+      "_end": [
+       2,
+       8,
+       10,
+       16
+      ],
+      "a": [
+       0,
+       2,
+       8,
+       [
+        "dp",
+        13
+       ]
+      ],
+      "b": [
+       0,
+       2,
+       [
+        "d",
+        5
+       ],
+       10
+      ],
+      "c": [
+       0,
+       2,
+       [
+        "d",
+        5
+       ],
+       8
+      ],
+      "d": [
+       0,
+       2,
+       10,
+       [
+        "dp",
+        13
+       ]
+      ],
+      "e": [
+       0,
+       2,
+       [
+        "d",
+        5
+       ],
+       [
+        "dp",
+        13
+       ]
+      ],
+      "f": [
+       0,
+       2,
+       8,
+       10
+      ]
+     }
+    },
+    "N": {
+     "equal": true,
+     "got": {
+      "_end": [
+       6,
+       8,
+       14,
+       16
+      ],
+      "a": [
+       0,
+       6,
+       [
+        "dp",
+        11
+       ],
+       14
+      ],
+      "b": [
+       0,
+       [
+        "d",
+        3
+       ],
+       8,
+       14
+      ],
+      "c": [
+       0,
+       [
+        "d",
+        3
+       ],
+       6,
+       14
+      ],
+      "d": [
+       0,
+       8,
+       [
+        "dp",
+        11
+       ],
+       14
+      ],
+      "e": [
+       0,
+       [
+        "d",
+        3
+       ],
+       [
+        "dp",
+        11
+       ],
+       14
+      ],
+      "f": [
+       0,
+       6,
+       8,
+       14
+      ]
+     },
+     "p": 16,
+     "want": {
+      "_end": [
+       6,
+       8,
+       14,
+       16
+      ],
+      "a": [
+       0,
+       6,
+       [
+        "dp",
+        11
+       ],
+       14
+      ],
+      "b": [
+       0,
+       [
+        "d",
+        3
+       ],
+       8,
+       14
+      ],
+      "c": [
+       0,
+       [
+        "d",
+        3
+       ],
+       6,
+       14
+      ],
+      "d": [
+       0,
+       8,
+       [
+        "dp",
+        11
+       ],
+       14
+      ],
+      "e": [
+       0,
+       [
+        "d",
+        3
+       ],
+       [
+        "dp",
+        11
+       ],
+       14
+      ],
+      "f": [
+       0,
+       6,
+       8,
+       14
+      ]
+     }
+    },
+    "S": {
+     "equal": true,
+     "got": {
+      "_end": [
+       6,
+       8,
+       14,
+       16
+      ],
+      "a": [
+       0,
+       6,
+       8,
+       [
+        "dp",
+        10
+       ]
+      ],
+      "b": [
+       [
+        "d",
+        3
+       ],
+       6,
+       8,
+       14
+      ],
+      "c": [
+       0,
+       [
+        "d",
+        3
+       ],
+       6,
+       8
+      ],
+      "d": [
+       6,
+       8,
+       [
+        "dp",
+        10
+       ],
+       14
+      ],
+      "e": [
+       [
+        "d",
+        3
+       ],
+       6,
+       8,
+       [
+        "dp",
+        10
+       ]
+      ],
+      "f": [
+       0,
+       6,
+       8,
+       14
+      ]
+     },
+     "p": 16,
+     "want": {
+      "_end": [
+       6,
+       8,
+       14,
+       16
+      ],
+      "a": [
+       0,
+       6,
+       8,
+       [
+        "dp",
+        10
+       ]
+      ],
+      "b": [
+       [
+        "d",
+        3
+       ],
+       6,
+       8,
+       14
+      ],
+      "c": [
+       0,
+       [
+        "d",
+        3
+       ],
+       6,
+       8
+      ],
+      "d": [
+       6,
+       8,
+       [
+        "dp",
+        10
+       ],
+       14
+      ],
+      "e": [
+       [
+        "d",
+        3
+       ],
+       6,
+       8,
+       [
+        "dp",
+        10
+       ]
+      ],
+      "f": [
+       0,
+       6,
+       8,
+       14
+      ]
+     }
+    },
+    "W": {
+     "equal": true,
+     "got": {
+      "_end": [
+       10,
+       16,
+       18,
+       24
+      ],
+      "a": [
+       8,
+       10,
+       16,
+       [
+        "dp",
+        21
+       ]
+      ],
+      "b": [
+       8,
+       10,
+       [
+        "d",
+        13
+       ],
+       18
+      ],
+      "c": [
+       8,
+       10,
+       [
+        "d",
+        13
+       ],
+       16
+      ],
+      "d": [
+       8,
+       10,
+       18,
+       [
+        "dp",
+        21
+       ]
+      ],
+      "e": [
+       8,
+       10,
+       [
+        "d",
+        13
+       ],
+       [
+        "dp",
+        21
+       ]
+      ],
+      "f": [
+       8,
+       10,
+       16,
+       18
+      ]
+     },
+     "p": 16,
+     "want": {
+      "_end": [
+       10,
+       16,
+       18,
+       24
+      ],
+      "a": [
+       8,
+       10,
+       16,
+       [
+        "dp",
+        21
+       ]
+      ],
+      "b": [
+       8,
+       10,
+       [
+        "d",
+        13
+       ],
+       18
+      ],
+      "c": [
+       8,
+       10,
+       [
+        "d",
+        13
+       ],
+       16
+      ],
+      "d": [
+       8,
+       10,
+       18,
+       [
+        "dp",
+        21
+       ]
+      ],
+      "e": [
+       8,
+       10,
+       [
+        "d",
+        13
+       ],
+       [
+        "dp",
+        21
+       ]
+      ],
+      "f": [
+       8,
+       10,
+       16,
+       18
+      ]
+     }
+    }
+   },
+   "rid_grammar": {
+    "n_ids": 768,
+    "ok": true,
+    "rejected": {
+     "Ne|BR:sync,CW,first,x|r2|keep": true,
+     "Ne|BR:sync,CW,first|r2": true,
+     "Ne|BR:sync,CW,first|r2|keep|x": true,
+     "Ne|BR:sync,CW,first|r2|maybe": true,
+     "Ne|BR:sync,CW,first|r3|keep": true,
+     "Ne|BR:sync,CW,middle|r2|keep": true,
+     "Ne|BR:sync,CW|r2|keep": true,
+     "Ne|BR:sync,UP,first|r2|keep": true,
+     "Xe|BR:sync,CW,first|r2|keep": true
+    },
+    "roundtrip": true,
+    "unique": true
+   }
+  },
+  "output": {
+   "3x3": {
+    "equal": true,
+    "got": {
+     "active_per_face": 1,
+     "faces": {
+      "B": "X",
+      "L": "Z",
+      "R": "Z",
+      "T": "X"
+     },
+     "logical_support": 3,
+     "n_data": 9,
+     "n_tiles": 8,
+     "type": [
+      "A",
+      "standard"
+     ],
+     "zz_merge_sides": [
+      "B",
+      "T"
+     ]
+    },
+    "hand": {
+     "active_per_face": 1,
+     "faces": {
+      "B": "X",
+      "L": "Z",
+      "R": "Z",
+      "T": "X"
+     },
+     "logical_support": 3,
+     "n_data": 9,
+     "n_tiles": 8,
+     "type": [
+      "A",
+      "standard"
+     ],
+     "zz_merge_sides": [
+      "B",
+      "T"
+     ]
+    },
+    "maintenance_layers": 6,
+    "ok": true,
+    "readout": true,
+    "y_sign": 1
+   },
+   "5x5": {
+    "equal": true,
+    "got": {
+     "active_per_face": 2,
+     "faces": {
+      "B": "X",
+      "L": "Z",
+      "R": "Z",
+      "T": "X"
+     },
+     "logical_support": 5,
+     "n_data": 25,
+     "n_tiles": 24,
+     "type": [
+      "A",
+      "standard"
+     ],
+     "zz_merge_sides": [
+      "B",
+      "T"
+     ]
+    },
+    "hand": {
+     "active_per_face": 2,
+     "faces": {
+      "B": "X",
+      "L": "Z",
+      "R": "Z",
+      "T": "X"
+     },
+     "logical_support": 5,
+     "n_data": 25,
+     "n_tiles": 24,
+     "type": [
+      "A",
+      "standard"
+     ],
+     "zz_merge_sides": [
+      "B",
+      "T"
+     ]
+    },
+    "maintenance_layers": 6,
+    "ok": true,
+    "readout": true,
+    "y_sign": 1
+   },
+   "idle_chunk_order": {
+    "equal": true,
+    "layers_mine": 4,
+    "layers_ref": 4
+   },
+   "negatives": {
+    "boundary_type_wrong": {
+     "rejected": true
+    },
+    "dimension_mismatch": {
+     "rejected": true
+    },
+    "frame_missing": {
+     "rejected": true
+    },
+    "padding_as_boundary": {
+     "rejected": true
+    }
+   },
+   "ok": true
+  },
+  "resources": {
+   "baseline_449": {
+    "computed": 449,
+    "ok": true
+   },
+   "determinism": {
+    "ok": true
+   },
+   "no_double_counting": {
+    "all": 1101,
+    "block": 583,
+    "neighbour": 518,
+    "ok": true
+   },
+   "ok": true,
+   "partial_round": {
+    "ok": true,
+    "time_map_b_prep": {
+     "completed_rounds": 2,
+     "layers": 14,
+     "layers_per_round": 6,
+     "pending_round": true,
+     "phase": 2,
+     "wait_layers_failed_attempts": 0
+    }
+   },
+   "retry": {
+    "ok": true,
+    "row": {
+     "block_extra_qubit_layers": 476,
+     "cumulative_wait_layers": 28,
+     "cumulative_wait_rounds": 4.666666666666667,
+     "failed_attempts": 2,
+     "neighbour_counted_separately": true,
+     "neighbour_wait_qubit_layers": 476,
+     "prefix_layers": 14
+    }
+   },
+   "toy": {
+    "equal": true,
+    "got": {
+     "N_T_sites": 17,
+     "P_sites": 17,
+     "prefix_layers": 14,
+     "prefix_partial_round": true,
+     "prefix_rounds": 2.3333333333333335,
+     "strip_sites": 3
+    },
+    "hand": {
+     "N_T_sites": 17,
+     "P_sites": 17,
+     "prefix_layers": 14,
+     "prefix_partial_round": true,
+     "prefix_rounds": 2.3333333333333335,
+     "strip_sites": 3
+    },
+    "identity": true,
+    "neighbour": {
+     "active_qubit_rounds": 86.33333333333333,
+     "qubit_layers": 518,
+     "qubits": 17,
+     "qubits_touched": 17
+    },
+    "segments": [
+     {
+      "label": "prefix",
+      "layers": 14,
+      "partial_round": true,
+      "peak_live": 17,
+      "qubit_layers": 230,
+      "qubits_touched": 17,
+      "rounds": 2.3333333333333335
+     },
+     {
+      "label": "R",
+      "layers": 1,
+      "partial_round": true,
+      "peak_live": 20,
+      "qubit_layers": 20,
+      "qubits_touched": 3,
+      "rounds": 0.16666666666666666
+     },
+     {
+      "label": "merge_wait",
+      "layers": 3,
+      "partial_round": true,
+      "peak_live": 20,
+      "qubit_layers": 60,
+      "qubits_touched": 0,
+      "rounds": 0.5
+     },
+     {
+      "label": "merge",
+      "layers": 6,
+      "partial_round": false,
+      "peak_live": 24,
+      "qubit_layers": 144,
+      "qubits_touched": 24,
+      "rounds": 1.0
+     },
+     {
+      "label": "M",
+      "layers": 2,
+      "partial_round": true,
+      "peak_live": 20,
+      "qubit_layers": 40,
+      "qubits_touched": 3,
+      "rounds": 0.3333333333333333
+     },
+     {
+      "label": "post",
+      "layers": 6,
+      "partial_round": false,
+      "peak_live": 17,
+      "qubit_layers": 89,
+      "qubits_touched": 17,
+      "rounds": 1.0
+     }
+    ]
+   }
+  },
+  "schedule": {
+   "colliding_layer_rejected": true,
+   "ok": true,
+   "seam_strip": {
+    "conflicts": 0,
+    "fallbacks": 0,
+    "flows_ok": true,
+    "n_layers": 6,
+    "noise_ok": true,
+    "ok": true
+   },
+   "transition_3x3": {
+    "conflicts": 0,
+    "fallbacks": 0,
+    "flows_ok": true,
+    "n_layers": 6,
+    "noise_ok": true,
+    "ok": true
+   }
+  },
+  "timemap": {
+   "n_wait_bodies": 1,
+   "ok": true,
+   "production": {
+    "nt_layers_before_b_prep": 14,
+    "nt_measurement_layers_before_b_prep": 2
+   },
+   "time_map": {
+    "completed_rounds": 2,
+    "layers": 14,
+    "layers_per_round": 6,
+    "pending_round": true,
+    "phase": 2,
+    "wait_layers_failed_attempts": 0
+   },
+   "timeline": {
+    "b_conv": 0,
+    "groups": [
+     [
+      {
+       "kind": "round",
+       "layer": 4,
+       "who": "N_T"
+      }
+     ]
+    ],
+    "merge_start": 4,
+    "merge_wait": 4,
+    "n_simultaneous": 0,
+    "n_t_rounds": 1,
+    "phase": 2
+   },
+   "window_pending_round": 1,
+   "window_wait_rounds": 2
+  },
+  "timemap_fixtures": {
+   "continuity": {
+    "expected": 16,
+    "n_t_detectors": 16,
+    "ok": true,
+    "pending": true,
+    "phase_at_b_prep": 2,
+    "rounds_until_merge": 3
+   },
+   "ok": true,
+   "restart": {
+    "ok": true,
+    "restart_circuit_rejected": true,
+    "restart_rejected": true,
+    "rounding_rejected": true
+   },
+   "retry": {
+    "ok": true,
+    "one_failed": {
+     "completed_rounds": 4,
+     "layers": 28,
+     "layers_per_round": 6,
+     "pending_round": true,
+     "phase": 4,
+     "wait_layers_failed_attempts": 14
+    },
+    "two_failed": {
+     "completed_rounds": 7,
+     "layers": 42,
+     "layers_per_round": 6,
+     "pending_round": false,
+     "phase": 0,
+     "wait_layers_failed_attempts": 28
+    }
+   }
+  },
+  "transfer": {
+   "dimension_status_after_unverified_transfer": "unresolved",
+   "ok": true,
+   "segment_response": {
+    "detector_labels": [],
+    "detectors_fired": [],
+    "observables_flipped": [
+     1
+    ]
+   },
+   "transfer_hidden_syndrome": {
+    "detectors_fired": [
+     16
+    ],
+    "observables_flipped": [
+     1
+    ],
+    "verified": false,
+    "weight": 2
+   },
+   "transfer_spatial_logical": {
+    "detectors_fired": [],
+    "observables_flipped": [
+     1
+    ],
+    "verified": true,
+    "weight": 1
+   }
+  },
+  "y_reconciliation": {
+   "hand": {
+    "R_ref": [
+     0,
+     [
+      0
+     ]
+    ],
+    "det_odd_record": 1,
+    "random_records": [
+     0,
+     2
+    ]
+   },
+   "ok": true,
+   "rows": {
+    "branch_cross_check": {
+     "agree": true,
+     "branches": 4,
+     "ok": true
+    },
+    "compiler_relation": {
+     "equivalent_records": "consistent",
+     "flipped_body": "inconsistent",
+     "ok": true
+    },
+    "hand_reference": {
+     "b": 0,
+     "ok": true
+    },
+    "y1_equivalent_representation": {
+     "b_ref": 1,
+     "ok": true,
+     "status": "consistent"
+    },
+    "y2_actual_sign_flip": {
+     "ok": true,
+     "status": "inconsistent"
+    },
+    "y3_nondeterministic_delta": {
+     "equivalent": false,
+     "ok": true,
+     "reason": "Delta is not a deterministic measurement-only flow",
+     "status_as_reference": "unresolved"
+    },
+    "y4_record_flip": {
+     "equivalent": false,
+     "ok": true,
+     "reason": "c_Delta != b1 xor b2 (sign of P differs)"
+    },
+    "y5_holds_or_opposite_forgery": {
+     "ok": true,
+     "verdict": false
+    },
+    "y6_reference_tamper": {
+     "detected": true,
+     "ok": true
+    }
+   }
+  }
+ },
+ "generated_at": "2026-11-06T18:57:28.044872+00:00",
+ "generation_id": "20261106T185728Z-ff9d1238f492",
+ "generator": "_surface_finish_run_test.py::test_fixtures",
+ "inputs": {
+  "corners": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "d_merge_initial_candidate": 15,
+  "dcolors": [
+   3,
+   5
+  ],
+  "dimensions": [
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    16,
+    15
+   ],
+   [
+    15,
+    17
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    17
+   ],
+   [
+    17,
+    16
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "dsurface": 15,
+  "endpoint": "syndrome closure in the test harness only (user answer 14)",
+  "escape": {
+   "basis": "Y",
+   "r_end": 5,
+   "r_growing": "dcolor"
+  },
+  "model_P2": "X_ERROR+Z_ERROR per active data qubit per slice, every body measurement flipped with p",
+  "neighbour": "rect_code(0,14,v_N,v_N+14,A,standard), v_N=16+e_v*",
+  "noise_p": 0.001,
+  "r_conv": [
+   2,
+   15
+  ],
+  "reg_variants": 20,
+  "required_distance": 15
+ },
+ "metrics_dir": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261106-141710-5921e9/.collab/checks/20261107-035723-110841/pytest-packing",
+ "schema_version": 1,
+ "source_fingerprint": {
+  "combined": "a248ecebc773537512cf35be55dfb216d6f420da5d29b41d3198430938d987a6",
+  "files": {
+   "cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_common_interface_run_test.py": "91556002ca8152f0a02d3a9162a7d4213f78b163aa0326dbe4feea31313d95fe",
+   "cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+   "cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+   "cultiv/_construction/_exact_flow.py": "f8cd4f1b3d22c06ae2f7290d7048d49175393280c82add3fdfe68689fb25bcd0",
+   "cultiv/_construction/_injection_stage.py": "717598e69c042b3fb52f60d05c4d21ee168144bea95dbcfc7e77bfd5c8930c6d",
+   "cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+   "cultiv/_construction/_packed_certification.py": "2e20ad57816ae45beaf0d975c64b5c20727f0244b81fc04eb6983373ae4f29e1",
+   "cultiv/_construction/_packed_normalisation.py": "6d0cba6233aab421c41e66b280e7c96235afc3709a8f42d6b004bfc79328f29b",
+   "cultiv/_construction/_packed_normalisation_run_test.py": "a9bf24367f7fada53718e6dd4131ce67be36c6957b98b5ca1d7d835490000e43",
+   "cultiv/_construction/_packed_realisation.py": "f037d42796cc41d295548cb28c77b5e6d9e8a385bc42b3100f7aa90d3f1a002a",
+   "cultiv/_construction/_pheno_window.py": "f0b637f0aaba54122d635f46e0a552aff6a60071125cdd2eb6794b0b74f0c2fd",
+   "cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+   "cultiv/_construction/_surface_finish.py": "8498cb14d6f85a82f5c874586e8d8f74110563d914e5210cb9ebd3b7b9fbc6c8",
+   "cultiv/_construction/_surface_finish_bundle.py": "d5c22445ff1eeb70d7b74b77bf21c588def80edf7085fca67c157ee2c2396ec8",
+   "cultiv/_construction/_surface_finish_circuit.py": "e9e710fec991f2f2c84eddde3999016b912941e00cb5c79c51f70cc13973e1ba",
+   "cultiv/_construction/_surface_finish_decode.py": "54173e6dd87e0ac2d2387335f6d5fecaef038530642e47fa7cb6b210a7a4d82e",
+   "cultiv/_construction/_surface_finish_interface.py": "f275f00d42198a9db3e331170d6adb54b6848afa0658bb67dcfe837a32dca6d4",
+   "cultiv/_construction/_surface_finish_normalise.py": "2fcde3cc4c5ba91de9ef6d0403476ef284761a5c18e9b34de6716f293cf36013",
+   "cultiv/_construction/_surface_finish_output.py": "fb0cd718fd2365ecf5a2656eccf87d13d9a5ed6924dd33b40a48a2cc4d2c2049",
+   "cultiv/_construction/_surface_finish_run_test.py": "702e52bb712b524cda91539affd57f7614972e0ae9e6cabb95012233a5faab45",
+   "cultiv/_construction/_surface_finish_timeline.py": "d6039041a180836f653a53e0f519ab0856c14064f9323c95b6293c531417d86d",
+   "cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+   "cultiv/_ic_packing.py": "7aab6dbb4af91bb7db3c767c6b20ce96827255ab56c3999dd4a137585a83cc1a",
+   "cultiv/_packed_contract.py": "1c9112fdd17cd1be9b9761496693f07bec5ed14b6a379bbaf4ef366fe1c0201e",
+   "cultiv/_packing_artifacts.py": "538c100e4fad214265575df418a6ec2178691de771a7fe70c0d2e20b2a2985d0",
+   "cultiv/_patch_packing.py": "8744b831fcac20dfbedb827f4704c6672dc0fd42323a760622497fd0eec1fb58",
+   "cultiv/_patch_packing_run_test.py": "64c5beda1c76889da507cb15d38b89baff79cb15c84d94ad455aebd67378e1dc",
+   "cultiv/_stage1_artifacts.py": "8ec2ba98304083a0f5096708de6a911ee08ad17eb310118bcd79baaa4d0576e4",
+   "cultiv/_surface_finish_artifacts.py": "1c789022d6e0aa7c2f004fbad7b4516982bbd56fc573793b4e05896c6f50cc10",
+   "cultiv/_surface_finish_resources.py": "0de5472fb33adadc3ffb4f142ae0549c89a3c5cb9dd62d0f4270578c475efbc7",
+   "gen/_chunk/_builder.py": "5447287b72a42e2fbf426c37796ef01310aff25050e61c85683e943bacfd6a63",
+   "gen/_chunk/_chunk.py": "6f9323f0dddf26dd2f47c5b7dc6bbb10b42bf1b8633287428b065ee960e858a7",
+   "gen/_chunk/_chunk_compiler.py": "ea6c5e8f5bd972dc0a0abd9b00fd12510c033b4b6e2cfdbe07615ab01424d59e",
+   "gen/_chunk/_flow.py": "eccc2c112d607188edb6190a3cd77974d3043a580ee0c56046ab208abfc5b736",
+   "gen/_chunk/_patch.py": "91b75d6320b9a86fa0deead85d38c811f7d54d040d0b54c78709eac1d86930f9",
+   "gen/_chunk/_pauli_map.py": "557e67847c7885d04e563bdbc6624b9e252cf0d67e1ea43b28a8df6be7f7e5e4",
+   "gen/_chunk/_stabilizer_code.py": "32007a9c60349ac86b3d4138efb5ecb7b21d59411cd4f9e7f85e710d7d7b292b",
+   "gen/_chunk/_tile.py": "172c10c7165f26efc05db86a1f598279e90f01b89cb857f1d90fd8e7bc3ed440"
+  }
+ },
+ "status": "completed",
+ "status_lines": {
+  "acceptance": "P1 and P2 exact/certified logical X/Z distance >= 15 on C_pre and C_full (user answers 09, 14); P3 evidence only",
+  "c_full_acceptance": "approved_p2_async_mapping_unresolved (D-glob / D-code are diagnostics only; user decision 2026-11-06)",
+  "full_goal_complete": "false",
+  "next_stage_implementation_approved": "false",
+  "preparation_acceptance": "existing IC->Escape rule only; no interface postselection (user answer 10)",
+  "stage": "surface_finish_conversion_interface_protection"
+ },
+ "versions": {
+  "chromobius": "1.1.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ }
+}

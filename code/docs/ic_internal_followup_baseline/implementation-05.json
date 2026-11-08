@@ -1,0 +1,16 @@
+{
+  "ready": true,
+  "summary": "## 결론\n코드 리뷰에서 남은 F1(활성 수명 계산)을 고쳤습니다. 산출물을 실제로 다시 생성했고, 공식 최종 검사 20261107-125904-824099가 102 passed(437.32초)로 통과했습니다. 새 내부 지표 10개와 보존 지표 23개가 모두 0입니다. 앞서 해소된 F2–F4와 내부 마일스톤의 결론은 그대로입니다:\n- C0–C3 통과\n- guard `not_needed`\n- 외곽 surface-finish는 보류·미완료, 외곽 초안 40개 파일은 바이트 보존\n\n## F1 수정\n- **문제**: 이전 `active_qubits_per_tick`은 큐비트가 마지막 연산 뒤에 해제됐다고 봤습니다. 그래서 상태를 유지한 채 Escape로 넘어가는 열린 출력을 빠뜨리고 자원 점유를 과소 보고했습니다(B_open 마지막 값 0).\n- **점유 정의 교체**: 점유는 이제 `activated_qubits_per_tick`입니다. 기존 R/RX 원장 규칙을 따릅니다: 첫 R/RX부터 활성이고, 경계 안에서는 해제하지 않습니다.\n- **진단으로 분리**: 첫/마지막 연산 사이의 값은 `operation_span_qubits_per_tick`이라는 진단 항목으로만 남겼습니다. 리셋 전 비MPP 사용은 `non_mpp_use_before_activation`로 따로 기록합니다.\n- **원장과의 대응(`ledger_tick_correspondence`)**\n  - 기존 원장 함수 `_lifetime_cost.activated_sets`를 B_read·B_open 실제 스트림의 TICK 블록에 적용해 IC별 tick 계열을 만들고, 감사 계열과 tick마다 같은지 확인합니다.\n  - B_open에서는 수명 샘플러의 layer 집합이 어느 tick에 도달하는지를 포함관계 `A_tick[t-1] ⊆ A_layer ⊆ A_tick[t]`로 매핑합니다. d3 4개, d5 10개 layer가 모두 매핑됐고 최종 집합도 같습니다.\n- **추가 검사**: 경계 끝의 활성 수가 활성 지지 크기와 같은지, 활성 계열이 한 번도 줄지 않는지 확인합니다.\n- **독립 fixture**\n  - 열린 출력 뒤 idle TICK이 2개인 회로: 활성 [2,2,2,2,2], 진단값 [2,2,1,0,0]\n  - 리셋 전 사용 1건을 세는 회로\n  - 기존 손계산 fixture도 새 항목으로 갱신\n\n## 검사 이력\n| 검사 | 결과 | 시간 |\n|---|---|---|\n| 수정 후 내부 테스트 | 12 passed, 1 failed | 172.9초 |\n| 산출물 재생성 | 5 passed | 173.3초 |\n| 최종 검증 | 102 passed | 437.3초 |\n\n수정 후 내부 테스트의 실패 1건은 소스 변경 전에 만든 산출물이 낡아서 생긴 것이었고, 재생성 뒤 해소됐습니다.\n\n## 한계\n- 결론은 선언된 균일 탈분극 잡음 모델, 고정 paper 배치, 회로 수준에 한정됩니다.\n- 외곽 surface-finish, T 충실도, 통계 성능, 하드웨어 crosstalk 부재는 인증하지 않았습니다.\n- worktree에 검토되지 않은 외곽 초안과 `.surface_finish_locks/`가 남아 있습니다(정리는 운영자 몫).",
+  "changed_files": [
+    "code/src/cultiv/_ic_internal_packing.py",
+    "code/src/cultiv/_ic_internal_packing_test.py",
+    "code/src/cultiv/_ic_internal_packing_run_test.py",
+    "code/docs/ic_internal/outer_draft_sha256_start.json",
+    "code/assets/gen/lifetime_cost/ic_internal/ic_internal_layout_d3.json",
+    "code/assets/gen/lifetime_cost/ic_internal/ic_internal_layout_d3.svg",
+    "code/assets/gen/lifetime_cost/ic_internal/ic_internal_layout_d5.json",
+    "code/assets/gen/lifetime_cost/ic_internal/ic_internal_layout_d5.svg"
+  ],
+  "feedback_response": "F1 지적을 받아들였습니다. 첫/마지막 연산 사이의 값은 실제 활성 점유가 아니었고, 열린 출력을 빠뜨렸습니다.\n\n## 수정\n- **점유 재정의**: 기존 R/RX 원장 규칙에 따라 첫 R/RX부터 활성이고 경계 안에서는 해제하지 않는 `activated_qubits_per_tick`으로 바꿨습니다. 이전 계산은 `operation_span_qubits_per_tick`이라는 진단 이름으로만 남겼습니다.\n- **원장과의 tick 대응**\n  - 기존 원장 함수(`activated_sets`)를 실제 두 경계 스트림의 TICK 블록에 적용한 결과와 tick마다 같은지 검사합니다.\n  - B_open에서는 수명 샘플러의 layer 집합을 포함관계로 tick에 매핑했고, 모든 layer가 매핑되며 최종 집합도 같습니다.\n- **열린 출력 fixture 추가**: 마지막 연산 뒤 idle TICK이 있는 회로에서, 활성 점유는 유지되고 진단값만 줄어드는 것을 손계산 값과 대조합니다.\n- **재생성**: 소스를 바꿨으므로 산출물을 실제로 다시 생성했고, 해시만 갱신하지 않았습니다.\n\n기존 테스트, 생산 모듈, 보호 경로, 외곽 초안은 변경하지 않았습니다.",
+  "open_questions": []
+}

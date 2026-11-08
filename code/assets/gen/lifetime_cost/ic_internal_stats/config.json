@@ -1,0 +1,52 @@
+{
+ "B": 99999,
+ "alpha": 0.01,
+ "batch_shots": 10240,
+ "dcolors": [
+  3,
+  5
+ ],
+ "family_size": 72,
+ "key_prefix": [
+  0
+ ],
+ "layout": {
+  "pilot": "pilot/gen-<id>/<stream>/bNN.{npy,json}",
+  "raw": "raw/gen-<id>/<stream>/bNN.{npy,json}",
+  "streams": "stim_streams/d<d>_<cell>_<stream>.stim.gz"
+ },
+ "n_batches": 10,
+ "noise": [
+  0.0001,
+  0.0005,
+  0.001
+ ],
+ "p_indices": [
+  0,
+  1,
+  2
+ ],
+ "pilot_prefix": [
+  1
+ ],
+ "pilot_shots": 10240,
+ "rand_prefix": [
+  7
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "streams": [
+  "packed",
+  "single0",
+  "single1",
+  "single2",
+  "single3"
+ ],
+ "zero_prefix": [
+  2
+ ],
+ "zero_shots": 1024
+}

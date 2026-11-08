@@ -1,0 +1,406 @@
+{
+  "ready": true,
+  "summary": "## §0 이번 개정의 성격\n사용자 지시 \"내부 먼저 작업해보자.\"에 따른 **내부 IC 패딩·패킹 마일스톤** 계획입니다. 직전 독립 검토의 F1(N9 검출기 계약)과 F2(b의 의미)만 고쳤고, 범위와 나머지 설계는 그대로입니다.\n- 외곽 surface-finish는 보류·미완료 상태로 둡니다. 초안은 보존하고 재표기하지 않으며, 외곽 46개 지표는 내부 게이트로 쓰지 않습니다.\n- 다음은 바꾸지 않습니다: 기존 테스트, 보호 데이터, 생산 모듈(`_shared_qubit_sampler.py`, `_ic_packing.py`, `_integration.py`, IC chunk 소스).\n- 새 수치 임계값이나 하드웨어 가정은 없습니다. 독립 Codex 합의 후 사용자 계획 승인 게이트를 거칩니다.\n\n## §1 소스에서 확인한 사실\n- **두 실행 경계**\n  - IC-only `merged_cult_instructions`(`_build_merged_ic` :408-480): init+chunks+end, `ensure_qubits_included(master)`, observable 제거, -9 판정(:621-628).\n  - 연결 E2E 접두부 `e2e_ic_instructions`(:672-695): 출력이 열린 경계이며, 판정에는 전체 접두부 detector를 씁니다. 생산은 `_skip_layer_optimization=True`(:560-568)를 쓰고, 생성기 기본값 False는 층을 재배치합니다(`_integration.py:547-608`).\n- **`_interleave_circuits`**(:53-138)는 rec만 재매핑합니다.\n- **잡음**: idle은 선언된 모든 큐비트에 걸리고(`_noise.py:310-317,465-466`), 측정 결과 오류는 명령 인자로 들어갑니다(:92-101,188-200). 기존 `_noiseless`(test :208-218)는 두 가지를 모두 제거합니다.\n- **반전 플래그**: 기존 변환이 `is_inverted_result_target`을 보존합니다(`_integration.py:141-153`).\n- **Stim frame 시뮬레이터**는 물리 X/Y/Z gate를 오류 프레임 변화로 취급하지 않습니다(do_I와 같음). 따라서 물리 Pauli gate의 추가나 삭제는 frame 기반 주입 검사(C3)로 반드시 검출되지 않습니다. 이런 부호 변화는 정확한 회로 비교(C0)가 맡아야 합니다.\n- **역할은 시간에 따라 바뀝니다**: d3 cat 큐비트는 MX 뒤 RX를 거쳐 재사용됩니다(`_cultivation_stage.py:76-88`).\n\n## §2 설계\n### (B) 두 경계와 독립 참조 (변경 없음)\n- **B_read**: 실행 `merged_cult_instructions`. 참조 R_c^read는 자기 위치만으로 init+chunks+end를 만들고 system=자기로 잡음을 넣습니다. observable 제거, -9 마스크. 끝 MPP는 시험·판독 경계로 표기합니다.\n- **B_open**: 실행 `e2e_ic_instructions`. 참조 R_c^open은 `make_end2end_cultivation_circuit`을 dsurface=15, basis='Y', r_growing=dcolor, r_end=5, unitary, L_c, `_skip_layer_optimization=True`로 고정해 만들고, 같은 noise model, 독립 분할기, shift_c를 적용합니다. 전체 접두부 마스크를 쓰고, observable 조각은 \"열린 조각, 논리 인증 아님\"으로 표기합니다.\n- **독립 분할기 검증**: 마지막 IC 측정과 자르는 TICK 사이에 물리 연산 없음 / 접두부 물리 연산이 모두 독립 IC 지지 위 / 자른 뒤 첫 물리 연산이 Escape reset.\n- 경계가 다른 회로끼리는 동일성을 요구하지 않습니다.\n\n### (L) 빌더와 공통 매핑 — 신규 `code/src/cultiv/_ic_internal_packing.py` (변경 없음)\n- 자료 구조: `ICPlacement`, `ICLayout(placements, master_positions)`, `paper_layout`, `escape_supported`(paper 네 코너만 참), 비코너 Escape에 대한 `NotImplementedError`, 겹침 거부.\n- `build_parallel_ic`: 공통 인덱스, 단독→공통 매핑, detector coord[5]=ic_id, observable 제거, `meas_positions`, rec 제어 gate 거부, system=master 잡음.\n- 전체 명령열 동일성(회귀)과 C0 투영 동일성(근거)을 구분합니다.\n- fixture: 인덱스가 겹치는 두 회로, rec 제어 거부.\n\n### (S) IC 제한과 spectator 원장 (변경 없음)\n- IC 지지는 chunk에서 독립적으로 정합니다.\n- `restrict`를 S와 R_c 양쪽에 똑같이 적용합니다.\n  - broadcast 단일 큐비트 명령은 표적별로 분리합니다.\n  - 일부만 걸친 2큐비트·MPP·DEPOLARIZE2·detector는 삭제하지 않고 실패로 기록합니다.\n- spectator 원장: R_c^open의 spectator는 비IC idle 잡음과 좌표뿐이어야 하고, S의 spectator는 다른 IC 대응 연산과 비IC idle 잡음뿐이어야 합니다.\n\n### (C0) 투영 동등성 — 상태 보존 인증\n- **비교**: P_c = `restrict(S, support_c)`를 지역 기록 번호로 바꾼 것과 `restrict(R_c, support_c)`의 무손실 정규 표현이 **정확히** 같아야 합니다. 대상은 B_read·B_open × noiseless·noisy입니다.\n- **무손실 정규 표현**: 명령마다 (이름, gate 인자 전체, 순서 있는 표적 목록)과 TICK 블록 구조·블록 안 순서.\n  - 큐비트: (위치, inverted)\n  - Pauli: (종류, 위치, inverted)\n  - combiner: MPP 곱 경계\n  - rec: 지역 번호\n\n  **이 전체 표현이 유일한 인증 근거**입니다. 물리 Pauli gate, reset 기저, 결과 반전, 기록 참조가 하나라도 바뀌면 C0가 거부합니다.\n- **보조 구문 보고 (a, b)** (F2 정정): detector와 observable 조각마다 다음을 보고만 합니다.\n  - a: 참조하는 지역 기록의 GF(2) 계수.\n  - b: **결과 라벨 반전 오프셋**. 참조하는 측정 표적의 inverted 플래그와 MPP Pauli 표적 반전의 XOR로 정의합니다.\n  - b는 실제 이상적 기대 패리티가 **아닙니다**. 실제 패리티는 초기 상태와 선행 unitary·Pauli·reset에 의존하고, 열린 observable 조각에는 결정적 값이 없을 수도 있습니다. 이번 마일스톤은 실제 기대 패리티를 유도하지 않으며 (a,b)를 인증 근거로 쓰지 않습니다.\n- **소유 완전성**: 참조와의 대응으로 판정합니다.\n- **결론의 근거(조건부 instrument 분해)**: C0와 C1이 성립하면 병렬 회로의 조건부 instrument는 IC별 참조 instrument의 텐서곱에 spectator 부분을 더한 것입니다. 따라서 IC별 측정 분포와 결과 조건부 출력 상태가 단독 참조와 같습니다.\n  - 이 결론은 선언 모델과 회로 수준에 한정합니다.\n  - spectator 재초기화는 기존 테스트 범위입니다.\n  - DEM은 근거가 아닙니다.\n\n### (C1) 구조 검사, (C2) DEM 교차검사 (변경 없음)\n\n### (C3) 결정적 교차 주입 (역할 명확화)\n- **절차**: `strip_stochastic`(채널 삭제, 측정 오류 인자 제거, 미지원 측정 거부; 기저·표적·inverted·combiner·기록 수·TICK·물리 Pauli gate 보존)을 S와 R_a 양쪽에 적용하고 무작위화를 끕니다. k번째 TICK 직후에 IC a의 모든 활성 위치에 X·Y·Z를 주입합니다.\n- **비교**: IC a의 detector, observable 조각, 경계 끝 frame이 참조와 같고, 다른 IC는 detector 0과 항등 frame, 무주입 열은 0이어야 합니다. 주입이 실제 적용됐는지도 확인합니다.\n- **역할**: C3는 `broadcast_pauli_errors`로 넣은 **오류의 전파·격리**만 검증합니다. 회로 자체의 물리 연산(부호 포함)이 같은지는 C0가 맡습니다.\n- **strip fixture**: `M(0.01)`, `MX(0.01) !q`, `MR(0.01)`, `MPP(0.01) X0*!Z1`, X gate, DEPOLARIZE1을 담은 소형 회로로 확인합니다.\n\n### (C4) 음성 대조 (N9 검출기 계약 수정)\n| 대조 | 변형 | 필수 검출 검사기 |\n|---|---|---|\n| N1 | IC 사이 CX | C1, C0, C2, C3 |\n| N2 | 기록 별칭 | C1, C0 |\n| N3 | 같은 tick 중복 사용 | C1 |\n| N4 | 패딩 RX | 패딩 검사, C0 소유 |\n| N5 | 겹침 배치 | 레이아웃 검증 |\n| N6 | 타 IC 위치 reset | C0. 위치 기준 소유권만으로는 통과함을 기록 |\n| N7 | IC 사이 DEPOLARIZE2 | C1 잡음 채널 검사, C2 |\n| N8 | 승자 큐비트를 포함한 loser reset | 기존 loser-only 규칙 |\n| N9 | 국소 출력 data에 물리 X gate 추가 | **C0만 필수** |\n| N10 | reset 기저 변경 | C0 |\n| N11a | 기록 위치는 그대로 두고 측정 결과 반전 | C0. 위치·기저·기록 집합 비교만으로는 통과함을 기록 |\n| N11b | detector 기록 대상 변경 | C0 |\n| N12 | 참조를 layer optimization 기본값으로 생성 | C0 또는 분할기 검증 |\n\n- **N9 보조 fixture**(F1): 같은 변형 회로에 C3를 돌려, 주입 frame 반응이 원 회로와 같을 수 있음을 **관찰·기록**합니다. 이것은 C3의 실패가 아니라 검사기 역할 구분을 보이는 증거입니다. 물리 X를 확률적 오류로 바꿔 C3 검출을 만들어 내는 일은 하지 않습니다.\n- **소형 fixture**: `R 0; M 0` 대 `R 0; X 0; M 0`. C0는 둘이 다르다고 거부해야 하고, C3 frame 반응은 같아야 합니다. 이로써 위의 역할 구분을 독립적으로 확인합니다.\n\n### (A) 감사, (P) guard·최소성, (R) 예약·활성, (D) 산출물 (변경 없음)\n- 역할: output_data / transient / role_changing(중첩 허용).\n- guard 상태: 모두 통과하면 `not_needed`, 하나라도 실패하면 원인 분류와 함께 `unresolved`. `needed`는 이번에 만들지 않습니다.\n- 최소성: F_support(패딩 0), F_rect(d3 21, d5 66).\n- 수명 원장 대조와 spectator 잡음의 비용 제외.\n- 산출물: `code/assets/gen/lifetime_cost/ic_internal/`의 JSON·SVG. (a,b)는 \"구문 오프셋, 기대 패리티 아님\"으로 표기합니다.\n\n## §3 완료 정의\n- 신규 내부 지표 10개 = 0, 보존 기존 지표 23개 = 0.\n- d3·d5, 두 경계, 네 IC 모두에서 C0–C3 통과.\n- 음성 대조 N1–N12를 각 필수 검출기가 모두 검출.\n- 산출물 검증 통과.\n- **완료가 뜻하지 않는 것**: 외곽 surface-finish, T 충실도, 통계 성능, 하드웨어 crosstalk 부재.\n\n## §4 진행 보고\nS0–S8 각 단계가 끝날 때 구조화된 이정표 M0–M8을 출력합니다.",
+  "requirements": [
+    {
+      "id": "I0",
+      "requirement": "범위와 보존:\n- 외곽 surface-finish 작업을 재개하지 않는다.\n- 외곽 초안을 삭제·수정·재표기하지 않는다.\n- 기존 테스트, 보호 데이터, 컨트롤러는 바꾸지 않는다.\n- `_shared_qubit_sampler.py`, `_ic_packing.py`, `_integration.py`, IC chunk 생성 소스를 바꾸지 않는다.",
+      "acceptance": "- 외곽 초안의 sha256이 시작 시 기록과 같다.\n- 기존 추적 테스트, 보호 경로, 위 생산 모듈의 diff가 0이다.\n- 외곽 장시간 노드를 실행한 기록이 0이다."
+    },
+    {
+      "id": "I1",
+      "requirement": "레이아웃 빌더와 공통 매핑(신규 `_ic_internal_packing.py`):\n- `ICPlacement`/`ICLayout`(placements, master_positions)을 둔다. IC 개수를 가정하지 않는다.\n- `build_parallel_ic`의 단계: 공통 인덱스 `sorted_complex(master)`와 `ensure_qubits_included`, 단독→공통 위치 매핑, detector coord[5]=ic_id, observable 제거, `meas_positions`, rec 제어 gate 거부, system=master 잡음.\n- `paper_layout`, `escape_supported`(paper 네 코너만 참), 비코너 Escape에 대한 `NotImplementedError`, 예약 직사각형 겹침 거부.",
+      "acceptance": "`ic_internal_layout_builder_mismatch_count==0`:\n- master=샘플러 위치일 때 paper 빌더 출력 == `merged_cult_instructions`(d3·d5).\n- `paper_layout`이 probe 점에서 일치한다.\n- 인덱스가 겹치는 fixture가 바르게 매핑된다.\n- rec 제어 CX fixture는 거부된다.\n- 1-IC·2-IC 부분 배치가 구성된다.\n- 비코너 Escape 요구는 예외를 내고, 겹침 배치는 거부된다.\n- 실제 chunk의 rec 제어 gate 수를 보고한다."
+    },
+    {
+      "id": "I2",
+      "requirement": "실제 IC 회로 감사(d3·d5, paper 네 코너, 두 경계):\n- 역할: output_data, transient, role_changing(중첩 허용)\n- 큐비트별·tick별 연산과 측정·reset 기저, tick별 점유\n- 예약 직사각형, 패딩, gate edge, feedforward, 기록 위치\n- 보고값: IC 간격, 결합기 수, B449/B481 밖 위치 수\n- 시험용 MPP 경계, 주석, 잡음을 따로 분류\n\n각 IC에 거리 15를 부과하지 않는다.",
+      "acceptance": "`ic_internal_footprint_ledger_mismatch_count==0`:\n- 코너별 활성/패딩/예약이 d3 15/6/21, d5 42/24/66이다.\n- 네 IC 활성 지지의 합이 수명 원장 `ic_activated[-1]`과 같고, 패딩과의 교집합이 0이다.\n- 역할 합 = 활성 지지이다.\n- d3 cat 큐비트가 role_changing 또는 transient로 보고된다.\n- 감사 값이 산출물에 기록된다."
+    },
+    {
+      "id": "I3",
+      "requirement": "C0 IC별 투영 동등성(상태 보존 인증):\n- `restrict(S, support_c)`를 지역 기록 번호로 바꾼 P_c가 `restrict(R_c, support_c)`와 무손실 정규 표현으로 정확히 같다. 대상은 B_read/B_open × noiseless/noisy다.\n- 정규 표현: 명령 이름, 인자 전체, 순서 있는 표적 목록, TICK 블록 구조와 블록 안 순서.\n  - 큐비트: (위치, inverted)\n  - Pauli: (종류, 위치, inverted)\n  - combiner: MPP 곱 경계\n  - rec: 지역 번호\n- 이 전체 표현이 유일한 인증 근거다.\n- 보조 구문 보고 (a,b):\n  - a: GF(2) 기록 계수\n  - b: 결과 라벨 반전 오프셋(참조 측정 표적의 inverted와 MPP Pauli 반전의 XOR)\n  - b는 실제 기대 패리티가 아니며 인증 근거로 쓰지 않는다.\n- 소유 완전성은 참조와의 대응으로 판정한다.\n- 상태 보존의 근거는 조건부 instrument 텐서곱 분해로 문서화하고 선언 모델에 한정한다.",
+      "acceptance": "- `ic_internal_projection_equivalence_mismatch_count==0`(d3·d5 × 두 경계 × noiseless/noisy × 네 IC)\n- 정규 표현 해시와 (a,b)를 '구문 오프셋, 기대 패리티 아님' 표기와 함께 산출물에 기록한다.\n- B_open observable 조각에 '논리 인증 아님'을 표기한다."
+    },
+    {
+      "id": "I4",
+      "requirement": "경계, 참조, 제한, spectator:\n- R_c^read: 자기 위치만으로 init+chunks+end를 컴파일하고 system=자기로 잡음을 넣는다. observable은 제거하고 -9 마스크를 쓴다. 끝 MPP는 시험·판독 경계로 표기한다.\n- R_c^open: `make_end2end_cultivation_circuit`을 dsurface=15, basis='Y', r_growing=dcolor, r_end=5, inject_style='unitary', L_c, `_skip_layer_optimization=True`로 고정해 만든다. 같은 noise model을 쓰고 독립 분할기로 자른 뒤 shift_c만큼 옮긴다. 전체 접두부 마스크를 쓴다.\n- 독립 분할기 검증 세 가지.\n- IC 지지는 chunk에서 독립적으로 정한다.\n- `restrict` 규칙: 표적별 분리. 일부만 걸친 연산은 실패로 기록한다.\n- spectator 원장을 둔다.\n- 경계가 다른 회로 사이의 동일성은 요구하지 않는다.",
+      "acceptance": "`ic_internal_projection_equivalence_mismatch_count`에 포함:\n- 분할기 검증이 통과한다.\n- 일부만 걸친 연산과 허용되지 않은 spectator가 0이다.\n- TICK 수와 IC 측정 수가 일치한다.\n- 판정 마스크가 샘플러의 마스크와 대응한다.\n- spectator 원장을 산출물에 기록한다."
+    },
+    {
+      "id": "I5",
+      "requirement": "C1 구조 독립성(실제 S):\n- 활성 지지가 서로 겹치지 않는다.\n- IC를 가로지르는 gate, MPP, 잡음 채널이 0이다.\n- tick별 물리 연산에서 한 큐비트는 한 번만 쓰인다.\n- 기록이 IC별로 분할되고 detector·observable이 자기 기록만 참조한다.\n- 판정 마스크가 서로소이고 합이 전체다.\n- 패딩에 noise가 아닌 연산이 0이다.",
+      "acceptance": "- `ic_internal_structural_independence_violation_count==0`\n- `ic_internal_padding_activation_count==0`\n- d3·d5, 두 경계 모두에 적용한다."
+    },
+    {
+      "id": "I6",
+      "requirement": "C2 DEM 교차검사(같은 경계끼리만, 진단적):\n- 교차 기전이 0이다.\n- IC별 투영이 R_c DEM과 다중집합으로 같다(1e-9).\n- 무잡음 detector가 0이다.\n- 상태 보존의 근거로 쓰지 않는다.",
+      "acceptance": "- `ic_internal_cross_ic_dem_mechanism_count==0`\n- `ic_internal_single_vs_parallel_dem_mismatch_terms==0`"
+    },
+    {
+      "id": "I7",
+      "requirement": "C3 결정적 교차 주입(오류 전파·격리 검증 전용):\n- `strip_stochastic`: 채널 삭제, 모든 결과 생성 측정의 오류 인자 제거, 미지원 측정 거부. 기저, 표적, inverted, combiner, 기록 수, TICK, 물리 Pauli gate는 보존한다.\n- S와 R_a 양쪽에 적용하고 무작위화를 끈 채 k번째 TICK 직후에 IC a의 모든 활성 위치에 X·Y·Z를 주입한다.\n- 비교: IC a는 참조와 같고, 다른 IC는 0이며, 무주입 열은 0이다. 주입이 적용됐는지 확인한다.\n- 전수 수행한다.\n- 물리 연산(부호 포함)의 동일성은 C3가 아니라 C0가 맡는다.",
+      "acceptance": "`ic_internal_injection_response_mismatch_count==0`:\n- strip fixture(`M(0.01)`, `MX(0.01) !q`, `MR(0.01)`, `MPP(0.01) X0*!Z1`, X gate, DEPOLARIZE1)에서 확률 인자와 채널이 0개이고 의미가 보존되며, 무주입 여러 샷의 detector가 0이다.\n- 실제 사례 수와 메타데이터(shots=4, seed=0)를 구분해 기록한다."
+    },
+    {
+      "id": "I8",
+      "requirement": "음성 대조 N1–N12와 필수 검출기:\n- N1 IC 사이 CX: C1, C0, C2, C3\n- N2 기록 별칭: C1, C0\n- N3 중복 사용: C1\n- N4 패딩 RX: 패딩 검사, C0\n- N5 겹침 배치: 레이아웃 검증\n- N6 타 IC 위치 reset: C0\n- N7 IC 사이 DEPOLARIZE2: C1, C2\n- N8 승자 큐비트를 포함한 loser reset: 기존 규칙\n- N9 국소 물리 X: C0만 필수\n- N10 reset 기저 변경: C0\n- N11a 결과 반전: C0\n- N11b detector 기록 대상 변경: C0\n- N12 layer optimization 기본값으로 만든 참조: C0 또는 분할기 검증\n\n검사기 역할 구분 fixture:\n- `R 0; M 0` 대 `R 0; X 0; M 0`: C0는 거부하고 C3 frame 반응은 같다.\n- N9에 C3를 돌린 결과는 관찰값으로만 기록한다.\n- 물리 X를 확률적 오류로 바꿔 C3 검출을 만들지 않는다.\n\n함께 기록할 것: N6은 위치 기준 소유권만으로는, N11a는 위치·기저·기록 집합 비교만으로는 통과한다.",
+      "acceptance": "`ic_internal_negative_control_miss_count==0`:\n- 모든 필수 검출기가 검출한다.\n- 역할 구분 fixture가 기대대로 나온다: C0 거부, C3 동일.\n- 대조별 검출 검사기와 보조 관찰값을 산출물에 기록한다."
+    },
+    {
+      "id": "I9",
+      "requirement": "guard 상태와 최소성:\n- `additional_guard_for_fixed_paper_layout_in_declared_model`\n  - C0·C1·C3가 모두 통과하고 패딩 활성이 0이면 `not_needed`.\n  - 하나라도 실패하면 원인을 분류하고 `unresolved`.\n  - `needed`는 이번에 만들지 않는다.\n- 고정 지지의 예약 최소성: F_support(패딩 0), F_rect(둘러싼 직사각형).\n- 하드웨어 crosstalk는 범위 밖이고, B449/B481 밖 사실은 외곽에 넘긴다.",
+      "acceptance": "다시 유도한 값과 같다(`ic_internal_artifact_verify_mismatch_count`에 포함).\n- 실패를 `needed`로 자동 표기하지 않는지 fixture로 확인한다(기록 별칭 → `unresolved`)."
+    },
+    {
+      "id": "I10",
+      "requirement": "산출물과 그림:\n- `code/assets/gen/lifetime_cost/ic_internal/ic_internal_layout_d{3,5}.json`과 `.svg`를 둔다.\n- JSON에는 경계별 C0–C3, 정규 표현 해시, (a,b) 구문 보고(기대 패리티 아님 표기), spectator 원장, strip·역할 구분 fixture, 음성 대조, 감사, guard, 최소성, 원장, 소스 지문을 넣는다.\n- 생성은 생성 전용 노드가, 검증은 본 테스트가 맡는다.",
+      "acceptance": "`ic_internal_artifact_verify_mismatch_count==0`:\n- 파일 4개가 있고 지문이 현재 소스와 같다.\n- 다시 유도하면 값이 같다.\n- 위조는 거부된다.\n- SVG는 바이트 단위로 재현된다."
+    },
+    {
+      "id": "I11",
+      "requirement": "기존 회귀 보존: 기존 지표 23개를 통과한다. 성공 샷 집계와 승자 Escape 인계는 바꾸지 않는다.",
+      "acceptance": "보존 지표 23개가 0이고 필수 `pytest` 검사가 통과한다."
+    }
+  ],
+  "steps": [
+    "S0(I0) 상태 확인.\n- 살아 있는 검사가 없는지 확인한다.\n- `git status`를 확인하고, 외곽 초안의 sha256 목록을 기록한다.\n- 외곽 노드는 실행하지 않는다.\n- 이정표 M0.",
+    "S1(I1·I4) `code/src/cultiv/_ic_internal_packing.py`: 구성과 참조.\n- 자료 구조와 검증, `build_parallel_ic`, `ic_support`\n- `reference_read`, `reference_open`(고정 인자, `_skip_layer_optimization=True`)\n- 독립 분할기와 그 검증\n- 생산 모듈은 호출만 한다.\n- 이정표 M1.",
+    "S2(I2·I3·I5) 감사와 C0·C1.\n- `audit`\n- `restrict`와 spectator 원장\n- `canonical_form`(무손실, 유일한 인증 근거)\n- `record_relations_syntactic`: a와 b(결과 라벨 반전 오프셋). 기대 패리티 아님을 표기한다.\n- `projection_certificate`, `structural_certificate`\n- docstring에 instrument 분해 논증과 한계를 적는다.\n- 이정표 M2.",
+    "S3(I6·I7) C2와 C3.\n- `dem_crosscheck`\n- `strip_stochastic`\n- `injection_certificate`: 오류 전파·격리 검증 전용이며, docstring에 역할을 명시한다.\n- 이정표 M3.",
+    "S4(I8·I9) 음성 대조와 guard.\n- 음성 대조 N1–N12와 필수 검출기 표(N9는 C0만 필수)\n- 역할 구분 fixture(`R 0; M 0` 대 `R 0; X 0; M 0`)와 N9의 C3 관찰값 기록\n- `padding_status`와 F_support/F_rect 최소\n- 이정표 M4.",
+    "S5(I1–I9·I11) 신규 테스트 `code/src/cultiv/_ic_internal_packing_test.py`.\n- d3·d5 샘플러 fixture: 기존 NOISE, basis='Y', unitary, r_growing=d, r_end=5. 수명 원장 fixture도 둔다.\n- 검사: 빌더, strip, 역할 구분, 원장, 분할기, C0–C3, 음성 대조, guard, 부분 배치, Escape 미지원.\n- 지표 10개를 기록한다(shots=4, seed=0).\n- 실행: `./collab.sh check pytest --target code/src/cultiv/_ic_internal_packing_test.py`. 산출물이 없어서 생기는 실패만 S7 뒤로 넘긴다.\n- 위반이나 불일치가 나오면 기준을 완화하지 않고 연구 결과로 보고한다.\n- 이정표 M5.",
+    "S6(I10) 산출물 구현.\n- `build_payload`, `render_svg`, `write_artifacts`, `verify_artifacts`\n- 생성 전용 신규 `code/src/cultiv/_ic_internal_packing_run_test.py::test_generate`\n- 이정표 M6.",
+    "S7(I10) 생성: `./collab.sh check pytest --target code/src/cultiv/_ic_internal_packing_run_test.py`.\n- 소스가 바뀌면 다시 생성한다. 해시만 갱신하는 것은 금지한다.\n- 이정표 M7.",
+    "S8(I0–I11) 최종 검증과 마무리.\n- `./collab.sh check pytest --target code/src/cultiv/_ic_internal_packing_test.py --target code/src/cultiv/_decoding/_shared_qubit_sampler_test.py --target code/src/cultiv/_decoding/_lifetime_sampler_test.py --target code/src/cultiv/_lifetime_cost_test.py --target code/src/cultiv/make_lifetime_plot_test.py --target code/src/cultiv/_ic_packing_test.py --target code/src/cultiv/_construction/_inset_tip_interface_test.py --target code/src/cultiv/_phase1_artifacts_test.py`\n- 외곽 초안 sha256을 대조하고 `git status`를 확인한다.\n- 보고서에 넣을 것: 소요 시간, 결과, guard 상태, 최소성 영역, 그림 경로, 한계, 외곽 보류 상태.\n- 이정표 M8."
+  ],
+  "validation_checks": [
+    {
+      "id": "pytest",
+      "targets": [
+        "code/src/cultiv/_ic_internal_packing_test.py",
+        "code/src/cultiv/_decoding/_shared_qubit_sampler_test.py",
+        "code/src/cultiv/_decoding/_lifetime_sampler_test.py",
+        "code/src/cultiv/_lifetime_cost_test.py",
+        "code/src/cultiv/make_lifetime_plot_test.py",
+        "code/src/cultiv/_ic_packing_test.py",
+        "code/src/cultiv/_construction/_inset_tip_interface_test.py",
+        "code/src/cultiv/_phase1_artifacts_test.py"
+      ]
+    }
+  ],
+  "risks": [
+    "C0의 상태 보존 결론과 guard 상태는 선언 잡음 모델과 고정 paper 배치에 한정된다. 하드웨어 crosstalk가 없다는 뜻이 아니다.",
+    "C3는 물리 Pauli gate를 오류 프레임 변화로 보지 않는다. 부호·물리 연산의 동일성은 전적으로 C0 정확 비교에 의존한다. C0 구현 오류를 막기 위해 N9–N11과 역할 구분 fixture를 둔다.",
+    "(a,b)는 구문 보고일 뿐이다. 실제 기대 패리티는 이번 마일스톤에서 유도하지 않는다.",
+    "R_c^open은 샘플러와 같은 E2E 생성기를 쓴다. 그 생성기의 정확성은 기존 테스트 범위다. 인자 불일치는 고정 인자와 N12로 잡는다.",
+    "spectator가 Escape 전에 재초기화된다는 사실은 기존 테스트에 의존한다.",
+    "잡음 순서나 broadcast 묶음이 merged 회로에서 달라질 수 있다. 묶음 차이는 표적별 분리로 흡수하고, 순서가 다르면 C0가 정직하게 실패하고 원인을 보고한다.",
+    "전수 주입과 d5 구성 때문에 검사 시간이 길어질 수 있다. 기록만 하며 수용 조건이 아니다.",
+    "검토되지 않은 외곽 초안이 컨트롤러 커밋에 함께 포함될 수 있다. 미완료 초안임을 공개한다.",
+    "내부 완료는 T 충실도, 통계 성능, 외곽 논리 패치 동작을 인증하지 않는다."
+  ],
+  "test_changes": [],
+  "research_change": true,
+  "research_validation": [
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_layout_builder_mismatch_count",
+      "baseline_source": "결정적 동일성: paper 빌더(master=샘플러) == merged_cult_instructions, 매핑·rec 거부 fixture (I1)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_footprint_ledger_mismatch_count",
+      "baseline_source": "손계산 표 d3 15/6/21, d5 42/24/66 + 수명 원장 대조 + 역할 합 (I2)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_projection_equivalence_mismatch_count",
+      "baseline_source": "같은 경계의 독립 단독 참조(생산 인자 고정)와의 정확 무손실 투영 동등, 분할기·spectator 검증 (I3·I4)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_structural_independence_violation_count",
+      "baseline_source": "결정적 구조 검사 C1 (I5)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_padding_activation_count",
+      "baseline_source": "결정적: 패딩에 noise가 아닌 연산 없음 (I5)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_cross_ic_dem_mechanism_count",
+      "baseline_source": "기존 잡음 모델 DEM 교차검사, 같은 경계 (I6)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_single_vs_parallel_dem_mismatch_terms",
+      "baseline_source": "같은 경계 단독 참조 DEM, 1e-9 반올림(기존 R6 관례), 진단 (I6)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_injection_response_mismatch_count",
+      "baseline_source": "strip_stochastic·무작위화 끔 상태의 단독 참조 결정적 오류 전파 반응, 전수 (I7)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_negative_control_miss_count",
+      "baseline_source": "음성 대조 N1–N12를 필수 검출기가 모두 검출 + C0/C3 역할 구분 fixture (I8)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_artifact_verify_mismatch_count",
+      "baseline_source": "산출물을 다시 유도해 비교·지문 확인·위조 거부, guard 상태 규칙 (I9·I10)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_logical_error_hidden_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_logical_error_hidden_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_logical_error_hidden_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_logical_error_hidden_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "boundary_error_visibility_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "boundary_error_visibility_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "e2e_flow_response_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "e2e_flow_response_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "suffix_record_reference_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "suffix_record_reference_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "escape_outside_support_frame_change_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "escape_outside_support_frame_change_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "decoder_dem_projection_mismatch_terms_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "decoder_dem_projection_mismatch_terms_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_layer_alignment_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_activated_set_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_postselection_rule_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_record_consistency_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_store_roundtrip_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "fig15_cost_integral_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_cost_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_packing_geometry_mismatch_count",
+      "baseline_source": "기존 지표 보존(_ic_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_packing_resource_count_mismatch_count",
+      "baseline_source": "기존 지표 보존(_ic_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "tip_interface_search_selfcheck_mismatch_count",
+      "baseline_source": "기존 지표 보존(_inset_tip_interface_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    }
+  ],
+  "feedback_response": "직전 검토의 F1·F2를 받아들였습니다. 범위와 나머지 설계는 바꾸지 않았습니다.\n\n## F1(major) N9 검출기 계약 — 수용\n지적이 맞습니다. Stim frame 시뮬레이터는 물리 X/Y/Z gate를 오류 프레임 변화로 취급하지 않으므로(do_I), C3는 물리 Pauli gate 추가를 반드시 검출하지 못합니다.\n- **역할을 나눴습니다.**\n  - N9의 필수 검출기는 C0뿐입니다. 무손실 정규 표현에서 명령이 하나 늘어난 것으로 드러납니다.\n  - C3는 `broadcast_pauli_errors`로 넣은 오류의 전파·격리 검증 전용입니다. 물리 연산과 부호의 동일성은 C0가 맡는다고 I7과 docstring에 명시했습니다.\n- **역할 구분 fixture를 추가했습니다**: `R 0; M 0` 대 `R 0; X 0; M 0`. C0는 거부하고 C3 frame 반응은 같아야 합니다. 실제 N9에 C3를 돌린 결과는 관찰값으로만 기록합니다.\n- 물리 X를 확률적 오류로 바꿔 C3 검출을 만들어 내거나 C0 부호 검사를 대체하지 않습니다.\n\n## F2(minor) b의 의미 — 수용\n- b를 **결과 라벨 반전 오프셋**으로 다시 정의했습니다. 참조하는 측정 표적의 inverted 플래그와 MPP Pauli 반전의 XOR입니다.\n- 실제 이상적 기대 패리티는 초기 상태와 선행 연산에 의존하고 열린 조각에서는 결정적이지 않을 수 있으므로, b와 구분한다고 명시했습니다.\n- (a,b)는 구문 보고로만 쓰며 인증 근거가 아닙니다. 인증 근거는 무손실 정규 표현의 정확 비교 하나입니다.\n- 산출물에는 \"구문 오프셋, 기대 패리티 아님\"으로 표기합니다. 이번 마일스톤에서는 실제 기대 패리티를 유도하지 않습니다.\n\n새 과학 결정이 필요한 부분은 없어 사용자 질문은 없습니다. 기존 테스트 수정도 없습니다.",
+  "open_questions": []
+}

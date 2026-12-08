@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "d": 3,
+    "D": 15,
+    "N": 20,
+    "corner": 4,
+    "edge": 7,
+    "interior": 9,
+    "geometry_upper_bound": 30,
+    "all_IC_positions_orientations": 2656,
+    "validated_positions_orientations": 88,
+    "timeout_positions_orientations": 172,
+    "shots": 1000000,
+    "single_IC_pass_probability": 0.9670619,
+    "at_least_one_IC_passed": 1000000,
+    "IC_supply_probability": 1.0,
+    "final_accepted": 899788,
+    "final_acceptance": 0.899788,
+    "conditional_Escape_acceptance": 0.899788,
+    "accepted_errors": 8,
+    "accepted_logical_error_rate": 8.890983209378208e-06,
+    "accepted_correct_proxy": 899780,
+    "final_acceptance_95_low": 0.8991979205590381,
+    "final_acceptance_95_high": 0.9003750079144832,
+    "experiment": "code/docs/ic_site_atlas_final_million_20261126/d3_D15"
+  },
+  "raw_trials_reaggregated": true,
+  "source_and_circuit_digests_verified": true,
+  "current_validated_capacity_matched": true
+}

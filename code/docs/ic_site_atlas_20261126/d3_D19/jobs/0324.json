@@ -1,0 +1,79 @@
+{
+  "job": 324,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    18.0,
+    -12.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 120,
+  "first_pass_sha256": "3371ba2c46efa51a80e3499f8a700bfe2ec9b6492c730c822934235b55b0e705",
+  "same_constraints_preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 2880 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 15925,
+        "constraints": 41499,
+        "candidate_checks": 1711,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds_per_solve": 12,
+    "backend": "SCIP with redundant XOR constraints"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 15925,
+      "constraints": 41499,
+      "candidate_checks": 1711,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 360,
+        "checks": 358,
+        "encoded_qubits": 2,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 141,
+        "added_checks": 118,
+        "candidate_pool": 1713,
+        "pool_rank_upper_bound": 476,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 15805,
+      "constraints": 41777,
+      "candidate_checks": 1687,
+      "single_logical_required": true,
+      "dependency_cuts": 373,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 261.33171739801764
+}

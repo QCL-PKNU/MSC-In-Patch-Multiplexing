@@ -1,0 +1,148 @@
+{
+  "d": 5,
+  "D": 23,
+  "job": 62,
+  "origin_xy": [
+    7.0,
+    5.0
+  ],
+  "reflected_allocation": false,
+  "location_class": "edge",
+  "passed": false,
+  "status": "outside_unchanged_hardware",
+  "protocol": "in-place Gidney graft, then boundary deformation",
+  "geometry": {
+    "dcolor": 5,
+    "dsurface": 23,
+    "origin": [
+      7.0,
+      5.0
+    ],
+    "intermediate_size": 17,
+    "core_width": 12,
+    "common_target_moved": false,
+    "original_graft_and_ablation_unchanged": true,
+    "boundary_growth_stages": [
+      {
+        "bounds": [
+          0,
+          17,
+          11,
+          22
+        ],
+        "preparation": "Z",
+        "rounds": 5
+      },
+      {
+        "bounds": [
+          0,
+          22,
+          11,
+          22
+        ],
+        "preparation": "Z",
+        "rounds": 5
+      },
+      {
+        "bounds": [
+          0,
+          22,
+          0,
+          22
+        ],
+        "preparation": "X",
+        "rounds": 5
+      }
+    ],
+    "r_growing": 5,
+    "r_local": 2,
+    "r_deform": 5,
+    "quarter_turns": 0,
+    "simulation_basis": "Clifford Y proxy",
+    "experimental": true
+  },
+  "missing_xy": [
+    [
+      1.0,
+      -2.0
+    ],
+    [
+      3.0,
+      -4.0
+    ],
+    [
+      5.0,
+      -6.0
+    ],
+    [
+      7.0,
+      -8.0
+    ],
+    [
+      9.0,
+      -10.0
+    ],
+    [
+      12.0,
+      13.0
+    ],
+    [
+      14.0,
+      15.0
+    ],
+    [
+      16.0,
+      17.0
+    ],
+    [
+      18.0,
+      19.0
+    ],
+    [
+      20.0,
+      21.0
+    ],
+    [
+      24.0,
+      -21.0
+    ],
+    [
+      26.0,
+      -19.0
+    ],
+    [
+      28.0,
+      -17.0
+    ],
+    [
+      30.0,
+      -15.0
+    ],
+    [
+      32.0,
+      -13.0
+    ],
+    [
+      35.0,
+      10.0
+    ],
+    [
+      37.0,
+      8.0
+    ],
+    [
+      39.0,
+      6.0
+    ],
+    [
+      41.0,
+      4.0
+    ],
+    [
+      43.0,
+      2.0
+    ]
+  ],
+  "completed": true,
+  "seconds": 12.140912426984869
+}

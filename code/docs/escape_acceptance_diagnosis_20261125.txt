@@ -1,0 +1,48 @@
+2026-11-25 Escape 수락률의 D 의존성 진단
+
+결론
+  현재 변·내부의 접합 초기화 과정에서는 많은 검출 관계가 초기화/flag용 postselection(-9)으로 분류된다.
+  D와 함께 이 폐기 조건 수가 증가한다. 이들 중 하나라도 검출되면 MWPM 디코딩 전에 시도를 폐기한다.
+  원래 코너 경로에서는 폐기 조건 수와 해당 오류 메커니즘 확률 합이 D에 따라 증가하지 않는다.
+  따라서 관측된 감소를 큰 surface code의 일반적/필연적 특성으로 설명하면 안 된다.
+
+폐기용 detector 수 (IC 14개 제외)
+종류 | D15 | D19 | D23
+corner | 12 | 12 | 12
+edge | 115 | 181 | 263
+interior | 136 | 202 | 284
+
+그중 초기화/flag 관련 (-9 또는 색/기저 annotation 없음)
+corner | 6 | 6 | 6
+edge | 109 | 175 | 257
+interior | 125 | 191 | 273
+
+별도 DEM 진단: 종류·D별 20,000샘플, IC 통과를 조건으로 한 Escape postselection 수락률
+  원래 D별 100회 병렬 실험을 대체하거나 재작성한 결과가 아니다.
+  이 진단은 폐기 mask를 분석한다. gap 문턱 및 T 상태 충실도를 새로 추정하지 않는다.
+corner | 95.60% | 95.52% | 95.80%
+edge | 73.09% | 62.03% | 50.59%
+interior | 66.71% | 57.44% | 46.99%
+
+초기화/flag 관련 조건에 걸린 비율 (IC 통과 조건부; 다른 폐기 원인과 중복 가능)
+corner | 1.98% | 1.95% | 1.90%
+edge | 23.12% | 34.86% | 46.78%
+interior | 24.36% | 35.10% | 46.73%
+
+코드상의 경로
+  growth_boundary_flows: 실제 초기화/측정 관계를 추출하고, 인식된 기저/색 관계 외 잔여 관계에 stage=cultivation을 지정.
+  flow_to_extra_coords: stage=cultivation을 -9 detector annotation으로 변환.
+  CompiledDesaturationSampler: -9 detector를 postselection 집합에 넣음.
+  AnchoredDesaturationDecoder.decode: 집합 안의 detector가 하나라도 발생한 샘플을 MWPM 전에 폐기.
+  코너 경로는 이 추가 연결 생성 경로를 거치지 않고 기존 Gidney 회로를 사용.
+
+해석 범위
+  이 결과는 현재 수락률 손실의 원인을 확인한다. stabilizer 충돌이나 논리 전달 실패를 뜻하지 않는다.
+  동시에 접합의 기능 검증 통과가 postselection 효율까지 원본과 동등하다는 뜻도 아니다.
+  해당 detector를 삭제/해제해도 안전한지는 검증하지 않았다. 기존 오류 보호 검사를 보존한 재설계가 별도로 필요하다.
+  100회 병렬 표본의 전체 수락률에는 코너/변/내부 선택 횟수 차이와 표본 오차도 함께 포함된다.
+  기존 100회 실험, 회로, decoder, postselection 규칙은 변경하지 않았다.
+
+검사: 13 passed in 206.18 seconds
+원시 기록: .collab/checks/20261125-224833-752415/pytest-outer-diagnostic
+재현: ./collab.sh check pytest-outer-diagnostic --target tests/test_acceptance_diagnostics_20261125.py

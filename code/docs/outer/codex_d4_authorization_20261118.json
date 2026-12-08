@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18",
+  "user_answer": "D4 물리 설계까지 확장해 구현·검증 (추천)",
+  "scope": "D4 mixed-class two-ancilla parity measurement; V-rev first, V-mx if needed",
+  "preserve": ["internal IC", "neighbour positions", "static distance >=15", "P2 acceptance criteria"],
+  "adoption_requires_verification": true,
+  "independent_review": "codex_d4_review_20261118.json",
+  "test_changes": [
+    "_four_d4_test.py: complete signed V-rev instruments, both independent flow paths, both CSS bases, all 98 support subsets",
+    "Reject partial-parity leakage, missing uncompute, wrong sign, live-data reset and reservation violations",
+    "Actual d3 c0 W D4a/D4b domain and R-a precheck, explicitly restricted to free ancilla pairs"
+  ],
+  "operator": "Codex solo"
+}

@@ -1,0 +1,213 @@
+Corner-first, edge-first regular IC geometry (2026-12-07)
+The hardware allocation, IC full supports, and original corners are unchanged.
+Edges: one orientation and arithmetic translation row, repeated by C4 rotation.
+Row count is maximized over all inventory edge orientations and normal offsets.
+Then minimize difference between the two full-support projected end gaps, then minimize pitch.
+Projected end gaps are signed: overlapping projections do not imply shared physical qubits.
+Remaining ties use a documented frame-coordinate order, never the interior or Escape audit count.
+Interior: largest count within the finite uniform-lattice search described in the helper.
+Full physical qubit support containment and pairwise disjointness verified.
+No new Escape, complete parallel circuit, noisy acceptance or fault-distance claim.
+
+[
+  {
+    "d": 3,
+    "D": 15,
+    "N": 21,
+    "corner": 4,
+    "edge": 12,
+    "interior": 5,
+    "audited_sites": 8,
+    "sites_requiring_escape": 13,
+    "edge_per_side": 3,
+    "edge_pitch": 3.0,
+    "edge_end_gaps": [
+      0.5,
+      0.5
+    ],
+    "edge_exact_centering": true,
+    "edge_frame": [
+      false,
+      1,
+      1.0
+    ],
+    "interior_lattice": {
+      "a": 5,
+      "b": 4,
+      "shear": 0,
+      "phase": [
+        2,
+        1
+      ],
+      "reflected": true,
+      "turn": 0
+    }
+  },
+  {
+    "d": 3,
+    "D": 19,
+    "N": 33,
+    "corner": 4,
+    "edge": 16,
+    "interior": 13,
+    "audited_sites": 6,
+    "sites_requiring_escape": 27,
+    "edge_per_side": 4,
+    "edge_pitch": 3.0,
+    "edge_end_gaps": [
+      1.0,
+      1.0
+    ],
+    "edge_exact_centering": true,
+    "edge_frame": [
+      false,
+      3,
+      2.0
+    ],
+    "interior_lattice": {
+      "a": 4,
+      "b": 4,
+      "shear": 2,
+      "phase": [
+        0,
+        2
+      ],
+      "reflected": false,
+      "turn": 1
+    }
+  },
+  {
+    "d": 3,
+    "D": 23,
+    "N": 49,
+    "corner": 4,
+    "edge": 20,
+    "interior": 25,
+    "audited_sites": 12,
+    "sites_requiring_escape": 37,
+    "edge_per_side": 5,
+    "edge_pitch": 3.0,
+    "edge_end_gaps": [
+      1.5,
+      1.5
+    ],
+    "edge_exact_centering": true,
+    "edge_frame": [
+      false,
+      1,
+      1.0
+    ],
+    "interior_lattice": {
+      "a": 4,
+      "b": 4,
+      "shear": 2,
+      "phase": [
+        3,
+        1
+      ],
+      "reflected": true,
+      "turn": 1
+    }
+  },
+  {
+    "d": 5,
+    "D": 15,
+    "N": 9,
+    "corner": 4,
+    "edge": 4,
+    "interior": 1,
+    "audited_sites": 4,
+    "sites_requiring_escape": 5,
+    "edge_per_side": 1,
+    "edge_pitch": null,
+    "edge_end_gaps": [
+      -0.5,
+      0.0
+    ],
+    "edge_exact_centering": false,
+    "edge_frame": [
+      true,
+      1,
+      -1.5
+    ],
+    "interior_lattice": {
+      "a": 7,
+      "b": 8,
+      "shear": 2,
+      "phase": [
+        3,
+        4
+      ],
+      "reflected": false,
+      "turn": 1
+    }
+  },
+  {
+    "d": 5,
+    "D": 19,
+    "N": 10,
+    "corner": 4,
+    "edge": 4,
+    "interior": 2,
+    "audited_sites": 8,
+    "sites_requiring_escape": 2,
+    "edge_per_side": 1,
+    "edge_pitch": null,
+    "edge_end_gaps": [
+      1.5,
+      1.5
+    ],
+    "edge_exact_centering": true,
+    "edge_frame": [
+      false,
+      1,
+      1.0
+    ],
+    "interior_lattice": {
+      "a": 7,
+      "b": 8,
+      "shear": 2,
+      "phase": [
+        0,
+        0
+      ],
+      "reflected": false,
+      "turn": 1
+    }
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "N": 16,
+    "corner": 4,
+    "edge": 8,
+    "interior": 4,
+    "audited_sites": 5,
+    "sites_requiring_escape": 11,
+    "edge_per_side": 2,
+    "edge_pitch": 6.0,
+    "edge_end_gaps": [
+      0.5,
+      0.5
+    ],
+    "edge_exact_centering": true,
+    "edge_frame": [
+      false,
+      1,
+      1.0
+    ],
+    "interior_lattice": {
+      "a": 10,
+      "b": 6,
+      "shear": 5,
+      "phase": [
+        4,
+        2
+      ],
+      "reflected": false,
+      "turn": 1
+    }
+  }
+]
+
+For d5 D15, exact end-gap equality gives C/E/I=[4, 0, 3]

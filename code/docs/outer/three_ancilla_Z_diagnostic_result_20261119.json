@@ -1,0 +1,690 @@
+{
+  "status": "implemented_and_bounded_diagnosis_finished",
+  "approval": {
+    "user_answer": "1. 보조 3개 Z 검사 진단까지 확장 (추천)",
+    "diagnosis_authorized": true,
+    "adoption_authorized": false
+  },
+  "implementation": [
+    "append-only Z domain binds rows, paths, resource centres, input codes and coordinates",
+    "regenerate semantic conditions against target algebra; never copy old clauses or selection indices",
+    "exact selected-Z role, capacity, primitive and mapping verification",
+    "two/three-ancilla full-round adapter with both signed-flow paths and all auxiliary records",
+    "actual known-distance d3 seam using a selected three-ancilla Z primitive",
+    "bounded d5 and common-d3 searches; required actual new-Z usage"
+  ],
+  "checks": [
+    {
+      "check": "20261119-084012-932448",
+      "purpose": "initial Z domain and known-distance control",
+      "path": ".collab/checks/20261119-084012-932448/pytest-outer-diagnostic",
+      "test_summary": "7 passed, 1 warning in 77.33s (0:01:17)",
+      "status": "passed"
+    },
+    {
+      "check": "20261119-084154-508055",
+      "purpose": "initial round negative-control exception handling; corrected",
+      "path": ".collab/checks/20261119-084154-508055/pytest-outer-diagnostic",
+      "test_summary": "1 failed, 4 passed in 42.31s",
+      "status": "failed"
+    },
+    {
+      "check": "20261119-084207-581366",
+      "purpose": "initial d5 seed selected from timeout-only state; corrected",
+      "path": ".collab/checks/20261119-084207-581366/pytest-outer-diagnostic",
+      "test_summary": "1 failed, 4 passed in 31.12s",
+      "status": "failed"
+    },
+    {
+      "check": "20261119-084324-255709",
+      "purpose": "whole native round and six record sign controls",
+      "path": ".collab/checks/20261119-084324-255709/pytest-outer-diagnostic",
+      "test_summary": "5 passed in 40.54s",
+      "status": "passed"
+    },
+    {
+      "check": "20261119-084409-667729",
+      "purpose": "actual d3 selected three-Z full round control",
+      "path": ".collab/checks/20261119-084409-667729/pytest-outer-diagnostic",
+      "test_summary": "5 passed in 92.15s (0:01:32)",
+      "status": "passed"
+    },
+    {
+      "check": "20261119-084631-244644",
+      "purpose": "final combined controls and preservation",
+      "path": ".collab/checks/20261119-084631-244644/pytest-outer-diagnostic",
+      "test_summary": "11 passed, 1 warning in 274.79s (0:04:34)",
+      "status": "passed"
+    },
+    {
+      "check": "20261119-084207-026722",
+      "purpose": "common d3 bounded three-Z repair",
+      "path": ".collab/checks/20261119-084207-026722/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 727.66s (0:12:07)",
+      "status": "passed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-084207-026722/pytest-outer-diagnostic/common_d3_three_Z_summary.json",
+          "sha256": "9b95cba2b5dc74a5de0d6c0d8dad4664c2e6278623def5785bf117cff447cc21",
+          "stage": "bounded diagnosis finished",
+          "history_count": 2,
+          "search_results": [
+            {
+              "budget": 8,
+              "status": "unresolved",
+              "solver_results": [
+                {
+                  "status": "unknown",
+                  "version": "4.12.2",
+                  "backend": "finite_domain",
+                  "R_b_witnesses": 2,
+                  "timeout_seconds": 120,
+                  "reason": "timeout"
+                }
+              ],
+              "constructed_X_conditions": null
+            },
+            {
+              "budget": 24,
+              "status": "solver_unsat_unverified",
+              "solver_results": [
+                {
+                  "status": "unsat",
+                  "version": "4.12.2",
+                  "backend": "finite_domain",
+                  "R_b_witnesses": 2,
+                  "timeout_seconds": 120,
+                  "reason": "unverified solver UNSAT"
+                }
+              ],
+              "constructed_X_conditions": null
+            }
+          ],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-084326-074554",
+      "purpose": "d5 bounded three-Z repair",
+      "path": ".collab/checks/20261119-084326-074554/pytest-outer-diagnostic",
+      "test_summary": null,
+      "status": "interrupted",
+      "exit_code": -15,
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-084326-074554/pytest-outer-diagnostic/d5_three_Z_summary.json",
+          "sha256": "a9261fe6a03aa47cfa6671dbe680d4799669566fc6d18899d54964b8bf5c88a5",
+          "stage": "building target algebra and model",
+          "history_count": 0,
+          "search_results": [],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-084857-563331",
+      "purpose": "interrupted eager R_b encoding, superseded; no physical verdict",
+      "path": ".collab/checks/20261119-084857-563331/pytest-outer-diagnostic",
+      "test_summary": null,
+      "status": "interrupted",
+      "exit_code": -15,
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-084857-563331/pytest-outer-diagnostic/d5_Z_first.json",
+          "sha256": "6cd446783365758b4ba684e6d9d22fded34c1d58c94b7e0d0f1c759f5547a4f5",
+          "stage": "enumerating",
+          "history_count": 0,
+          "search_results": [],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-085216-790866",
+      "purpose": "duplicate pre-existing R_b condition rejected; corrected",
+      "path": ".collab/checks/20261119-085216-790866/pytest-outer-diagnostic",
+      "test_summary": "1 failed, 4 passed, 1 warning in 43.53s",
+      "status": "failed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-085216-790866/pytest-outer-diagnostic/d5_Z_first.json",
+          "sha256": "6cd446783365758b4ba684e6d9d22fded34c1d58c94b7e0d0f1c759f5547a4f5",
+          "stage": "enumerating",
+          "history_count": 0,
+          "search_results": [],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-085312-175270",
+      "purpose": "d5 lazy Z-first exact concrete diagnosis",
+      "path": ".collab/checks/20261119-085312-175270/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 72.98s (0:01:12)",
+      "status": "passed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-085312-175270/pytest-outer-diagnostic/d5_Z_first.json",
+          "sha256": "f828fd302c17031d5ff45e65e6ef7c7c2838a7cbe7de2558ee94e82d812f60ed",
+          "stage": "bounded diagnosis finished",
+          "history_count": 9,
+          "search_results": [],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-085618-453974",
+      "purpose": "d5 exact capacity completion; independently rejected Z distance1",
+      "path": ".collab/checks/20261119-085618-453974/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 40.55s",
+      "status": "passed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-085618-453974/pytest-outer-diagnostic/d5_three_Z_capacity_completion.json",
+          "sha256": "ca9bceb55cc60c11158c0fac8c684a3af25f618e95a76e9a8bce08dd16492ff7",
+          "stage": "bounded exact capacity diagnosis finished",
+          "history_count": 0,
+          "search_results": [],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-085649-904415",
+      "purpose": "common d3 concrete32-trial diagnosis",
+      "path": ".collab/checks/20261119-085649-904415/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 91.74s (0:01:31)",
+      "status": "passed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-085649-904415/pytest-outer-diagnostic/common_Z_first.json",
+          "sha256": "76064aa8aefffb65e4363f8036d7531b62b3cd20db68187ee7330648cc96582a",
+          "stage": "bounded diagnosis finished",
+          "history_count": 32,
+          "search_results": [],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-085758-467474",
+      "purpose": "d5 concrete32-trial diagnosis with200 capacity refinements",
+      "path": ".collab/checks/20261119-085758-467474/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 199.33s (0:03:19)",
+      "status": "passed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-085758-467474/pytest-outer-diagnostic/d5_Z_first.json",
+          "sha256": "382d5ca5ec53d20eda7bc7abbeacd9c29caba59038cb1303d321ecbc003eec75",
+          "stage": "bounded diagnosis finished",
+          "history_count": 32,
+          "search_results": [],
+          "completed_local_candidates": 10,
+          "distance_rejections": [
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    0.5,
+                    -1.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -1.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -0.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -1.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -0.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -0.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -0.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -0.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -0.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ],
+            [
+              {
+                "basis": "Z",
+                "support": [
+                  [
+                    1.5,
+                    -0.5
+                  ]
+                ],
+                "weight": 1
+              }
+            ]
+          ],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-090014-820935",
+      "purpose": "initial lazy-condition actual positive and negative controls",
+      "path": ".collab/checks/20261119-090014-820935/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 102.54s (0:01:42)",
+      "status": "passed"
+    },
+    {
+      "check": "20261119-090227-019146",
+      "purpose": "final lazy-condition controls plus preservation and R0",
+      "path": ".collab/checks/20261119-090227-019146/pytest-outer-diagnostic",
+      "test_summary": "7 passed, 1 warning in 104.27s (0:01:44)",
+      "status": "passed"
+    },
+    {
+      "check": "20261119-090226-163234",
+      "purpose": "d5 lazy physical-X condition diagnosis",
+      "path": ".collab/checks/20261119-090226-163234/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 383.88s (0:06:23)",
+      "status": "passed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-090226-163234/pytest-outer-diagnostic/d5_lazy_three_Z_summary.json",
+          "sha256": "58211f21da1777304b1a9b64a279184e63c6620552531b90e9f3e9b01a61d843",
+          "stage": "bounded lazy diagnosis finished",
+          "history_count": 2,
+          "search_results": [
+            {
+              "budget": 12,
+              "status": "unresolved",
+              "solver_results": null,
+              "constructed_X_conditions": 5344
+            },
+            {
+              "budget": 32,
+              "status": "unresolved",
+              "solver_results": null,
+              "constructed_X_conditions": 5344
+            }
+          ],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    },
+    {
+      "check": "20261119-090227-696741",
+      "purpose": "common d3 lazy physical-X condition diagnosis",
+      "path": ".collab/checks/20261119-090227-696741/pytest-outer-diagnostic",
+      "test_summary": "5 passed, 1 warning in 202.69s (0:03:22)",
+      "status": "passed",
+      "diagnostics": [
+        {
+          "path": ".collab/checks/20261119-090227-696741/pytest-outer-diagnostic/common_d3_lazy_three_Z_summary.json",
+          "sha256": "174a280614cecba1f3649fa2d963bf419751029196cebac2c08a7d35abd46091",
+          "stage": "bounded lazy diagnosis finished",
+          "history_count": 2,
+          "search_results": [
+            {
+              "budget": 12,
+              "status": "unresolved",
+              "solver_results": null,
+              "constructed_X_conditions": 3290
+            },
+            {
+              "budget": 32,
+              "status": "unresolved",
+              "solver_results": null,
+              "constructed_X_conditions": 3290
+            }
+          ],
+          "completed_local_candidates": 0,
+          "distance_rejections": [],
+          "candidate_status": null,
+          "physical_acceptance": false
+        }
+      ]
+    }
+  ],
+  "running": [],
+  "current_source_sha256": {
+    "code/src/cultiv/_outer/_four_three_ancilla_shared.py": "e5b2895fde1d6ac335619cdcf6859efb8b9bdb30488f011281f9cd5fd9e32dac",
+    "code/src/cultiv/_outer/_four_three_ancilla_realisation.py": "1e1d8b9ae3bb2dc74a88d36cad4ca6895575d214a219c5428af185ea4686082c",
+    "code/src/cultiv/_outer/_four_three_ancilla_relaxed.py": "6d5c5d6ff86e759ed24589a0e77c7d9c1790aa495ac5c77b26acfc81a6b401fa",
+    "code/src/cultiv/_outer/_four_three_ancilla_cuts.py": "9fec4ce4afa9bea6f9f751d4eff829592ede471e981b698ae156c5de1a3288a7",
+    "code/src/cultiv/_outer/_four_three_ancilla_local.py": "1c4c362ec9f6440f97ec92023b1c3b8f358b31339c7b52954afa2c347c8168a7",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_lazy.py": "314cb421c673fc71b0068f25b63febe4d8922d8e88cf8c65deca47be79cfd76a",
+    "code/src/cultiv/_outer/_four_three_ancilla_joint.py": "a2a20690abbab50cd1290a31f9bfdef3941c807cfd1044d1c9e99eb0d8cc033a",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_search.py": "03f3c61c0b5de2f2c6f19a0ac9391f83f688f605072b2f36ece4ebd2cbd8c207",
+    "code/src/cultiv/_outer/_four_three_ancilla_round.py": "97f38b1bf86242ef761f1ed71cd013789d6192146c1419aa22a81937d8bb0bfb",
+    "code/src/cultiv/_outer/_four_three_ancilla_fixed.py": "af6916202613e5fdc296cd4ce049b8772cc6fe52388ee3a3d1efcd0887eb7b92",
+    "code/src/cultiv/_outer/_four_three_ancilla.py": "ad57f831830dd113f6f313ac4d8e485d9ccb8d2e925cbfce33fca7ade5b92fb6",
+    "code/src/cultiv/_outer/_four_three_ancilla_z.py": "ba7a54b88dcfcf689b88ac3afd4b4890a5aef9c6fb53cbab2296db4c4c26dbb6",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_completion_test.py": "599b1548ffe27631f8314fe4247e30b6a7bcfd4c819c5caa62d9d61d0560070f",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_diagnostic_test.py": "bf8baeb2125bcf363eb20fc6a83c2e3438b8d33649f48aea9726d0e78ef90a91",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_test.py": "1ebeec2d86e7d6ac8e99bfda481b759a50836cb5e8ac50ce1a2f7e26f2ceacb0",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_common_first_test.py": "8bade02813833122cfe88fdfab82f69dd82720c357cbc896501a11a330933914",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_lazy_search_test.py": "15a77008bb568996fab0adb0ff3690f278cab999e7f01cee248234a28069c2f3",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_seam_control_test.py": "e8052e4c3eb0c28678522654245767973c053607aaaf16b96777ff039c15e22c",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_lazy_test.py": "28d0e8308cbb53bf6f350abbe3a98068fb2dd184cbd77bd14a812cc2ebbf347e",
+    "code/src/cultiv/_outer/_four_three_ancilla_z_first_test.py": "7af0674348e0c41d791e80f95340fbfaf6810f8506101d4ff976f99beced776e"
+  },
+  "diagnostic_test_pass_meaning": "bounded diagnosis or software controls completed correctly; not physical design/P2 acceptance",
+  "final_controls": [
+    "20261119-084631-244644",
+    "20261119-090227-019146"
+  ],
+  "full_goal_complete": false,
+  "physical_acceptance": false,
+  "common_layout_accepted": false,
+  "no_impossibility_claim": true,
+  "remaining": "common d3/d5 distance>=15 and P2, full 32-case instruments and final production/runtime/packing acceptance",
+  "actual_d3_control": {
+    "path": ".collab/checks/20261119-084631-244644/pytest-outer-diagnostic/three_Z_actual_d3_control.json",
+    "sha256": "fd3f3be1e7a59f5207b77855ceda5a35dce95164ed99a4020b8495e1062e6433",
+    "distances": {
+      "X": 32,
+      "Z": 15
+    },
+    "hardware_ok": true,
+    "nonlocal_edges": 0,
+    "layer_conflicts": 0,
+    "instrument": {
+      "ok": true,
+      "paths": {
+        "flows": {
+          "signed_equal_both_directions": true,
+          "auxiliary_zero": true,
+          "actual_projected_rank": 977,
+          "ideal_projected_rank": 977
+        },
+        "stim_flows": {
+          "signed_equal_both_directions": true,
+          "auxiliary_zero": true,
+          "actual_projected_rank": 977,
+          "ideal_projected_rank": 977
+        }
+      },
+      "base_records_retained": 458,
+      "status": "round instrument only; no distance/window/production adoption"
+    },
+    "selected_three_Z": {
+      "path": [
+        [
+          -3.5,
+          14.5
+        ],
+        [
+          -3,
+          15
+        ],
+        [
+          -2.5,
+          14.5
+        ]
+      ],
+      "supports": [
+        [
+          [
+            -4,
+            14
+          ]
+        ],
+        [],
+        [
+          [
+            -3,
+            14
+          ]
+        ]
+      ]
+    },
+    "P2_for_new_variant_verified": false
+  },
+  "d5_concrete_diagnosis": {
+    "path": ".collab/checks/20261119-085758-467474/pytest-outer-diagnostic/d5_Z_first.json",
+    "sha256": "382d5ca5ec53d20eda7bc7abbeacd9c29caba59038cb1303d321ecbc003eec75",
+    "trials": 32,
+    "independent_R_b_rejections": 4,
+    "local_span_obstructions": 18,
+    "completed_local_candidates": 10,
+    "distance_rejections": [
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              0.5,
+              -1.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -1.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -0.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -1.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -0.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -0.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -0.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -0.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -0.5
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      [
+        {
+          "basis": "Z",
+          "support": [
+            [
+              1.5,
+              -0.5
+            ]
+          ],
+          "weight": 1
+        }
+      ]
+    ],
+    "physical_acceptance": false
+  },
+  "common_d3_concrete_diagnosis": {
+    "path": ".collab/checks/20261119-085649-904415/pytest-outer-diagnostic/common_Z_first.json",
+    "sha256": "76064aa8aefffb65e4363f8036d7531b62b3cd20db68187ee7330648cc96582a",
+    "trials": 32,
+    "independent_R_b_rejections": 5,
+    "local_span_obstructions": 27,
+    "completed_local_candidates": 0,
+    "distance_rejections": [],
+    "physical_acceptance": false
+  }
+}

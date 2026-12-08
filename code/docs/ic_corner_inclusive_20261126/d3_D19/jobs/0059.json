@@ -1,0 +1,41 @@
+{
+  "job": 59,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    7.0,
+    -5.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "first_pass_sha256": "674150cd4bd03996849171c4b894c55626953a96394e452c81d3aed19335bb19",
+  "refinement_seconds": 120,
+  "preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 2880 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 11149,
+        "constraints": 18817,
+        "candidate_checks": 707,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 12,
+    "backend": "SCIP"
+  },
+  "status": "construction_or_audit_failed",
+  "error": "ValueError('third-interface certificate failed')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_corner_inclusive_refine_20261126.py\", line 46, in retry\n    if result is None:result=study.construct(job,seconds=120)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 104, in construct\n    return OLD_CONSTRUCT(job,seconds=seconds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 241, in construct\n    if not cert['three_interface_witness_passed']:raise ValueError('third-interface certificate failed')\n                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: third-interface certificate failed\n",
+  "seconds": 177.55767339468002
+}

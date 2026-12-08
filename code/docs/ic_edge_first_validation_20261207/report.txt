@@ -1,0 +1,170 @@
+규칙 배치 실제 회로 검증 (2026-12-07)
+새 배치의 위치, 방향, 하드웨어를 바꾸지 않았다.
+IC: 데이터·보조 큐비트 전체 비중첩, chunk flow, 단독 대비 noisy wire trace, projected detector DEM, CX locality/collision 검증.
+각 배치 100만 회, p=1e-4. IC 통과율은 최종 Escape 수락률이 아니다.
+Escape: 후보 72개 대표 좌표를 재검사; 통과 회로는 실제 138개 배치 위치로 변환하여 검증.
+전체 IC를 동시에 실행한 뒤 승자 외 모든 IC를 Reset. 검증된 각 승자 경로의 전체 오류모델은 단독 E2E와 일치.
+각 배치 추가 1만 회에서 실제 통과 IC 중 균일 선택. Escape 미구현 승자는 재선택하거나 실패로 집계하지 않고 미해결로 기록.
+논리 관측량 주석의 기존 IC/각 graft 간 기록 기준 차이는 측정 기록의 XOR로 정렬. 물리 게이트·측정·상태 재준비는 추가하지 않음.
+시뮬레이션: 기존 Clifford/Y proxy, 독립 depolarizing 잡음, ideal zero-duration loser Reset.
+검증 실패/미해결은 현재 구성법의 한계이며 다른 Escape 설계의 불가능성 증명이 아니다.
+
+[
+  {
+    "d": 3,
+    "D": 15,
+    "N": 21,
+    "corner": 4,
+    "edge": 12,
+    "interior": 5,
+    "IC_validated": 21,
+    "IC_trials": 1000000,
+    "single_IC_acceptance": 0.9670992380952381,
+    "any_IC_passed": 1000000,
+    "Escape_corner": 4,
+    "Escape_edge": 4,
+    "Escape_interior": 0,
+    "Escape_validated": 8,
+    "Escape_unresolved": 13,
+    "adaptive_branch_trials": 10000,
+    "tested_Escape_trials": 3817,
+    "unresolved_winner_trials": 6183,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "failure_reasons": {
+      "current_constraint_family_infeasible": 8,
+      "fixed_construction_outside_hardware": 5
+    }
+  },
+  {
+    "d": 3,
+    "D": 19,
+    "N": 33,
+    "corner": 4,
+    "edge": 16,
+    "interior": 13,
+    "IC_validated": 33,
+    "IC_trials": 1000000,
+    "single_IC_acceptance": 0.9670854848484849,
+    "any_IC_passed": 1000000,
+    "Escape_corner": 4,
+    "Escape_edge": 0,
+    "Escape_interior": 2,
+    "Escape_validated": 6,
+    "Escape_unresolved": 27,
+    "adaptive_branch_trials": 10000,
+    "tested_Escape_trials": 1801,
+    "unresolved_winner_trials": 8199,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "failure_reasons": {
+      "fixed_stabilizer_incompatible_with_output_logical": 16,
+      "current_constraint_family_infeasible": 9,
+      "search_time_limit_unresolved": 2
+    }
+  },
+  {
+    "d": 3,
+    "D": 23,
+    "N": 49,
+    "corner": 4,
+    "edge": 20,
+    "interior": 25,
+    "IC_validated": 49,
+    "IC_trials": 1000000,
+    "single_IC_acceptance": 0.9670567959183674,
+    "any_IC_passed": 1000000,
+    "Escape_corner": 4,
+    "Escape_edge": 8,
+    "Escape_interior": 0,
+    "Escape_validated": 12,
+    "Escape_unresolved": 37,
+    "adaptive_branch_trials": 10000,
+    "tested_Escape_trials": 2480,
+    "unresolved_winner_trials": 7520,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "failure_reasons": {
+      "search_time_limit_unresolved": 12,
+      "fixed_construction_outside_hardware": 25
+    }
+  },
+  {
+    "d": 5,
+    "D": 15,
+    "N": 9,
+    "corner": 4,
+    "edge": 4,
+    "interior": 1,
+    "IC_validated": 9,
+    "IC_trials": 1000000,
+    "single_IC_acceptance": 0.8419107777777778,
+    "any_IC_passed": 1000000,
+    "Escape_corner": 4,
+    "Escape_edge": 0,
+    "Escape_interior": 0,
+    "Escape_validated": 4,
+    "Escape_unresolved": 5,
+    "adaptive_branch_trials": 10000,
+    "tested_Escape_trials": 4415,
+    "unresolved_winner_trials": 5585,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "failure_reasons": {
+      "fixed_construction_outside_hardware": 4,
+      "current_constraint_family_infeasible": 1
+    }
+  },
+  {
+    "d": 5,
+    "D": 19,
+    "N": 10,
+    "corner": 4,
+    "edge": 4,
+    "interior": 2,
+    "IC_validated": 10,
+    "IC_trials": 1000000,
+    "single_IC_acceptance": 0.8417871,
+    "any_IC_passed": 1000000,
+    "Escape_corner": 4,
+    "Escape_edge": 4,
+    "Escape_interior": 0,
+    "Escape_validated": 8,
+    "Escape_unresolved": 2,
+    "adaptive_branch_trials": 10000,
+    "tested_Escape_trials": 7948,
+    "unresolved_winner_trials": 2052,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "failure_reasons": {
+      "current_constraint_family_infeasible": 2
+    }
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "N": 16,
+    "corner": 4,
+    "edge": 8,
+    "interior": 4,
+    "IC_validated": 16,
+    "IC_trials": 1000000,
+    "single_IC_acceptance": 0.8418921875,
+    "any_IC_passed": 1000000,
+    "Escape_corner": 4,
+    "Escape_edge": 0,
+    "Escape_interior": 1,
+    "Escape_validated": 5,
+    "Escape_unresolved": 11,
+    "adaptive_branch_trials": 10000,
+    "tested_Escape_trials": 3128,
+    "unresolved_winner_trials": 6872,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "failure_reasons": {
+      "fixed_construction_outside_hardware": 8,
+      "current_constraint_family_infeasible": 2,
+      "search_time_limit_unresolved": 1
+    }
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "job": 149,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    12.0,
+    -10.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 120,
+  "first_pass_sha256": "34c9e89b7368145d2e50bd2994a25383ad5e06f4b2e124103a4cfed80d8d4a0d",
+  "same_constraints_preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 2880 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 13428,
+        "constraints": 30467,
+        "candidate_checks": 1178,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 360,
+          "checks": 358,
+          "encoded_qubits": 2,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 105,
+          "added_checks": 76,
+          "candidate_pool": 1180,
+          "pool_rank_upper_bound": 434,
+          "target_distance": 19,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 2880 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 13248,
+        "constraints": 30335,
+        "candidate_checks": 1142,
+        "single_logical_required": true,
+        "dependency_cuts": 11,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds_per_solve": 12,
+    "backend": "SCIP with redundant XOR constraints"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 4,
+      "solver_message": "(HiGHS Status 0: Not Set)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 13428,
+      "constraints": 30467,
+      "candidate_checks": 1178,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 27.543138911947608
+}

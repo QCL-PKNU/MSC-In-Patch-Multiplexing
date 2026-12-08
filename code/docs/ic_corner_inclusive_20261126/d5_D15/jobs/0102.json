@@ -1,0 +1,54 @@
+{
+  "job": 102,
+  "d": 5,
+  "D": 15,
+  "origin_xy": [
+    9.0,
+    1.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "first_pass_sha256": "45fcad0b574d4d3f047b78a8fee2d9ca8ae41549675187dc109a7f97b060d77c",
+  "refinement_seconds": 120,
+  "preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4460 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 25630,
+        "constraints": 41894,
+        "candidate_checks": 1412,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 12,
+    "backend": "SCIP"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 2,
+      "solver_message": "SCIP infeasible; 4460 redundant native XOR constraints; independently checked original linear constraints",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 25630,
+      "constraints": 41894,
+      "candidate_checks": 1412,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 9.832146661356091
+}

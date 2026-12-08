@@ -1,0 +1,41 @@
+{
+  "job": 119,
+  "d": 5,
+  "D": 15,
+  "origin_xy": [
+    10.0,
+    -1.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "passed": false,
+  "geometry": {
+    "dcolor": 5,
+    "dsurface": 15,
+    "origin": [
+      10.0,
+      -1.0
+    ],
+    "core_width": 5,
+    "final_encoded_qubits": 2,
+    "endpoint_reflected": false,
+    "exact_original_endpoint_stabilizers": true,
+    "original_IC_prefix_unchanged": true,
+    "original_Gidney_escape_suffix_unchanged": true,
+    "original_graft_at_IC_location": false,
+    "physical_encoded_state_transport_before_graft": true,
+    "target_state_reprepared": false,
+    "routing": {
+      "hops": 359,
+      "parallel_layers": 33,
+      "transported_data_qubits": 19,
+      "physical_qubits_used": 187,
+      "live_data_never_interact": true,
+      "all_hops_nearest_neighbor": true
+    },
+    "simulation_basis": "Clifford Y proxy",
+    "experimental": true
+  },
+  "status": "auditing"
+}

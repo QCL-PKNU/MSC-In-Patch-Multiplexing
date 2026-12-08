@@ -1,0 +1,165 @@
+{
+  "d1": 5,
+  "D": 15,
+  "corner_reference_containment": [
+    {
+      "turn": 0,
+      "missing_qubits": 6,
+      "missing_xy": [
+        [
+          2.0,
+          4.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ]
+      ]
+    },
+    {
+      "turn": 1,
+      "missing_qubits": 6,
+      "missing_xy": [
+        [
+          6.0,
+          -9.0
+        ],
+        [
+          6.0,
+          -8.0
+        ],
+        [
+          7.0,
+          -9.0
+        ],
+        [
+          8.0,
+          -11.0
+        ],
+        [
+          8.0,
+          -10.0
+        ],
+        [
+          10.0,
+          -12.0
+        ]
+      ]
+    },
+    {
+      "turn": 2,
+      "missing_qubits": 6,
+      "missing_xy": [
+        [
+          22.0,
+          -8.0
+        ],
+        [
+          23.0,
+          -8.0
+        ],
+        [
+          23.0,
+          -7.0
+        ],
+        [
+          24.0,
+          -6.0
+        ],
+        [
+          25.0,
+          -6.0
+        ],
+        [
+          26.0,
+          -4.0
+        ]
+      ]
+    },
+    {
+      "turn": 3,
+      "missing_qubits": 6,
+      "missing_xy": [
+        [
+          18.0,
+          12.0
+        ],
+        [
+          20.0,
+          10.0
+        ],
+        [
+          20.0,
+          11.0
+        ],
+        [
+          21.0,
+          9.0
+        ],
+        [
+          22.0,
+          8.0
+        ],
+        [
+          22.0,
+          9.0
+        ]
+      ]
+    }
+  ],
+  "selected_packing_whole_reference_Escape_containment": [
+    {
+      "candidate_index": 7,
+      "missing_qubits": 40
+    },
+    {
+      "candidate_index": 51,
+      "missing_qubits": 201
+    },
+    {
+      "candidate_index": 561,
+      "missing_qubits": 218
+    },
+    {
+      "candidate_index": 635,
+      "missing_qubits": 73
+    },
+    {
+      "candidate_index": 811,
+      "missing_qubits": 40
+    },
+    {
+      "candidate_index": 868,
+      "missing_qubits": 15
+    },
+    {
+      "candidate_index": 951,
+      "missing_qubits": 256
+    },
+    {
+      "candidate_index": 1518,
+      "missing_qubits": 15
+    },
+    {
+      "candidate_index": 1609,
+      "missing_qubits": 15
+    }
+  ],
+  "interpretation": "only unchanged whole-reference embeddings; arbitrary graft not tested"
+}

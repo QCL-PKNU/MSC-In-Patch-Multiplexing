@@ -1,0 +1,247 @@
+새 규칙 배치 Escape 구현·검증 결과 (2026-12-07)
+요청 전체가 해결된 것은 아니다. 고정된 138개 IC 중 104개 자리에서 실제 연속 Escape 경로를 검증했다.
+기존 직접 graft 43자리와 새 Gidney Escape 이후 경계 변형/격자 정렬 61자리를 구분한다.
+새 회로는 선택된 IC 위치·방향·공통 하드웨어를 유지한다. 첫 Gidney graft/ablation의 실제 게이트·TICK 접두열은 원본과 일치한다.
+새 단계: 중간 matchable 코드에서 surface-code core를 남긴다. 필요한 경우 RZ-CX-MX로 core 데이터를 이웃 격자로 옮기며 측정 기록으로 Pauli frame을 추적한다. 이후 원래 D 패치로 경계를 성장시킨다.
+이 격자 정렬은 Gidney Escape를 마친 뒤 수행한다. IC 직후 상태를 새로 준비하거나, 성공 승자를 다시 선택하지 않는다.
+원래 IC 물리 자리는 논리 상태가 중간 surface-code에 보존된 뒤 측정/Reset되어 다시 사용될 수 있다. 이는 직접 graft의 영구 seed-data 유지 조건과 다른 새 프로토콜이다.
+검증: 전체 signed X/Y/Z 채널, 모든 물리 chunk, 최근접 게이트·동시 충돌·하드웨어 포함, 무잡음 256회, 모든 단일 오류 DEM 항의 undetected/misdecoded/opposite-observable 검사.
+전체 병렬 IC와 연결: 패자 전체 Reset, 승자의 실제 상태·측정 기록 유지, 단독 연결 회로와 전체 분기의 projected DEM 확률 일치(1e-12), cross-IC fault 부재, 각 배치 실제 승자 선택 1만 회.
+d3 새 분기 실험 3만 회. d5의 기존 k=2 분기는 앞서 검증한 원자료를 재사용했고, k=1 대안은 별도 2만 회로 검증했다.
+초기 병렬 IC 100만 회/배치는 기존 동일 회로의 검증 증거를 재사용한다. 새 프로토콜의 최종 수락률을 100만 회 측정한 것으로 해석하면 안 된다.
+새 경계 변형은 추가 라운드와 중간 코드 축소를 포함한다. 모든 시간 구간에서 코드 거리가 최종 D인 것은 아니며, 원본 Gidney와 같은 비용·논리 오류율을 주장하지 않는다.
+d3 D19의 미해결 16개 변 자리: 현재 고정된 IC 방향의 원본 사각 graft를 놓을 안쪽 폭이 3으로, 이 구현의 필요한 폭 6보다 작다. 새 직접 graft 후보에서도 검증된 해를 얻지 못했다. 물리적 불가능성 증명은 아니다.
+d5 k=1 대안은 승인된 원본 k=2 구조와 달라 기존 결과에 적용하지 않았다. 비교 조건 변경의 검토가 필요하다.
+시뮬레이션 범위: Clifford/Y proxy, p=1e-4 독립 depolarizing 잡음, gap>=20, 이상적·추가 시간 없는 패자 Reset.
+원리 출처: Gidney, Shutty, Jones, Magic state cultivation, §2.4 https://arxiv.org/html/2409.17595v1#S2.SS4 . 추가 경계 변형/격자 정렬은 이 프로젝트의 확장이다.
+
+[
+  {
+    "d": 3,
+    "D": 15,
+    "N": 21,
+    "corner": 4,
+    "edge": 12,
+    "interior": 5,
+    "Escape_corner": 4,
+    "Escape_edge": 12,
+    "Escape_interior": 5,
+    "Escape_validated": 21,
+    "Escape_unresolved": 0,
+    "existing_direct_branches": 8,
+    "new_deformation_branches": 13,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 10000,
+    "accepted_trials": 8671,
+    "accepted_errors": 1,
+    "overall_final_acceptance": 0.8671,
+    "intermediate_core_width_min": 3,
+    "intermediate_core_width_max": 8,
+    "protocols": {
+      "previous_direct_graft": 8,
+      "ic_regular_escape_deformation_20261207": 6,
+      "ic_regular_escape_allocated_20261207": 4,
+      "ic_regular_escape_transport_20261207": 3
+    }
+  },
+  {
+    "d": 3,
+    "D": 19,
+    "N": 33,
+    "corner": 4,
+    "edge": 16,
+    "interior": 13,
+    "Escape_corner": 4,
+    "Escape_edge": 0,
+    "Escape_interior": 13,
+    "Escape_validated": 17,
+    "Escape_unresolved": 16,
+    "existing_direct_branches": 6,
+    "new_deformation_branches": 11,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 5155,
+    "accepted_trials": 4591,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "intermediate_core_width_min": 3,
+    "intermediate_core_width_max": 9,
+    "protocols": {
+      "previous_direct_graft": 6,
+      "ic_regular_escape_deformation_20261207": 11
+    }
+  },
+  {
+    "d": 3,
+    "D": 23,
+    "N": 49,
+    "corner": 4,
+    "edge": 20,
+    "interior": 25,
+    "Escape_corner": 4,
+    "Escape_edge": 20,
+    "Escape_interior": 25,
+    "Escape_validated": 49,
+    "Escape_unresolved": 0,
+    "existing_direct_branches": 12,
+    "new_deformation_branches": 37,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 10000,
+    "accepted_trials": 8455,
+    "accepted_errors": 0,
+    "overall_final_acceptance": 0.8455,
+    "intermediate_core_width_min": 3,
+    "intermediate_core_width_max": 15,
+    "protocols": {
+      "previous_direct_graft": 12,
+      "ic_regular_escape_allocated_20261207": 4,
+      "ic_regular_escape_transport_20261207": 8,
+      "ic_regular_escape_deformation_20261207": 25
+    }
+  },
+  {
+    "d": 5,
+    "D": 15,
+    "N": 9,
+    "corner": 4,
+    "edge": 4,
+    "interior": 1,
+    "Escape_corner": 4,
+    "Escape_edge": 0,
+    "Escape_interior": 0,
+    "Escape_validated": 4,
+    "Escape_unresolved": 5,
+    "existing_direct_branches": 4,
+    "new_deformation_branches": 0,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 4415,
+    "accepted_trials": 3687,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "intermediate_core_width_min": null,
+    "intermediate_core_width_max": null,
+    "protocols": {
+      "previous_direct_graft": 4
+    }
+  },
+  {
+    "d": 5,
+    "D": 19,
+    "N": 10,
+    "corner": 4,
+    "edge": 4,
+    "interior": 2,
+    "Escape_corner": 4,
+    "Escape_edge": 4,
+    "Escape_interior": 0,
+    "Escape_validated": 8,
+    "Escape_unresolved": 2,
+    "existing_direct_branches": 8,
+    "new_deformation_branches": 0,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 7948,
+    "accepted_trials": 6178,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "intermediate_core_width_min": null,
+    "intermediate_core_width_max": null,
+    "protocols": {
+      "previous_direct_graft": 8
+    }
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "N": 16,
+    "corner": 4,
+    "edge": 8,
+    "interior": 4,
+    "Escape_corner": 4,
+    "Escape_edge": 0,
+    "Escape_interior": 1,
+    "Escape_validated": 5,
+    "Escape_unresolved": 11,
+    "existing_direct_branches": 5,
+    "new_deformation_branches": 0,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 3128,
+    "accepted_trials": 2523,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "intermediate_core_width_min": null,
+    "intermediate_core_width_max": null,
+    "protocols": {
+      "previous_direct_graft": 5
+    }
+  }
+]
+
+별도 d5 구조 변경 후보:
+[
+  {
+    "d": 5,
+    "D": 19,
+    "N": 10,
+    "corner": 4,
+    "edge": 4,
+    "interior": 2,
+    "Escape_corner": 4,
+    "Escape_edge": 4,
+    "Escape_interior": 1,
+    "Escape_validated": 9,
+    "Escape_unresolved": 1,
+    "existing_direct_branches": 8,
+    "new_deformation_branches": 1,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 8990,
+    "accepted_trials": 6697,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "intermediate_core_width_min": 8,
+    "intermediate_core_width_max": 8,
+    "protocols": {
+      "previous_direct_graft": 8,
+      "ic_regular_escape_transport_20261207": 1
+    },
+    "adopted": false,
+    "new_branches_end_at_k1": true,
+    "original_approved_endpoint_k": 2
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "N": 16,
+    "corner": 4,
+    "edge": 8,
+    "interior": 4,
+    "Escape_corner": 4,
+    "Escape_edge": 0,
+    "Escape_interior": 4,
+    "Escape_validated": 8,
+    "Escape_unresolved": 8,
+    "existing_direct_branches": 5,
+    "new_deformation_branches": 3,
+    "IC_trials": 1000000,
+    "branch_trials": 10000,
+    "tested_Escape_trials": 5017,
+    "accepted_trials": 3689,
+    "accepted_errors": 0,
+    "overall_final_acceptance": null,
+    "intermediate_core_width_min": 5,
+    "intermediate_core_width_max": 7,
+    "protocols": {
+      "previous_direct_graft": 5,
+      "ic_regular_escape_transport_20261207": 2,
+      "ic_regular_escape_deformation_20261207": 1
+    },
+    "adopted": false,
+    "new_branches_end_at_k1": true,
+    "original_approved_endpoint_k": 2
+  }
+]

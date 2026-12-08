@@ -1,0 +1,230 @@
+{
+  "case": "d5_D15_j0119",
+  "variant": "avoid_counterexample",
+  "passed": false,
+  "stage": "measurement_layout",
+  "source_snapshot": "d77778a80cd45fc0a9c2b7730591408f9a769400ed6d12e149a15b1b7cf6d8ee",
+  "user_constraint": "existing measurement structure only",
+  "post_data_cat_verification_added": false,
+  "seconds": 16.773023457964882,
+  "input": {
+    "d": 5,
+    "D": 15,
+    "job": 119,
+    "origin_xy": [
+      10.0,
+      -1.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "interior"
+  },
+  "preparation": {
+    "case": "d5_D15_j0119",
+    "baseline": {
+      "terms": 215,
+      "undetected": 0,
+      "collision_pairs": 3
+    },
+    "attempts": [
+      {
+        "roots": [
+          [
+            9.0,
+            1.0
+          ],
+          [
+            10.0,
+            -2.0
+          ],
+          [
+            12.0,
+            -4.0
+          ]
+        ],
+        "screen": {
+          "terms": 231,
+          "undetected": 0,
+          "collision_pairs": 0
+        },
+        "protection": {
+          "protected_roots": [
+            [
+              9.0,
+              1.0
+            ],
+            [
+              10.0,
+              -2.0
+            ],
+            [
+              12.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -2.0
+            ]
+          ],
+          "added_data": 16,
+          "repetition_distance": 5,
+          "all_resource_endpoints_exterior_accessible": true
+        },
+        "distances": {
+          "X": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                -14.0
+              ],
+              [
+                15.0,
+                -13.0
+              ],
+              [
+                16.0,
+                -12.0
+              ],
+              [
+                17.0,
+                -11.0
+              ],
+              [
+                18.0,
+                -10.0
+              ],
+              [
+                19.0,
+                -9.0
+              ],
+              [
+                20.0,
+                -8.0
+              ],
+              [
+                21.0,
+                -7.0
+              ],
+              [
+                22.0,
+                -6.0
+              ],
+              [
+                23.0,
+                -5.0
+              ],
+              [
+                24.0,
+                -4.0
+              ],
+              [
+                25.0,
+                -3.0
+              ],
+              [
+                26.0,
+                -2.0
+              ],
+              [
+                27.0,
+                -1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          },
+          "Z": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                14.0
+              ],
+              [
+                15.0,
+                13.0
+              ],
+              [
+                16.0,
+                12.0
+              ],
+              [
+                17.0,
+                11.0
+              ],
+              [
+                18.0,
+                10.0
+              ],
+              [
+                19.0,
+                9.0
+              ],
+              [
+                20.0,
+                8.0
+              ],
+              [
+                21.0,
+                7.0
+              ],
+              [
+                22.0,
+                6.0
+              ],
+              [
+                23.0,
+                5.0
+              ],
+              [
+                24.0,
+                4.0
+              ],
+              [
+                25.0,
+                3.0
+              ],
+              [
+                26.0,
+                2.0
+              ],
+              [
+                27.0,
+                1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "physical_accepted": false,
+    "preparation_screen_passed": true
+  },
+  "counterexample_qubit_roles": {
+    "(9-3j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "X"
+    },
+    "(11-3j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "Z"
+    },
+    "(10+2j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "Z"
+    }
+  },
+  "error": "ValueError('No existing-structure route for Z [(8-3j), (8-2j), (9-3j), (9-2j), (9-1j), (10-3j), (10-2j), (11-4j)]')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_direct_escape_existing_structure_20261208.py\", line 54, in run_candidate\n    first=rerouted_flag_candidate(g,g.grown,A,d=d,D=D,**VARIANTS[variant])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_existing_structure_search.py\", line 47, in rerouted_flag_candidate\n    raise ValueError(f'No existing-structure route for {check.basis} {order}')\nValueError: No existing-structure route for Z [(8-3j), (8-2j), (9-3j), (9-2j), (9-1j), (10-3j), (10-2j), (11-4j)]\n"
+}

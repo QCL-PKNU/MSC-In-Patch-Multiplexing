@@ -1,0 +1,2037 @@
+{
+  "protocol": "fixed-D graft / stabilization / ablation at the selected IC position",
+  "automatic_fallback_allowed": false,
+  "layouts_changed": false,
+  "new_circuits_adopted": 0,
+  "all_positions_verified": false,
+  "cases": [
+    {
+      "case": "d3_D15",
+      "layout_sha256": "48bd4238feb6670e33a7a01e86df909e9e2e3ce5054ac1cdbc67e6f7b3e6216b",
+      "sites": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 499,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            -14.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1063,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            28.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1275,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            14.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 370,
+          "job": 137,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            6.0,
+            -4.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 927,
+          "job": 137,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            -8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1404,
+          "job": 137,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            4.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 137,
+          "job": 137,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            10.0,
+            8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 406,
+          "job": 75,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            9.0,
+            -7.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 989,
+          "job": 75,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            21.0,
+            -5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1368,
+          "job": 75,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            19.0,
+            7.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 75,
+          "job": 75,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            7.0,
+            5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 458,
+          "job": 28,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            12.0,
+            -10.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0028.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1036,
+          "job": 28,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            24.0,
+            -2.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0028.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1316,
+          "job": 28,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            10.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0028.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 28,
+          "job": 28,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            4.0,
+            2.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0028.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1490,
+          "job": 425,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            7.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1591,
+          "job": 526,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            12.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1595,
+          "job": 530,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            12.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1599,
+          "job": 534,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            12.0,
+            5.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1702,
+          "job": 637,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            17.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        }
+      ],
+      "direct_sites": 8,
+      "total_sites": 21,
+      "all_sites_ready": false
+    },
+    {
+      "case": "d3_D19",
+      "layout_sha256": "d4daec2ae1d26adede3b19fe3304e71bf6ed9823264b665fb2cc15e5985d7d5a",
+      "sites": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 827,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            -18.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1741,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            36.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2077,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            18.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2342,
+          "job": 599,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            4.0,
+            -2.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3269,
+          "job": 599,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            20.0,
+            -14.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4048,
+          "job": 599,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            32.0,
+            2.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4283,
+          "job": 599,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            16.0,
+            14.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2380,
+          "job": 637,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            7.0,
+            -5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3349,
+          "job": 637,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            23.0,
+            -11.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4010,
+          "job": 637,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            29.0,
+            5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4203,
+          "job": 637,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            13.0,
+            11.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2437,
+          "job": 694,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            10.0,
+            -8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3413,
+          "job": 694,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            26.0,
+            -8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3953,
+          "job": 694,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            26.0,
+            8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4139,
+          "job": 694,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            10.0,
+            8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2509,
+          "job": 766,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            13.0,
+            -11.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3458,
+          "job": 766,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            29.0,
+            -5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3881,
+          "job": 766,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            23.0,
+            11.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4094,
+          "job": 766,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            7.0,
+            5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 647,
+          "job": 294,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            10.0,
+            -2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 730,
+          "job": 290,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            -2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 779,
+          "job": 172,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            -6.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0172.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 787,
+          "job": 406,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 835,
+          "job": 80,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            -10.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0080.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 843,
+          "job": 286,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            -2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 851,
+          "job": 497,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            6.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 902,
+          "job": 168,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            20.0,
+            -6.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 910,
+          "job": 402,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            20.0,
+            2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 964,
+          "job": 282,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            -2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1011,
+          "job": 164,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            24.0,
+            -6.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1019,
+          "job": 398,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            24.0,
+            2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1060,
+          "job": 278,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            26.0,
+            -2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        }
+      ],
+      "direct_sites": 6,
+      "total_sites": 33,
+      "all_sites_ready": false
+    },
+    {
+      "case": "d3_D23",
+      "layout_sha256": "4da44fa2c2e825e12031d0e5b51c0f5a90cd081896e9626d3eaf839b8e77d3ab",
+      "sites": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1251,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            -22.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2611,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            44.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 3103,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            22.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 893,
+          "job": 332,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            7.0,
+            -5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2280,
+          "job": 332,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            27.0,
+            -15.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3461,
+          "job": 332,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            37.0,
+            5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 332,
+          "job": 332,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            17.0,
+            15.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 929,
+          "job": 230,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            10.0,
+            -8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0230.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2382,
+          "job": 230,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            30.0,
+            -12.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0230.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 3425,
+          "job": 230,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            34.0,
+            8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0230.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 230,
+          "job": 230,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            12.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0230.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 982,
+          "job": 148,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            13.0,
+            -11.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2464,
+          "job": 148,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            33.0,
+            -9.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3372,
+          "job": 148,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            31.0,
+            11.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 148,
+          "job": 148,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            11.0,
+            9.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1053,
+          "job": 84,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            -14.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0084.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2528,
+          "job": 84,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            36.0,
+            -6.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0084.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 3301,
+          "job": 84,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            28.0,
+            14.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0084.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 84,
+          "job": 84,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            8.0,
+            6.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_regular_escape_combined_20261207/d3_D23/jobs/0084.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1145,
+          "job": 38,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            19.0,
+            -17.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2574,
+          "job": 38,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            39.0,
+            -3.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3209,
+          "job": 38,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            25.0,
+            17.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 38,
+          "job": 38,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            5.0,
+            3.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4430,
+          "job": 1274,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            9.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4474,
+          "job": 1427,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            11.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4516,
+          "job": 1270,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            13.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4568,
+          "job": 1127,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            15.0,
+            -7.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4576,
+          "job": 1423,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            15.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4628,
+          "job": 1013,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            17.0,
+            -11.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4636,
+          "job": 1266,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            17.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4644,
+          "job": 1551,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            17.0,
+            5.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4703,
+          "job": 1123,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            19.0,
+            -7.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4711,
+          "job": 1419,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            19.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4719,
+          "job": 1644,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            19.0,
+            9.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4775,
+          "job": 1009,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            21.0,
+            -11.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4783,
+          "job": 1262,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            21.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4791,
+          "job": 1547,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            21.0,
+            5.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4857,
+          "job": 1119,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            23.0,
+            -7.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4865,
+          "job": 1415,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            23.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4873,
+          "job": 1640,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            23.0,
+            9.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4925,
+          "job": 1005,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            25.0,
+            -11.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4933,
+          "job": 1258,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            25.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4941,
+          "job": 1543,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            25.0,
+            5.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4994,
+          "job": 1115,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            27.0,
+            -7.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 5002,
+          "job": 1411,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            27.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 5055,
+          "job": 1254,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            29.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 5107,
+          "job": 1407,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            31.0,
+            1.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 5143,
+          "job": 1250,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            33.0,
+            -3.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        }
+      ],
+      "direct_sites": 12,
+      "total_sites": 49,
+      "all_sites_ready": false
+    },
+    {
+      "case": "d5_D15",
+      "layout_sha256": "5a799731abc0376482507931d21bb0330660e55c5983c3ea20728831d3d899d9",
+      "sites": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 318,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            -14.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 709,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            28.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 866,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            14.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D15/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1201,
+          "job": 280,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            6.0,
+            -9.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1615,
+          "job": 280,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            23.0,
+            -8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 1879,
+          "job": 280,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            22.0,
+            9.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 991,
+          "job": 280,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            5.0,
+            8.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 347,
+          "job": 119,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            15.0,
+            -4.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        }
+      ],
+      "direct_sites": 4,
+      "total_sites": 9,
+      "all_sites_ready": false
+    },
+    {
+      "case": "d5_D19",
+      "layout_sha256": "5893f3b4298c3d3b5a0fb0bd1d02c8ccddc1b3c74c8d59982dff948c8a212774",
+      "sites": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 585,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            -18.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1270,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            36.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1534,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            18.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D19/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 1734,
+          "job": 462,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            6.0,
+            -5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2468,
+          "job": 462,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            23.0,
+            -12.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2926,
+          "job": 462,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            30.0,
+            5.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3038,
+          "job": 462,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            13.0,
+            12.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 549,
+          "job": 215,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            -4.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D19/jobs/0215.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 671,
+          "job": 72,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            21.0,
+            -10.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 683,
+          "job": 347,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            21.0,
+            2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 781,
+          "job": 205,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            26.0,
+            -4.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        }
+      ],
+      "direct_sites": 5,
+      "total_sites": 12,
+      "all_sites_ready": false
+    },
+    {
+      "case": "d5_D23",
+      "layout_sha256": "6bf9d1eb4b007e82c1e8a3ffaa69dba09f9c2b4641c30fbe7ee847f654e5c581",
+      "sites": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 945,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            -22.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2020,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            44.0,
+            0.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2424,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            22.0
+          ],
+          "location": "corner",
+          "requested_direct_route_available": true,
+          "evidence": "code/docs/ic_d5_transport_complete_20261207/d5_D23/jobs/0001.json",
+          "status": "retained_prior_direct_evidence"
+        },
+        {
+          "index": 2712,
+          "job": 690,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            4.0,
+            -2.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3805,
+          "job": 690,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            24.0,
+            -18.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4698,
+          "job": 690,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            40.0,
+            2.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4951,
+          "job": 690,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            20.0,
+            18.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 2843,
+          "job": 821,
+          "turn": 0,
+          "reflected": true,
+          "origin_xy": [
+            12.0,
+            -10.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 3986,
+          "job": 821,
+          "turn": 1,
+          "reflected": true,
+          "origin_xy": [
+            32.0,
+            -10.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4567,
+          "job": 821,
+          "turn": 2,
+          "reflected": true,
+          "origin_xy": [
+            32.0,
+            10.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 4770,
+          "job": 821,
+          "turn": 3,
+          "reflected": true,
+          "origin_xy": [
+            12.0,
+            10.0
+          ],
+          "location": "edge",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 99,
+          "job": 99,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            10.0,
+            -9.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 206,
+          "job": 206,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            -2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 344,
+          "job": 344,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            5.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 365,
+          "job": 365,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            19.0,
+            -9.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        },
+        {
+          "index": 493,
+          "job": 493,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            23.0,
+            -2.0
+          ],
+          "location": "interior",
+          "requested_direct_route_available": false,
+          "evidence": null,
+          "status": "missing_validated_direct_design"
+        }
+      ],
+      "direct_sites": 4,
+      "total_sites": 17,
+      "all_sites_ready": false
+    }
+  ]
+}

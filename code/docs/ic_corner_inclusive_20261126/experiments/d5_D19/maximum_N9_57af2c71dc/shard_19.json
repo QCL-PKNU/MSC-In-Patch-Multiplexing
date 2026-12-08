@@ -1,0 +1,105 @@
+{
+  "shots": 50000,
+  "parallel_ICs": 9,
+  "at_least_one_IC_passed": 50000,
+  "IC_supply_probability": 1.0,
+  "IC_supply_wilson95": [
+    0.9999231767258548,
+    0.9999999999999999
+  ],
+  "individual_IC_passes": 378795,
+  "individual_IC_attempts": 450000,
+  "individual_IC_acceptance": 0.8417666666666667,
+  "all_IC_failed": 0,
+  "escape_postselection_failed": 11982,
+  "gap_below_20": 1,
+  "escape_postselection_accepted": 38018,
+  "final_accepted": 38017,
+  "final_errors": 0,
+  "final_acceptance": 0.76034,
+  "final_acceptance_wilson95": [
+    0.7565784260990456,
+    0.7640615735585725
+  ],
+  "escape_acceptance_given_IC_supply": 0.76034,
+  "conditional_escape_wilson95": [
+    0.7565784260990456,
+    0.7640615735585725
+  ],
+  "accepted_logical_error_rate": 0.0,
+  "accepted_logical_error_wilson95": [
+    0.0,
+    0.00010103560766414654
+  ],
+  "by_site": [
+    {
+      "site": 0,
+      "IC_passed": 42060,
+      "chosen": 5574,
+      "accepted": 4625,
+      "accepted_errors": 0
+    },
+    {
+      "site": 1,
+      "IC_passed": 42045,
+      "chosen": 5641,
+      "accepted": 3497,
+      "accepted_errors": 0
+    },
+    {
+      "site": 2,
+      "IC_passed": 42119,
+      "chosen": 5549,
+      "accepted": 4636,
+      "accepted_errors": 0
+    },
+    {
+      "site": 3,
+      "IC_passed": 42146,
+      "chosen": 5624,
+      "accepted": 3948,
+      "accepted_errors": 0
+    },
+    {
+      "site": 4,
+      "IC_passed": 42273,
+      "chosen": 5514,
+      "accepted": 4108,
+      "accepted_errors": 0
+    },
+    {
+      "site": 5,
+      "IC_passed": 42016,
+      "chosen": 5444,
+      "accepted": 3935,
+      "accepted_errors": 0
+    },
+    {
+      "site": 6,
+      "IC_passed": 42064,
+      "chosen": 5485,
+      "accepted": 4580,
+      "accepted_errors": 0
+    },
+    {
+      "site": 7,
+      "IC_passed": 42022,
+      "chosen": 5513,
+      "accepted": 3954,
+      "accepted_errors": 0
+    },
+    {
+      "site": 8,
+      "IC_passed": 42050,
+      "chosen": 5656,
+      "accepted": 4734,
+      "accepted_errors": 0
+    }
+  ],
+  "seed": 20261133190019,
+  "index": 19,
+  "completed": true,
+  "contract_sha256": "75ee09389df0d0e5f31916cd2ee3152a76b64e6ca095c257996013f1abefb628",
+  "seconds": 21.795812802389264,
+  "data_sha256": "397bcb2e77805baccfe008181014e92af3d9f07c54bb14f53ba52d75ac2f9c62"
+}

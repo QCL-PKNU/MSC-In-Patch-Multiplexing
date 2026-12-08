@@ -1,0 +1,53 @@
+{
+  "job": 313,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    17.0,
+    7.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 120,
+  "first_pass_sha256": "b586c179ac82fe328178aeacd24333431e81eae1211847d762dc65a5850c9bb4",
+  "same_constraints_preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 2880 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 15288,
+        "constraints": 36681,
+        "candidate_checks": 1582,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds_per_solve": 12,
+    "backend": "SCIP with redundant XOR constraints"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 4,
+      "solver_message": "(HiGHS Status 0: Not Set)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 15288,
+      "constraints": 36681,
+      "candidate_checks": 1582,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 15.21871124021709
+}

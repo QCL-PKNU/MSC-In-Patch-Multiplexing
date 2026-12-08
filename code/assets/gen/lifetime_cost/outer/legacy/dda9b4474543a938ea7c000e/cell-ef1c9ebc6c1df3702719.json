@@ -1,0 +1,406 @@
+{
+ "key": {
+  "c": 0,
+  "d": 5
+ },
+ "kind": "cell",
+ "payload": {
+  "c_full_p2_pass": false,
+  "c_full_status": "unresolved_user_decision",
+  "cell_ok": false,
+  "cell_ok_reason": "C_full under the approved P2 is an unresolved user decision: no chain is certified",
+  "corners_present": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "coverage": {
+   "15x15": {
+    "chains_evaluated": 20,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "15x16": {
+    "chains_evaluated": 24,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "15x17": {
+    "chains_evaluated": 36,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "16x15": {
+    "chains_evaluated": 28,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "16x16": {
+    "chains_evaluated": 24,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "16x17": {
+    "chains_evaluated": 36,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "17x15": {
+    "chains_evaluated": 36,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "17x16": {
+    "chains_evaluated": 24,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   },
+   "17x17": {
+    "chains_evaluated": 36,
+    "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+    "stopped_at_first_unresolved": false
+   }
+  },
+  "dimensions": [
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 20,
+     "E2_direct_reinjection": 20
+    },
+    "chains_evaluated": 20,
+    "dimension": [
+     15,
+     15
+    ],
+    "dimension_key": "15x15",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 40,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 40,
+     "E1_exact_information_loss_dpi": 16,
+     "E2_direct_reinjection": 24
+    },
+    "chains_evaluated": 24,
+    "dimension": [
+     15,
+     16
+    ],
+    "dimension_key": "15x16",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 80,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 40,
+     "E1_exact_information_loss_dpi": 12,
+     "E2_direct_reinjection": 28
+    },
+    "chains_evaluated": 28,
+    "dimension": [
+     16,
+     15
+    ],
+    "dimension_key": "16x15",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 80,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 60,
+     "E1_exact_information_loss_dpi": 24,
+     "E2_direct_reinjection": 36
+    },
+    "chains_evaluated": 36,
+    "dimension": [
+     15,
+     17
+    ],
+    "dimension_key": "15x17",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 120,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 60,
+     "E1_exact_information_loss_dpi": 24,
+     "E2_direct_reinjection": 36
+    },
+    "chains_evaluated": 36,
+    "dimension": [
+     17,
+     15
+    ],
+    "dimension_key": "17x15",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 120,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 80,
+     "E1_exact_information_loss_dpi": 56,
+     "E2_direct_reinjection": 24
+    },
+    "chains_evaluated": 24,
+    "dimension": [
+     16,
+     16
+    ],
+    "dimension_key": "16x16",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 160,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 120,
+     "E1_exact_information_loss_dpi": 84,
+     "E2_direct_reinjection": 36
+    },
+    "chains_evaluated": 36,
+    "dimension": [
+     16,
+     17
+    ],
+    "dimension_key": "16x17",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 240,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 120,
+     "E1_exact_information_loss_dpi": 96,
+     "E2_direct_reinjection": 24
+    },
+    "chains_evaluated": 24,
+    "dimension": [
+     17,
+     16
+    ],
+    "dimension_key": "17x16",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 240,
+    "status": "failed",
+    "winner_status": "failed"
+   },
+   {
+    "basis_counts": {
+     "E0_construction_invalid": 180,
+     "E1_exact_information_loss_dpi": 144,
+     "E2_direct_reinjection": 36
+    },
+    "chains_evaluated": 36,
+    "dimension": [
+     17,
+     17
+    ],
+    "dimension_key": "17x17",
+    "first_unresolved_reason": null,
+    "minimality": "not_applicable",
+    "n_conversion_rows": 360,
+    "status": "failed",
+    "winner_status": "failed"
+   }
+  ],
+  "normalisation_domains_D0_D1_D2": {
+   "15x15": {
+    "d5/c0/[0, 14, 0, 14]/N[0, 14, 16, 30]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "15x16": {
+    "d5/c0/[0, 14, -1, 14]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 14, 0, 15]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "15x17": {
+    "d5/c0/[0, 14, -1, 15]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 14, -2, 14]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 14, 0, 16]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "16x15": {
+    "d5/c0/[-1, 14, 0, 14]/N[0, 14, 16, 30]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 15, 0, 14]/N[0, 14, 16, 30]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "16x16": {
+    "d5/c0/[-1, 14, -1, 14]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-1, 14, 0, 15]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 15, -1, 14]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 15, 0, 15]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "16x17": {
+    "d5/c0/[-1, 14, -1, 15]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-1, 14, -2, 14]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-1, 14, 0, 16]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 15, -1, 15]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 15, -2, 14]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 15, 0, 16]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "17x15": {
+    "d5/c0/[-1, 15, 0, 14]/N[0, 14, 16, 30]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-2, 14, 0, 14]/N[0, 14, 16, 30]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 16, 0, 14]/N[0, 14, 16, 30]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "17x16": {
+    "d5/c0/[-1, 15, -1, 14]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-1, 15, 0, 15]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-2, 14, -1, 14]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-2, 14, 0, 15]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 16, -1, 14]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 16, 0, 15]/N[0, 14, 17, 31]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   },
+   "17x17": {
+    "d5/c0/[-1, 15, -1, 15]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-1, 15, -2, 14]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-1, 15, 0, 16]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-2, 14, -1, 15]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-2, 14, -2, 14]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[-2, 14, 0, 16]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 16, -1, 15]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 16, -2, 14]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    },
+    "d5/c0/[0, 16, 0, 16]/N[0, 14, 18, 32]": {
+     "D0": 1,
+     "D1_valid": 1
+    }
+   }
+  },
+  "units_present": [
+   "15x15",
+   "15x16",
+   "15x17",
+   "16x15",
+   "16x16",
+   "16x17",
+   "17x15",
+   "17x16",
+   "17x17"
+  ]
+ },
+ "payload_sha256": "8114cf25bed2e09db5db7addc3ff2ad60b8a525b97ec7a83c809d149e9c664f9",
+ "source_fingerprint": "5249a6282778b76c1c99941251251de498d654987bfd895a6a314f5b7ff4b038"
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-17",
+  "mode": "Codex only",
+  "status": "boundary_scope_decision_required",
+  "full_goal_complete": false,
+  "completed": {
+    "diagnostic_files": [
+      "_four_response_constraints.py",
+      "_four_response_constraints_test.py",
+      "_four_response_span_test.py"
+    ],
+    "stim_issue": "Bundled measurement flow extraction gives invalid record indices/signs in installed Stim 1.14. Analysis-only SHIFT_COORDS(0) separators fix recombination without changing physical gates, records or TICK count.",
+    "upstream_sources": [
+      "https://github.com/quantumlib/Stim/releases/tag/v1.15.0",
+      "https://github.com/quantumlib/Stim/issues/1109"
+    ],
+    "historical_320_witnesses": "Preserved; not invalidated by the new direct-flow-generator diagnostic bug.",
+    "all_data_candidates": {
+      "check": "20261117-190406-197240",
+      "n_mechanisms": 17166,
+      "n_individually_matching_detectors": 18
+    },
+    "joint_candidate": {
+      "check": "20261117-190845-703911",
+      "status": "rejected_not_adopted",
+      "n_zero_rows": 17,
+      "remaining_data_mismatches": 72,
+      "required_Fj_without_solution": 33
+    },
+    "obstruction": {
+      "check": "20261117-191739-566462",
+      "report_sha256": "ebc5207c46ad2e84e975b8c19b1ca308db4a1c83235727fc54434af37430cf1a",
+      "fixed_window_rows": [
+        340,
+        8455
+      ],
+      "fixed_gate_records": [
+        340,
+        8489
+      ],
+      "n_contradictions": 72,
+      "scope": "Any replacement of ONLY the 17 zero rows with gate/slices/all other records fixed."
+    }
+  },
+  "proposed_scope": {
+    "recommendation": "Investigate a signed output-boundary Pauli-frame correction, together with the 17 row maps, before considering physical circuit changes.",
+    "specific_boundary": "W row 8455 currently maps to raw gate record 8489; W input row 340 maps to raw record 340. Keep the input boundary fixed.",
+    "changes_to_prepare": [
+      "Explicit symbolic classical-frame mapping at output row 8455",
+      "Joint solution of missing rows and output frame",
+      "Full measurement-error consistency/minimal F_j, signed instrument and logical/T preservation proofs",
+      "Production-length transfer rule and all32/packing/resource checks"
+    ],
+    "initial_files": [
+      "code/src/cultiv/_outer/_four_response_span_test.py",
+      "code/src/cultiv/_outer/_four_seam.py (only after a verified proposal and scope authorization)"
+    ],
+    "must_preserve": [
+      "Actual physical measurement 8489 and its recorded result",
+      "Physical gates, slice/noise definitions and source probabilities",
+      "Input row 340",
+      "Logical/T information and signed Pauli frame",
+      "Four-neighbour data and footprint",
+      "All existing acceptance thresholds, no detector removal or added postselection"
+    ],
+    "not_a_fix": "Simply replacing the final detector by zero or adopting the cumulative-row candidate is forbidden; the candidate fails 33 F_j conditions.",
+    "authorization": "Pending actual user decision on expanding the fixed boundary/record-frame contract; this record is NOT user approval."
+  },
+  "tests_note": "184020 check hit the wrapper timeout although pytest printed 6 passed; 184831 and 185546 correctly failed on invalid unnormalised generator results. Later corrected diagnostics passed. These are diagnostic integrity passes, not full external acceptance.",
+  "remaining": [
+    "Boundary-frame scope decision and successful repair",
+    "H1-H3",
+    "Full F_j and measurement ledger equivalence",
+    "R-F1a/F1-c",
+    "O3 k0/k1",
+    "all32",
+    "External padding/packing collision and equivalence",
+    "Production/decoder/resource accounting",
+    "Full acceptance checks"
+  ],
+  "preserved": {
+    "code/src/cultiv/_outer/_four_seam.py": "1d620a6248780a731221483ecdbb078867914767c70d8b4ac7c525fb90809be2",
+    "code/src/cultiv/_outer/_four_seam_test.py": "4dbe52a73b6a0252187001c13c5f722a049481d09994c7a6c23a29ae5a8a6c7c",
+    "code/.outer_locks/ccmp_f1/cegar.json": "389d1dfbaae5c1149058801b17b236616c48227f175891e781bb08a7169fba4f"
+  }
+}

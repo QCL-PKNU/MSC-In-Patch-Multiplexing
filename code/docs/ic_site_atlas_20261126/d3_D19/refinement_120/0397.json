@@ -1,0 +1,79 @@
+{
+  "job": 397,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    20.0,
+    6.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 120,
+  "first_pass_sha256": "1f0cda619332e06c02704e1e4267d9348b23346c3134e25a82372df42799e13d",
+  "same_constraints_preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 2880 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 15860,
+        "constraints": 40429,
+        "candidate_checks": 1698,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds_per_solve": 12,
+    "backend": "SCIP with redundant XOR constraints"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 15860,
+      "constraints": 40429,
+      "candidate_checks": 1698,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 360,
+        "checks": 358,
+        "encoded_qubits": 2,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 143,
+        "added_checks": 118,
+        "candidate_pool": 1700,
+        "pool_rank_upper_bound": 476,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 1,
+      "solver_message": "time limit reached before an independent full-rank witness",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 15725,
+      "constraints": 40606,
+      "candidate_checks": 1671,
+      "single_logical_required": true,
+      "dependency_cuts": 284,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 254.87701038457453
+}

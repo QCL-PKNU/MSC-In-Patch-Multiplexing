@@ -1,0 +1,319 @@
+{
+  "operator": "Codex solo",
+  "full_goal_complete": false,
+  "production_acceptance": false,
+  "internal_d3_d5": "previously completed and preserved",
+  "scope": "Four individual d3 k0/k1 complete noisy packed programs and signed frames; all28 actual retry prefixes packed; all native cycles k0..6; independently assembled maximum k6 c0/c1 programs, signed frames and exact full noisy compositions verified",
+  "cases": [
+    {
+      "case": [
+        3,
+        0,
+        "W"
+      ],
+      "k1_whole_instrument": {
+        "check": "20261118-224011-462943",
+        "path": ".collab/checks/20261118-224011-462943/pytest-outer-diagnostic/d4_d3c0W_retry1.json",
+        "sha256": "dc0ad5fd0ae83427efc107da6117e09e0ba80037d21e897f8438e107f402a1ee"
+      },
+      "k1_signed_transport": {
+        "check": "20261118-225730-922117",
+        "path": ".collab/checks/20261118-225730-922117/pytest-outer-diagnostic/d3c0W_retry1_signed_transport.json",
+        "sha256": "5435941dfeebd54416ede70aa62f1136c2572725e4bd8d82e7adb0dce19aece2"
+      },
+      "k1_actual_prefix_certificate": {
+        "check": "20261118-225730-922117",
+        "path": ".collab/checks/20261118-225730-922117/pytest-outer-diagnostic/d3c0W_retry1_prefix_certificate.json",
+        "sha256": "125e67b7c5a454f2cd62a8d6a94f171bb388359fcd1e8c0911d56cf93ef1d26b"
+      },
+      "k1_full_noisy_composition": {
+        "check": "20261118-230130-719211",
+        "path": ".collab/checks/20261118-230130-719211/pytest-outer-diagnostic/d3c0W_retry_compose.json",
+        "sha256": "d1afef949602c6234712c344c342b48a642ec4ebd6998792f52a9c40d66d2952"
+      },
+      "k0_to_k6_native_cycle": {
+        "check": "20261118-231637-164322",
+        "path": ".collab/checks/20261118-231637-164322/pytest-outer-diagnostic/d3c0W_native_cycle.json",
+        "sha256": "65974e99165018f195cd405ca4cf51652cdb1bf505767c2c0d077869ca84a30d"
+      },
+      "k6_whole_instrument": {
+        "check": "20261118-231743-717896",
+        "path": ".collab/checks/20261118-231743-717896/pytest-outer-diagnostic/d4_d3c0W_retry6.json",
+        "sha256": "e48af96b4c7dcaba2afcc6579bd177a41e624743149c16b6db69da217f7cc250"
+      },
+      "k6_signed_transport": {
+        "check": "20261118-234250-280689",
+        "path": ".collab/checks/20261118-234250-280689/pytest-outer-diagnostic/d3c0W_retry6_signed_transport.json",
+        "sha256": "83dd85f005d98756694d36c928d68f811ff2d5172c60bc6eafea888e8ac2b161"
+      },
+      "k6_full_noisy_composition": {
+        "check": "20261118-234251-346696",
+        "path": ".collab/checks/20261118-234251-346696/pytest-outer-diagnostic/d3c0W_retry_compose.json",
+        "sha256": "2c838f3cca5b83c0e8e3e6e9c436056d9db0d29f3429be46143c55698898acbe"
+      }
+    },
+    {
+      "case": [
+        3,
+        1,
+        "N"
+      ],
+      "k1_whole_instrument": {
+        "check": "20261118-224156-776416",
+        "path": ".collab/checks/20261118-224156-776416/pytest-outer-diagnostic/d4_d3c1N_retry1.json",
+        "sha256": "7678cd5e3f5ccb51d46a962832faab69b8d9faae3b8ada4de8d298e6caf07b58"
+      },
+      "k1_signed_transport": {
+        "check": "20261118-230238-217337",
+        "path": ".collab/checks/20261118-230238-217337/pytest-outer-diagnostic/d3c1N_retry1_signed_transport.json",
+        "sha256": "e6f618ef5795a6bb4034c465d8a6089c58d5936acc2cec4d9f63e7d27677d2f5"
+      },
+      "k1_actual_prefix_certificate": {
+        "check": "20261118-230238-217337",
+        "path": ".collab/checks/20261118-230238-217337/pytest-outer-diagnostic/d3c1N_retry1_prefix_certificate.json",
+        "sha256": "5ba4ecfe323b7141d2fa65c4d921be8322d0c16668eba22825a8b593714ce40c"
+      },
+      "k1_full_noisy_composition": {
+        "check": "20261118-230242-293183",
+        "path": ".collab/checks/20261118-230242-293183/pytest-outer-diagnostic/d3c1N_retry_compose.json",
+        "sha256": "d60f2d41767de37deeab0ae9ef4251eb591c89abf466fb3365f50813724b40cc"
+      },
+      "k0_to_k6_native_cycle": {
+        "check": "20261118-231637-164322",
+        "path": ".collab/checks/20261118-231637-164322/pytest-outer-diagnostic/d3c1N_native_cycle.json",
+        "sha256": "f692bc3e1644f829483b361dd43e52c0a05f4c46b5f0426fcf3cee838ff620ac"
+      },
+      "k6_whole_instrument": {
+        "check": "20261118-231746-947976",
+        "path": ".collab/checks/20261118-231746-947976/pytest-outer-diagnostic/d4_d3c1N_retry6.json",
+        "sha256": "70b03bf9ad7c5f893fb144b799ee3aa41d5ad9d85a3396bf75666ed8d1071089"
+      },
+      "k6_signed_transport": {
+        "check": "20261118-234250-280689",
+        "path": ".collab/checks/20261118-234250-280689/pytest-outer-diagnostic/d3c1N_retry6_signed_transport.json",
+        "sha256": "dfb6b1e5b7252ea2f83fb61893ac894bf7485eff9931f8045d7078663c59e960"
+      },
+      "k6_full_noisy_composition": {
+        "check": "20261118-234251-894121",
+        "path": ".collab/checks/20261118-234251-894121/pytest-outer-diagnostic/d3c1N_retry_compose.json",
+        "sha256": "b2622dfd840c334894042671bd9555e434d6049a5367f1eed5df767e99fb6867"
+      }
+    },
+    {
+      "case": [
+        3,
+        2,
+        "N"
+      ],
+      "k1_whole_instrument": {
+        "check": "20261118-224157-213235",
+        "path": ".collab/checks/20261118-224157-213235/pytest-outer-diagnostic/d4_d3c2N_retry1.json",
+        "sha256": "244fa84fc5f8062a4e112a24db007237ceeffbd092814d2f3747cdae2a121ae1"
+      },
+      "k1_signed_transport": {
+        "check": "20261118-230238-217337",
+        "path": ".collab/checks/20261118-230238-217337/pytest-outer-diagnostic/d3c2N_retry1_signed_transport.json",
+        "sha256": "9a7eb547c4a2e4dc11ca4a2c8bc83d8de79ac01910c1e5249779e89eca60c276"
+      },
+      "k1_actual_prefix_certificate": {
+        "check": "20261118-230238-217337",
+        "path": ".collab/checks/20261118-230238-217337/pytest-outer-diagnostic/d3c2N_retry1_prefix_certificate.json",
+        "sha256": "aa325e93847a8da8915184f0851464b1acb631c95642e01f835b30e09d48edf5"
+      },
+      "k1_full_noisy_composition": {
+        "check": "20261118-230243-226768",
+        "path": ".collab/checks/20261118-230243-226768/pytest-outer-diagnostic/d3c2N_retry_compose.json",
+        "sha256": "df7fe5d4e83b1c90267a6a28bd3192be27519429353e54a576cc332b0892a99b"
+      },
+      "k0_to_k6_native_cycle": {
+        "check": "20261118-231637-164322",
+        "path": ".collab/checks/20261118-231637-164322/pytest-outer-diagnostic/d3c2N_native_cycle.json",
+        "sha256": "478bd071d2c2a982570079b125ae7b173882e4ddd4a84b033775a598c3cb0003"
+      }
+    },
+    {
+      "case": [
+        3,
+        3,
+        "S"
+      ],
+      "k1_whole_instrument": {
+        "check": "20261118-224157-163741",
+        "path": ".collab/checks/20261118-224157-163741/pytest-outer-diagnostic/d4_d3c3S_retry1.json",
+        "sha256": "b8d20a621a2f74a1be816952585440a10547daf6fd7d6e5aac198cff44ef9830"
+      },
+      "k1_signed_transport": {
+        "check": "20261118-230238-217337",
+        "path": ".collab/checks/20261118-230238-217337/pytest-outer-diagnostic/d3c3S_retry1_signed_transport.json",
+        "sha256": "7f82a542787e973267ad1ee399d2bde65652ee3df7aaf97dde60ba813f26e85e"
+      },
+      "k1_actual_prefix_certificate": {
+        "check": "20261118-230238-217337",
+        "path": ".collab/checks/20261118-230238-217337/pytest-outer-diagnostic/d3c3S_retry1_prefix_certificate.json",
+        "sha256": "7395e2a6106937f607a5da6adbfe5e9a55d89b96722ce096f29f05dc078656da"
+      },
+      "k1_full_noisy_composition": {
+        "check": "20261118-230243-751038",
+        "path": ".collab/checks/20261118-230243-751038/pytest-outer-diagnostic/d3c3S_retry_compose.json",
+        "sha256": "a5d032aab0ff4739251bae2e8f7ebcd564753eb15633589d77ac2df3fa0a9a55"
+      },
+      "k0_to_k6_native_cycle": {
+        "check": "20261118-231637-164322",
+        "path": ".collab/checks/20261118-231637-164322/pytest-outer-diagnostic/d3c3S_native_cycle.json",
+        "sha256": "5e79f521704ab105b2595935b57c0adeb1f8c8f2efc57133c42f39c0ff962189"
+      }
+    }
+  ],
+  "all28_actual_prefix_packing": {
+    "check": "20261118-230606-077284",
+    "path": ".collab/checks/20261118-230606-077284/pytest-outer-diagnostic/all28_retry_prefix_packing.json",
+    "sha256": "05d39aeb2279378db49109f38dc5162fd39a4743b66a486e101fca3f07bd3980"
+  },
+  "all28_full_suffix_packing_verified": true,
+  "limitations": [
+    "common d3 physical layout unresolved",
+    "accepted d5 physical seam unresolved",
+    "full noise-policy/decoder/injection/32-case acceptance unresolved"
+  ],
+  "capacity4_diagnostic": {
+    "adoption_authorized": false,
+    "authorization": "d4_capacity4_diagnostic_authorization_20261118.json",
+    "d5": {
+      "check": "20261118-231815-971657",
+      "path": ".collab/checks/20261118-231815-971657/pytest-outer-diagnostic/d5_capacity4_completion.json",
+      "sha256": "b820349ca8f231da57b2ea5ab76d33834b76e85007b6af65596dedb56fcef59c"
+    },
+    "common_d3": {
+      "check": "20261118-231818-602443",
+      "path": ".collab/checks/20261118-231818-602443/pytest-outer-diagnostic/common_capacity4_completion.json",
+      "sha256": "3b8f97e9f7cea1b4fb095ee1c0caf36cd81b96f312e9b2c731483525941b89cc"
+    },
+    "d5_restricted_repair": {
+      "check": "20261118-232352-604406",
+      "path": ".collab/checks/20261118-232352-604406/pytest-outer-diagnostic/d5_capacity4_repair_summary.json",
+      "sha256": "335a0a2005af2b6dd5622e592a44e9b83bad1d9cff3ee287177ad8664854d478",
+      "accepted_candidate": false
+    },
+    "common_restricted_repair": {
+      "check": "20261118-232443-900460",
+      "path": ".collab/checks/20261118-232443-900460/pytest-outer-diagnostic/common_capacity4_repair_summary.json",
+      "sha256": "8bb5fed775b6055a00832f2ac32cf04fb77a37200540f44f131d3d3ebca2e9f5",
+      "accepted_candidate": false
+    },
+    "status": "authorized diagnosis completed; no capacity4 design adopted",
+    "complete_result": "d4_capacity4_diagnostic_result_20261119.json"
+  },
+  "four_complete_k1_packing": {
+    "check": "20261118-230959-585720",
+    "path": ".collab/checks/20261118-230959-585720/pytest-outer-diagnostic/four_retry1_full_packing.json",
+    "sha256": "68c327f485f091dc36ebb14293b7054ccbdb902433d55f5731519ea19dcfea37",
+    "result": {
+      "scope": "all four complete individual d3 k1 programs and exact physical output frames",
+      "production_acceptance": false,
+      "common_layout_accepted": false,
+      "full_goal_complete": false,
+      "sources": {
+        "d3c0W": {
+          "program_digest": "fd743cb69ef06dfc1b59c19ca1d84f1a564aed95d1f9853a90f626256d9b3517",
+          "noisy_digest": "ce5f4c233caf9077cabf491dec57ff9b0e82cfd48453fdb9e1d065682188c4c0",
+          "signed_frame_sha256": "5435941dfeebd54416ede70aa62f1136c2572725e4bd8d82e7adb0dce19aece2",
+          "independent_assembly_check": "20261118-224011-462943",
+          "compose_check": "20261118-230130-719211"
+        },
+        "d3c1N": {
+          "program_digest": "085804e657db781acbd47d63df98af180f593a5483b4e5ce3c8ac26a6338faed",
+          "noisy_digest": "f5031367b7d4e3762f69b7182f9601af38931b7a8390d6a265412621ff70c327",
+          "signed_frame_sha256": "e6f618ef5795a6bb4034c465d8a6089c58d5936acc2cec4d9f63e7d27677d2f5",
+          "independent_assembly_check": "20261118-224156-776416",
+          "compose_check": "20261118-230242-293183"
+        },
+        "d3c2N": {
+          "program_digest": "683162d0996a935d6e2be9f3379e0e6c35eca030640af63feda393414820ac4a",
+          "noisy_digest": "cff3aa5600e0d8728f8c7a1f2117f581fe373dd3e3991ab5714fa4600d49dad8",
+          "signed_frame_sha256": "9a7eb547c4a2e4dc11ca4a2c8bc83d8de79ac01910c1e5249779e89eca60c276",
+          "independent_assembly_check": "20261118-224157-213235",
+          "compose_check": "20261118-230243-226768"
+        },
+        "d3c3S": {
+          "program_digest": "c7ee2fd8a8ec103b577a6d3a9a27594ceb1e8dac02e22fb182802e9e9254d672",
+          "noisy_digest": "638ee36c97e206666907b7c3a7666d793ae806f279c4e6529796cc750837797b",
+          "signed_frame_sha256": "7f82a542787e973267ad1ee399d2bde65652ee3df7aaf97dde60ba813f26e85e",
+          "independent_assembly_check": "20261118-224157-163741",
+          "compose_check": "20261118-230243-751038"
+        }
+      },
+      "lattice": {
+        "pitch": [
+          52,
+          52
+        ],
+        "area": 2704,
+        "candidates_checked": 2704,
+        "family": "positive integer rectangular lattices",
+        "coverage": "all nonzero lattice translations",
+        "minimality": "exhaustive_in_declared_family"
+      },
+      "placements": {
+        "d3c0W": {
+          "translation": [
+            0,
+            0
+          ],
+          "start_tick": 0
+        },
+        "d3c1N": {
+          "translation": [
+            52,
+            0
+          ],
+          "start_tick": 3
+        },
+        "d3c2N": {
+          "translation": [
+            0,
+            52
+          ],
+          "start_tick": 7
+        },
+        "d3c3S": {
+          "translation": [
+            52,
+            52
+          ],
+          "start_tick": 10
+        }
+      },
+      "projection": {
+        "exact_atom_projection": true,
+        "atoms": {
+          "d3c0W": 19462459,
+          "d3c1N": 20029639,
+          "d3c2N": 20528320,
+          "d3c3S": 19912162
+        },
+        "records": 11793263,
+        "detectors": 11753132,
+        "physical_acceptance": false
+      },
+      "frame_projection": {
+        "exact_output_frame_pullback": true,
+        "corrections": 12
+      },
+      "packed_sha256": "45c383419985dab9f085068f29578e98f8ccd57a5e6038f147de6b6a21a9bdc8",
+      "n_qubits": 9480,
+      "n_records": 11793263,
+      "n_layers": 26874,
+      "activation_K": 155468150,
+      "cost_label": "uncertified_configuration",
+      "cross_unit_negative_rejected": true,
+      "overlap_negative_rejected": true
+    }
+  },
+  "all28_complete_retry_packing": {
+    "check": "20261119-022150-489982",
+    "path": ".collab/checks/20261119-022150-489982/pytest-outer-diagnostic/all28_complete_retry_packing_coverage.json",
+    "sha256": "8f1503dfc19b6094535361d3c3425e74553c939b03b3aaff3c5f1e3851ef0714",
+    "result": "........                                                                 [100%]\n8 passed in 504.30s (0:08:24)",
+    "scope": "four individual d3 candidates, k0..6; common layout/d5/full production not certified"
+  }
+}

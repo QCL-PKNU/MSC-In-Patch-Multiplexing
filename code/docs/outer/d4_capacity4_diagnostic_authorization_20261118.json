@@ -1,0 +1,12 @@
+{
+  "user_answer": "최대 4회 진단만 허용",
+  "scope": "diagnostic max4 sequential checks per ancilla site; two ancillas per D4 primitive",
+  "preserve": [
+    "positions",
+    "internal IC",
+    "distance>=15",
+    "P2 criteria"
+  ],
+  "adoption_authorized": false,
+  "reason": "explicit user response after automatic approval review rejected unapproved capacity4 diagnostic"
+}

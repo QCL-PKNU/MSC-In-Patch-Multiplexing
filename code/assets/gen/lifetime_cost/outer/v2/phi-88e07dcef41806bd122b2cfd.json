@@ -1,0 +1,208 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {
+  "connection:{\"attempts\": 0, \"c\": 3, \"d\": 3}": "5c14ddcf47935f7df50ab2362c9d711f8a94c0b02444827922fc8339b4c61c47",
+  "connection:{\"attempts\": 1, \"c\": 3, \"d\": 3}": "d8d1c371f66aa294358421c78f7fcb54ca82770fd7bd0fff288ff609f6ca174a",
+  "connection:{\"attempts\": 2, \"c\": 3, \"d\": 3}": "7ecb2fd97abadd7a4b4cbc4701993d9d5483fd3a2ab0f8acee3ed122889bc0fd",
+  "connection:{\"attempts\": 3, \"c\": 3, \"d\": 3}": "f9be666504f118fb3ee37748115e31bc576abc6f60f5ea40492edf2ab4877d85",
+  "connection:{\"attempts\": 4, \"c\": 3, \"d\": 3}": "8f487c9dc4746b630a832ad429e410e68bcd4b74752c12523824b781d78fb73b",
+  "connection:{\"attempts\": 5, \"c\": 3, \"d\": 3}": "cac1210e5ee6a89a4706d31d30e1ab3285afa414ab94133edc22f18add21a8fc",
+  "connection:{\"attempts\": 6, \"c\": 3, \"d\": 3}": "62937f437c3a6964946aae70b64e6d26fffcf58ccf638d7197d254f5bcfee9d3"
+ },
+ "key": {
+  "c": 3,
+  "d": 3
+ },
+ "kind": "phi",
+ "kind_fp": "0ab3b97b18ab2fdca62e0ad9d4ee783af395032460a41658a48d28fdfa3bde19",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "blockers": [
+   "phase 0: no_c_full_window no typed seam: c_full_specs returns None",
+   "phase 1: no_c_full_window no typed seam: c_full_specs returns None",
+   "phase 2: no_c_full_window no typed seam: c_full_specs returns None",
+   "phase 3: no_c_full_window no typed seam: c_full_specs returns None",
+   "phase 4: no_c_full_window no typed seam: c_full_specs returns None",
+   "phase 5: no_c_full_window no typed seam: c_full_specs returns None",
+   "\u03a8 fails: ['k0: certificate_v2 does not hold', 'k1: certificate_v2 does not hold', 'k2: certificate_v2 does not hold']"
+  ],
+  "builder_pin": {
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_packed_certification.py": "2e20ad57816ae45beaf0d975c64b5c20727f0244b81fc04eb6983373ae4f29e1",
+   "cultiv/_construction/_pheno_window.py": "f0b637f0aaba54122d635f46e0a552aff6a60071125cdd2eb6794b0b74f0c2fd",
+   "cultiv/_construction/_surface_finish_interface.py": "f275f00d42198a9db3e331170d6adb54b6848afa0658bb67dcfe837a32dca6d4",
+   "cultiv/_construction/_surface_finish_timeline.py": "d6039041a180836f653a53e0f519ab0856c14064f9323c95b6293c531417d86d"
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "claim": "finite k = 0..6 only (R6)",
+  "map_pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "ok": false,
+  "phases": {
+   "0": {
+    "phase": 0,
+    "reason": "no typed seam: c_full_specs returns None",
+    "status": "no_c_full_window"
+   },
+   "1": {
+    "phase": 1,
+    "reason": "no typed seam: c_full_specs returns None",
+    "status": "no_c_full_window"
+   },
+   "2": {
+    "phase": 2,
+    "reason": "no typed seam: c_full_specs returns None",
+    "status": "no_c_full_window"
+   },
+   "3": {
+    "phase": 3,
+    "reason": "no typed seam: c_full_specs returns None",
+    "status": "no_c_full_window"
+   },
+   "4": {
+    "phase": 4,
+    "reason": "no typed seam: c_full_specs returns None",
+    "status": "no_c_full_window"
+   },
+   "5": {
+    "phase": 5,
+    "reason": "no typed seam: c_full_specs returns None",
+    "status": "no_c_full_window"
+   }
+  },
+  "phi_premises_ok": false,
+  "proven_builder_pin_equal": true,
+  "psi": {
+   "pairs": {
+    "0->1": true,
+    "1->2": true,
+    "2->3": true,
+    "3->4": true,
+    "4->5": true,
+    "5->6": true
+   },
+   "period": 1,
+   "problems": [
+    "k0: certificate_v2 does not hold",
+    "k1: certificate_v2 does not hold",
+    "k2: certificate_v2 does not hold",
+    "k3: certificate_v2 does not hold",
+    "k4: certificate_v2 does not hold",
+    "k5: certificate_v2 does not hold",
+    "k6: certificate_v2 does not hold"
+   ],
+   "status": "fails"
+  },
+  "streams": {
+   "attempt_layers": 42,
+   "b_prep_layer": 170,
+   "k": {
+    "0": {
+     "b_prep": 170,
+     "n_wait": 28,
+     "phase": 2
+    },
+    "1": {
+     "b_prep": 212,
+     "n_wait": 35,
+     "phase": 2
+    },
+    "2": {
+     "b_prep": 254,
+     "n_wait": 42,
+     "phase": 2
+    },
+    "3": {
+     "b_prep": 296,
+     "n_wait": 49,
+     "phase": 2
+    },
+    "4": {
+     "b_prep": 338,
+     "n_wait": 56,
+     "phase": 2
+    },
+    "5": {
+     "b_prep": 380,
+     "n_wait": 63,
+     "phase": 2
+    },
+    "6": {
+     "b_prep": 422,
+     "n_wait": 70,
+     "phase": 2
+    }
+   }
+  },
+  "theta_n_max": 14
+ },
+ "payload_sha256": "a67034dcaf21bbbae28bbaad01393b594358caa7044a170c30b05aafb2939926",
+ "snapshot_id": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+ "workers": [
+  {
+   "env_sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/__init__.py",
+   "pid": 1365836,
+   "sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "violations": []
+  },
+  {
+   "env_sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/__init__.py",
+   "pid": 1365832,
+   "sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "violations": []
+  },
+  {
+   "env_sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/__init__.py",
+   "pid": 1365834,
+   "sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "violations": []
+  },
+  {
+   "env_sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/__init__.py",
+   "pid": 1365833,
+   "sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "violations": []
+  },
+  {
+   "env_sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/__init__.py",
+   "pid": 1365835,
+   "sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "violations": []
+  },
+  {
+   "env_sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/__init__.py",
+   "pid": 1365829,
+   "sid": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+   "violations": []
+  }
+ ]
+}

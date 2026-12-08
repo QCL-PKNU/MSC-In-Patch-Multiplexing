@@ -1,0 +1,41 @@
+{
+  "status": "functional_example_execution_verified_but_escape_fault_tolerance_failed",
+  "dcolor": 3,
+  "sizes": [
+    15,
+    19,
+    23
+  ],
+  "tested_examples": 36,
+  "production_ready": false,
+  "checks": [
+    "20261124-102909-398415",
+    "20261124-102948-974209",
+    "20261124-103036-792082",
+    "20261124-103254-411303",
+    "20261124-103505-557625"
+  ],
+  "files": {
+    "code/docs/anchored_escape_implementation_20261124.txt": "99fc8a0afb21a80bd7cf05371da77e26e9f18ebc46290c240275a01d93841aac",
+    "code/src/cultiv/_construction/_anchored_graft.py": "7f7c76ce0230f6531587e5e81410db330c5ec919e3ffa71b0ec5eada6e0ca3d3",
+    "code/src/cultiv/_construction/_anchored_matchable.py": "bc9356e5be1e13dfebf562551fab733540fb5923d30592e964387217c744c5fe",
+    "code/src/cultiv/_construction/_anchored_seam_examples.json": "f71d022b56201fa7d98a427a17c23b896102512d0905dac61de4e8eb350e3264",
+    "code/src/cultiv/_decoding/_anchored_desaturation.py": "b45b381e068a877fc2ac775f6bbd9ce49372f4c158619495f1738a0dbf99533b",
+    "code/src/cultiv/anchored_escape.py": "0eddad4009ed4c4d09e5270b4d7bded78a20d5ebfa24c23c3f3027f9cb60f0ce",
+    "tests/test_anchored_ablation_execution.py": "7f643bf37e7fb538533368235bca918d7ac94628e95b6d13c2b91beb2e68ede5",
+    "tests/test_anchored_colored_execution.py": "b019562225b4dfbb1d0b5544249fe53d35caf9c1c160c363286b4ecc65c04467",
+    "tests/test_anchored_connected_candidate.py": "9a7d412897c905f1d111b57ec81d34621a4ec8517673ceb69fdc5a632cd71d5d",
+    "tests/test_anchored_corridor_search.py": "09efe8899dff6f7bff7794ec41038cc5be98fddb50dbaed29f508ca35ae69082",
+    "tests/test_anchored_decoder_contract.py": "40f017bf8a64cb941696853ed2112a57792a5cf3f0dd439199125faeb8ccdd15",
+    "tests/test_anchored_decoder_probe.py": "e47a7604eaf0ed1caec2498c73b6cbf58656f2a6af9c46c3e01c5eca7a23ac12",
+    "tests/test_anchored_degree_search.py": "a3f31a00b297ecd8b289e72e6a104bb1e4f33d8d1eea99ae39cc3ebb39ac35d8",
+    "tests/test_anchored_escape_execution.py": "305edf2786de24471141a6503565fde353e9fb10677146ee5799dcf8037f7b62",
+    "tests/test_anchored_fault_location.py": "ce6bf014ad459be36cfaf155f18131a4cb693eaf81c2a1fc358b2ce491bb0686",
+    "tests/test_anchored_graft_attempt.py": "90e4980df25b25f393cdc45f6c51619b89414e8a59e0c233e04b1dc43b01695f",
+    "tests/test_anchored_graft_search.py": "790dc1776f4e96357d21a48efbc96a5776860caa90dfa5ac0146548b910a4fef",
+    "tests/test_anchored_graft_verifier.py": "b727827f44a50116308960da2c6e496d39c049c276ae192f081091a9c24e3057",
+    "tests/test_anchored_growth_fault_witness.py": "796c922d854d5b99c6176846bd9aa642a218db8bdd0eeb18ceb2491980048fb7",
+    "tests/test_anchored_initialization_search.py": "b399968b10e3172d8473961db1172cfb4c75ed45ce23d46e3805be6de9408e74",
+    "tests/test_anchored_reference_search.py": "7cab558e2f18feb7a83aadda003317d130be1a2b65764fc2ed5c50c013c32973"
+  }
+}

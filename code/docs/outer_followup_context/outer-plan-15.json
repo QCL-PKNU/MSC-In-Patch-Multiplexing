@@ -1,0 +1,571 @@
+{
+  "ready": true,
+  "summary": "## §0 이번 개정의 성격\nplan-13(독립 검토 승인)의 과학 범위, R0–R12, 지표 46개(기준값·허용오차·shots·seed), 승인 P2, C_full `approved_p2_async_mapping_unresolved`, Stage A/B 구분은 바꾸지 않습니다. 이번 개정은 직전 계획 검토의 F1·F2를 반영한 **구현 전용 수정**입니다. 운영자 plan14 검토의 두 항목(수정 전 독립 참조, 경쟁 없는 readiness/receipt 절차)도 함께 구체화했습니다. 새 사용자 질문은 없습니다.\n\n## §1 현재 상태(소스 직접 확인)\n- **768 복구는 반영돼 있습니다.**\n  - `_surface_finish_normalise.py:455-496`: rid 5-tuple, BR 3토큰.\n  - `rot_ids` 순서는 direction→case→variant→r_mid→recolour입니다.\n- **반복되는 순수 계산**\n  - `k1_condition`/`local_cut_ok`가 호출마다 `_flat_slots`·`d_prefix`를 다시 만듭니다.\n  - sync BFS는 거짓인 상태를 부모마다 다시 평가합니다.\n  - `rot_segments`(:512-610)의 GROW_E→BR_E→CUT 접두부는 `r_mid`(:607)·`recolour`(:600-604)와 무관합니다.\n- **F1 근거**\n  - `stage_sha`(:613-621)는 단계별 label·정렬된 tile_paulis와 최종 logical만 해시합니다. 중간 Code의 `logical_x/z`(:560,:587에서 저장), data, tile의 `measure` 위치와 순서는 들어가지 않습니다.\n  - 리팩터링한 코드를 `memo_disabled`로만 비교하면, 리팩터링 자체에 들어간 오류는 양쪽에 똑같이 남아 잡히지 않습니다.\n- **F2 근거**\n  - JSON 쓰기는 `_generate`→`sfa.write`(artifacts :168)를 거칩니다.\n  - 반면 `test_manifest`(run_test :116-120)는 `sfa.write_svg`(:178)·`sfa.build_manifest`(:296)를 직접 호출하므로 `_generate`에 건 잠금을 우회합니다.\n- **사용 지점**\n  - `_surface_finish_bundle.py:41`은 모듈 수준 `sfn` import(:97-107, :343)를 씁니다.\n  - `_surface_finish_circuit.py:664,696`은 함수 안 지역 import를 씁니다.\n- **identity 대체**: `default_chain`(circuit :679-689)이 exchanged 승자에 만들어진 ROT가 없을 때 `rid='identity'`로 남깁니다.\n- **실행 상태**: 03:11 공유 stop 이후 과학 검사 writer는 없습니다(운영자 확인). 768 bundle 2개와 회로 7개가 없습니다. 지문이 전역이므로 소스를 바꾸면 22개 산출물과 manifest를 모두 다시 생성해야 합니다.\n\n## §2 수정 설계\n### (f) 수정 전 동결 참조(F1)\n- **S1에서, 다른 소스 편집보다 먼저** 현재 `_surface_finish_normalise.py`를 바이트 그대로 `_surface_finish_normalise_ref.py`(같은 디렉터리, 신규 비테스트 모듈)로 복제합니다.\n  - 복사 방법: `cp`가 허용되면 `cp`, 막히면 Read 내용을 Write합니다.\n  - 편집 전 원본의 `sha256sum`과 사본의 sha256이 같은지 확인합니다.\n  - 그 값을 `REF_SHA256` 리터럴(테스트)과 `code/docs/surface_finish_reference/README.md`에 기록합니다.\n  - 수정 전 지문으로 생성된 기존 산출물(예: d3/c0 circuit, cell 산출물)의 `source_fingerprint.files`에 normalise 항목이 있으면 그 digest와도 대조해 독립 출처를 남깁니다. 그런 산출물이 없으면 없다고 보고합니다.\n- 참조 모듈은 이후 **절대 편집하지 않습니다.**\n  - `test_ref_frozen` 노드가 파일 sha256 == `REF_SHA256`을 단언합니다.\n  - FINGERPRINT_FILES에는 넣지 않습니다. 생산 경로가 import하지 않는 시험 참조이기 때문입니다.\n  - 공통 의존성 `_common_interface`·`_packed_certification`은 이번 라운드에서 편집하지 않습니다(코드 검토 diff로 확인).\n- **비교는 3자**입니다: 동결 참조(ref) vs 새 코드 메모 활성(memo) vs 새 코드 `memo_disabled()`(nomemo).\n  - 수용 근거는 ref와의 일치입니다.\n  - memo와 nomemo의 일치는 보조 증거입니다.\n- **정규 직렬화 `canon_seg`**(테스트 파일에 독립 구현):\n  - 상단 필드: `rid`, `status`, `reason`, `step`, `delta`, `clash_example`, `start_cuts`, `end_cuts`, `walk_distances`, `types`, `ext_face_types`, `br_cuts`, `reset_bases`, `n_new`, `n_steps`, `cut_basis`.\n  - **순서 있는 단계 목록**: 각 단계마다 label, 순서 있는 연산(`stages`의 type, `paulis` 또는 `resets` 원래 순서), Code 전체를 담습니다. Code 전체 = name, data(저장 순서), rect, tiles(저장 순서의 `str(pauli)`와 `measure`), `str(logical_x)`, `str(logical_z)`.\n  - 그 밖에 `final` Code 전체, `stages`(scand 결과 전체), `schedule` dict 전체(sha만이 아님), `stage_sha`.\n- **비교 대상**\n  - 768 rid 전부에 대해 `rot_segments`. 순서와 각 결과를 비교합니다.\n  - `domain_counts`, `legacy_comparison` 행, `dedup_by_stage_sha`(유지 순서와 `dedup_of`).\n  - 실제 기하: `sfb.normalisation_candidates`와 `sfc.default_chain`. monkeypatch로 `sfb.sfn`, `cultiv._construction._surface_finish_normalise` 패키지 속성, `sys.modules` 항목을 ref 모듈로 바꿔 실행합니다(pytest가 자동 복원).\n- **의도한 라벨 변경은 분리합니다.** `default_chain` 비교에서는 양쪽 모두 새 circuit 코드로 실행하고 sfn만 바꿉니다. 그래서 `unnormalised` 표시 변경이 최적화 동등성 비교에 섞이지 않습니다. 라벨 변경 자체는 (r)의 별도 fixture로 검사합니다.\n\n### (m) R13 정확한 메모이제이션(내용 변경 없음)\n- **m1**: `_flat_slots`/`slot_colours`/`d_prefix`의 tuple 반환 내부 함수에 `lru_cache(256)`를 겁니다. 공개 반환형은 그대로 둡니다.\n- **m2**: `br_codes` 호출 하나 안에서만 쓰는 `valid` memo입니다.\n- **m3**: `_rot_prefix` 캐시입니다.\n  - 범위: occupancy 검사 뒤부터 CUT까지.\n  - 키: P 전체 서명(rect, colouring, data, tiles와 measure, 논리 X/Z), direction, case, variant, legacy_walk.\n  - invalid 결과는 사유와 `step`까지 캐시하고, 예상하지 못한 예외는 캐시하지 않습니다.\n  - 적중하면 deepcopy를 반환합니다.\n  - RECOLOUR, `scand_from_steps(r_mid)`, schedule, stage_sha는 매번 계산합니다.\n- `memo_disabled()`와 `memo_stats()`를 둡니다.\n- 도메인, 순서, 사유, 분류는 바꾸지 않고 가지치기·경로 병합·시간 임계값도 넣지 않습니다. 속도는 실측만 기록합니다.\n\n### (w) writer 잠금(F2)\n- `_surface_finish_artifacts.py`에 `writer_lock(name, directory)` 컨텍스트 관리자와 `ConcurrentWriter` 예외를 둡니다.\n  - 잠금 파일: `Path(directory).parent/'.surface_finish_locks'/<name>.lock`. SF_DIR 밖이고 보호 경로가 아닙니다.\n  - 방식: `fcntl.flock(LOCK_EX|LOCK_NB)`.\n  - 같은 프로세스 안에서는 재진입을 허용합니다. 같은 프로세스가 fd를 새로 열어 스스로 충돌하지 않게 하려는 것입니다.\n- 잠금 적용 위치:\n  - `write`, `write_svg`, `build_manifest`(manifest 이름) 내부 — 모든 writer를 강제로 보호합니다.\n  - `_generate`는 payload 계산과 쓰기 전체를 `writer_lock(name)`으로 감쌉니다. 중복 실행이면 비싼 계산 전에 즉시 실패합니다.\n  - `test_manifest`는 SVG 2개와 manifest 쓰기를 각각의 잠금으로 감쌉니다.\n- 판정·inventory·지문에는 쓰지 않습니다.\n- **잠금 fixture** `_surface_finish_artifacts_test.py::test_writer_lock`(tmp 디렉터리):\n  - 독립 subprocess(`sys.executable`, 현재 `sys.path`를 PYTHONPATH로 전달)가 잠금을 잡고 대기합니다.\n  - 그동안 주 프로세스의 `write`·`write_svg`·`build_manifest`가 `ConcurrentWriter`로 실패합니다.\n  - 기존 파일의 바이트는 그대로입니다.\n  - subprocess가 정상 종료하거나 SIGKILL되면 잠금이 풀리고 쓰기가 성공합니다.\n  - 같은 프로세스의 중첩 잠금은 성공합니다.\n  - 잠금 디렉터리는 산출물 디렉터리 밖에 생깁니다.\n\n### (r) identity 대체 표시(R5·R6, 기존과 같음)\n- exchanged 승자에 만들어진 ROT가 없으면 `rid='unnormalised'`, `normalisation_status='missing_no_constructed_rot'`로 둡니다.\n- payload에 `chain_normalised`, `comparison_complete`(정규화됐고 여섯 위상이 모두 evaluated일 때만 참), `incomplete_reasons`를 기록합니다.\n- verify가 새 위조 3종을 거부합니다.\n\n### (x) 장시간 실행 readiness/receipt 절차(R0)\n1. 최종 소스와 빠른 검사가 끝나면 Claude가 비과학 기록 `code/docs/surface_finish_reference/generation_readiness.json`을 씁니다. 내용: 현재 `sfa.source_fingerprint()` combined와 파일별 digest, 작성 시각, 정확한 `./collab.sh check` 순서 목록, 노드별 의존성, 쓰기 대상 산출물, 선행 실패 시 중단 규칙.\n2. 이후 Claude는 **소스와 테스트를 편집하지 않고 검사도 실행하지 않은 채** 호출 안에서 대기합니다. 약 10분 간격으로 `.collab/checks/` 기록과 readiness 파일만 읽기 전용으로 조회합니다.\n3. 운영자는 공유 stop을 유지하는 `./collab.sh check`로 목록을 순서대로 실행합니다. receipt는 운영자가 작성하는 파일이 아니라 컨트롤러가 남긴 공식 check 기록입니다.\n4. Claude는 receipt가 모두 맞을 때만 재개합니다. 노드마다 다음을 확인합니다.\n   - readiness 시각 이후의 pytest-packing 기록이 있다.\n   - 대상 node가 정확히 일치한다.\n   - 통과했다.\n   - 생성 산출물의 지문 == readiness 지문 == 현재 재계산한 지문이다.\n5. stop, 비통과, 지문 불일치는 미완료로 기록합니다. 소스를 고쳐야 하면 readiness를 무효화하고 전체를 다시 생성합니다.\n6. 호출이 중단되면 다음 구현 호출의 S0에서 같은 receipt 검증부터 합니다.\n\n컨트롤러, 설정, CLI 정책은 바꾸지 않습니다.\n\n## §3 결과 처리\n- tool 지표 45개는 0이어야 합니다. `surface_finish_incomplete_cell_count`는 Stage A에서 0보다 크므로 최종 검사는 정직하게 실패합니다.\n- ref와 하나라도 다르면 최적화를 고치거나 되돌립니다. 기준은 완화하지 않습니다.\n- 진단과 대체 체인은 수용 근거로 쓰지 않습니다. 추가 postselection과 T 샷 재분류도 없습니다.",
+  "requirements": [
+    {
+      "id": "R0",
+      "requirement": "출처, 정리, 실행 조율:\n- 운영자가 이미 끝낸 R0 정리(continuation-review/ 이동, 참조 사본, README)는 그대로 둔다.\n- 현재 소스를 옛 초안으로 덮어쓰지 않는다.\n- 최종 소스 변경 뒤 `inventory()` 22개 산출물과 manifest를 실제로 재생성한다.\n- writer 잠금은 artifacts 모듈의 `write`/`write_svg`/`build_manifest`에 직접 넣는다. `_generate`(계산+쓰기)와 `test_manifest`(SVG·manifest)도 감싼다.\n- 장시간 실행은 §2(x)의 readiness/receipt 절차로 운영자가 소유한다.\n- 컨트롤러, 설정, CLI 정책, 공유 stop은 바꾸지 않는다.\n- 테스트 변경은 선언한 4개 파일로 한정한다.",
+      "acceptance": "- continuation-review/가 없다.\n- 참조 사본 SHA가 README와 같다.\n- 보호 경로 변경 0. 선언하지 않은 테스트 변경 0.\n- `test_writer_lock` 통과: 독립 프로세스가 잠금을 쥔 동안 `write`·`write_svg`·`build_manifest`가 `ConcurrentWriter`로 실패하고 기존 바이트가 보존된다. 정상 종료와 SIGKILL 뒤 잠금이 풀린다. 같은 프로세스의 재진입이 성공한다. 잠금 디렉터리는 산출물 디렉터리 밖에 있다.\n- 이 fixture는 비싼 생성 전에 통과해야 한다.\n- readiness 기록이 있고, 모든 receipt가 대상 node·통과·지문 일치를 만족한다.\n- 22개 산출물과 manifest가 최종 지문으로 verify를 통과한다. 해시만 갱신한 산출물 0.\n- 미완료 또는 stop된 검사를 통과로 기록한 것 0."
+    },
+    {
+      "id": "R1",
+      "requirement": "입력 계약 signed g_c(이전 합의 그대로):\n- a와 r은 tracker, b는 exact_flow. has_flow와 seed 확인은 교차검사다.\n- 반대 부호는 실패. 비자명 분기를 전수 확인한다.\n- H_conv/H_esc, R15, Y 프록시 라벨, 8셀 W_c 정적 거리.",
+      "acceptance": "`surface_finish_input_contract_mismatch_count==0`(이전 합의 그대로)."
+    },
+    {
+      "id": "R2",
+      "requirement": "묶음 탐색:\n- 실제 목표별 768 도메인에서 E0–E3로만 제거한다. 대표 외삽은 금지한다.\n- C_full이 unresolved인 동안 그것만으로 failed를 매기지 않는다.\n- 최소성은 더 작은 치수가 모두 failed일 때만 주장한다.\n- D0=768, D1 사유, D2 dedup_of를 기록한다.\n- 메모 경로의 도메인과 후보 순서는 동결 참조와 같아야 한다(R13).",
+      "acceptance": "`surface_finish_certificate_tool_mismatch_count==0`:\n- 이전 합의 항목 전부.\n- 묶음 D0=768이고, 384 묶음은 거부된다."
+    },
+    {
+      "id": "R3",
+      "requirement": "항등 인증: 정확한 information_loss만 DPI로 제거한다. non_identity와 output_mismatch는 제거하지 않는다.",
+      "acceptance": "`surface_finish_certificate_tool_mismatch_count==0`(이전 합의 그대로)."
+    },
+    {
+      "id": "R4",
+      "requirement": "현상론 창:\n- 생산 사건열을 쓴다. C_pre와 출력은 승인 P2로 판정한다.\n- C_full은 D-glob·D-code 진단만 기록하고 수용 상태는 approved_p2_async_mapping_unresolved로 둔다.\n- Φ, 여섯 위상, 종단 가정, Stage B 자료.",
+      "acceptance": "`pheno_window_tool_mismatch_count==0`(이전 합의 그대로)."
+    },
+    {
+      "id": "R5",
+      "requirement": "생산 회로:\n- 이전 합의 전부를 유지한다: 주입 보존, 8셀 회로, exact 게이트 Choi, P3 재주입, 표현 불변 서명 Y 대조, B1·B4·PKeep U=0.\n- 평가 체인 표기를 추가한다.\n  - exchanged 승자에 만들어진 ROT가 없으면 `rid='unnormalised'`, `normalisation_status='missing_no_constructed_rot'`로 둔다.\n  - payload에 `chain_normalised`, `comparison_complete`(정규화됐고 여섯 위상이 모두 evaluated일 때만 참), `incomplete_reasons`를 기록한다.\n- 이 라벨 변경은 R13 최적화 동등성과 분리해 검증한다.",
+      "acceptance": "`surface_finish_circuit_tool_mismatch_count==0`:\n- 이전 합의 항목 전부(Y fixture 6종, 저장된 8셀의 y status=='consistent' 포함).\n- 대체 fixture: ROT가 없는 exchanged 합성 target에서 `unnormalised`, `comparison_complete=false`, 사유가 나온다.\n- standard 승자는 identity다.\n- 저장된 exchanged 셀의 rid는 identity가 아니다."
+    },
+    {
+      "id": "R6",
+      "requirement": "산출물, 문서, 회귀:\n- 이전 합의 전부를 유지한다: 위조 9종+4종, 기존 35개 지표, 디코더 원장, rot_domain 768, Y 대조 기록, 진행 파일은 inventory 밖.\n- verify가 새 위조 3종을 거부한다:\n  - exchanged 셀의 rid=='identity'\n  - unnormalised 체인을 adopted나 comparison_complete=true로 표기\n  - no_seam 행을 evaluated로 집계\n- writer 잠금 fixture를 둔다(R0).",
+      "acceptance": "`surface_finish_artifact_verify_mismatch_count==0`:\n- 이전 위조 전부와 새 위조 3종을 거부한다.\n- `test_writer_lock`이 통과한다.\n- tool 지표 45개가 모두 0이다."
+    },
+    {
+      "id": "R7",
+      "requirement": "출력 패치 성질: 실제 안정자와 부호, k=1, signed 프레임, 경계, idle chunk, 판독, 치수 == (W_d,H_d). 음성 4종.",
+      "acceptance": "`surface_finish_output_property_mismatch_count==0`(이전 합의 그대로)."
+    },
+    {
+      "id": "R8",
+      "requirement": "IF-3:\n- 보정 = O3 ∩ strip MX(GF(2) 독립 유도).\n- O1–O4 exact, 생산 음성 2종, 8셀 실제 기하, 음성 8종.",
+      "acceptance": "`surface_finish_interface_tool_mismatch_count==0`(이전 합의 그대로)."
+    },
+    {
+      "id": "R9",
+      "requirement": "정규화:\n- GROW_E → BR_E → CUT(원점 유지) → RECOLOUR.\n- 5성분 rid, variant 3토큰, D0=768.\n- Stage-1 first/last 의미, construction_invalid 사유, sha dedup_of, 옛 384 대비 진단표(유지).",
+      "acceptance": "`surface_finish_normalisation_tool_mismatch_count==0`(이전 합의 그대로)."
+    },
+    {
+      "id": "R10",
+      "requirement": "리소스 원장: 실제 층 스케줄·시간선·TimeMap에서 얻는다. 부분 라운드·대기·위상·재시도를 포함하고, N_T는 별도로 둔다. 기준선은 449/485/510이다.",
+      "acceptance": "`surface_finish_resource_ledger_mismatch_count==0`(이전 합의 그대로)."
+    },
+    {
+      "id": "R11",
+      "requirement": "디코더: 이전 합의 그대로.\n- legacy==from_task. P-keep 명시 적재.\n- G_cand → G_load, G_read==G_load 감사 뒤 인증서 재검증. 원래 logical-only는 N0.\n- decoder_available 조건.",
+      "acceptance": "`surface_finish_decode_tool_mismatch_count==0`(이전 합의 그대로, TEMPORARY 없음)."
+    },
+    {
+      "id": "R12",
+      "requirement": "범위 완료 게이트(변경 없음): 채택된 공통 치수 묶음에서 8셀 모두 다음을 갖춰야 한다.\n- C_pre, 여섯 위상 승인 P2 C_full ≥15\n- 항등, exact Choi, 계측기, 출력, 점유, policy_adopted\n- production decoder_available\n\nC_full 대응이 미해결이면 미완료다. 대체 체인이나 평가 체인은 완료로 세지 않는다.",
+      "acceptance": "`surface_finish_incomplete_cell_count==0`이면 완료다. Stage A에서는 이 값이 0보다 크고 최종 검사는 정직하게 실패한다."
+    },
+    {
+      "id": "R13",
+      "requirement": "정확한 메모이제이션과 수정 전 독립 동등성:\n- **동결 참조**: 편집 전에 `_surface_finish_normalise.py`를 바이트 그대로 `_surface_finish_normalise_ref.py`로 복제한다. 그 SHA-256을 `REF_SHA256`과 README에 기록하고, 이후 편집하지 않는다.\n- **메모 m1–m3**: §2(m)과 같다. `memo_disabled()`와 `memo_stats()`를 둔다.\n- **3자 비교**: ref / memo / nomemo. `canon_seg`에는 다음이 들어간다.\n  - 순서 있는 단계 연산(stages의 type, paulis/resets 원래 순서)\n  - 중간·최종 Code 전체(name, data 순서, rect, tiles 순서와 measure, logical_x/z)\n  - scand stages, schedule 전체, stage_sha와 상단 필드 전부\n- `default_chain` 비교는 sfn만 바꿔서 실행해 라벨 변경과 분리한다.\n- 도메인, 순서, 사유, 분류, 판정은 바꾸지 않는다. 가지치기, 경로 병합, 시간 임계값은 없다.",
+      "acceptance": "`surface_finish_normalisation_tool_mismatch_count==0`에 포함:\n- `test_ref_frozen`: ref 파일 sha256 == `REF_SHA256`.\n- 3×3 exchanged A·B 패치에서 768 rid 전부의 `canon_seg` 목록(순서 포함)이 ref == memo == nomemo.\n- `domain_counts`, `legacy_comparison`, `dedup_by_stage_sha`(유지 순서, dedup_of)가 세 경로에서 같다.\n- 변경 격리: 반환값을 변형한 뒤 다시 호출해도 결과가 같다.\n- 키 음성: P 서명이나 variant 성분 하나를 바꾸면 캐시 항목이 달라진다.\n- 실제 기하 노드(운영자 실행): c1–c3 대표 target과 최대 치수 c1 target에서 `normalisation_candidates(p1=False)` 전체와 `default_chain`, `legacy_comparison`이 ref와 같다.\n- 불일치가 1개라도 있으면 실패다."
+    }
+  ],
+  "steps": [
+    "S0(R0) 상태 확인. 소스 변경 전에 수행한다.\n- `OPERATOR_REVIEW_NOTES.txt`의 최신 기록과 `.collab/checks/` 최신 기록을 읽는다.\n- `ps`로 살아 있는 pytest/collab 검사가 없는지 확인한다. 살아 있으면 소스를 바꾸지 않고 보고한다.\n- continuation-review/가 없는지, 참조 사본 SHA가 README와 같은지 확인한다. `git status`로 보호 경로와 선언하지 않은 테스트가 바뀌지 않았는지 확인한다.\n- 이전 호출이 readiness 대기 중에 끊겼다면 §2(x)의 receipt 검증부터 한다.\n- 이미 통과한 검사는 다시 돌리지 않는다.",
+    "S1(R13 F1) 동결 참조. 다른 어떤 편집보다 먼저 한다.\n- 현재 `_surface_finish_normalise.py`의 `sha256sum`을 기록한다.\n- 같은 디렉터리에 바이트 그대로의 `_surface_finish_normalise_ref.py`를 만든다(`cp`, 불가하면 Read 후 Write).\n- 사본의 sha256이 원본과 같은지 확인한다. 다르면 다시 만들고, 원본은 아직 편집하지 않는다.\n- `REF_SHA256`을 `_surface_finish_normalise_test.py`에, 출처와 함께 `code/docs/surface_finish_reference/README.md`에 기록한다.\n- 수정 전 지문 산출물에 normalise의 파일별 digest가 있으면 대조 결과를 기록하고, 없으면 없다고 기록한다.",
+    "S2(R13) `_surface_finish_normalise.py` 최적화.\n- m1: `lru_cache(256)` 내부 함수. 공개 반환형은 유지한다.\n- m2: `br_codes` 안의 `valid` memo.\n- m3: `_rot_prefix`(occupancy 뒤 resolve_cuts부터 CUT까지)를 lru 캐시와 deepcopy로 반환한다. 나머지는 기존 순서 그대로 둔다.\n- `memo_disabled()`, `memo_stats()`, docstring을 추가한다.\n- ref 모듈은 건드리지 않는다.",
+    "S3(R13) 동등성 fixture를 선언한 `_surface_finish_normalise_test.py`에 추가한다.\n- `test_ref_frozen`\n- `test_memo_equivalence_fixture`: 3×3 A·B 768 rid에 대해 ref/memo/nomemo `canon_seg`, domain_counts, legacy, dedup을 비교한다.\n- `test_memo_mutation_isolation`\n- `test_memo_key_negatives`\n- 실행: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_normalise_test.py`. 기존 12종 fixture도 함께 돈다.\n- 불일치가 나면 최적화를 고치거나 되돌린다. 기준은 완화하지 않는다.",
+    "S4(R0·R6 F2) writer 잠금.\n- `_surface_finish_artifacts.py`에 `writer_lock`/`ConcurrentWriter`를 추가하고 `write`/`write_svg`/`build_manifest`에 적용한다.\n- 선언한 `_surface_finish_run_test.py`:\n  - `_generate`의 계산과 쓰기를 `sfa.writer_lock(name)`으로 감싼다.\n  - `test_manifest`의 SVG와 manifest를 각각 잠금으로 감싼다.\n  - `test_memo_equivalence_actual_geometry` 노드를 추가한다. SF_DIR에는 쓰지 않고, 요약은 COLLAB_METRICS_FILE 옆 `surface_finish_memo_equivalence.json`에 남긴다.\n  - 생성 대상, 순서, payload는 바꾸지 않는다.\n- 선언한 `_surface_finish_artifacts_test.py`에 `test_writer_lock`을 추가한다(독립 subprocess 거부, 바이트 보존, 정상 종료·SIGKILL 뒤 해제, 재진입, 잠금 위치).\n- 실행: `./collab.sh check pytest-packing --target 'code/src/cultiv/_surface_finish_artifacts_test.py::test_writer_lock'`. 비싼 생성 전에 통과해야 한다.",
+    "S5(R5·R6) identity 대체 표시.\n- `_surface_finish_circuit.py`의 `default_chain`/`chain_components`/`cell_circuit_payload`에 표시를 넣는다.\n- `_surface_finish_artifacts.py` verify가 새 위조 3종을 거부한다.\n- 선언한 테스트:\n  - `_surface_finish_circuit_test.py`: 대체 fixture와 저장된 셀 rid 검사\n  - `_surface_finish_artifacts_test.py`: 위조 3종\n- 실행: `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_circuit_test.py --target code/src/cultiv/_surface_finish_artifacts_test.py`. 산출물이 없어서 생기는 실패만 S8 뒤로 넘긴다.",
+    "S6(R3·R4·R7·R8·R10·R11) 빠른 도구 회귀를 한 번 실행한다.\n- `./collab.sh check pytest-packing --target code/src/cultiv/_construction/_surface_finish_decode_test.py --target code/src/cultiv/_construction/_surface_finish_interface_test.py --target code/src/cultiv/_construction/_pheno_window_test.py --target code/src/cultiv/_surface_finish_resources_test.py --target code/src/cultiv/_construction/_surface_finish_output_test.py --target code/src/cultiv/_construction/_surface_finish_test.py`.\n- 소스가 다시 바뀌지 않는 한 반복하지 않는다.",
+    "S7(R0·R2·R4·R5·R11·R13) readiness와 운영자 장시간 실행.\n- Claude가 `code/docs/surface_finish_reference/generation_readiness.json`에 지문, 순서 목록, 의존성, 산출물을 쓴 뒤 편집과 검사를 멈추고 읽기 전용으로 receipt를 조회하며 대기한다.\n- 운영자가 각 항목을 `./collab.sh check pytest-packing --target '<node>'`로 순서대로 실행한다.\n  1. `_surface_finish_run_test.py::test_memo_equivalence_actual_geometry` — 실패하면 나머지는 시작하지 않는다.\n  2. `::test_contract`\n  3. `::test_cell[d3-c0]`…`[d5-c3]`\n  4. `::test_bundle[d3]`, `[d5]`\n  5. `::test_circuit[d3-c0]`…`[d5-c3]`\n  6. `::test_fixtures`\n  7. `::test_manifest`\n- 같은 산출물에 writer는 하나만 둔다(잠금이 강제한다).\n- Claude는 노드마다 통과, target 일치, 지문 일치를 확인한 뒤에만 S8로 간다.\n- stop이나 만료는 미완료다. 소스가 바뀌면 readiness를 무효화하고 전부 다시 생성한다.",
+    "S8(R6·R12) receipt 확인 뒤의 검증과 회귀.\n- `./collab.sh check pytest-packing --target code/src/cultiv/_surface_finish_artifacts_test.py --target code/src/cultiv/_construction/_surface_finish_circuit_test.py`.\n- 기존 회귀: `./collab.sh check pytest --target code/src/cultiv/_decoding/_shared_qubit_sampler_test.py --target code/src/cultiv/_decoding/_lifetime_sampler_test.py --target code/src/cultiv/_lifetime_cost_test.py --target code/src/cultiv/make_lifetime_plot_test.py --target code/src/cultiv/_ic_packing_test.py --target code/src/cultiv/_construction/_inset_tip_interface_test.py --target code/src/cultiv/_phase1_artifacts_test.py`.",
+    "S9(R0) 마무리.\n- `git status`를 확인하고, 잠금 디렉터리가 SF_DIR 밖에 있는지 확인한다.\n- 최종 `./collab.sh check pytest-packing`(대상 14개)과 필수 `./collab.sh check pytest`를 실행한다.\n- 보고서에 넣을 것: 소요 시간, memo·nomemo·ref 실측 초(측정값만), 동결 참조 SHA와 출처 대조, R12 미완료 사유, Stage B 자료, 768 진단표, Y 대조, unnormalised 셀 목록, 미채택 진단."
+  ],
+  "validation_checks": [
+    {
+      "id": "pytest",
+      "targets": [
+        "code/src/cultiv/_decoding/_shared_qubit_sampler_test.py",
+        "code/src/cultiv/_decoding/_lifetime_sampler_test.py",
+        "code/src/cultiv/_lifetime_cost_test.py",
+        "code/src/cultiv/make_lifetime_plot_test.py",
+        "code/src/cultiv/_ic_packing_test.py",
+        "code/src/cultiv/_construction/_inset_tip_interface_test.py",
+        "code/src/cultiv/_phase1_artifacts_test.py"
+      ]
+    },
+    {
+      "id": "pytest-packing",
+      "targets": [
+        "code/src/cultiv/_patch_packing_test.py",
+        "code/src/cultiv/_construction/_common_interface_gate_test.py",
+        "code/src/cultiv/_packing_artifacts_test.py",
+        "code/src/cultiv/_construction/_packed_normalisation_test.py",
+        "code/src/cultiv/_stage1_artifacts_test.py",
+        "code/src/cultiv/_construction/_surface_finish_test.py",
+        "code/src/cultiv/_construction/_pheno_window_test.py",
+        "code/src/cultiv/_construction/_surface_finish_circuit_test.py",
+        "code/src/cultiv/_construction/_surface_finish_output_test.py",
+        "code/src/cultiv/_construction/_surface_finish_normalise_test.py",
+        "code/src/cultiv/_construction/_surface_finish_interface_test.py",
+        "code/src/cultiv/_construction/_surface_finish_decode_test.py",
+        "code/src/cultiv/_surface_finish_resources_test.py",
+        "code/src/cultiv/_surface_finish_artifacts_test.py"
+      ]
+    }
+  ],
+  "risks": [
+    "Stage A만으로는 R12를 통과할 수 없다. 최종 검사의 실패는 예상된 결과다.",
+    "동결 참조도 공통 의존성(`_common_interface`, `_packed_certification`)을 공유한다. 이번 라운드에서 이들을 편집하지 않으며, 코드 검토 diff로 확인한다.",
+    "Write로 사본을 만들면 공백이 달라질 수 있다. sha256 일치 확인과 `test_ref_frozen`으로 막는다.",
+    "m3 키가 실제로 읽는 속성을 빠뜨릴 수 있다. P 전체 서명, 키 음성 검사, 768 전수 ref 비교로 대응한다.",
+    "deepcopy 비용과 lru 메모리(worker마다 256개). 실측만 보고하며 maxsize 축소는 정확성과 무관하다.",
+    "실제 기하 ref 비교 노드는 오래 걸릴 수 있다. 운영자가 장시간 실행을 소유한다.",
+    "readiness 대기는 호출 안에서 장시간 조회가 이어진다. 호출이 끊기면 다음 호출 S0에서 receipt를 검증하고 재개한다.",
+    "잠금 파일은 SF_DIR 밖의 untracked 디렉터리다. 판정과 inventory 밖이며 R0 정리 대상이다.",
+    "소스 변경으로 전역 지문이 바뀐다. 기존 cell과 d3/c0 산출물은 중간 증거로만 남고 전부 다시 생성해야 한다.",
+    "Y 대조, 디코더 U, C_full 대응 미해결 같은 기존 위험은 이전 계획과 같다.",
+    "종단 닫기와 B_prep 경계는 인증 가정이다. 상류 T와 E2E 충실도는 인증하지 않는다."
+  ],
+  "test_changes": [
+    {
+      "path": "code/src/cultiv/_construction/_surface_finish_normalise_test.py",
+      "reason": "R13 F1: 동결 참조와 비교하는 3자 정확 동등성 검사를 추가한다.\n- `test_ref_frozen`(REF_SHA256)\n- 768 rid `canon_seg`(순서 있는 단계 연산, 중간·최종 Code 전체와 논리 X/Z, schedule 전체), domain_counts, legacy, dedup\n- 변경 격리, 키 음성\n- 기존 768 관련 검사는 약화하지 않고 유지한다."
+    },
+    {
+      "path": "code/src/cultiv/_construction/_surface_finish_circuit_test.py",
+      "reason": "R5: identity 대체 fixture(ROT가 없는 exchanged → unnormalised, comparison_complete=false)와 저장된 exchanged 셀의 rid≠identity 검사를 추가한다. 이전 Y 대조 검사는 유지한다."
+    },
+    {
+      "path": "code/src/cultiv/_construction/_surface_finish_run_test.py",
+      "reason": "R0·R13:\n- `_generate`(계산+쓰기)와 `test_manifest`(SVG·manifest)를 writer 잠금으로 감싼다.\n- 운영자가 실행하는 `test_memo_equivalence_actual_geometry` 노드를 추가한다(ref 대비; SF_DIR 쓰기 없음).\n- 생성 대상, 순서, payload는 바꾸지 않는다."
+    },
+    {
+      "path": "code/src/cultiv/_surface_finish_artifacts_test.py",
+      "reason": "R0·R6:\n- `test_writer_lock`: 독립 프로세스 거부, 바이트 보존, 정상 종료와 SIGKILL 뒤 해제, 재진입, 잠금 위치.\n- 새 위조 3종 거부를 확인한다.\n- 이전 위조 목록은 유지한다."
+    }
+  ],
+  "research_change": true,
+  "research_validation": [
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_input_contract_mismatch_count",
+      "baseline_source": "결정적 동일성(R1)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_certificate_tool_mismatch_count",
+      "baseline_source": "결정적 동일성(R2·R3, R14 원문, 768 도메인)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "pheno_window_tool_mismatch_count",
+      "baseline_source": "결정적 동일성(R4: 단일 코드 승인 P2, C_full mapping_unresolved, D-glob/D-code 진단 tool 검사, Φ; 사용자 결정 2026-11-06·운영자 정리)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_circuit_tool_mismatch_count",
+      "baseline_source": "결정적 동일성(R5: P3 재주입 기준, F1 P3 fixture, 표현 불변 서명 Y 대조, 평가 체인 identity 대체 표시)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_decode_tool_mismatch_count",
+      "baseline_source": "결정적 동일성(R11: legacy==from_task, P-keep 명시 적재, G_load 인증, G_read==G_load, 평행 충돌 fixture, plan-26 '버려진 기전 0')",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_output_property_mismatch_count",
+      "baseline_source": "결정적 동일성(R7)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_normalisation_tool_mismatch_count",
+      "baseline_source": "결정적 동일성(R9: D0=768, first/last Stage-1 정의, 승인 plan-06·plan-11; R13: 수정 전 동결 참조 대비 메모·비메모 경로 정확 동등성)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_interface_tool_mismatch_count",
+      "baseline_source": "결정적 동일성(R8)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_resource_ledger_mismatch_count",
+      "baseline_source": "결정적 동일성(R10)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_artifact_verify_mismatch_count",
+      "baseline_source": "결정적 동일성(R6, writer 잠금 fixture 포함)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "surface_finish_incomplete_cell_count",
+      "baseline_source": "사용자 요구(답변 09–12: 전 8셀, 공통 치수, 고정 이웃 연산, ≥15)의 결정적 계수. Stage A에서는 미해결 대응 때문에 미충족이 예상되며 기준은 변경하지 않음",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_baseline_reconfirmation_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_stage_set_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_candidate_minimality_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_code_compatibility_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_patch_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "common_interface_gate_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_common_interface_gate_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "packing_artifact_verify_mismatch_count",
+      "baseline_source": "기존 Stage-0 지표 보존(_packing_artifacts_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_output_contract_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_channel_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_transition_tool_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_transfer_diagnostic_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_physical_realisation_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_packed_normalisation_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest-packing",
+      "metric": "stage1_artifact_verify_mismatch_count",
+      "baseline_source": "기존 Stage-1 지표 보존(_stage1_artifacts_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_logical_error_hidden_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_internal_logical_error_hidden_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_logical_error_hidden_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_logical_error_hidden_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "boundary_error_visibility_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "boundary_error_visibility_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "e2e_flow_response_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "e2e_flow_response_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "suffix_record_reference_mismatch_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "suffix_record_reference_mismatch_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "escape_outside_support_frame_change_count_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "escape_outside_support_frame_change_count_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "decoder_dem_projection_mismatch_terms_d3",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "decoder_dem_projection_mismatch_terms_d5",
+      "baseline_source": "기존 지표 보존(_shared_qubit_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_layer_alignment_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_activated_set_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_postselection_rule_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_record_consistency_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "lifetime_store_roundtrip_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_sampler_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "fig15_cost_integral_mismatch_count",
+      "baseline_source": "기존 지표 보존(_lifetime_cost_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_packing_geometry_mismatch_count",
+      "baseline_source": "기존 지표 보존(_ic_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "ic_packing_resource_count_mismatch_count",
+      "baseline_source": "기존 지표 보존(_ic_packing_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    },
+    {
+      "check_id": "pytest",
+      "metric": "tip_interface_search_selfcheck_mismatch_count",
+      "baseline_source": "기존 지표 보존(_inset_tip_interface_test.py)",
+      "baseline_value": 0,
+      "tolerance": 0.5,
+      "shots": 4,
+      "seed": 0
+    }
+  ],
+  "feedback_response": "직전 검토의 F1·F2를 모두 받아들였습니다. 과학 기준 46개와 범위는 바꾸지 않았습니다.\n\n## F1(major) 수정 전 독립 동등성 — 수용\n- **문제 확인**: 지적이 맞습니다.\n  - 리팩터링한 코드를 `memo_disabled`로만 비교하면 리팩터링 자체의 오류가 양쪽에 남아 잡히지 않습니다.\n  - `stage_sha`(normalise :613-621)는 중간 Code의 logical_x/z(:560,:587에서 저장), data, tile measure와 순서를 포함하지 않습니다.\n- **수정**\n  - **S1에서, 어떤 편집보다 먼저** 현재 모듈을 바이트 그대로 `_surface_finish_normalise_ref.py`로 동결합니다. SHA-256을 기록하고 `test_ref_frozen`으로 고정합니다. 수정 전 지문 산출물에 파일별 digest가 있으면 그것과도 대조합니다.\n  - 비교는 ref / memo / nomemo 3자로 하며, 수용 근거는 ref와의 일치입니다.\n  - `canon_seg`에 순서 있는 단계 연산(stages의 type, paulis/resets 원래 순서), 중간·최종 Code 전체(name, data 순서, rect, tiles 순서와 measure, 논리 X/Z), scand stages, schedule 전체를 넣었습니다.\n  - 실제 기하의 `normalisation_candidates`·`default_chain`은 monkeypatch로 sfn만 ref로 바꿔 실행합니다. 대상은 bundle의 모듈 수준 `sfn`, 그리고 circuit 지역 import가 읽는 패키지 속성과 `sys.modules` 항목입니다. 이렇게 하면 의도한 `unnormalised` 라벨 변경이 최적화 동등성과 섞이지 않습니다. 라벨 변경은 R5 fixture로 따로 검증합니다.\n- **기준 생성 노드**: 빠른 노드는 `_surface_finish_normalise_test.py`에, 오래 걸리는 실제 기하 노드는 운영자가 실행하는 `_surface_finish_run_test.py::test_memo_equivalence_actual_geometry`에 명시했습니다.\n- **대안을 택하지 않은 이유**: 공식 check로 수정 전 출력 corpus를 먼저 만드는 방법도 있습니다. 그러나 테스트 노드를 추가한 다음 소스를 편집해야 하는 순서 의존이 생기고, 이후 재검증에 다시 쓸 수 없습니다. 그래서 동결 모듈을 택했습니다.\n\n## F2(major) writer 잠금의 범위와 검증 경로 — 수용\n- **문제 확인**: 지적이 맞습니다. `test_manifest`(run_test :116-120)는 `write_svg`·`build_manifest`를 직접 호출하므로 `_generate`에 건 잠금을 우회합니다.\n- **수정**\n  - 잠금을 `_surface_finish_artifacts.py`의 `write`/`write_svg`/`build_manifest` 안에 직접 넣어 모든 writer를 강제로 보호합니다.\n  - `_generate`(계산+쓰기)와 `test_manifest`(SVG 2개와 manifest)도 감싸서, 중복 실행이면 비싼 계산 전에 실패합니다.\n  - 같은 프로세스의 fd 충돌을 막기 위해 재진입을 허용합니다.\n- **잠금 fixture**: `_surface_finish_artifacts_test.py::test_writer_lock`. 독립 subprocess가 잠금을 쥔 동안 세 writer가 모두 거부되고 기존 바이트가 보존되는지, 정상 종료와 SIGKILL 뒤 잠금이 풀리는지, 재진입과 잠금 위치를 확인합니다.\n- **실행 시점**: S4에서 비싼 생성보다 먼저 `./collab.sh check pytest-packing --target '...::test_writer_lock'`로 실행합니다. 이 파일은 최종 14개 대상에 들어 있으므로 최종 검증에서도 다시 돕니다. 선행 검사 통과 조건은 유지합니다.\n\n## 운영자 plan14 검토의 handoff 항목 — 구체화\n- **readiness**: Claude가 비과학 기록 `generation_readiness.json`에 지문, 순서 목록, 의존성, 산출물을 쓴 뒤, 편집과 검사 없이 호출 안에서 읽기 전용으로 receipt를 조회하며 대기합니다.\n- **receipt**: 운영자가 작성하는 파일이 아니라 컨트롤러가 남긴 공식 `.collab/checks/` 기록입니다. 노드별 통과, target 일치, 지문 일치를 확인한 뒤에만 재개합니다.\n- **보장**: 장시간 실행이 끝나기 전에 성공 보고를 내지 않습니다. 호출이 끊기면 다음 호출의 S0에서 receipt를 검증합니다. 컨트롤러와 설정은 바꾸지 않고 공유 stop도 그대로 둡니다.\n\n## 유지\n- 768 first/last, D1/D2, Y·B1·B4·디코더 수정, identity 대체 표시.\n- mapping_unresolved, R12 미완료 처리, 추가 postselection 없음.\n- 22개 산출물과 manifest 전체 재생성.\n\n새 과학 결정이 필요한 부분은 없어 사용자 질문은 없습니다.",
+  "open_questions": []
+}

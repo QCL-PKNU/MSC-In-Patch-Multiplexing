@@ -1,0 +1,294 @@
+{
+  "shots": 50000,
+  "parallel_ICs": 36,
+  "at_least_one_IC_passed": 50000,
+  "IC_supply_probability": 1.0,
+  "IC_supply_wilson95": [
+    0.9999231767258548,
+    0.9999999999999999
+  ],
+  "individual_IC_passes": 1740557,
+  "individual_IC_attempts": 1800000,
+  "individual_IC_acceptance": 0.9669761111111111,
+  "all_IC_failed": 0,
+  "escape_postselection_failed": 5456,
+  "gap_below_20": 34,
+  "escape_postselection_accepted": 44544,
+  "final_accepted": 44510,
+  "final_errors": 1,
+  "final_acceptance": 0.8902,
+  "final_acceptance_wilson95": [
+    0.8874296021269427,
+    0.8929104449899145
+  ],
+  "escape_acceptance_given_IC_supply": 0.8902,
+  "conditional_escape_wilson95": [
+    0.8874296021269427,
+    0.8929104449899145
+  ],
+  "accepted_logical_error_rate": 2.246686137946529e-05,
+  "accepted_logical_error_wilson95": [
+    3.965963714782069e-06,
+    0.00012726195616937348
+  ],
+  "by_site": [
+    {
+      "site": 0,
+      "IC_passed": 48381,
+      "chosen": 1393,
+      "accepted": 1330,
+      "accepted_errors": 0
+    },
+    {
+      "site": 1,
+      "IC_passed": 48350,
+      "chosen": 1367,
+      "accepted": 1186,
+      "accepted_errors": 0
+    },
+    {
+      "site": 2,
+      "IC_passed": 48361,
+      "chosen": 1365,
+      "accepted": 1263,
+      "accepted_errors": 0
+    },
+    {
+      "site": 3,
+      "IC_passed": 48300,
+      "chosen": 1403,
+      "accepted": 1317,
+      "accepted_errors": 0
+    },
+    {
+      "site": 4,
+      "IC_passed": 48336,
+      "chosen": 1397,
+      "accepted": 1297,
+      "accepted_errors": 0
+    },
+    {
+      "site": 5,
+      "IC_passed": 48414,
+      "chosen": 1410,
+      "accepted": 1178,
+      "accepted_errors": 0
+    },
+    {
+      "site": 6,
+      "IC_passed": 48328,
+      "chosen": 1419,
+      "accepted": 1198,
+      "accepted_errors": 0
+    },
+    {
+      "site": 7,
+      "IC_passed": 48377,
+      "chosen": 1394,
+      "accepted": 1146,
+      "accepted_errors": 0
+    },
+    {
+      "site": 8,
+      "IC_passed": 48319,
+      "chosen": 1409,
+      "accepted": 1289,
+      "accepted_errors": 0
+    },
+    {
+      "site": 9,
+      "IC_passed": 48352,
+      "chosen": 1436,
+      "accepted": 1322,
+      "accepted_errors": 0
+    },
+    {
+      "site": 10,
+      "IC_passed": 48419,
+      "chosen": 1389,
+      "accepted": 1301,
+      "accepted_errors": 0
+    },
+    {
+      "site": 11,
+      "IC_passed": 48279,
+      "chosen": 1340,
+      "accepted": 1080,
+      "accepted_errors": 0
+    },
+    {
+      "site": 12,
+      "IC_passed": 48387,
+      "chosen": 1441,
+      "accepted": 1317,
+      "accepted_errors": 0
+    },
+    {
+      "site": 13,
+      "IC_passed": 48363,
+      "chosen": 1343,
+      "accepted": 1282,
+      "accepted_errors": 0
+    },
+    {
+      "site": 14,
+      "IC_passed": 48331,
+      "chosen": 1404,
+      "accepted": 1178,
+      "accepted_errors": 0
+    },
+    {
+      "site": 15,
+      "IC_passed": 48261,
+      "chosen": 1401,
+      "accepted": 1203,
+      "accepted_errors": 0
+    },
+    {
+      "site": 16,
+      "IC_passed": 48349,
+      "chosen": 1447,
+      "accepted": 1199,
+      "accepted_errors": 0
+    },
+    {
+      "site": 17,
+      "IC_passed": 48406,
+      "chosen": 1319,
+      "accepted": 1223,
+      "accepted_errors": 0
+    },
+    {
+      "site": 18,
+      "IC_passed": 48354,
+      "chosen": 1370,
+      "accepted": 1256,
+      "accepted_errors": 0
+    },
+    {
+      "site": 19,
+      "IC_passed": 48392,
+      "chosen": 1302,
+      "accepted": 1049,
+      "accepted_errors": 0
+    },
+    {
+      "site": 20,
+      "IC_passed": 48363,
+      "chosen": 1359,
+      "accepted": 1134,
+      "accepted_errors": 0
+    },
+    {
+      "site": 21,
+      "IC_passed": 48383,
+      "chosen": 1389,
+      "accepted": 1181,
+      "accepted_errors": 0
+    },
+    {
+      "site": 22,
+      "IC_passed": 48330,
+      "chosen": 1394,
+      "accepted": 1291,
+      "accepted_errors": 0
+    },
+    {
+      "site": 23,
+      "IC_passed": 48355,
+      "chosen": 1396,
+      "accepted": 1299,
+      "accepted_errors": 1
+    },
+    {
+      "site": 24,
+      "IC_passed": 48318,
+      "chosen": 1375,
+      "accepted": 1264,
+      "accepted_errors": 0
+    },
+    {
+      "site": 25,
+      "IC_passed": 48363,
+      "chosen": 1416,
+      "accepted": 1223,
+      "accepted_errors": 0
+    },
+    {
+      "site": 26,
+      "IC_passed": 48337,
+      "chosen": 1434,
+      "accepted": 1378,
+      "accepted_errors": 0
+    },
+    {
+      "site": 27,
+      "IC_passed": 48366,
+      "chosen": 1359,
+      "accepted": 1263,
+      "accepted_errors": 0
+    },
+    {
+      "site": 28,
+      "IC_passed": 48268,
+      "chosen": 1387,
+      "accepted": 1168,
+      "accepted_errors": 0
+    },
+    {
+      "site": 29,
+      "IC_passed": 48348,
+      "chosen": 1371,
+      "accepted": 1184,
+      "accepted_errors": 0
+    },
+    {
+      "site": 30,
+      "IC_passed": 48330,
+      "chosen": 1437,
+      "accepted": 1217,
+      "accepted_errors": 0
+    },
+    {
+      "site": 31,
+      "IC_passed": 48340,
+      "chosen": 1363,
+      "accepted": 1295,
+      "accepted_errors": 0
+    },
+    {
+      "site": 32,
+      "IC_passed": 48303,
+      "chosen": 1398,
+      "accepted": 1304,
+      "accepted_errors": 0
+    },
+    {
+      "site": 33,
+      "IC_passed": 48366,
+      "chosen": 1417,
+      "accepted": 1146,
+      "accepted_errors": 0
+    },
+    {
+      "site": 34,
+      "IC_passed": 48345,
+      "chosen": 1376,
+      "accepted": 1270,
+      "accepted_errors": 0
+    },
+    {
+      "site": 35,
+      "IC_passed": 48383,
+      "chosen": 1380,
+      "accepted": 1279,
+      "accepted_errors": 0
+    }
+  ],
+  "seed": 20261131230015,
+  "index": 15,
+  "completed": true,
+  "contract_sha256": "b44b5c5ab594dd042918e48a8616bf81b52014b08b0891aa96e57c99f4e0ebbf",
+  "seconds": 67.89593960158527,
+  "data_sha256": "96aa263546f1bae61bc4122ee3044f61b936cd9dbe46f6bc32cb86cb3d3db863"
+}

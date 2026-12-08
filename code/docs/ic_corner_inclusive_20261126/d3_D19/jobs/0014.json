@@ -1,0 +1,65 @@
+{
+  "job": 14,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    3.0,
+    -1.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "first_pass_sha256": "0ad7bada40f1a805a57b3fa3623d952fb8cb0c467b7225f70018db09d8ea5066",
+  "refinement_seconds": 120,
+  "preflight": {
+    "error": "RuntimeError('Optional SCIP preflight bypassed: this pool task twice failed to return while all workers were idle. Retry the unchanged original HiGHS model in the main test process.')",
+    "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_corner_inclusive_refine_20261126.py\", line 35, in retry\n    e,initial,final,ev=study.construct(job,seconds=12)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 104, in construct\n    return OLD_CONSTRUCT(job,seconds=seconds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 216, in construct\n    first,init,info=solve_syndrome_preserving_graft(base,time_limit=seconds,\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_direct_graft.py\", line 404, in solve_syndrome_preserving_graft\n    result = milp(c=np.asarray(costs), integrality=np.ones(len(costs)),\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_corner_inclusive_recover_20261126.py\", line 14, in skip_optional_preflight\n    raise RuntimeError('Optional SCIP preflight bypassed: this pool task twice failed to return while all workers were idle. Retry the unchanged original HiGHS model in the main test process.')\nRuntimeError: Optional SCIP preflight bypassed: this pool task twice failed to return while all workers were idle. Retry the unchanged original HiGHS model in the main test process.\n"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 8951,
+      "constraints": 9729,
+      "candidate_checks": 245,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 360,
+        "checks": 359,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 42,
+        "added_checks": 30,
+        "candidate_pool": 247,
+        "pool_rank_upper_bound": 389,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      }
+    },
+    "third_search": {
+      "solver_status": 2,
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 8764,
+      "constraints": 9362,
+      "candidate_checks": 204,
+      "single_logical_required": true,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 42.941443836316466
+}

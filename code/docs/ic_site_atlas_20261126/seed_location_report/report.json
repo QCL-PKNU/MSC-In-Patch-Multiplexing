@@ -1,0 +1,207 @@
+{
+  "rows": [
+    {
+      "d": 3,
+      "D": 15,
+      "N": 20,
+      "initial_d3_corner": 4,
+      "initial_d3_edge": 7,
+      "initial_d3_interior": 9,
+      "full_IC_corner": 4,
+      "full_IC_edge": 7,
+      "full_IC_interior": 9,
+      "shots": 1000000,
+      "single_IC_pass_probability": 0.9670619,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "final_accepted": 899788,
+      "final_acceptance": 0.899788,
+      "conditional_Escape_acceptance": 0.899788,
+      "accepted_errors": 8,
+      "geometry_upper_bound": 30,
+      "experiment": "code/docs/ic_site_atlas_final_million_20261126/d3_D15"
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "N": 28,
+      "initial_d3_corner": 4,
+      "initial_d3_edge": 8,
+      "initial_d3_interior": 16,
+      "full_IC_corner": 4,
+      "full_IC_edge": 8,
+      "full_IC_interior": 16,
+      "shots": 1000000,
+      "single_IC_pass_probability": 0.9670683928571429,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "final_accepted": 880527,
+      "final_acceptance": 0.880527,
+      "conditional_Escape_acceptance": 0.880527,
+      "accepted_errors": 13,
+      "geometry_upper_bound": 48,
+      "experiment": "code/docs/ic_site_atlas_final_million_20261126/N28/d3_D19"
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "N": 36,
+      "initial_d3_corner": 4,
+      "initial_d3_edge": 16,
+      "initial_d3_interior": 16,
+      "full_IC_corner": 4,
+      "full_IC_edge": 16,
+      "full_IC_interior": 16,
+      "shots": 1000000,
+      "single_IC_pass_probability": 0.9670039722222222,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "final_accepted": 891729,
+      "final_acceptance": 0.891729,
+      "conditional_Escape_acceptance": 0.891729,
+      "accepted_errors": 19,
+      "geometry_upper_bound": 70,
+      "experiment": "code/docs/ic_site_atlas_final_million_20261126/N36/d3_D23"
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "N": 5,
+      "initial_d3_corner": 0,
+      "initial_d3_edge": 4,
+      "initial_d3_interior": 1,
+      "full_IC_corner": 0,
+      "full_IC_edge": 4,
+      "full_IC_interior": 1,
+      "shots": 1000000,
+      "single_IC_pass_probability": 0.8422184,
+      "at_least_one_IC_passed": 999913,
+      "IC_supply_probability": 0.999913,
+      "final_accepted": 712266,
+      "final_acceptance": 0.712266,
+      "conditional_Escape_acceptance": 0.7123279725336105,
+      "accepted_errors": 3,
+      "geometry_upper_bound": 9,
+      "experiment": "code/docs/ic_site_atlas_million_20261126/d5_D15"
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "N": 9,
+      "initial_d3_corner": 0,
+      "initial_d3_edge": 8,
+      "initial_d3_interior": 1,
+      "full_IC_corner": 0,
+      "full_IC_edge": 8,
+      "full_IC_interior": 1,
+      "shots": 1000000,
+      "single_IC_pass_probability": 0.8418031111111111,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "final_accepted": 674290,
+      "final_acceptance": 0.67429,
+      "conditional_Escape_acceptance": 0.67429,
+      "accepted_errors": 3,
+      "geometry_upper_bound": 15,
+      "experiment": "code/docs/ic_site_atlas_million_20261126/d5_D19"
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "N": 14,
+      "initial_d3_corner": 0,
+      "initial_d3_edge": 10,
+      "initial_d3_interior": 4,
+      "full_IC_corner": 0,
+      "full_IC_edge": 10,
+      "full_IC_interior": 4,
+      "shots": 1000000,
+      "single_IC_pass_probability": 0.8418649285714286,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "final_accepted": 720120,
+      "final_acceptance": 0.72012,
+      "conditional_Escape_acceptance": 0.72012,
+      "accepted_errors": 2,
+      "geometry_upper_bound": 23,
+      "experiment": "code/docs/ic_site_atlas_final_million_20261126/N14/d5_D23"
+    }
+  ],
+  "evidence": [
+    {
+      "d": 3,
+      "D": 15,
+      "full_to_initial_classification": {
+        "corner->corner": 4,
+        "interior->interior": 9,
+        "edge->edge": 7
+      },
+      "initial_corner_count": 4,
+      "raw_million_trials_reaggregated": true,
+      "manifest_and_source_hashes_checked": true
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "full_to_initial_classification": {
+        "corner->corner": 4,
+        "interior->interior": 16,
+        "edge->edge": 8
+      },
+      "initial_corner_count": 4,
+      "raw_million_trials_reaggregated": true,
+      "manifest_and_source_hashes_checked": true
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "full_to_initial_classification": {
+        "corner->corner": 4,
+        "interior->interior": 16,
+        "edge->edge": 16
+      },
+      "initial_corner_count": 4,
+      "raw_million_trials_reaggregated": true,
+      "manifest_and_source_hashes_checked": true
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "full_to_initial_classification": {
+        "edge->edge": 4,
+        "interior->interior": 1
+      },
+      "initial_corner_count": 0,
+      "raw_million_trials_reaggregated": true,
+      "manifest_and_source_hashes_checked": true
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "full_to_initial_classification": {
+        "edge->edge": 8,
+        "interior->interior": 1
+      },
+      "initial_corner_count": 0,
+      "raw_million_trials_reaggregated": true,
+      "manifest_and_source_hashes_checked": true
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "full_to_initial_classification": {
+        "edge->edge": 10,
+        "interior->interior": 4
+      },
+      "initial_corner_count": 0,
+      "raw_million_trials_reaggregated": true,
+      "manifest_and_source_hashes_checked": true
+    }
+  ],
+  "initial_location_definition": "Number of final data-patch boundary segments touched by the entire initial d3 IC support: 2=corner, 1=edge, 0=interior.",
+  "full_IC_definition": "Old classification using all qubits activated through the full d3 or d5 IC.",
+  "data": "Reclassification and reaggregation of the same six completed million-trial runs; no new shots or changed circuits.",
+  "capacity_scope": "Maximum over the discovered, audited IC-to-Escape witnesses on the unchanged allocation; not a global maximum.",
+  "missing_original_d5_corners": "The original d5 corner placements are still excluded by the unchanged hardware. This recount does not add them.",
+  "simulation": "Clifford/Y proxy, p=1e-4, final gap>=20, ideal zero-duration loser cleanup."
+}

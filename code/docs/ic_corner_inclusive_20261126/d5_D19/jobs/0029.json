@@ -1,0 +1,66 @@
+{
+  "job": 29,
+  "d": 5,
+  "D": 19,
+  "origin_xy": [
+    5.0,
+    -3.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "first_pass_sha256": "efcc8b4eeed65e7fa094a3e1865df6b566c751c8ee2268f3b11eefb5392949cc",
+  "refinement_seconds": 120,
+  "preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 7180 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 27369,
+        "constraints": 33742,
+        "candidate_checks": 899,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 12,
+    "backend": "SCIP"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 27369,
+      "constraints": 33742,
+      "candidate_checks": 899,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 17.561333717778325,
+  "reused_no_witness": {
+    "source": "code/docs/ic_site_atlas_20261126/d5_D19/jobs/0025.json",
+    "sha256": "6bb524ea7e86b830b1990050f61ccd13b7d453c2cc79dd1e1bcb5b710c381409",
+    "certificate": {
+      "first_pool": 903,
+      "third_pool": null,
+      "all_fixed_and_pool_qubits_in_old_allocation": true,
+      "previous_solver_status": 1,
+      "previous_refinement_seconds": 120,
+      "meaning": "Same constructor inputs; preserves previous unknown or constructor-specific infeasibility, not a global exclusion."
+    }
+  }
+}

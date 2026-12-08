@@ -1,0 +1,38 @@
+{
+  "job": 216,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    15.0,
+    -15.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "edge",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 20,
+  "first_pass_sha256": "b2a80d09e3e925d3e3deb46ceba13ee1f0c5eb2c111792167e21d848238739ab",
+  "same_constraints_preflight": {
+    "backend": "HiGHS",
+    "reason": "Repeat the failed initial 20-second solve with consistent threads"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 56830,
+      "constraints": 100549,
+      "candidate_checks": 2884,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 24.169907262548804
+}

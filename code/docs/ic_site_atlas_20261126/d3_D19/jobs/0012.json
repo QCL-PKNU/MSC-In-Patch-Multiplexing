@@ -1,0 +1,58 @@
+{
+  "job": 12,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    3.0,
+    -1.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "construction": {
+    "first_search": {
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 8951,
+      "constraints": 9729,
+      "candidate_checks": 245,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 360,
+        "checks": 359,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 42,
+        "added_checks": 30,
+        "candidate_pool": 247,
+        "pool_rank_upper_bound": 389,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      }
+    },
+    "third_search": {
+      "solver_status": 2,
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 8764,
+      "constraints": 9362,
+      "candidate_checks": 204,
+      "single_logical_required": true,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 18.713145988062024
+}

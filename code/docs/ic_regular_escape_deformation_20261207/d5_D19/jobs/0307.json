@@ -1,0 +1,18 @@
+{
+  "d": 5,
+  "D": 19,
+  "job": 307,
+  "origin_xy": [
+    18.0,
+    -3.0
+  ],
+  "reflected_allocation": false,
+  "location_class": "interior",
+  "passed": false,
+  "status": "construction_or_audit_failed",
+  "protocol": "in-place Gidney graft, then boundary deformation",
+  "error": "ValueError('site must share surface data lattice')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_deformation_20261207.py\", line 39, in worker\n    e=make_fixed_boundary_escape(dsurface=D,dcolor=d,origin=o,quarter_turns=0,\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_fixed_boundary_escape.py\", line 196, in make_fixed_boundary_escape\n    if not u0.is_integer() or not v0.is_integer():raise ValueError('site must share surface data lattice')\n                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: site must share surface data lattice\n",
+  "completed": true,
+  "seconds": 0.00013522198423743248
+}

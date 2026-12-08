@@ -1,0 +1,53 @@
+{
+  "status": "bounded_diagnosis_completed_no_accepted_physical_candidate",
+  "purpose": "Test whether one missing local X generator can be measured without eliminating it by extra Z checks that introduce a distance1 logical error.",
+  "evidence": {
+    "capacity4_fixed_Z_completion": "20261118-231815-971657",
+    "capacity4_Z_addition_distance1": "20261118-235334-934716",
+    "independent_fixed_verifier": "20261118-235704-427424",
+    "remaining_Z_additions": "20261118-235933-826500"
+  },
+  "change": {
+    "ancillas_per_parity_check": {
+      "current": 2,
+      "proposed_diagnostic": 3
+    },
+    "geometry": "Three existing free ancilla sites a0-a1-a2 on a two-edge unit-diagonal path; no new sites or couplings.",
+    "supports": "Pairwise disjoint S0,S1,S2 on data adjacent to a0,a1,a2, excluding all three ancillas; total weight<=8.",
+    "Z_sequence": [
+      "R a0,a1,a2",
+      "For i=0,1,2: CX q->ai for each q in Si",
+      "CX a2->a1",
+      "CX a1->a0",
+      "CX a2->a1",
+      "Undo the S1-to-a1 data couplings",
+      "Undo the S2-to-a2 data couplings",
+      "M a0 for the combined parity",
+      "M a1,a2; both must be identically zero"
+    ],
+    "X_sequence": "Replace R/M by RX/MX and reverse every CX direction (Clifford-dual construction).",
+    "sequential_layers_upper_bound": 19,
+    "sequential_capacity": "Start at existing capacity2; any capacity4 test remains within the earlier diagnosis-only approval."
+  },
+  "preserve": [
+    "internal d3/d5 IC and completed padding/packing",
+    "all existing coordinates and input logical states",
+    "distance>=15",
+    "unchanged P2 acceptance",
+    "no live-data reset",
+    "existing protected sources and evidence"
+  ],
+  "required_checks": [
+    "Complete signed primitive equivalence via two independent flow paths, including both auxiliary-zero relations",
+    "Exact fixed-Z target-group localization, joint capacity and split restoration",
+    "Both exact static distances>=15",
+    "Layer conflicts, allowed physical edges and complete signed round",
+    "Unchanged P2 response/distance criteria before any physical adoption"
+  ],
+  "adoption_authorized": false,
+  "reason_user_judgment_required": "AGENTS.md requires user judgment for important physical-design changes; this changes two ancillas per D4 parity measurement to three.",
+  "user_answer": "보조 3개 진단만 허용 (추천)",
+  "diagnostic_authorized": true,
+  "result": "d5_three_ancilla_diagnostic_result_20261119.json",
+  "implementation_complete_for_diagnostic": true
+}

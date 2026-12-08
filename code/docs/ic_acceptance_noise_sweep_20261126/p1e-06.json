@@ -1,0 +1,56 @@
+{
+  "p": 1e-06,
+  "shots_per_distance": 1000000,
+  "seeds": {
+    "3": 202611268013,
+    "5": 202611268015
+  },
+  "d3": {
+    "accepted": 999660,
+    "acceptance": 0.99966,
+    "wilson95": [
+      0.999621895904036,
+      0.999694265264082
+    ],
+    "d3_prefix_accepted": null,
+    "subset_violations": null
+  },
+  "d5": {
+    "accepted": 998294,
+    "acceptance": 0.998294,
+    "wilson95": [
+      0.9982111785553023,
+      0.998372993107641
+    ],
+    "d3_prefix_accepted": 999649,
+    "subset_violations": 0
+  },
+  "d3_prefix_in_d5_acceptance": 0.999649,
+  "extra_tests_pass_given_d3_pass": 0.998644524228004,
+  "prefix_audit": {
+    "d3_detector_ids_within_d5": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "shared_physical_and_noise_traces_equal": true,
+    "absolute_measurement_parities_preserved": true,
+    "d5_marginal_DEM_equals_d3": true,
+    "max_DEM_probability_delta": 1.0842021724855044e-19
+  },
+  "circuit_sha256": {
+    "3": "9e53af56d495e53e94daa7c281f27b261c3eff8826f7e08fec42aa3584b8cae8",
+    "5": "0b9fe7ebae61d0033741170d188157ff6217b9e9bf30c854139c82f7a1d3b497"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "job": 31,
+  "d": 3,
+  "D": 15,
+  "origin_xy": [
+    5.0,
+    -3.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 120,
+  "first_pass_sha256": "72ad675666f8df740bfb7dfe55c7a57cb895a3eee6755160fc87f5d2f271c103",
+  "status": "construction_or_audit_failed",
+  "error": "ValueError('third-interface certificate failed')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_site_atlas_refine_20261126.py\", line 27, in retry_job\n    e,initial,final,evidence=atlas.construct(job,seconds=SECONDS)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 241, in construct\n    if not cert['three_interface_witness_passed']:raise ValueError('third-interface certificate failed')\n                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: third-interface certificate failed\n",
+  "seconds": 174.68972029723227
+}

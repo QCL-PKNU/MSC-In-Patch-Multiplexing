@@ -1,0 +1,66 @@
+{
+  "job": 35,
+  "d": 5,
+  "D": 15,
+  "origin_xy": [
+    5.0,
+    -1.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "first_pass_sha256": "ecfb2005e1f705d4bd74a39fa1b3aafab63b102a25d58878cee0672a46beb4ee",
+  "refinement_seconds": 120,
+  "preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4460 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 19668,
+        "constraints": 25518,
+        "candidate_checks": 840,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 12,
+    "backend": "SCIP"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 2,
+      "solver_message": "SCIP infeasible; 4460 redundant native XOR constraints; independently checked original linear constraints",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 19668,
+      "constraints": 25518,
+      "candidate_checks": 840,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 4.313248140737414,
+  "reused_no_witness": {
+    "source": "code/docs/ic_site_atlas_20261126/d5_D15/jobs/0031.json",
+    "sha256": "d9c94497d4692f3f79a160c72492e9420ce59ba29a1cfeacc7cd024ff447a651",
+    "certificate": {
+      "first_pool": 844,
+      "third_pool": null,
+      "all_fixed_and_pool_qubits_in_old_allocation": true,
+      "previous_solver_status": 2,
+      "previous_refinement_seconds": 120,
+      "meaning": "Same constructor inputs; preserves previous unknown or constructor-specific infeasibility, not a global exclusion."
+    }
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "case": "d5_D15_j0119",
+  "variant": "syndrome_root_reverse",
+  "passed": false,
+  "stage": "single_site_rejected",
+  "source_snapshot": "d77778a80cd45fc0a9c2b7730591408f9a769400ed6d12e149a15b1b7cf6d8ee",
+  "user_constraint": "existing measurement structure only",
+  "post_data_cat_verification_added": false,
+  "seconds": 134.7603820579825,
+  "input": {
+    "d": 5,
+    "D": 15,
+    "job": 119,
+    "origin_xy": [
+      10.0,
+      -1.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "interior"
+  },
+  "preparation": {
+    "case": "d5_D15_j0119",
+    "baseline": {
+      "terms": 215,
+      "undetected": 0,
+      "collision_pairs": 3
+    },
+    "attempts": [
+      {
+        "roots": [
+          [
+            9.0,
+            1.0
+          ],
+          [
+            10.0,
+            -2.0
+          ],
+          [
+            12.0,
+            -4.0
+          ]
+        ],
+        "screen": {
+          "terms": 231,
+          "undetected": 0,
+          "collision_pairs": 0
+        },
+        "protection": {
+          "protected_roots": [
+            [
+              9.0,
+              1.0
+            ],
+            [
+              10.0,
+              -2.0
+            ],
+            [
+              12.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -2.0
+            ]
+          ],
+          "added_data": 16,
+          "repetition_distance": 5,
+          "all_resource_endpoints_exterior_accessible": true
+        },
+        "distances": {
+          "X": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                -14.0
+              ],
+              [
+                15.0,
+                -13.0
+              ],
+              [
+                16.0,
+                -12.0
+              ],
+              [
+                17.0,
+                -11.0
+              ],
+              [
+                18.0,
+                -10.0
+              ],
+              [
+                19.0,
+                -9.0
+              ],
+              [
+                20.0,
+                -8.0
+              ],
+              [
+                21.0,
+                -7.0
+              ],
+              [
+                22.0,
+                -6.0
+              ],
+              [
+                23.0,
+                -5.0
+              ],
+              [
+                24.0,
+                -4.0
+              ],
+              [
+                25.0,
+                -3.0
+              ],
+              [
+                26.0,
+                -2.0
+              ],
+              [
+                27.0,
+                -1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          },
+          "Z": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                14.0
+              ],
+              [
+                15.0,
+                13.0
+              ],
+              [
+                16.0,
+                12.0
+              ],
+              [
+                17.0,
+                11.0
+              ],
+              [
+                18.0,
+                10.0
+              ],
+              [
+                19.0,
+                9.0
+              ],
+              [
+                20.0,
+                8.0
+              ],
+              [
+                21.0,
+                7.0
+              ],
+              [
+                22.0,
+                6.0
+              ],
+              [
+                23.0,
+                5.0
+              ],
+              [
+                24.0,
+                4.0
+              ],
+              [
+                25.0,
+                3.0
+              ],
+              [
+                26.0,
+                2.0
+              ],
+              [
+                27.0,
+                1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "physical_accepted": false,
+    "preparation_screen_passed": true
+  },
+  "counterexample_qubit_roles": {
+    "(9-3j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "X"
+    },
+    "(11-3j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "Z"
+    },
+    "(10+2j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "Z"
+    }
+  },
+  "generic_checks": [
+    102,
+    102
+  ],
+  "round_measurements": [
+    371,
+    373
+  ],
+  "round_ticks": [
+    5537,
+    5197
+  ],
+  "coloring": {
+    "colored_checks": 22,
+    "solver_status": 0
+  },
+  "ticks": 38212,
+  "measurements": 2963,
+  "circuit_sha256": "bee9cf33a534da95b6885f38aae81f01085356dd3986015f9eb976094f8a2d89",
+  "audit": {
+    "complete_channel": {
+      "initialization": "solved_product_bases",
+      "harness_only": true,
+      "X": {
+        "preserved": true,
+        "measurement_indices": [
+          70,
+          425,
+          1547,
+          1918,
+          2267,
+          2268,
+          2269,
+          2270,
+          2274,
+          2275,
+          2276,
+          2277,
+          2278,
+          2283,
+          2284,
+          2285,
+          2286,
+          2290,
+          2292,
+          2293,
+          2294,
+          2299,
+          2300,
+          2301,
+          2302,
+          2307,
+          2308,
+          2309,
+          2314,
+          2315,
+          2316,
+          2317,
+          2321,
+          2322,
+          2323,
+          2326,
+          2327,
+          2329,
+          2418,
+          2468,
+          2472,
+          2488,
+          2498,
+          2518,
+          2528,
+          2536,
+          2574,
+          2586,
+          2594,
+          2602,
+          2608
+        ],
+        "negative_sign": false
+      },
+      "Y": {
+        "preserved": true,
+        "measurement_indices": [
+          70,
+          425,
+          1547,
+          1918,
+          2267,
+          2268,
+          2269,
+          2270,
+          2274,
+          2275,
+          2276,
+          2277,
+          2278,
+          2283,
+          2284,
+          2285,
+          2286,
+          2290,
+          2292,
+          2293,
+          2294,
+          2299,
+          2300,
+          2301,
+          2302,
+          2307,
+          2308,
+          2309,
+          2314,
+          2315,
+          2316,
+          2317,
+          2321,
+          2322,
+          2323,
+          2326,
+          2327,
+          2329,
+          2357,
+          2358,
+          2359,
+          2360,
+          2366,
+          2367,
+          2369,
+          2375,
+          2376,
+          2377,
+          2385,
+          2386,
+          2393,
+          2394,
+          2395,
+          2400,
+          2401,
+          2402,
+          2406,
+          2407,
+          2408,
+          2411,
+          2412,
+          2414,
+          2418,
+          2442,
+          2450,
+          2464,
+          2468,
+          2472,
+          2488,
+          2494,
+          2498,
+          2518,
+          2522,
+          2528,
+          2534,
+          2536,
+          2544,
+          2554,
+          2574,
+          2586,
+          2594,
+          2600,
+          2602,
+          2608,
+          2610,
+          2618
+        ],
+        "negative_sign": true
+      },
+      "Z": {
+        "preserved": true,
+        "measurement_indices": [
+          2357,
+          2358,
+          2359,
+          2360,
+          2366,
+          2367,
+          2369,
+          2375,
+          2376,
+          2377,
+          2385,
+          2386,
+          2393,
+          2394,
+          2395,
+          2400,
+          2401,
+          2402,
+          2406,
+          2407,
+          2408,
+          2411,
+          2412,
+          2414,
+          2442,
+          2450,
+          2464,
+          2494,
+          2522,
+          2534,
+          2544,
+          2554,
+          2600,
+          2610,
+          2618
+        ],
+        "negative_sign": false
+      },
+      "quantum_channel_preserved": true
+    },
+    "ideal_256_passed": true,
+    "single_faults": {
+      "terms": 144696,
+      "kept": 84868,
+      "misdecoded": 249,
+      "undetected": 0,
+      "opposite_observable_collisions": 1
+    },
+    "passed": false
+  },
+  "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [70, 425, 1547, 1918, 2267, 2268, ...], 'negative_sign': False, 'pr... False, 'single_faults': {'kept': 84868, 'misdecoded': 249, 'opposite_observable_collisions': 1, 'terms': 144696, ...}}\\nassert False\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_direct_escape_existing_structure_20261208.py\", line 81, in run_candidate\n    assert row['passed'],row['audit']\nAssertionError: {'complete_channel': {'X': {'measurement_indices': [70, 425, 1547, 1918, 2267, 2268, ...], 'negative_sign': False, 'pr... False, 'single_faults': {'kept': 84868, 'misdecoded': 249, 'opposite_observable_collisions': 1, 'terms': 144696, ...}}\nassert False\n"
+}

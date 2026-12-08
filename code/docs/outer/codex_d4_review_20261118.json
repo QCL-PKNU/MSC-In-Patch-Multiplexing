@@ -1,0 +1,42 @@
+{
+  "reviewer": "current Codex, solo; no external model call",
+  "date": "2026-11-18",
+  "reviewed_sources": [
+    "tcms_lemma.md",
+    "tcms_d4.md"
+  ],
+  "T_cp": {
+    "decision": "accepted under section 4a manifest coverage and the stated class-pure assumptions",
+    "reason": [
+      "Strip columns separate by lattice class, so the left nullspace splits into class-A and class-B components. Each component independently belongs to Pi.",
+      "A class-B component has no N support. R-b therefore forces it into U: a nonzero coefficient of T cannot cancel its nontrivial N logical modulo U_N.",
+      "The witness annihilates U_P and all reachable class-A P coordinates. It consequently annihilates each component of Pi and all of Pi+U.",
+      "Its odd pairing with T contradicts R-a."
+    ],
+    "scope": "D1-D3 manifest union; not a general impossibility theorem for external padding or packing",
+    "clarification": "Use section 4a reachable domain and current v2 coverage, not the old section 4 face-only witness or the historical all-eight claim.",
+    "extension_limit": "The Z-tile extension argument needs the strip extension within one class; mixed-class extensions are not covered.",
+    "fresh_evidence": ".collab/checks/20261118-075733-239517/pytest-outer-diagnostic/outer_obstruction_review_d3c0w_report.json",
+    "fresh_evidence_result": "d3 c0 W witness verified; coverage problems 0; four required negative controls rejected",
+    "global_claim": false
+  },
+  "D4_document": {
+    "decision": "suitable for implementation and verification after actual user approval; not an adopted circuit",
+    "V_rev_reason": "After the data-controlled CNOTs the ancillas carry partial parities a and b. The inter-ancilla CNOT changes the second to a XOR b. Reversing the first fan-in returns the first ancilla to 0 without revealing a separately. Measuring the second implements total parity only, including on a coherent data superposition.",
+    "V_mx_reason": "Measuring the first ancilla in X leaves the phase (-1)^(m*a), hence the specified Z(S_A)^m byproduct; its full Hadamard dual has X(S_A)^m.",
+    "required_checks": [
+      "Complete signed instrument, both independent flow paths, both directions; reject individual partial-parity leakage.",
+      "Reset ancillas must be free, all CNOTs unit-diagonal, disjoint layer occupancy and permitted reservation.",
+      "Integrate frame and raw measurement identities into the actual production schedule and window mechanism ledger.",
+      "Static distance at least 15, unchanged P2 and acceptance criteria, actual program and split restoration.",
+      "D4a and D4b search outcomes must be distinguished from unbounded impossibility claims."
+    ],
+    "execution_started": true,
+    "user_approval": "approved: codex_d4_authorization_20261118.json",
+    "not_proven": [
+      "existence of a valid D4 seam in every required case",
+      "production correspondence",
+      "full external acceptance"
+    ]
+  }
+}

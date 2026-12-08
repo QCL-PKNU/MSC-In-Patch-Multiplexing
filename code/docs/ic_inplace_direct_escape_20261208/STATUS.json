@@ -1,0 +1,355 @@
+{
+  "scientific_task_complete": false,
+  "all_positions_verified": false,
+  "new_circuits_adopted": 0,
+  "constraints": "Frozen IC positions and hardware; first graft uses fixed full-D boundary; no state transfer, local-L escape, replacement IC, or added hardware.",
+  "new_corner_physical_recheck": {
+    "passed": 24,
+    "total": 24,
+    "all_passed": true,
+    "scope": "actual rotated circuits; signed XYZ, 256 noiseless shots, exhaustive DEM single faults and existing decoder",
+    "new_parallel_or_million_shots": false
+  },
+  "retained_direct_sites": 39,
+  "missing_validated_direct_sites": 102,
+  "cases": [
+    {
+      "case": "d3_D15",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 12,
+        "interior": 5
+      },
+      "total": 21,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 0
+      },
+      "retained_direct_total": 8,
+      "not_yet_validated": 13
+    },
+    {
+      "case": "d3_D19",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 16,
+        "interior": 13
+      },
+      "total": 33,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 2
+      },
+      "retained_direct_total": 6,
+      "not_yet_validated": 27
+    },
+    {
+      "case": "d3_D23",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 20,
+        "interior": 25
+      },
+      "total": 49,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 8,
+        "interior": 0
+      },
+      "retained_direct_total": 12,
+      "not_yet_validated": 37
+    },
+    {
+      "case": "d5_D15",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 1
+      },
+      "total": 9,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 0
+      },
+      "retained_direct_total": 4,
+      "not_yet_validated": 5
+    },
+    {
+      "case": "d5_D19",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 4
+      },
+      "total": 12,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 1
+      },
+      "retained_direct_total": 5,
+      "not_yet_validated": 7
+    },
+    {
+      "case": "d5_D23",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 8,
+        "interior": 5
+      },
+      "total": 17,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 0
+      },
+      "retained_direct_total": 4,
+      "not_yet_validated": 13
+    }
+  ],
+  "static_noncorner_candidates": {
+    "canonical_jobs": 69,
+    "physical_sites": 117,
+    "scope": "Commutation, ranks, same fixed hardware and IC support; this is not a physical circuit or distance-D certificate."
+  },
+  "physical_candidate_attempts": [
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/compact_preparation/physical/d3_D15_j0075/audit.json",
+      "passed": false,
+      "stage": "physical_fault_audit",
+      "source_snapshot": "c7a75556ec5a90146a16baa9455c660ab6de80afcbaaa6bb504a39c786899d7f",
+      "circuit_sha256": "544537d810935c373ce1eb0789ba09901c38b60d22a620624df8bf8d71b089b3",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 29040,
+        "kept": 22758,
+        "misdecoded": 15,
+        "undetected": 1,
+        "opposite_observable_collisions": 52
+      },
+      "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [36, 1050, 1051, 1052, 1053, 1054, ...], 'negative_sign': False, 'p...: False, 'single_faults': {'kept': 22758, 'misdecoded': 15, 'opposite_observable_collisions': 52, 'terms': 29040, ...}}\\nassert False\")"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/compact_preparation/physical/d5_D15_j0119/audit.json",
+      "passed": false,
+      "stage": "physical_rounds",
+      "source_snapshot": "c7a75556ec5a90146a16baa9455c660ab6de80afcbaaa6bb504a39c786899d7f",
+      "circuit_sha256": null,
+      "signed_channel": null,
+      "single_faults": null,
+      "error": "ValueError('no parity path avoiding protected data for X check [(10-3j), (11-3j), (11-2j), (12-4j), (12-3j), (12-2j), (13-4j), (13-3j), (13-2j), (14-3j)]')"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/compact_preparation/physical/d5_D15_j0280/audit.json",
+      "passed": false,
+      "stage": "physical_rounds",
+      "source_snapshot": "c7a75556ec5a90146a16baa9455c660ab6de80afcbaaa6bb504a39c786899d7f",
+      "circuit_sha256": null,
+      "signed_channel": null,
+      "single_faults": null,
+      "error": "ValueError('no parity path avoiding protected data for Z check [(2-2j), (3-3j), (3-1j), (4-2j)]')"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/encoded_site/physical/d3_D15_j0075/audit.json",
+      "passed": false,
+      "stage": "physical_fault_audit",
+      "source_snapshot": "771a53e0f61eb5d7a46126a1dfbf2efcf19b383783645109353f5e7574fd096b",
+      "circuit_sha256": "598c7ea8709fdd717ef526d9e289ac9eb95976fe06f8c6db8abe578cc10c7b73",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 29190,
+        "kept": 21459,
+        "misdecoded": 92,
+        "undetected": 1,
+        "opposite_observable_collisions": 193
+      },
+      "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [35, 1044, 1045, 1047, 1048, 1049, ...], 'negative_sign': False, 'p... False, 'single_faults': {'kept': 21459, 'misdecoded': 92, 'opposite_observable_collisions': 193, 'terms': 29190, ...}}\\nassert False\")"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/encoded_site/physical/d3_D15_j0075/revision3_failed/audit.json",
+      "passed": false,
+      "stage": "physical_fault_audit",
+      "source_snapshot": "0bc138ee5c20e30dc333fa411c56606f28207bac517301ac8a38d1502ed4622a",
+      "circuit_sha256": "7ab0832c89aad19b8bda3a4cbf2a2c3e239d52552bc673c943531c3c19bd83ef",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 30711,
+        "kept": 21742,
+        "misdecoded": 86,
+        "undetected": 1,
+        "opposite_observable_collisions": 218
+      },
+      "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [35, 1044, 1045, 1047, 1048, 1049, ...], 'negative_sign': False, 'p... False, 'single_faults': {'kept': 21742, 'misdecoded': 86, 'opposite_observable_collisions': 218, 'terms': 30711, ...}}\\nassert False\")"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/prepared_repetition/physical/d3_D15_j0075/audit.json",
+      "passed": false,
+      "stage": "physical_rounds",
+      "source_snapshot": "12dca688a2b8b1b64a6bb5ce6be0ef07e4cdc319bcac9764e97147e72ccb7e89",
+      "circuit_sha256": null,
+      "signed_channel": null,
+      "single_faults": null,
+      "error": "ValueError('no parity path avoiding all other IC data')"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/prepared_repetition/physical_bridge_resources/d3_D15_j0075/audit.json",
+      "passed": false,
+      "stage": "physical_fault_audit",
+      "source_snapshot": "ee3e634d2373b448b46495f0a6694adc2247cd6efe7f08cbb628f935c81514d5",
+      "circuit_sha256": "3e64d2a067ae877d35edb4c563a872078dee0f32e35d3211e1bdeee80b9ce456",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 129441,
+        "kept": 79707,
+        "misdecoded": 93,
+        "undetected": 0,
+        "opposite_observable_collisions": 149
+      },
+      "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [14, 1831, 1976, 1981, 1982, 1984, ...], 'negative_sign': False, 'p...False, 'single_faults': {'kept': 79707, 'misdecoded': 93, 'opposite_observable_collisions': 149, 'terms': 129441, ...}}\\nassert False\")"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/projected_graft/physical/d3_D15_j0075/audit.json",
+      "passed": false,
+      "stage": "channel",
+      "source_snapshot": "a82a37256bcc3ad53fd7b846156a590a58cb786566db910a7b8da7c10bee3643",
+      "circuit_sha256": null,
+      "signed_channel": null,
+      "single_faults": null,
+      "error": "ValueError('no RGB coloring found, solver status 2')"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/projected_graft/physical_dual/d3_D15_j0075/audit.json",
+      "passed": false,
+      "stage": "physical_fault_audit",
+      "source_snapshot": "866f6d8899d43d9a2813526f5a222c0e04ec93d05c9c4285a4dc776ca43ce3da",
+      "circuit_sha256": "517c6463e568ebd67012c9a6e7ae94b3da15108196368221a09fb70d10b6fd7b",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 29296,
+        "kept": 20379,
+        "misdecoded": 27,
+        "undetected": 1,
+        "opposite_observable_collisions": 98
+      },
+      "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [762, 1050, 1053, 1054, 1055, 1058, ...], 'negative_sign': False, '...: False, 'single_faults': {'kept': 20379, 'misdecoded': 27, 'opposite_observable_collisions': 98, 'terms': 29296, ...}}\\nassert False\")"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/projected_graft/physical_dual/d3_D15_j0075/revision3_product_preparation_failed/audit.json",
+      "passed": false,
+      "stage": "physical_fault_audit",
+      "source_snapshot": "3cc8d52fd0137ef960e305abf7afe44477294bd611b8e42f3b150676d1c00ce3",
+      "circuit_sha256": "79522965b13d15af46800e88f2b8977f329602cb1a4ed708254e8aa276a2b1df",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 28959,
+        "kept": 20337,
+        "misdecoded": 22,
+        "undetected": 1,
+        "opposite_observable_collisions": 88
+      },
+      "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [762, 1050, 1053, 1054, 1055, 1058, ...], 'negative_sign': False, '...: False, 'single_faults': {'kept': 20337, 'misdecoded': 22, 'opposite_observable_collisions': 88, 'terms': 28959, ...}}\\nassert False\")"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/verified_cat/physical/d3_D15_j0075/audit.json",
+      "passed": false,
+      "stage": "physical_fault_audit",
+      "source_snapshot": "9b05c18b0130e48ed9564e589d11122716d29517444a65a882bcf611021e28f1",
+      "circuit_sha256": "ef20ce060d490d49a6b9e5b3dddcbfcabd5be88d2f8d1d184723a2c62f8549ba",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 79141,
+        "kept": 29662,
+        "misdecoded": 466,
+        "undetected": 0,
+        "opposite_observable_collisions": 58
+      },
+      "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [36, 1808, 1809, 1810, 1811, 1812, ...], 'negative_sign': False, 'p... False, 'single_faults': {'kept': 29662, 'misdecoded': 466, 'opposite_observable_collisions': 58, 'terms': 79141, ...}}\\nassert False\")"
+    },
+    {
+      "path": "code/docs/ic_inplace_direct_escape_20261208/verified_cat/physical/d5_D15_j0119/audit.json",
+      "passed": false,
+      "stage": "physical_rounds",
+      "source_snapshot": "9b05c18b0130e48ed9564e589d11122716d29517444a65a882bcf611021e28f1",
+      "circuit_sha256": null,
+      "signed_channel": null,
+      "single_faults": null,
+      "error": "ValueError('no verified-cat layout for X [(10-3j), (12-3j), (13-4j), (13-3j), (13-2j), (14-3j), (11-3j), (11-2j), (12-2j), (12-4j)]')"
+    }
+  ],
+  "source_sha256": {
+    "code/src/cultiv/_construction/_inplace_boundary_records.py": "80819edffe7dc7d11533b3b796b0ebcbbb6b54841e80ed9e780231b93284394a",
+    "code/src/cultiv/_construction/_inplace_colored_basis.py": "5fa9ce800a95746ddd523b62e464febaa6f2541afaadef7b1f3bf170d205cc22",
+    "code/src/cultiv/_construction/_inplace_encoded_site.py": "d55b9357f119f9244aa666c3984ccb9b87c8d650bfa5a424941ecf660d4c298a",
+    "code/src/cultiv/_construction/_inplace_encoded_site_circuit.py": "4bdddcd6e8b391b4a846b2f607d210a33b5f7e22a65c9cdf1d3d829aedc00c08",
+    "code/src/cultiv/_construction/_inplace_graft_20261208.py": "ff4eca695fffdc8e17d3cbe6968c415960abe33cf126be069289518436f7333e",
+    "code/src/cultiv/_construction/_inplace_graft_role_search.py": "097bc3875bcaa54426ee2000532142243d1ec2f3d064831224cca8e5ac97b221",
+    "code/src/cultiv/_construction/_inplace_known_preparation_roles.py": "a4feb1e589b6257070f9c289c8be796fe3edc2265da6c9ba7eac0d8a1308ddb3",
+    "code/src/cultiv/_construction/_inplace_known_preparation_search.py": "90cf55cdf339fb72716e87db4ba3fa2d24a012cec8c6bcdec69c9779bb391df3",
+    "code/src/cultiv/_construction/_inplace_phase_matched_graft.py": "24ee1db39cb08351607405c41d8ae82e5166439e342236b2229f9008d67a4fd4",
+    "code/src/cultiv/_construction/_inplace_preparation_patterns.py": "836abdd3135f0a86bb68fe1c248287598eae06e7a67d405b02be802b79848cc0",
+    "code/src/cultiv/_construction/_inplace_preparation_repetition.py": "7b2864d4a622cfd314a8a1f47d184d1a2ab1055363c3413bcbcba150178d610f",
+    "code/src/cultiv/_construction/_inplace_preparation_solver.py": "0eb6fecadb272e01ff36a3932a2bc1e56318d9d3729f9ac4e42b5c4b4f23e17e",
+    "code/src/cultiv/_construction/_inplace_projected_graft.py": "c1bd5cd8adaea3056aa53f2dbd9ec9f947c9655da83204243184f8c6d38502b8",
+    "code/src/cultiv/_construction/_inplace_surface_ablation.py": "a9a4e5cba93fd57b1ea8d1b3f656ae84ddc270cb172b374a3743fbd6f992cf1a",
+    "code/src/cultiv/_construction/_inplace_transition_diagnostic.py": "492dec7f9fb9f560c51a9138617791534ab455301fce7a84c97ebba2110688d6",
+    "code/src/cultiv/_construction/_inplace_verified_cat.py": "727cbf0332d40999f9cfc3075d29f1bbc11e6826dcc15fd0bb26c3da4b619cb5",
+    "code/src/cultiv/_construction/_anchored_graft.py": "e42f9d9655f22318271734c3af110a3497763e14f8acc18eaa8179c49e0158db",
+    "tests/ic_inplace_direct_gate_20261208.py": "273db42f86387eb3b362fd74bd4e14b08c14c5227764ab2d8e96b697094c7840",
+    "tests/test_ic_inplace_ablation_control_20261208.py": "9efc5c506d93f0288d3e94061c4799455e7ff0914bd9064be80f2a536e128ce3",
+    "tests/test_ic_inplace_anchor_channel_20261208.py": "6c85381563ca6160ce9ae735deb27785f154399565c76c116cb8949dda6ea5cf",
+    "tests/test_ic_inplace_colored_basis_20261208.py": "c26659650913c15c36a6f328524b81f8e6a840696484de3ba3211ff44a4e9cb5",
+    "tests/test_ic_inplace_compact_fault_locations_20261208.py": "f57eadacf67d28313ee740e1ed60835c5bba29891037e0c94809d6589a8e6e39",
+    "tests/test_ic_inplace_compact_physical_20261208.py": "e268ddb2ee3962137de755accf8a84319001a3792a2ad179555d95beefe19b0a",
+    "tests/test_ic_inplace_compact_preparation_20261208.py": "b39c5866ed1114ed848a0c8aced12e58d5696acc890c9775e8f6ee45e029cf12",
+    "tests/test_ic_inplace_corners_20261208.py": "b6dbc674c2342273851149551cefe957054982ba8ce7d57f3188e9be1b725854",
+    "tests/test_ic_inplace_counterexamples_20261208.py": "1e5070e3706c4e4259614fa94ecb099eadf27e8f774554ec38e06ba3ef06b4d0",
+    "tests/test_ic_inplace_detector_completeness_20261208.py": "0049b9294753b9ed18c1de677d3660fc9e92c34a69a12ad1121b7bdf6b3de9c7",
+    "tests/test_ic_inplace_direct_escape_20261208.py": "23d7e036df3d32a4d7b5d927a904b750e860b619b56dc30658bf686940d98976",
+    "tests/test_ic_inplace_direct_gate_20261208.py": "59fb6e1b72d92f0ab6fa8d230edbe6d987ff306c984ff7aea646a72dea70a80b",
+    "tests/test_ic_inplace_distance_padding_20261208.py": "256dc6b209357e6ab73a39e6d543640bea4577ad6aeb05820d937b085e19d18b",
+    "tests/test_ic_inplace_encoded_site_20261208.py": "87e6d9762e83a483cbbdf4445120aa9db2e5897c8e1bb0596edc8c896ed9dc75",
+    "tests/test_ic_inplace_encoded_site_circuit_20261208.py": "110309163cd5f585ff97dd0fad1923995b8d3d850509b81d51252403e662e835",
+    "tests/test_ic_inplace_encoded_site_geometry_20261208.py": "19a74f55e2d514a8d4b8548f2eaa57631e741c71bbb82a8fa1272ea106d7c9e0",
+    "tests/test_ic_inplace_fault_aware_preparation_20261208.py": "cab799208a8a9c9f0c6c4a7f917d027b95a7709436a36bdec1836310843fd77b",
+    "tests/test_ic_inplace_fault_locations_20261208.py": "2fc281e6f7cf1355adf330d839cb1dd7327287b231b113defebb2d4b4a76f04c",
+    "tests/test_ic_inplace_halo_control_20261208.py": "00b3f3c66e2fa1d936bdcf74e3369d35bea07dbb6a7b590f3ce10db169caadce",
+    "tests/test_ic_inplace_initialization_fault_control_20261208.py": "1a4df453f9d7e63f84f0496081ad89d216369ed3d3373d2e4ce23fc08ced1f2d",
+    "tests/test_ic_inplace_known_preparation_20261208.py": "d44ba4cc7e63e082974b0d38a62a79b620bbef3fc866744e250991d325a4cc90",
+    "tests/test_ic_inplace_known_preparation_control_20261208.py": "524fc4ab326adb834f0f6de8d5f282c25cc418d13de63d49ace0b2bdea398b43",
+    "tests/test_ic_inplace_known_role_search_20261208.py": "ca9f78339b8b5006e80e19db44758fe8930c550ca6bb34c66ed77688fc5e8825",
+    "tests/test_ic_inplace_local_cellulation_20261208.py": "161784345818f5f0c01bcc4d315b875630ebc3ae66896aeb7a8d3fbfd3a37251",
+    "tests/test_ic_inplace_phase_matched_20261208.py": "568764bfa96a6b7e7f7f9a683ec5d940b518697dd6aa02cd479a4182e5f73a46",
+    "tests/test_ic_inplace_preparation_control_20261208.py": "999a0994d519ff11b58bfb9478d17fc910a857033eadff92a0515ee56b0d2886",
+    "tests/test_ic_inplace_preparation_diagnostic_20261208.py": "114b9faab20a4c4596f6d64af6cde801e239bf9bf936c289110860f9a5aecf46",
+    "tests/test_ic_inplace_preparation_patterns_20261208.py": "4b2cdf37926be9510ae1c70fa9b1e4b3eb3514e5fe0344f20b1ff93aa3ce63af",
+    "tests/test_ic_inplace_preparation_repetition_20261208.py": "4a24982cf73334e7ca3159a03da1ec828a52d731f5b1b9cbda2d41843d7b9a00",
+    "tests/test_ic_inplace_projected_basis_20261208.py": "850e9928a5b02da245133b1d6db542d676e5faa08185cd3a0ca9638a782026d3",
+    "tests/test_ic_inplace_projected_coloring_20261208.py": "6f9bc63173dc141bb914d15b255b03bc0af0cb9b2cbf7d01b887ce0421336653",
+    "tests/test_ic_inplace_projected_dual_physical_20261208.py": "60733e106da7967922f069647afd56bc5ce89603aebc197afc11fe043c5743f9",
+    "tests/test_ic_inplace_projected_dual_search_20261208.py": "db1955b355ae8db96157cc556fef2cae935b496237c7f1ae81f35687d3223ab6",
+    "tests/test_ic_inplace_projected_edge_extension_20261208.py": "fdb13077f9c56d9677bd2974c4bbdd1381028ab9253a1d3726dab21ead101041",
+    "tests/test_ic_inplace_projected_fault_locations_20261208.py": "845b6655cf280b8fe8b8d78972e99b85fb10ec0f79a0c89b9afc18b7117ff113",
+    "tests/test_ic_inplace_projected_graft_20261208.py": "4ea6c08325663213d5953868b2c4dddecbac0ce7ce5ea610ac83264567768ebf",
+    "tests/test_ic_inplace_projected_physical_20261208.py": "7e2fc90744710dd93e6124e5814cd95b1161760c61396e4c04974ceede0959b5",
+    "tests/test_ic_inplace_projected_search_20261208.py": "cbfdbdf48132fa07688253158df61352a443898e8d888ca305921c1473961420",
+    "tests/test_ic_inplace_release_status_20261208.py": "d10b56eb6ea7e45a71aeb29b4bedd5752006715d703e28e7d5887ee74673d03f",
+    "tests/test_ic_inplace_repetition_physical_20261208.py": "ee4d3c32e5335623aba4fdf498d75405b2990ee10f1f25a9a4932d6b673c88ba",
+    "tests/test_ic_inplace_robust_preparation_20261208.py": "404d11e33eda5656340ad3d7d23d87a10810e1c69edd3280d66d20f26a89ba78",
+    "tests/test_ic_inplace_role_search_20261208.py": "55f0c91d058463f479792f6b32431fe6913fc3c03dd683a40b67c2f6661da51c",
+    "tests/test_ic_inplace_split_search_20261208.py": "7bfe68464bd496efcb5a8b78ef1a1a13f5f2101f35fd4798c6b2885ba9398ede",
+    "tests/test_ic_inplace_surface_ablation_20261208.py": "10d44871e6aa25d3a93e130f49643ea3adc5f2b035364284acafe9c488601143",
+    "tests/test_ic_inplace_syndrome_preparation_20261208.py": "389004ea289fc595d9e123fed8e328959a736a6a454d63fe5570d66f0cd4678a",
+    "tests/test_ic_inplace_verified_cat_physical_20261208.py": "360dd7fbc50ac584543da07ddf36fb95791a56148a5065724f6d1836a175e459"
+  },
+  "latest_d3_gap20_single_fault_diagnostic": {
+    "terms": 79141,
+    "hard_kept_wrong": 466,
+    "gap20_kept_wrong": 0
+  },
+  "new_parallel_branches_verified": false,
+  "new_million_shots": false,
+  "note": "A green diagnostic pytest run verifies bookkeeping or counterexamples, never candidate acceptance. Failed finite searches do not prove impossibility."
+}

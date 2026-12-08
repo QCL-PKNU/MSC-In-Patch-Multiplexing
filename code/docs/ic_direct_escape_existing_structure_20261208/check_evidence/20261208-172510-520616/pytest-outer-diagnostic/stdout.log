@@ -1,0 +1,73 @@
+....F                                                                    [100%]
+=================================== FAILURES ===================================
+________________ test_existing_structure[avoid_counterexample] _________________
+
+variant = 'avoid_counterexample'
+
+    @pytest.mark.parametrize('variant',list(VARIANTS))
+    def test_existing_structure(variant):
+>       run_candidate('d5_D15_j0119',variant)
+
+../tests/test_ic_direct_escape_existing_structure_20261208.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../tests/test_ic_direct_escape_existing_structure_20261208.py:54: in run_candidate
+    first=rerouted_flag_candidate(g,g.grown,A,d=d,D=D,**VARIANTS[variant])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+graft = EncodedSiteGraft(initial=gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_qubits...), frozenset({(12-4j), (13-4j), (11-6j), (13-6j), (12-5j)}), frozenset({(15-4j), (12-2j), (16-3j), (13-2j), (15-2j)})))
+code = gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_qubits=((1-1j), 0j),
+          ...6j): 'Z', (23+5j): 'Z', (24+4j): 'Z', (25+3j): 'Z', (26+2j): 'Z', (27+1j): 'Z', (28+0j): 'Z'}),
+            ],
+    ],
+)
+allocation = frozenset({0j, (1+0j), (2+0j), (3+0j), (4+0j), (5+0j), ...})
+
+    def rerouted_flag_candidate(graft, code, allocation, *, d, D,
+                                avoid=(), syndrome_root_only=False, reverse_data_order=False):
+        base = cat_candidate_without_flag_prerouting(graft, code, allocation, d=d, D=D)
+        data = set(base.data)
+        free = set(allocation)-data
+        pairs = [(a,a+delta) for a in free for delta in (1,-1,1j,-1j) if a+delta in free]
+        protected = set(graft.initial.data_set) | set().union(*graft.preparation_blocks) | set(avoid)
+        added = []
+        for check in base.added:
+            def score(pair):
+                ds = [min(abs((q-r).real)+abs((q-r).imag) for r in pair) for q in check.data]
+                a,f = pair
+                return max(ds),sum(ds),a.real,a.imag,f.real,f.imag
+            choices = []
+            order = sorted(check.data,key=lambda q:(q.real,q.imag),reverse=reverse_data_order)
+            for a,f in sorted(pairs,key=score):
+                if {a,f} & set(avoid):
+                    continue
+                paths = []
+                for q in order:
+                    possibilities = []
+                    for root,other in ((a,f),) if syndrome_root_only else ((a,f),(f,a)):
+                        try:
+                            possibilities.append(shortest_path(root,q,allocation,
+                                avoid=(protected-{q})|{other}))
+                        except ValueError:
+                            pass
+                    if not possibilities:
+                        break
+                    paths.append(min(possibilities,key=lambda p:(len(p),tuple((z.real,z.imag) for z in p))))
+                if len(paths) == len(order):
+                    choices.append(((max(map(len,paths)),sum(map(len,paths))),a,f,tuple(paths)))
+                    if len(choices) >= 8:
+                        break
+            if not choices:
+>               raise ValueError(f'No existing-structure route for {check.basis} {order}')
+E               ValueError: No existing-structure route for Z [(8-3j), (8-2j), (9-3j), (9-2j), (9-1j), (10-3j), (10-2j), (11-4j)]
+
+src/cultiv/_construction/_inplace_existing_structure_search.py:47: ValueError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_direct_escape_existing_structure_20261208.py::test_existing_structure[avoid_counterexample]
+1 failed, 4 passed in 18.71s

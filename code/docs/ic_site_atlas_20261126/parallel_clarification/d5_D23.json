@@ -1,0 +1,232 @@
+{
+  "d": 5,
+  "D": 23,
+  "N": 14,
+  "prefix_matches_million_manifest": true,
+  "full_noisy_gate_traces_match_standalone": true,
+  "ticks": 96,
+  "CX_pairs": 6678,
+  "idle_only_unoccupied_qubits": 498,
+  "no_simultaneous_CX_collision": true,
+  "no_cross_site_detector_error_terms": true,
+  "reset_excludes_entire_winner_IC": true,
+  "selected": [
+    {
+      "site": 0,
+      "origin_xy": [
+        2.0,
+        0.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 546
+    },
+    {
+      "site": 1,
+      "origin_xy": [
+        8.0,
+        6.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 544
+    },
+    {
+      "site": 2,
+      "origin_xy": [
+        10.0,
+        -2.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 539
+    },
+    {
+      "site": 3,
+      "origin_xy": [
+        14.0,
+        -12.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "v0"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 540
+    },
+    {
+      "site": 4,
+      "origin_xy": [
+        20.0,
+        -18.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "v0"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 544
+    },
+    {
+      "site": 5,
+      "origin_xy": [
+        22.0,
+        -10.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 534
+    },
+    {
+      "site": 6,
+      "origin_xy": [
+        28.0,
+        -16.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 540
+    },
+    {
+      "site": 7,
+      "origin_xy": [
+        34.0,
+        2.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 539
+    },
+    {
+      "site": 8,
+      "origin_xy": [
+        36.0,
+        -6.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 544
+    },
+    {
+      "site": 9,
+      "origin_xy": [
+        42.0,
+        0.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 546
+    },
+    {
+      "site": 10,
+      "origin_xy": [
+        16.0,
+        16.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 540
+    },
+    {
+      "site": 11,
+      "origin_xy": [
+        22.0,
+        10.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 534
+    },
+    {
+      "site": 12,
+      "origin_xy": [
+        24.0,
+        18.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "vL"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 544
+    },
+    {
+      "site": 13,
+      "origin_xy": [
+        30.0,
+        12.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "vL"
+      ],
+      "loser_reset_qubits": 546,
+      "loser_qubits_used_by_escape": 540
+    }
+  ],
+  "corner_frame_count": 56,
+  "corner_frame_status_counts": {
+    "reference_local_support_outside_hardware": 48,
+    "no_witness_found": 4,
+    "construction_or_audit_failed": 4
+  },
+  "original_corner_IC_missing_xy": [
+    [
+      2.0,
+      4.0
+    ],
+    [
+      4.0,
+      6.0
+    ]
+  ],
+  "original_corner_whole_escape_missing_xy": [
+    [
+      2.0,
+      4.0
+    ],
+    [
+      3.0,
+      6.0
+    ],
+    [
+      4.0,
+      6.0
+    ],
+    [
+      5.0,
+      7.0
+    ],
+    [
+      5.0,
+      8.0
+    ],
+    [
+      6.0,
+      8.0
+    ]
+  ],
+  "scope": "Existing independent depolarizing model; ideal zero-duration loser cleanup; no added hardware."
+}

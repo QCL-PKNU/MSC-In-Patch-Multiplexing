@@ -1,0 +1,11 @@
+All scientific checks run from the existing isolated worktree through collab.sh.
+Verify all six raw million-trial results, source/circuit hashes and current packing cardinalities:
+./collab.sh check pytest --target tests/test_ic_site_atlas_final_report_20261126.py
+
+Independently re-enumerate every translated, rotated and reflected IC frame:
+./collab.sh check pytest --target tests/test_ic_site_atlas_20261126.py::test_inventory_exhaustive_frames
+
+The original single-million runner and atlas circuit helper are frozen because manifests hash them.
+Selected experiment paths are in summary.csv; each contains manifest.json and 20 raw NPZ shards.
+Optional alternate-search dependencies are pinned in environment.json and were installed only under /tmp.
+The current atlas excludes no location merely because a search timed out.

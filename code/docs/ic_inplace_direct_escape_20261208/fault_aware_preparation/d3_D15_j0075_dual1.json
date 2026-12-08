@@ -1,0 +1,52 @@
+{
+  "key": "d3_D15_j0075",
+  "seed": 5,
+  "dual": true,
+  "solver": {
+    "fixed_preparations": [
+      {
+        "xy": [
+          8.0,
+          4.0
+        ],
+        "basis": "X"
+      },
+      {
+        "xy": [
+          10.0,
+          4.0
+        ],
+        "basis": "X"
+      },
+      {
+        "xy": [
+          12.0,
+          6.0
+        ],
+        "basis": "Z"
+      },
+      {
+        "xy": [
+          11.0,
+          7.0
+        ],
+        "basis": "Z"
+      }
+    ],
+    "rounds": [
+      {
+        "status": "sollimit",
+        "unsafe_preparations": 17,
+        "constraints": 2
+      },
+      {
+        "status": "sollimit",
+        "unsafe_preparations": 9,
+        "constraints": 19
+      }
+    ],
+    "status": "timelimit",
+    "seconds": 180.00339162599994
+  },
+  "physical_accepted": false
+}

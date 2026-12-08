@@ -1,0 +1,74 @@
+{
+  "approved": true,
+  "scope_preserved": true,
+  "summary": "Stage A 수정·비교 증거 생성 계획을 승인합니다. 이전 F1–F3은 테스트 변경 명시, 표현 불변 signed Y 대조, 정확한 rid 문법으로 해결됐습니다. 현재 소스를 재확인했으며 구현·산출물 승인이나 R12 완료 판정은 아닙니다. 파일 변경과 검증 실행은 없었습니다. 검토 경과 약 15초.",
+  "coverage": [
+    {
+      "id": "R0",
+      "satisfied": true,
+      "evidence": "수정할 테스트 4개의 정확한 경로와 이유를 선언했습니다. 현재 수정본 보존, 보호 경로 불변, 전체 22개 산출물과 manifest 재생성을 요구합니다."
+    },
+    {
+      "id": "R1",
+      "satisfied": true,
+      "evidence": "정확한 signed 입력 계약, 비자명 분기, 반대 부호 거부, 물리 게이트 대조와 Y 프록시 한계를 유지하며 입력 Y 대조를 R5에 명시적으로 연결합니다."
+    },
+    {
+      "id": "R2",
+      "satisfied": true,
+      "evidence": "실제 목표별 768 도메인, E0–E3 제거 근거, 대표 외삽 금지, unresolved와 최소성의 구분을 유지합니다."
+    },
+    {
+      "id": "R3",
+      "satisfied": true,
+      "evidence": "정확한 information_loss만 제거 근거로 사용하며 non_identity·output_mismatch와 복원 가능한 H 뒤 H를 구분합니다."
+    },
+    {
+      "id": "R4",
+      "satisfied": true,
+      "evidence": "승인 P2와 진단 모델을 분리합니다. C_full 대응 미해결, 8셀×6위상, 재시도 전제와 시험 전용 종단 syndrome 가정을 유지합니다."
+    },
+    {
+      "id": "R5",
+      "satisfied": true,
+      "evidence": "고정 기준 관계와 production 관계를 전체 기록 패리티·상수로 비교하도록 수정했습니다. 결정적 홀수 패리티 표현은 통과하고 실제 Y 반전·기준 변조는 거부하는 대조를 포함합니다. 주입·Choi·일정·P3 재주입 조건도 유지합니다."
+    },
+    {
+      "id": "R6",
+      "satisfied": true,
+      "evidence": "기존 지표와 위조 검사를 보존하고 R_ref 재계산, Y 판정 재도출, 구 도메인 거부를 추가합니다. 진행 기록은 과학 인벤토리와 판정에서 분리합니다."
+    },
+    {
+      "id": "R7",
+      "satisfied": true,
+      "evidence": "실제 안정자·부호, k=1, 논리 프레임, 경계, 유지·판독 및 dcolor별 공통 치수를 유지합니다."
+    },
+    {
+      "id": "R8",
+      "satisfied": true,
+      "evidence": "고정 이웃 ZZ 계측기, 독립 O3 보정 유도, 정확한 O1–O4와 비자명 분기·실제 8셀 기하 검증을 유지합니다."
+    },
+    {
+      "id": "R9",
+      "satisfied": true,
+      "evidence": "최상위 5성분·variant 3토큰 문법이 일관됩니다. Stage-1 first/last 의미, 독립 손계산, 무효 사유, 중복 제거와 이전 경로 비교를 포함합니다."
+    },
+    {
+      "id": "R10",
+      "satisfied": true,
+      "evidence": "실제 층 일정과 TimeMap에서 부분 라운드·재시도·이웃 대기·활성 자원을 산출하고 기존 이웃을 별도 계상합니다."
+    },
+    {
+      "id": "R11",
+      "satisfied": true,
+      "evidence": "명시 적재, G_load/G_read 감사와 인증서 재검증, 완전 기전 회계 및 U가 남으면 decode_unavailable로 처리하는 기준을 유지합니다."
+    },
+    {
+      "id": "R12",
+      "satisfied": true,
+      "evidence": "전 8셀·공통 치수·고정 이웃·승인 P2≥15·정확한 논리 동작·실제 디코더를 최종 조건으로 유지합니다. Stage A 미완료와 추가 postselection 금지도 명확합니다."
+    }
+  ],
+  "findings": [],
+  "open_questions": []
+}

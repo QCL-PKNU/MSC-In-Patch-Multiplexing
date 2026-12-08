@@ -1,0 +1,528 @@
+{
+ "key": {
+  "c": 2,
+  "d": 5,
+  "kind": "table"
+ },
+ "kind": "injection",
+ "payload": {
+  "c_full_diagnostics": {
+   "acceptance_status": "approved_p2_async_mapping_unresolved",
+   "actual_phase": 1,
+   "chain": {
+    "band": null,
+    "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+    "e_v_star": 0,
+    "normalisation_status": "constructed_rot",
+    "rid": "Sb|BR:sync,CW,first|r2|keep",
+    "source": "default_evaluation_chain"
+   },
+   "label": "diagnostic comparison D-glob vs D-code; not acceptance; evaluation chain unless adopted",
+   "rows": {
+    "0": {
+     "phase": 0,
+     "status": "no_seam"
+    },
+    "1": {
+     "phase": 1,
+     "status": "no_seam"
+    },
+    "2": {
+     "phase": 2,
+     "status": "no_seam"
+    },
+    "3": {
+     "phase": 3,
+     "status": "no_seam"
+    },
+    "4": {
+     "phase": 4,
+     "status": "no_seam"
+    },
+    "5": {
+     "phase": 5,
+     "status": "no_seam"
+    }
+   }
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "interface_built": false,
+  "table": {
+   "N0": {
+    "count": null,
+    "probability": null,
+    "used_as_verdict": false
+   },
+   "as_expected": false,
+   "harness_deterministic": {
+    "Y": false,
+    "ZZ": null
+   },
+   "harnesses": {
+    "Y": {
+     "declared_observable": "Y readout of the output (compiler frame; test-only destructive harness)",
+     "deterministic": false,
+     "harness": [
+      {
+       "kind": "Y",
+       "observable": "compiler Y frame xor conversion frames xor MPP(Y_out)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Y"
+        ],
+        [
+         0,
+         1,
+         "X"
+        ],
+        [
+         0,
+         2,
+         "X"
+        ],
+        [
+         0,
+         3,
+         "X"
+        ],
+        [
+         0,
+         4,
+         "X"
+        ],
+        [
+         0,
+         5,
+         "X"
+        ],
+        [
+         0,
+         6,
+         "X"
+        ],
+        [
+         0,
+         7,
+         "X"
+        ],
+        [
+         0,
+         8,
+         "X"
+        ],
+        [
+         0,
+         9,
+         "X"
+        ],
+        [
+         0,
+         10,
+         "X"
+        ],
+        [
+         0,
+         11,
+         "X"
+        ],
+        [
+         0,
+         12,
+         "X"
+        ],
+        [
+         0,
+         13,
+         "X"
+        ],
+        [
+         0,
+         14,
+         "X"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ]
+       ]
+      }
+     ],
+     "y_audit": {
+      "harness_deterministic": false,
+      "harness_noiseless_zero": false,
+      "role": "determinism diagnostic only; the signed Y decision is y_sign_reconciliation",
+      "xz_overlap": 1,
+      "y_in_frame_deterministic": false,
+      "y_in_frame_noiseless_zero": false
+     }
+    },
+    "ZZ": "interface not built (no typed seam) -> ZZ harness cases not applicable"
+   },
+   "injection_rows": {
+    "Y:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 63,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 64,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:O_logical_X_before_readout": {
+     "as_expected": false,
+     "detectors_fired": 62,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 15
+    },
+    "Y:O_logical_Z_before_readout": {
+     "as_expected": false,
+     "detectors_fired": 62,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 15
+    },
+    "Y:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 63,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:W_logical_X_at_B_prep": {
+     "as_expected": false,
+     "detectors_fired": 62,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 15
+    },
+    "Y:W_logical_Z_at_B_prep": {
+     "as_expected": false,
+     "detectors_fired": 62,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 15
+    }
+   },
+   "label_p3": "P3 evidence (re-injected upper bounds); never P2",
+   "p3_bounds": {},
+   "p3_p2_consistency": {
+    "check": "evaluated",
+    "counterexamples": [],
+    "models": "diagnostic D-glob / D-code at the actual N_T phase (C_full acceptance mapping unresolved)",
+    "rows": [],
+    "rule": "counterexample iff (1) every fault mapped to concrete P2 mechanisms (Y = 2, pairs per qubit, XOR cancellation), (2) re-injected into the P2 window: no detector, observable flipped, (3) P2 count < sound L"
+   },
+   "p3_p2_counterexamples": 0,
+   "p3_sources_evaluated": [
+    "graphlike",
+    "heuristic"
+   ],
+   "p3_unverified": {
+    "graphlike": {
+     "reason": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), ",
+     "status": "dem_error",
+     "weight": null
+    },
+    "heuristic": {
+     "reason": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detsli",
+     "status": "search_limit",
+     "weight": null
+    }
+   },
+   "p3_upper_bound": null,
+   "parallel_obs_conflict": {
+    "count": null,
+    "used_as_verdict": false
+   },
+   "tool_errors": {
+    "original_dem": "ValueError: The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), filter_coords=['D11929', 'D11970', ])\nor the command line API like this:\n    stim diagram --in your_"
+   },
+   "y_sign_reconciliation": {
+    "B1_alignment_ok": false,
+    "B1_mapping": {
+     "n_mapped": 131,
+     "n_unmapped": 0,
+     "unmapped": []
+    },
+    "B1_record_map": "g_of: reference / compiler record j -> production record (the map verified by the B1 alignment)",
+    "P_cand": "+X1X4X10X18X29X42X59X76X96X116X138X162X187X214Y242Z272Z301Z328Z354Z378Z400Z421Z439Z456Z471Z483Z494Z502Z508",
+    "P_ref": "+X1X4X10X18X29X42X59X76X96X116X138X162X187X214Y242Z272Z301Z328Z354Z378Z400Z421Z439Z456Z471Z483Z494Z502Z508",
+    "R_c": {
+     "P": "+X43X44X49X54X63X72X85X98X115X132X153X174X199X224Y252Z273Z292Z312Z330Z349Z367Z385Z402Z419Z432Z443Z450Z457Z460",
+     "b": 1,
+     "compiler_circuit_sha256": "0ab3a51c2564ad9c576196a1a2ef288ba0ca786b63fd857a7177fcf17925b5a7",
+     "r_n": 131
+    },
+    "R_p": null,
+    "R_ref": {
+     "b": 1,
+     "n_records": 131,
+     "r": [
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      66,
+      68,
+      71,
+      73,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      284,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      295,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322
+     ]
+    },
+    "chain": {
+     "band": null,
+     "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+     "e_v_star": 0,
+     "normalisation_status": "constructed_rot",
+     "rid": "Sb|BR:sync,CW,first|r2|keep",
+     "source": "default_evaluation_chain"
+    },
+    "corner": 2,
+    "dcolor": 5,
+    "diagnostic": {
+     "compiler_frame_vs_unsigned_letters": "opposite_sign",
+     "holds_or_opposite": true,
+     "n_compiler_frame_records": 131,
+     "n_solved_production_records": null,
+     "role": "diagnostic only; not used by the verdict",
+     "signed_Y_vs_letters_sign": 1
+    },
+    "equivalence": {},
+    "label": "Y proxy (stabilizer inject_Y) sign convention at B_prep; not an actual-T preparation claim",
+    "n_body_records": 2635,
+    "reasons": [
+     "unresolved: P is not fixed by the candidate records"
+    ],
+    "reference": {
+     "b_prep_records": 2635,
+     "harness_letters_equal_production_Y_in": true,
+     "n_harness_records_in_observable": 1,
+     "source": "production_sampler(d).e2e_remapped_circuits[c] (main baseline, inject_Y proxy, unitary style)"
+    },
+    "reference_circuit_sha256": "56e3ad4d7fa45bc6dbaedd933a01700544ff2425bd8647f419839e39f81fd701",
+    "status": "unresolved",
+    "xz_overlap": 1
+   },
+   "y_status": "unresolved"
+  }
+ },
+ "payload_sha256": "52d3c8a1c5ecc757dc1e18fa986de58c7b48c449f345877b1516b3fa6a99ea85",
+ "source_fingerprint": "929c341fb61eabc7725e81e759dff7777807bf837d479a2a3a1cda2186126d69"
+}

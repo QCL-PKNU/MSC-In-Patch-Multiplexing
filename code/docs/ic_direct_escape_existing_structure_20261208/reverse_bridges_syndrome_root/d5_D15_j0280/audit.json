@@ -1,0 +1,510 @@
+{
+  "case": "d5_D15_j0280",
+  "variant": "reverse_bridges_syndrome_root",
+  "passed": false,
+  "stage": "single_site_rejected",
+  "source_snapshot": "b0b93139302d5e10c9fbffd00172c6f79b24041e9e566d5b4e523766b9cabd84",
+  "user_constraint": "existing measurement structure only",
+  "post_data_cat_verification_added": false,
+  "seconds": 130.59374739299528,
+  "input": {
+    "d": 5,
+    "D": 15,
+    "job": 280,
+    "origin_xy": [
+      5.0,
+      -8.0
+    ],
+    "reflected_allocation": true,
+    "location_class": "edge"
+  },
+  "preparation": {
+    "case": "d5_D15_j0280",
+    "baseline": {
+      "terms": 223,
+      "undetected": 0,
+      "collision_pairs": 2
+    },
+    "attempts": [
+      {
+        "roots": [
+          [
+            5.0,
+            -3.0
+          ],
+          [
+            6.0,
+            0.0
+          ]
+        ],
+        "screen": {
+          "terms": 230,
+          "undetected": 0,
+          "collision_pairs": 0
+        },
+        "protection": {
+          "protected_roots": [
+            [
+              5.0,
+              -5.0
+            ],
+            [
+              5.0,
+              -3.0
+            ],
+            [
+              6.0,
+              -4.0
+            ],
+            [
+              6.0,
+              -2.0
+            ],
+            [
+              6.0,
+              0.0
+            ]
+          ],
+          "added_data": 20,
+          "repetition_distance": 5,
+          "all_resource_endpoints_exterior_accessible": true
+        },
+        "distances": {
+          "X": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                14.0
+              ],
+              [
+                15.0,
+                13.0
+              ],
+              [
+                16.0,
+                12.0
+              ],
+              [
+                17.0,
+                11.0
+              ],
+              [
+                18.0,
+                10.0
+              ],
+              [
+                19.0,
+                9.0
+              ],
+              [
+                20.0,
+                8.0
+              ],
+              [
+                21.0,
+                7.0
+              ],
+              [
+                22.0,
+                6.0
+              ],
+              [
+                23.0,
+                5.0
+              ],
+              [
+                24.0,
+                4.0
+              ],
+              [
+                25.0,
+                3.0
+              ],
+              [
+                26.0,
+                2.0
+              ],
+              [
+                27.0,
+                1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          },
+          "Z": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                -14.0
+              ],
+              [
+                15.0,
+                -13.0
+              ],
+              [
+                16.0,
+                -12.0
+              ],
+              [
+                17.0,
+                -11.0
+              ],
+              [
+                18.0,
+                -10.0
+              ],
+              [
+                19.0,
+                -9.0
+              ],
+              [
+                20.0,
+                -8.0
+              ],
+              [
+                21.0,
+                -7.0
+              ],
+              [
+                22.0,
+                -6.0
+              ],
+              [
+                23.0,
+                -5.0
+              ],
+              [
+                24.0,
+                -4.0
+              ],
+              [
+                25.0,
+                -3.0
+              ],
+              [
+                26.0,
+                -2.0
+              ],
+              [
+                27.0,
+                -1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "physical_accepted": false,
+    "preparation_screen_passed": true
+  },
+  "counterexample_qubit_roles": {
+    "(9-3j)": {
+      "initial_IC": false,
+      "prepared_data": false,
+      "preparation_basis": null
+    },
+    "(11-3j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "Z"
+    },
+    "(10+2j)": {
+      "initial_IC": false,
+      "prepared_data": true,
+      "preparation_basis": "Z"
+    }
+  },
+  "round_options": {
+    "reverse_bridges": true
+  },
+  "generic_checks": [
+    97,
+    97
+  ],
+  "round_measurements": [
+    366,
+    368
+  ],
+  "round_ticks": [
+    6120,
+    5713
+  ],
+  "coloring": {
+    "colored_checks": 21,
+    "solver_status": 0
+  },
+  "ticks": 42154,
+  "measurements": 2928,
+  "circuit_sha256": "601d884aa3cc05ca6f4a6ee76161eb3cce26ed81f730cf749e3a280ecc413628",
+  "audit": {
+    "complete_channel": {
+      "initialization": "solved_product_bases",
+      "harness_only": true,
+      "X": {
+        "preserved": true,
+        "measurement_indices": [
+          41,
+          395,
+          1499,
+          1865,
+          2222,
+          2223,
+          2224,
+          2228,
+          2229,
+          2230,
+          2232,
+          2234,
+          2235,
+          2236,
+          2237,
+          2238,
+          2240,
+          2241,
+          2242,
+          2243,
+          2244,
+          2245,
+          2246,
+          2247,
+          2248,
+          2249,
+          2250,
+          2251,
+          2252,
+          2253,
+          2254,
+          2255,
+          2256,
+          2259,
+          2260,
+          2261,
+          2262,
+          2263,
+          2264,
+          2265,
+          2266,
+          2267,
+          2269,
+          2270,
+          2271,
+          2272,
+          2273,
+          2274,
+          2275,
+          2276,
+          2277,
+          2278,
+          2279,
+          2280,
+          2281,
+          2282,
+          2283,
+          2284,
+          2285,
+          2286,
+          2287,
+          2288,
+          2289,
+          2290,
+          2291,
+          2292,
+          2293,
+          2294,
+          2295,
+          2296,
+          2297,
+          2298,
+          2299,
+          2300,
+          2301,
+          2302,
+          2303,
+          2398,
+          2412,
+          2421,
+          2445,
+          2447,
+          2451,
+          2467,
+          2481,
+          2507,
+          2523,
+          2529,
+          2537,
+          2547,
+          2551,
+          2559,
+          2561,
+          2563,
+          2567,
+          2579
+        ],
+        "negative_sign": false
+      },
+      "Y": {
+        "preserved": true,
+        "measurement_indices": [
+          41,
+          395,
+          1499,
+          1865,
+          2222,
+          2223,
+          2224,
+          2228,
+          2229,
+          2230,
+          2232,
+          2234,
+          2235,
+          2236,
+          2237,
+          2238,
+          2240,
+          2241,
+          2242,
+          2243,
+          2244,
+          2245,
+          2246,
+          2247,
+          2248,
+          2249,
+          2250,
+          2251,
+          2252,
+          2253,
+          2254,
+          2255,
+          2256,
+          2259,
+          2260,
+          2261,
+          2262,
+          2263,
+          2264,
+          2265,
+          2266,
+          2267,
+          2269,
+          2270,
+          2271,
+          2272,
+          2273,
+          2274,
+          2275,
+          2276,
+          2277,
+          2278,
+          2279,
+          2280,
+          2281,
+          2282,
+          2283,
+          2284,
+          2285,
+          2286,
+          2287,
+          2288,
+          2289,
+          2290,
+          2291,
+          2292,
+          2293,
+          2294,
+          2295,
+          2296,
+          2297,
+          2298,
+          2299,
+          2300,
+          2301,
+          2302,
+          2303,
+          2309,
+          2315,
+          2320,
+          2349,
+          2360,
+          2394,
+          2398,
+          2401,
+          2405,
+          2412,
+          2417,
+          2421,
+          2429,
+          2441,
+          2445,
+          2447,
+          2451,
+          2467,
+          2479,
+          2481,
+          2497,
+          2499,
+          2505,
+          2507,
+          2523,
+          2529,
+          2537,
+          2547,
+          2551,
+          2559,
+          2561,
+          2563,
+          2567,
+          2579,
+          2583
+        ],
+        "negative_sign": true
+      },
+      "Z": {
+        "preserved": true,
+        "measurement_indices": [
+          2309,
+          2315,
+          2320,
+          2349,
+          2360,
+          2394,
+          2401,
+          2405,
+          2417,
+          2429,
+          2441,
+          2479,
+          2497,
+          2499,
+          2505,
+          2583
+        ],
+        "negative_sign": false
+      },
+      "quantum_channel_preserved": true
+    },
+    "ideal_256_passed": true,
+    "single_faults": {
+      "terms": 138007,
+      "kept": 93985,
+      "misdecoded": 2221,
+      "undetected": 0,
+      "opposite_observable_collisions": 60
+    },
+    "passed": false
+  },
+  "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [41, 395, 1499, 1865, 2222, 2223, ...], 'negative_sign': False, 'pr...alse, 'single_faults': {'kept': 93985, 'misdecoded': 2221, 'opposite_observable_collisions': 60, 'terms': 138007, ...}}\\nassert False\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_direct_escape_existing_structure_20261208.py\", line 87, in run_candidate\n    assert row['passed'],row['audit']\nAssertionError: {'complete_channel': {'X': {'measurement_indices': [41, 395, 1499, 1865, 2222, 2223, ...], 'negative_sign': False, 'pr...alse, 'single_faults': {'kept': 93985, 'misdecoded': 2221, 'opposite_observable_collisions': 60, 'terms': 138007, ...}}\nassert False\n"
+}

@@ -1,0 +1,92 @@
+{
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 75,
+    "origin_xy": [
+      7.0,
+      5.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "edge"
+  },
+  "attempts": [
+    {
+      "logical_sides": [
+        1,
+        1
+      ],
+      "search": {
+        "feasible": false,
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 316 redundant native XOR constraints; independently checked original linear constraints",
+        "candidate_checks": 1223,
+        "variables": 4123,
+        "constraints": 48842,
+        "dependency_cuts": 0,
+        "quotient": {
+          "X": {
+            "dim": 106,
+            "columns": 348,
+            "nonzero_relations": 4
+          },
+          "Z": {
+            "dim": 39,
+            "columns": 298,
+            "nonzero_relations": 4
+          }
+        },
+        "full_input_syndrome_required": true,
+        "fixed_product_initialization": true
+      }
+    },
+    {
+      "logical_sides": [
+        1,
+        0
+      ],
+      "search": {
+        "feasible": false,
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 316 redundant native XOR constraints; independently checked original linear constraints",
+        "candidate_checks": 1201,
+        "variables": 4041,
+        "constraints": 48449,
+        "dependency_cuts": 0,
+        "quotient": {
+          "X": {
+            "dim": 106,
+            "columns": 333,
+            "nonzero_relations": 4
+          },
+          "Z": {
+            "dim": 39,
+            "columns": 298,
+            "nonzero_relations": 4
+          }
+        },
+        "full_input_syndrome_required": true,
+        "fixed_product_initialization": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        1
+      ],
+      "error": "KeyError((8+8j))",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_inplace_known_preparation_20261208.py\", line 24, in test_known_preparation\n    first,info=search.solve_known_preparation(base,init,time_limit=30)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_known_preparation_search.py\", line 73, in solve_known_preparation\n    demands.append(bits(set(inp.keys())^set(out.keys())))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_known_preparation_search.py\", line 26, in bits\n    def bits(qs):return sum(1<<qi[q] for q in qs)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_known_preparation_search.py\", line 26, in <genexpr>\n    def bits(qs):return sum(1<<qi[q] for q in qs)\n                               ~~^^^\nKeyError: (8+8j)\n"
+    },
+    {
+      "logical_sides": [
+        0,
+        0
+      ],
+      "error": "KeyError((8+8j))",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_inplace_known_preparation_20261208.py\", line 24, in test_known_preparation\n    first,info=search.solve_known_preparation(base,init,time_limit=30)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_known_preparation_search.py\", line 73, in solve_known_preparation\n    demands.append(bits(set(inp.keys())^set(out.keys())))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_known_preparation_search.py\", line 26, in bits\n    def bits(qs):return sum(1<<qi[q] for q in qs)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_known_preparation_search.py\", line 26, in <genexpr>\n    def bits(qs):return sum(1<<qi[q] for q in qs)\n                               ~~^^^\nKeyError: (8+8j)\n"
+    }
+  ],
+  "scientific_task_complete": false,
+  "seconds": 32.283567184989806,
+  "completed": true
+}

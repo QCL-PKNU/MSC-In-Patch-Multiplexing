@@ -1,0 +1,128 @@
+[
+  {
+    "d": 3,
+    "D": 15,
+    "origin_xy": [
+      5,
+      1
+    ],
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; exact GF(2) eliminated 724 free coefficients and 1792 slacks; 1060 remaining XORs; original matrix independently checked",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 6816,
+        "constraints": 9878,
+        "candidate_checks": 426,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 20.691447157412767
+  },
+  {
+    "d": 3,
+    "D": 23,
+    "origin_xy": [
+      8,
+      -2
+    ],
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; exact GF(2) eliminated 1920 free coefficients and 4224 slacks; 2296 remaining XORs; original matrix independently checked",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 14384,
+        "constraints": 20530,
+        "candidate_checks": 606,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 22.07478685490787
+  },
+  {
+    "d": 3,
+    "D": 23,
+    "origin_xy": [
+      16,
+      0
+    ],
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; exact GF(2) eliminated 1716 free coefficients and 4224 slacks; 2500 remaining XORs; original matrix independently checked",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 18160,
+        "constraints": 37775,
+        "candidate_checks": 1402,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 22.18409444205463
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "origin_xy": [
+      12,
+      6
+    ],
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; exact GF(2) eliminated 4250 free coefficients and 10540 slacks; 6200 remaining XORs; original matrix independently checked",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 43357,
+        "constraints": 62416,
+        "candidate_checks": 1581,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 527,
+          "checks": 522,
+          "encoded_qubits": 5,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 171,
+          "added_checks": 97,
+          "candidate_pool": 1585,
+          "pool_rank_upper_bound": 625,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 1,
+        "solver_message": "time limit reached before an independent full-rank witness",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 42510,
+        "constraints": 61647,
+        "candidate_checks": 1504,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 43.740057526156306
+  }
+]

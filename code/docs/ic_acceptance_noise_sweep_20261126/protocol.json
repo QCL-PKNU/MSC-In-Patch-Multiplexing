@@ -1,0 +1,25 @@
+{
+  "p_values": [
+    0.0,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.0005,
+    0.001,
+    0.003,
+    0.01
+  ],
+  "noisy_shots_per_distance_per_p": 1000000,
+  "noise": "existing uniform_depolarizing(p), including measurement/reset/idle noise",
+  "acceptance": "all existing IC detectors zero; no Escape or gap criterion",
+  "circuits": "unchanged unitary IC connected prefixes, Clifford/Y proxy",
+  "p_definition": "circuit-level noise strength, not an aggregate per-qubit lifetime probability",
+  "threshold": "not assumed or estimated; logical-error threshold is not an acceptance threshold",
+  "scope": "single IC; no packing, winner selection, or Escape",
+  "source_sha256": {
+    "code/src/cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+    "code/src/cultiv/ic_distance_comparison.py": "9abf27c800450e72d2048420a55971e955f33437089ff7b70612614a49ac70d2",
+    "code/src/gen/_chunk/_noise.py": "f9adc4457a497bfa9ec7b8f8689da3b5bcc009759094279e417f071b536c4b34",
+    "tests/test_ic_acceptance_noise_sweep_20261126.py": "bf2102b0b81d9bd85e82f9279eeca77fdcbaf14d6a9c9ff4d96d1a480aa7edc5"
+  }
+}

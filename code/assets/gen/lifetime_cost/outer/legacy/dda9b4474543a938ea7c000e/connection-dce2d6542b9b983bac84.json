@@ -1,0 +1,746 @@
+{
+ "key": {
+  "attempts": 0,
+  "c": 0,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "source": "default_evaluation_chain"
+  },
+  "d": 3,
+  "stage": "retry stream on the evaluation chain (not adopted)"
+ },
+ "kind": "connection",
+ "payload": {
+  "boundaries": {
+   "B_conv": 191,
+   "B_if": 192,
+   "B_open": 42,
+   "B_out": 309,
+   "B_prep": 170
+  },
+  "composition": {
+   "B_prep_connection": {
+    "compiler_frame_b": 1,
+    "equivalent": {
+     "delta_size": 237,
+     "equivalent": true,
+     "reason": null
+    },
+    "s_prep": 1
+   },
+   "R_if_direct": {
+    "b": 1,
+    "n_r": 10,
+    "status": "ok"
+   },
+   "R_if_pred_equiv_direct": {
+    "delta_size": 0,
+    "equivalent": true,
+    "reason": null
+   },
+   "R_open": {
+    "b": 1,
+    "n_r": 0,
+    "status": "ok"
+   },
+   "kappa": 1
+  },
+  "declared_table": {},
+  "interface": {
+   "built": true,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "seam_status": "ok"
+  },
+  "interface_false_crosscheck": {
+   "draft_y_readout": {
+    "b_direct": 1,
+    "b_draft": 1,
+    "ok": true,
+    "reason": null,
+    "scope": "interface=False production path only (cross-check, never the IF-3 verdict)"
+   },
+   "ok": true,
+   "reason": null,
+   "xz_contract": {
+    "negatives": {
+     "logical_X_inserted_at_B_conv": true,
+     "logical_Z_inserted_at_B_conv": true
+    },
+    "ok": true,
+    "problems": [],
+    "rows": {
+     "X": {
+      "equivalent": {
+       "delta_size": 161,
+       "equivalent": true,
+       "reason": null
+      },
+      "n_tracker_records": 112
+     },
+     "Z": {
+      "equivalent": {
+       "delta_size": 171,
+       "equivalent": true,
+       "reason": null
+      },
+      "n_tracker_records": 112
+     }
+    },
+    "scope": "interface=False production path (shared with the IF-3 path up to B_conv); tracker state at B_if is not exposed"
+   }
+  },
+  "leakage": {
+   "determined_alone": [],
+   "tableau_seeds": [
+    0,
+    1
+   ]
+  },
+  "name": "d3_c0_k0",
+  "negatives": {
+   "misses": [],
+   "rows": {
+    "H_leak": true,
+    "N_T_reinitialisation": true,
+    "XX_instead_of_ZZ": true,
+    "contract_logical_X_inserted_at_B_conv": true,
+    "contract_logical_Z_inserted_at_B_conv": true,
+    "contract_o1_sign_flipped": true,
+    "contract_z_frame_record_dropped": true,
+    "contract_zz_record_dropped": true,
+    "mid_logical_insertion": true,
+    "pending_deletion": true,
+    "record_drop": true,
+    "rounding": true,
+    "sigma_shift": true,
+    "wrong_correction_table": true,
+    "y_sign_forgery": true
+   }
+  },
+  "noisy_prefix_projection": {
+   "compared": "noise channels, measurement flip arguments, detectors and records",
+   "equal": false,
+   "padding_ops_before_b_open": 0,
+   "problems": [
+    "d3 IC0: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 2.0, 0.0, False]]] != ['DETECTOR', [2.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0]] []",
+    "d3 IC1: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 26.0, 0.0, False]]] != ['DETECTOR', [26.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0]] []",
+    "d3 IC2: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 14.0, 12.0, False]]] != ['DETECTOR', [14.0, 12.0, 0.0, 0.0, 0.0, 2.0], [0]] []",
+    "d3 IC3: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 14.0, -12.0, False]]] != ['DETECTOR', [14.0, -12.0, 0.0, 0.0, 0.0, 3.0], [0]] []"
+   ]
+  },
+  "notes": [],
+  "ok": true,
+  "output_tiles": {
+   "k_out": 1,
+   "n": 224,
+   "not_deterministic": []
+  },
+  "padding_ledger": {
+   "n_padding_sites": 24,
+   "n_used": 20,
+   "rows": {
+    "1,-1": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 93
+    },
+    "12,12": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "13,11": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 121
+    },
+    "13,12": {
+     "first_layer": 44,
+     "first_op": "R",
+     "n_measurements": 30,
+     "n_ops": 180
+    },
+    "13,13": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "15,-11": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 121
+    },
+    "15,-12": {
+     "first_layer": 44,
+     "first_op": "R",
+     "n_measurements": 30,
+     "n_ops": 180
+    },
+    "15,-13": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "15,15": {
+     "first_layer": 192,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 47
+    },
+    "16,-12": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "16,14": {
+     "first_layer": 192,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 62
+    },
+    "2,-1": {
+     "first_layer": 44,
+     "first_op": "RX",
+     "n_measurements": 31,
+     "n_ops": 177
+    },
+    "2,-2": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 92
+    },
+    "25,-1": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 121
+    },
+    "26,-1": {
+     "first_layer": 44,
+     "first_op": "RX",
+     "n_measurements": 30,
+     "n_ops": 180
+    },
+    "26,-2": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "27,-1": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "28,2": {
+     "first_layer": 192,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 62
+    },
+    "29,1": {
+     "first_layer": 192,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 47
+    },
+    "3,-1": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 133
+    }
+   },
+   "rule": "padding is reserved space; an outer use must start with an initialisation after B_open",
+   "violations": []
+  },
+  "prefix_projection": {
+   "problems": [],
+   "rows": {
+    "0": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    }
+   }
+  },
+  "problems": [],
+  "production_contract": {
+   "O1": {
+    "delta_size": 171,
+    "equivalent": true,
+    "reason": null
+   },
+   "ZZ": {
+    "delta_size": 49,
+    "equivalent": true,
+    "reason": null
+   },
+   "Z_in_frame_at_B_prep": {
+    "b": 0,
+    "found": true
+   },
+   "present": true
+  },
+  "retry_stream": {
+   "attempt_layers": 42,
+   "declared_unmapped": [],
+   "detector_count_expected": 18112,
+   "detector_count_ok": true,
+   "determinism": {
+    "deterministic": true,
+    "n_detectors": 18112
+   },
+   "k": 0,
+   "k0_annotations_equal_production": true,
+   "k0_equals_production": true,
+   "k0_layers_equal_production": true,
+   "layers": 309,
+   "merge_wait": 1,
+   "mixed_before_B_if": 0,
+   "n_annotations_new": 18112,
+   "n_annotations_old": 18112,
+   "n_steady_patterns_per_round": 224,
+   "nt_continuity_problems": [],
+   "nt_pattern_steady": true,
+   "nt_period_breaks": [],
+   "nt_periodic_before_B_if": true,
+   "ok": true,
+   "phase_at_B_prep": 2,
+   "premises": {
+    "P1_inserted_ops_local_to_N_T": true,
+    "P2_failed_records_not_referenced": true,
+    "P3_nt_periodic": true,
+    "P4_same_round_operations": true,
+    "P5_no_coupling_before_B_if": true
+   },
+   "record_map": {
+    "delta_nt_rounds": 0,
+    "n_failed_block_records": 0,
+    "nt_rounds_new": 32,
+    "nt_rounds_old": 32
+   },
+   "success_annotations_referencing_failed_records": 0,
+   "unmapped_annotations": 0,
+   "wait_layers_failed_attempts": 0
+  },
+  "section1": {
+   "X": {
+    "b": 0,
+    "c_L": [
+     "h_AX"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 7,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8145,
+     8151,
+     9392,
+     9393,
+     9399,
+     9400,
+     9408
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y": {
+    "b": 1,
+    "c_L": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 10,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8145,
+     8151,
+     8370,
+     9279,
+     9293,
+     9392,
+     9393,
+     9399,
+     9400,
+     9408
+    ],
+    "reason": null,
+    "status": "opposite_sign"
+   },
+   "Z": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 3,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8370,
+     9279,
+     9293
+    ],
+    "reason": null,
+    "status": "holds"
+   }
+  },
+  "section1_meta": {
+   "h_coefficient_ambiguity_rank": 0,
+   "n_records": 9955,
+   "reduced": true,
+   "reduction_unavailable": null,
+   "spurious_solver_rows_touching_h": 0
+  },
+  "section2": {
+   "O1": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8370,
+     18046,
+     18074
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "O2": {
+    "b": 0,
+    "c_L": [
+     "h_BZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_BZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [],
+    "reason": null,
+    "status": "holds"
+   },
+   "O3": {
+    "b": 0,
+    "c_L": [
+     "h_AX",
+     "h_BX"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_BX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8145,
+     8151,
+     16687,
+     18271,
+     18272,
+     18286,
+     18287,
+     18303
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "O4": {
+    "b": 0,
+    "c_L": [
+     "h_AZ",
+     "h_BZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ",
+     "h_BZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8370,
+     16237,
+     16238,
+     16260,
+     16275,
+     16290,
+     16305,
+     16320,
+     16335,
+     16350,
+     16365,
+     16380,
+     16395,
+     16410,
+     16425,
+     16440,
+     16455,
+     18047,
+     18048,
+     18049,
+     18050,
+     18051,
+     18052,
+     18053,
+     18054,
+     18055,
+     18056,
+     18057,
+     18058,
+     18059,
+     18075,
+     18076,
+     18077,
+     18078,
+     18079,
+     18080,
+     18089,
+     18090,
+     18091,
+     18092,
+     18093,
+     18094,
+     18103,
+     18104,
+     18105,
+     18106,
+     18107,
+     18108,
+     18118,
+     18119,
+     18120,
+     18121,
+     18122,
+     18132,
+     18133,
+     18134,
+     18135,
+     18136,
+     18147,
+     18148,
+     18149,
+     18150,
+     18161,
+     18162,
+     18163,
+     18164,
+     18176,
+     18177,
+     18178,
+     18190,
+     18191,
+     18192,
+     18205,
+     18206,
+     18219,
+     18220,
+     18234,
+     18248
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "O_Y": {
+    "b": 0,
+    "c_L": [
+     "h_AX",
+     "h_AZ",
+     "h_BX",
+     "h_BZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "product_O3_O1_O2": {
+     "delta_size": 0,
+     "equivalent": true,
+     "reason": null
+    },
+    "product_phase_O3_O1_O2": 0,
+    "r_H": [
+     "h_AX",
+     "h_AZ",
+     "h_BX",
+     "h_BZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8145,
+     8151,
+     8370,
+     16687,
+     18046,
+     18074,
+     18271,
+     18272,
+     18286,
+     18287,
+     18303
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y_single_after_IF3": {
+    "determined": false,
+    "note": "Y_A Y_out after IF-3: anticommutes with Z_out Z_N, not determined, not required",
+    "required": false,
+    "status": "no_flow"
+   },
+   "ZZ": {
+    "b": 0,
+    "c_L": [],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     16237,
+     16238,
+     16260,
+     16275,
+     16290,
+     16305,
+     16320,
+     16335,
+     16350,
+     16365,
+     16380,
+     16395,
+     16410,
+     16425,
+     16440,
+     16455,
+     18046,
+     18047,
+     18048,
+     18049,
+     18050,
+     18051,
+     18052,
+     18053,
+     18054,
+     18055,
+     18056,
+     18057,
+     18058,
+     18059,
+     18074,
+     18075,
+     18076,
+     18077,
+     18078,
+     18079,
+     18080,
+     18089,
+     18090,
+     18091,
+     18092,
+     18093,
+     18094,
+     18103,
+     18104,
+     18105,
+     18106,
+     18107,
+     18108,
+     18118,
+     18119,
+     18120,
+     18121,
+     18122,
+     18132,
+     18133,
+     18134,
+     18135,
+     18136,
+     18147,
+     18148,
+     18149,
+     18150,
+     18161,
+     18162,
+     18163,
+     18164,
+     18176,
+     18177,
+     18178,
+     18190,
+     18191,
+     18192,
+     18205,
+     18206,
+     18219,
+     18220,
+     18234,
+     18248
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "meta": {
+    "h_coefficient_ambiguity_rank": 0,
+    "n_records": 18722
+   }
+  },
+  "stream_layers_sha256": "bf8127b4ad7bcb4acc81e21c7542eb12e13c77f9ca9e5d1e3e93bb8cbf91fb8b",
+  "time_maps": {
+   "B_conv": {
+    "layers": 191,
+    "ok": true,
+    "phase": 5
+   },
+   "B_if": {
+    "layers": 192,
+    "ok": true,
+    "phase": 0
+   },
+   "B_prep": {
+    "layers": 170,
+    "ok": true,
+    "phase": 2
+   }
+  },
+  "y_from_xz": {
+   "delta_size": 0,
+   "equivalent": true,
+   "reason": null
+  }
+ },
+ "payload_sha256": "bf30cfebf0a892e4113e04918557613b06342fd4c45f11ed75975f708181310f",
+ "source_fingerprint": "c07219abc9922af1805e9138a5aa038d7ee84874117a0507838f3503d342bf40"
+}

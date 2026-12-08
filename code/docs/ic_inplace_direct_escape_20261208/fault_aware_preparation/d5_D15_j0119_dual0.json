@@ -1,0 +1,68 @@
+{
+  "key": "d5_D15_j0119",
+  "seed": 2,
+  "dual": false,
+  "solver": {
+    "fixed_preparations": [
+      {
+        "xy": [
+          18.0,
+          1.0
+        ],
+        "basis": "X"
+      },
+      {
+        "xy": [
+          17.0,
+          3.0
+        ],
+        "basis": "X"
+      },
+      {
+        "xy": [
+          16.0,
+          4.0
+        ],
+        "basis": "X"
+      },
+      {
+        "xy": [
+          11.0,
+          -2.0
+        ],
+        "basis": "Z"
+      },
+      {
+        "xy": [
+          13.0,
+          -2.0
+        ],
+        "basis": "Z"
+      },
+      {
+        "xy": [
+          15.0,
+          -2.0
+        ],
+        "basis": "Z"
+      },
+      {
+        "xy": [
+          17.0,
+          -2.0
+        ],
+        "basis": "Z"
+      }
+    ],
+    "rounds": [
+      {
+        "status": "sollimit",
+        "unsafe_preparations": 8,
+        "constraints": 2
+      }
+    ],
+    "status": "infeasible",
+    "seconds": 0.224111842981074
+  },
+  "physical_accepted": false
+}

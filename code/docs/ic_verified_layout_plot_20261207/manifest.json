@@ -1,0 +1,73 @@
+{
+  "source_sha256": {
+    "code/docs/ic_regular_escape_combined_20261207/sites.csv": "b7b3284e00b24a3d9169d32fe75fbf8d34ed781c443266597519336c8cd9b330",
+    "code/docs/ic_edge_first_layout_20261207/d3_D15.json": "48bd4238feb6670e33a7a01e86df909e9e2e3ce5054ac1cdbc67e6f7b3e6216b",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D15/branch_validation.json": "f6deb5a13d015bfacebeb50ad3747b3d577354abc246cc61a5b2d81056d5cea3",
+    "code/docs/ic_edge_first_layout_20261207/d3_D19.json": "5317a1d9a5b37610f6dbecbf783bb9b270812febcbf0ccbebc5c1bb4f8780ca9",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D19/branch_validation.json": "a8e44848fafb2c537e90f1fe1bd78729714ae9fb668248c9e979323042b83722",
+    "code/docs/ic_edge_first_layout_20261207/d3_D23.json": "4da44fa2c2e825e12031d0e5b51c0f5a90cd081896e9626d3eaf839b8e77d3ab",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D23/branch_validation.json": "1e852a371652739df6b4d615ead3b4ce2aacfa1bb7e802d222e25775a79a8ee0",
+    "code/docs/ic_edge_first_layout_20261207/d5_D15.json": "f12a57a810ed37ca9ac9bf4b3961b507396cf2cd6d1ca037e5fb26ff5b8797d1",
+    "code/docs/ic_edge_first_validation_20261207/d5_D15/branch_validation.json": "7149bf9a1a59e4befc96514c804a6f7b0f2392b57f18b4b598e894fa5123dcbb",
+    "code/docs/ic_edge_first_layout_20261207/d5_D19.json": "596e0f85d36aaa70658115b395307c42f616b7b8f40fee2822416c4cd1956a32",
+    "code/docs/ic_edge_first_validation_20261207/d5_D19/branch_validation.json": "cea973a145e884d6f0174391f36a8ba7ee448479615c34bdc663735faed0d116",
+    "code/docs/ic_edge_first_layout_20261207/d5_D23.json": "194475a47616419a233809f4a12c07cb4ec7a08d6b0e75e078d855674636b25a",
+    "code/docs/ic_edge_first_validation_20261207/d5_D23/branch_validation.json": "3ba9cf1e6e3deb0301309d5d8d9dd70bf61410d1d2ede3d2056528a8a821d92b"
+  },
+  "plotting_script_sha256": "204bbbf5fdd1a86eeba5702ee2d065789dfee856932368c0bab975909056a8cc",
+  "verified_sites": 104,
+  "d5_endpoint_k": 2,
+  "coordinates_repacked": false,
+  "new_circuit_simulations": false,
+  "scope": "Verified subset of frozen regular layouts; not a maximum packing claim",
+  "cases": [
+    {
+      "d": 3,
+      "D": 15,
+      "corner": 4,
+      "edge": 12,
+      "interior": 5,
+      "total": 21
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "corner": 4,
+      "edge": 0,
+      "interior": 13,
+      "total": 17
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "corner": 4,
+      "edge": 20,
+      "interior": 25,
+      "total": 49
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "corner": 4,
+      "edge": 0,
+      "interior": 0,
+      "total": 4
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "corner": 4,
+      "edge": 4,
+      "interior": 0,
+      "total": 8
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "corner": 4,
+      "edge": 0,
+      "interior": 1,
+      "total": 5
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+주의 — 아래의 전체 패치 이동 방식은 사용자가 요구한 공통 패치의
+변·내부 escape를 구현한 것이 아니다. 이에 대한 완료 판정은 철회한다.
+본 문서의 대수·회로 수치는 이동한 기준 회로에만 적용되는 역사적 진단이다.
+새 시도: anchored_escape_attempt_20261122.txt.
+
+해당 Escape 패치만 고려한 재검증 — 2026-11-22
+
+요구사항 정정
+사용자는 원래 테두리 밖의 필요한 큐비트를 허용하고, 주변 이웃 논리 패치와의
+접합을 고려하지 말라고 명확히 했다. 따라서 기존 '고정 공통 외곽에서만 구현'
+이라는 추가 해석을 현재 합격 조건으로 사용하지 않는다.
+
+무엇을 검증했는가
+선택한 IC를 기준으로 Gidney의 hybrid/grafted 코드 전체와 최종 matchable
+코드 전체를 함께 배치한다. 해당 grafted code의 surface-code 부분도 동일한
+좌표 변환을 적용한다. 별도로 고정된 표준 surface stabilizer를 겹쳐 넣지 않는다.
+필요한 모든 물리 위치는 사용량에 포함한다. 회로를 잘라내지 않는다.
+여기서 내부 IC란 최초 IC 배치 영역의 내부를 말한다. 이 검증은 IC를 고정된
+최종 외곽의 내부 접합점으로 만드는 별도의 topology를 검증한 것이 아니다.
+
+이전 충돌의 정확한 원인
+_fixed_boundary_graft_candidate.py의 후보는 Gidney의 국소 tile만 이동하고,
+make_surface_code(d2,d2)의 나머지 격자는 고정했다. 이를 혼합한 결과 서로
+홀수 개의 data qubit에서 겹치는 X/Z stabilizer가 생겼다.
+그 후보는 별도의 이웃 논리 패치를 붙인 회로는 아니었다. 같은 영역 안의 표준
+surface 격자를 독립적으로 고정해 놓은, 내가 추가한 후보 구성이 문제였다.
+이 후보에는 doublet 디코더 호출 자체가 없다.
+
+대조 결과
+d1=3,d2=15, 내부 IC 원점 (9,-1):
+- 이전 혼합 후보: 비가환 쌍 14개. 전부 이동한 국소 graft와 고정 surface 격자 사이.
+- 전체 Gidney 패치를 일관되게 배치: hybrid 0개, final 0개.
+- decoder의 doublet 가상 노드 56개. 추가 물리 게이트/측정 0개.
+
+d1=5,d2=19, 내부 IC 원점 (13,-1):
+- 이전 혼합 후보: 비가환 쌍 26개. 전부 이동한 국소 graft와 고정 surface 격자 사이.
+- 전체 Gidney 패치를 일관되게 배치: hybrid 0개, final 0개.
+- decoder의 doublet 가상 노드 472개. 추가 물리 게이트/측정 0개.
+
+Doublet의 역할
+_desaturation_sampler.py는 이미 생성된 회로의 detector error model을 읽어
+검출기 쌍을 나타내는 가상 노드를 만든다. gap_circuit에 추가되는 것은
+측정 대상이 없는 DETECTOR annotation이며, 새 물리 stabilizer 측정이 아니다.
+원래 circuit의 모든 instruction이 그대로 남고, 뒤에 이러한 annotation과
+gap observable용 가상 detector만 붙는 것을 실제 객체 비교로 검사했다.
+따라서 doublet은 비가환 stabilizer를 고치는 장치도, 이번 충돌의 원인도 아니다.
+기존 색상별 postselection과 matching 변환을 그대로 사용한다.
+
+검증 범위와 결과
+1. d1=3,5; d2=15,17,19,21,25의 기존 IC 배열 총 176개 위치:
+   각 위치의 hybrid 및 final stabilizer 코드 verify 통과, 비가환 쌍 모두 0개.
+2. 위의 대표 내부 위치 2개:
+   escape chunk flow 검증 통과, 연결된 IC→escape 무잡음 256샷씩에서
+   detector/observable flip 모두 0. doublet 포함 matching decoder 생성과
+   빈 syndrome 디코딩 통과.
+3. 앞선 검증 증거도 유효하다:
+   (d1,d2)=(3,15)의 12개 승자, (5,19)의 9개 승자에 대해 병렬 IC→선택
+   escape의 연결과 p=0.001 승자 오류 모델이 단일 연결 회로와 일치했다.
+   이는 고정 승자별 분기 검증이며, 새 무작위 선택 샘플러의 성능 측정은 아니다.
+4. 현재 IC의 Y-basis stabilizer proxy 기준 구조 검증이다.
+   새로운 T-state 충실도, 희귀 논리 오류율, 전체 비용 최적화 결과는 아니다.
+
+실행 기록
+./collab.sh check pytest --target tests/test_escape_patch_only_recheck.py
+6 passed in 41.95s (공통 검사 4개 + 이번 검사 2개).
+로그: .collab/checks/20261122-124035-517951/pytest/
+- patch_only_all_positions.json
+- internal_patch_doublet_recheck.json
+
+결론 정정
+내부 배치 자체나 doublet 때문에 stabilizer 충돌이 난다는 결론은 지지되지 않는다.
+이전에 만든 고정 격자 혼합 후보의 실패를 사용자 요청 범위의 실패로 보고한 것은
+부정확했다. 해당 escape 패치를 Gidney의 일관된 구성으로 배치한 경우 위 범위의
+stabilizer 충돌은 없다.

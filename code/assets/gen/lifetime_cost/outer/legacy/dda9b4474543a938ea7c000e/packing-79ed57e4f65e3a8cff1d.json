@@ -1,0 +1,351 @@
+{
+ "key": {
+  "d": 3
+ },
+ "kind": "packing",
+ "payload": {
+  "area_with_N": 1891,
+  "area_without_N": 1054,
+  "chain_scope": "evaluation chain (not an adopted bundle)",
+  "collisions": [],
+  "conditions": "common size / adjacency / fixed N_T ZZ of the production stream (unchanged)",
+  "cross_unit_gates": 0,
+  "cross_unit_mechanisms_zero": true,
+  "footprint_rule": "gate support over the whole schedule UNION noise support (idle-noise-only qubits occupy space)",
+  "lattice_with_N": {
+   "area": 1891,
+   "bbox": [
+    61,
+    61
+   ],
+   "family": "rectangular integer lattices",
+   "px": 31,
+   "py": 61
+  },
+  "lattice_without_N": {
+   "area": 1054,
+   "bbox": [
+    46,
+    47
+   ],
+   "family": "rectangular integer lattices",
+   "px": 31,
+   "py": 34
+  },
+  "n_units": 28,
+  "neighbour_vectors": [
+   [
+    31.0,
+    0.0
+   ],
+   [
+    0.0,
+    61.0
+   ],
+   [
+    31.0,
+    61.0
+   ],
+   [
+    31.0,
+    -61.0
+   ]
+  ],
+  "noise_only_positions": {
+   "c0_k0": 17,
+   "c0_k1": 17,
+   "c0_k2": 17,
+   "c0_k3": 17,
+   "c0_k4": 17,
+   "c0_k5": 17,
+   "c0_k6": 17,
+   "c1_k0": 1,
+   "c1_k1": 1,
+   "c1_k2": 1,
+   "c1_k3": 1,
+   "c1_k4": 1,
+   "c1_k5": 1,
+   "c1_k6": 1,
+   "c2_k0": 2,
+   "c2_k1": 2,
+   "c2_k2": 2,
+   "c2_k3": 2,
+   "c2_k4": 2,
+   "c2_k5": 2,
+   "c2_k6": 2,
+   "c3_k0": 3,
+   "c3_k1": 3,
+   "c3_k2": 3,
+   "c3_k3": 3,
+   "c3_k4": 3,
+   "c3_k5": 3,
+   "c3_k6": 3
+  },
+  "noise_support_outside_footprint": {
+   "c0_k0": 0,
+   "c1_k0": 0,
+   "c2_k0": 0,
+   "c3_k0": 0
+  },
+  "prefix_equal": true,
+  "projection_equal": true,
+  "r2_recomputed_equal": true,
+  "undeclared_padding": [],
+  "units": {
+   "c0_k0": {
+    "connection_ok": true,
+    "footprint_with_N": 954,
+    "footprint_without_N": 505,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c0_k1": {
+    "connection_ok": true,
+    "footprint_with_N": 954,
+    "footprint_without_N": 505,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c0_k2": {
+    "connection_ok": true,
+    "footprint_with_N": 954,
+    "footprint_without_N": 505,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c0_k3": {
+    "connection_ok": true,
+    "footprint_with_N": 954,
+    "footprint_without_N": 505,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c0_k4": {
+    "connection_ok": true,
+    "footprint_with_N": 954,
+    "footprint_without_N": 505,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c0_k5": {
+    "connection_ok": true,
+    "footprint_with_N": 954,
+    "footprint_without_N": 505,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c0_k6": {
+    "connection_ok": true,
+    "footprint_with_N": 954,
+    "footprint_without_N": 505,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c1_k0": {
+    "connection_ok": true,
+    "footprint_with_N": 1440,
+    "footprint_without_N": 991,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c1_k1": {
+    "connection_ok": true,
+    "footprint_with_N": 1440,
+    "footprint_without_N": 991,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c1_k2": {
+    "connection_ok": true,
+    "footprint_with_N": 1440,
+    "footprint_without_N": 991,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c1_k3": {
+    "connection_ok": true,
+    "footprint_with_N": 1440,
+    "footprint_without_N": 991,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c1_k4": {
+    "connection_ok": true,
+    "footprint_with_N": 1440,
+    "footprint_without_N": 991,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c1_k5": {
+    "connection_ok": true,
+    "footprint_with_N": 1440,
+    "footprint_without_N": 991,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c1_k6": {
+    "connection_ok": true,
+    "footprint_with_N": 1440,
+    "footprint_without_N": 991,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c2_k0": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c2_k1": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c2_k2": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c2_k3": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c2_k4": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c2_k5": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c2_k6": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c3_k0": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c3_k1": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c3_k2": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c3_k3": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c3_k4": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c3_k5": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   },
+   "c3_k6": {
+    "connection_ok": false,
+    "footprint_with_N": 1421,
+    "footprint_without_N": 972,
+    "prefix_equal_recomputed": true,
+    "prefix_equal_stored": true,
+    "r2_schedule_digest_equal": true,
+    "stream_ok": true
+   }
+  }
+ },
+ "payload_sha256": "36d54093a4bf8f40eb127a4d05b99df9fe288d55e3c9d05176842f8933c67275",
+ "source_fingerprint": "034a2cf2b53c32799a46a357c9a1fa5d741d0529180cba089cb881b51d16d963"
+}

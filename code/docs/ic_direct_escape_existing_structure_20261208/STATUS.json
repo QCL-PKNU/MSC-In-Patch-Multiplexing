@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-08",
+  "scientific_task_complete": false,
+  "IC_verified_sites": 141,
+  "retained_direct_sites": 39,
+  "missing_validated_direct_sites": 102,
+  "new_circuits_adopted": 0,
+  "cases": [
+    {
+      "case": "d3_D15",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 12,
+        "interior": 5
+      },
+      "total": 21,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 0
+      },
+      "retained_direct_total": 8,
+      "not_yet_validated": 13
+    },
+    {
+      "case": "d3_D19",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 16,
+        "interior": 13
+      },
+      "total": 33,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 2
+      },
+      "retained_direct_total": 6,
+      "not_yet_validated": 27
+    },
+    {
+      "case": "d3_D23",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 20,
+        "interior": 25
+      },
+      "total": 49,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 8,
+        "interior": 0
+      },
+      "retained_direct_total": 12,
+      "not_yet_validated": 37
+    },
+    {
+      "case": "d5_D15",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 1
+      },
+      "total": 9,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 0
+      },
+      "retained_direct_total": 4,
+      "not_yet_validated": 5
+    },
+    {
+      "case": "d5_D19",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 4
+      },
+      "total": 12,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 1
+      },
+      "retained_direct_total": 5,
+      "not_yet_validated": 7
+    },
+    {
+      "case": "d5_D23",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 8,
+        "interior": 5
+      },
+      "total": 17,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 0
+      },
+      "retained_direct_total": 4,
+      "not_yet_validated": 13
+    }
+  ],
+  "user_constraint": "기존 측정 구조 안에서만 수정",
+  "post_data_cat_verification": {
+    "authorized": false,
+    "implemented": false,
+    "proposal_status": "declined; historical proposal is superseded by this decision"
+  },
+  "physical_candidate_attempts": [
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/avoid_counterexample/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "variant": "avoid_counterexample",
+      "passed": false,
+      "stage": "measurement_layout",
+      "ticks": null,
+      "source_snapshot": "d77778a80cd45fc0a9c2b7730591408f9a769400ed6d12e149a15b1b7cf6d8ee",
+      "circuit_sha256": null,
+      "single_faults": null
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/logical_pairs_syndrome_root/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "variant": "logical_pairs_syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 32252,
+      "source_snapshot": "0295647dce53f7e339d47ab39fe9e3a8940b77168f4e135d60b0c5db40c7f551",
+      "circuit_sha256": "a7d88d1e0061d9ba97fdbed057e8caf3f646610b5235c9bf05db9d001ab9e8e0",
+      "single_faults": {
+        "terms": 116252,
+        "kept": 72810,
+        "misdecoded": 347,
+        "undetected": 0,
+        "opposite_observable_collisions": 13
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/reverse_bridges_syndrome_root/d3_D15_j0075/audit.json",
+      "case": "d3_D15_j0075",
+      "variant": "reverse_bridges_syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 12079,
+      "source_snapshot": "b0b93139302d5e10c9fbffd00172c6f79b24041e9e566d5b4e523766b9cabd84",
+      "circuit_sha256": "b9d986581382f3e41e4eaa22d62768409aaab26444fc4b67e9e53e347da8c0cf",
+      "single_faults": {
+        "terms": 41927,
+        "kept": 29380,
+        "misdecoded": 30,
+        "undetected": 0,
+        "opposite_observable_collisions": 33
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/reverse_bridges_syndrome_root/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "variant": "reverse_bridges_syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 38212,
+      "source_snapshot": "b0b93139302d5e10c9fbffd00172c6f79b24041e9e566d5b4e523766b9cabd84",
+      "circuit_sha256": "50778b577fd9ba56ed73f263e1be17541af35a2bc1e882f787a344a985a1c977",
+      "single_faults": {
+        "terms": 144637,
+        "kept": 84780,
+        "misdecoded": 198,
+        "undetected": 0,
+        "opposite_observable_collisions": 1
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/reverse_bridges_syndrome_root/d5_D15_j0280/audit.json",
+      "case": "d5_D15_j0280",
+      "variant": "reverse_bridges_syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 42154,
+      "source_snapshot": "b0b93139302d5e10c9fbffd00172c6f79b24041e9e566d5b4e523766b9cabd84",
+      "circuit_sha256": "601d884aa3cc05ca6f4a6ee76161eb3cce26ed81f730cf749e3a280ecc413628",
+      "single_faults": {
+        "terms": 138007,
+        "kept": 93985,
+        "misdecoded": 2221,
+        "undetected": 0,
+        "opposite_observable_collisions": 60
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/swap_d292_syndrome_root/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "variant": "swap_d292_syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 34657,
+      "source_snapshot": "0295647dce53f7e339d47ab39fe9e3a8940b77168f4e135d60b0c5db40c7f551",
+      "circuit_sha256": "abb672dfbf39dad1a7f6028e5d4ca5ba8d4988b4b2277f976e89317d21f9b70f",
+      "single_faults": {
+        "terms": 127393,
+        "kept": 79316,
+        "misdecoded": 292,
+        "undetected": 0,
+        "opposite_observable_collisions": 20
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/syndrome_root/d3_D15_j0075/audit.json",
+      "case": "d3_D15_j0075",
+      "variant": "syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 12079,
+      "source_snapshot": "7b59171b7136e9bbb28a948bdc420ad43a2ac06132682138987eeeb1d4146cad",
+      "circuit_sha256": "cadf13fca8aa048ae2471f74ba4d8ff40a6c1282d92edbd8a6af8b8ba4b065e6",
+      "single_faults": {
+        "terms": 41938,
+        "kept": 29372,
+        "misdecoded": 31,
+        "undetected": 0,
+        "opposite_observable_collisions": 35
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/syndrome_root/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "variant": "syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 38212,
+      "source_snapshot": "d77778a80cd45fc0a9c2b7730591408f9a769400ed6d12e149a15b1b7cf6d8ee",
+      "circuit_sha256": "3249e6884260a9130fe2d7844e75213b254504fabd015bc445e742dc55e8e7b1",
+      "single_faults": {
+        "terms": 144418,
+        "kept": 84658,
+        "misdecoded": 208,
+        "undetected": 0,
+        "opposite_observable_collisions": 1
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/syndrome_root/d5_D15_j0280/audit.json",
+      "case": "d5_D15_j0280",
+      "variant": "syndrome_root",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 42154,
+      "source_snapshot": "7b59171b7136e9bbb28a948bdc420ad43a2ac06132682138987eeeb1d4146cad",
+      "circuit_sha256": "f52a7206675fa34de77d42d13254437dd2a724c302028d4eb182411c1d128927",
+      "single_faults": {
+        "terms": 137895,
+        "kept": 93868,
+        "misdecoded": 2235,
+        "undetected": 0,
+        "opposite_observable_collisions": 59
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/syndrome_root_reverse/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "variant": "syndrome_root_reverse",
+      "passed": false,
+      "stage": "single_site_rejected",
+      "ticks": 38212,
+      "source_snapshot": "d77778a80cd45fc0a9c2b7730591408f9a769400ed6d12e149a15b1b7cf6d8ee",
+      "circuit_sha256": "bee9cf33a534da95b6885f38aae81f01085356dd3986015f9eb976094f8a2d89",
+      "single_faults": {
+        "terms": 144696,
+        "kept": 84868,
+        "misdecoded": 249,
+        "undetected": 0,
+        "opposite_observable_collisions": 1
+      }
+    }
+  ],
+  "nearby_cat_layout": {
+    "passed": false,
+    "failed_cases": [
+      "d3_D15_j0075",
+      "d5_D15_j0119",
+      "d5_D15_j0280"
+    ],
+    "check": "20261208-173453-208431",
+    "scope": "Finite heuristic layout search; not an impossibility proof"
+  },
+  "new_parallel_branches_verified": false,
+  "new_million_shots": false,
+  "acceptance_criterion": "misdecoded == undetected == opposite_observable_collisions == 0",
+  "scope": "Three canonical representatives; no new site, rotation or winner-branch acceptance"
+}

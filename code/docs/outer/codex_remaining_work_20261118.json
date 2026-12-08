@@ -1,0 +1,640 @@
+{
+  "request": "전체 padding, packing까지 작업 진행 해.",
+  "operator": "Codex solo",
+  "full_goal_complete": false,
+  "approval_pending": false,
+  "scope": "Prior approved production scope preserved. Three-ancilla primitives and up to4 sequential checks per site are authorized for diagnosis only, with fixed inputs/coordinates, distance>=15 and unchanged P2; no three-ancilla adoption.",
+  "strategy": "Bounded physical-check changes around validated d3 templates, with independent target reconstruction and unchanged exact acceptance checks. Restricted failure is not full-domain impossibility.",
+  "completed_checks": [
+    {
+      "check": "20261118-204028-994830",
+      "result": "6 passed in110.05s",
+      "scope": "Change budget vs exhaustive Boolean assignments; zero changes reproduces existing d3 candidate and exact static distance>=15."
+    },
+    {
+      "check": "20261118-204956-511556",
+      "result": "8 passed in3.96s",
+      "scope": "Budget reuse releases every older restriction; permanent necessary constraints remain; protected source checks."
+    },
+    {
+      "check": "20261118-205516-746045",
+      "result": "9 passed in5.03s",
+      "scope": "Pinned c1/c2/c3 prefix evidence, changed circuit/relation/pin/incomplete proof negatives and preservation."
+    },
+    {
+      "check": "20261118-204244-322476",
+      "result": "5 harness checks passed in858.37s; NO accepted physical candidate",
+      "scope": "Common d3c2N A budgets0/8 solver UNSAT unverified;24/64 timeout; not an impossibility certificate."
+    },
+    {
+      "check": "20261118-204204-757439",
+      "result": "5 passed in1065.53s",
+      "scope": "Actual c2 full program, fresh225 prefix, complete independent snapshots, approved post24 and independently audited resource count; same physical program digest as prior run. Full adoption remains false."
+    },
+    {
+      "check": "20261118-204206-416004",
+      "result": "5 passed in1047.04s",
+      "scope": "Actual c3 full program, fresh225 prefix, complete independent snapshots, approved post24 and independently audited resource count; same physical program digest as prior run. Full adoption remains false."
+    },
+    {
+      "check": "20261118-204242-183555",
+      "result": "5 harness checks passed in1130.06s; NO accepted physical candidate",
+      "scope": "d5 around d3 template: budget0 UNSAT unverified;8/24/64 timeout."
+    },
+    {
+      "check": "20261118-205800-375643",
+      "result": "5 harness checks passed in685.46s; NO accepted physical candidate",
+      "scope": "d5 native rejected distance3 template:4 UNSAT unverified;16 gives two SAT incumbents, three new necessary full-X-span cuts, then timeout;48 timeout. Known distance3 error explicitly cut; final full-span34/distance258 constraints preserved."
+    },
+    {
+      "check": "20261118-210002-241163",
+      "result": "6 passed in138.08s",
+      "scope": "c3 complete signed body before/after terminal,17838 data and8224 measurement mechanisms,8626 relations,0 mismatches,wrong-qubit/record negatives."
+    },
+    {
+      "check": "20261118-210039-267393",
+      "result": "6 passed in140.54s",
+      "scope": "c2 fresh body capture: complete signed body,18158 data and8384 measurement mechanisms,8774 relations,0 mismatches."
+    },
+    {
+      "check": "20261118-210039-842562",
+      "result": "5 passed in258.61s",
+      "scope": "c2 actual input/global record/complete signed body/output bridge, declared P2 correspondence and negatives."
+    },
+    {
+      "check": "20261118-210548-102604",
+      "result": "7 passed in3.55s",
+      "scope": "Output suffix bound to actual split_end; missing/wrong H2,extra measurement and reset-data negatives plus preservation."
+    },
+    {
+      "check": "20261118-210629-513645",
+      "result": "10 passed in41.13s",
+      "scope": "Corrected suffix on actual c1/c2/c3 frames, all453 terminal rows per correction, protected files."
+    },
+    {
+      "check": "20261118-210629-979776",
+      "result": "5 passed in262.98s",
+      "scope": "c3 complete actual input/global record/body/output bridge after suffix fix. No physical program change; declared P2 correspondence and all negatives pass."
+    },
+    {
+      "check": "20261118-211529-331512",
+      "result": "5 harness checks passed in998.68s; NO accepted physical candidate",
+      "scope": "Approved capacity2 native d5 continuation; budget16 adds necessary full-span cuts then timeout;48 timeout."
+    },
+    {
+      "check": "20261118-211529-763605",
+      "result": "5 harness checks passed in542.10s; NO accepted physical candidate",
+      "scope": "Common d3 Z-only template, free X;8 solver UNSAT unverified,24 timeout."
+    },
+    {
+      "check": "20261118-211940-817513",
+      "result": "7 passed in1.84s",
+      "scope": "Streaming atom verifier with noise/feedback/record/inversion/coordinates/timing/ownership negative cases."
+    },
+    {
+      "check": "20261118-212916-167914",
+      "result": "19 passed in37.54s",
+      "scope": "Layer-streaming packing vs original outputs, all generic packing/projection regressions and protected-source checks."
+    },
+    {
+      "check": "20261118-211751-980523",
+      "result": "6 passed in1152.15s",
+      "scope": "Full c0/c1 noiseless circuits exactly match prior complete-program hashes; initial coordinate copy needs final body-audit map for packing."
+    },
+    {
+      "check": "20261118-211753-537308",
+      "result": "6 passed in1297.17s",
+      "scope": "Full c2/c3 noiseless circuits exactly match prior complete-program hashes; same final-map binding required."
+    },
+    {
+      "check": "20261118-212748-994949",
+      "result": "5 harness checks passed in873.91s; NO accepted physical candidate",
+      "scope": "Capacity3 d5 proposal budgets16/64 timeout, no physical change adopted."
+    },
+    {
+      "check": "20261118-212751-285599",
+      "result": "5 harness checks passed in575.76s; NO accepted physical candidate",
+      "scope": "Capacity3 common d3 proposal16 solver UNSAT unverified,64 timeout; no physical change adopted."
+    },
+    {
+      "check": "20261118-213942-956698",
+      "result": "20 passed in40.07s",
+      "scope": "Output Pauli and affine-record frame transport, exhaustive bit assignments, cross-unit/sign/missing-record/wrong-qubit negatives, full generic regression and protected files."
+    },
+    {
+      "check": "20261118-212400-350370",
+      "result": "6 passed in1171.94s",
+      "scope": "c0/c1 complete circuits with unchanged frozen IC/Escape channels; noiseless projections equal pinned complete-program digests."
+    },
+    {
+      "check": "20261118-212401-664355",
+      "result": "6 passed in1250.71s",
+      "scope": "c2/c3 complete circuits with unchanged frozen IC/Escape channels; noiseless projections equal pinned complete-program digests."
+    },
+    {
+      "check": "20261118-213525-776359",
+      "result": "5 passed in791.28s",
+      "scope": "Entire c0/c2 noiseless programs:39726783 atoms,5887475 measurements,5867382 detectors;4746 qubits,26828 layers,52x52 exact minimum rectangular reservation pitch; activation K77860354 including2047400 tail; collision and cross-unit CX negatives rejected. Individual programs only, no common layout/adoption claim."
+    },
+    {
+      "check": "20261118-214219-418327",
+      "result": "5 harness checks passed in261.86s; NO accepted physical candidate",
+      "scope": "Common d3 with additional direct-hit and direct-syndrome restrictions: solver UNSAT unverified; not full-domain impossibility."
+    },
+    {
+      "check": "20261118-214220-501802",
+      "result": "5 harness checks passed in750.15s; NO accepted physical candidate",
+      "scope": "Capacity2 syndrome-first d5: five SAT incumbents,2 additional projection constraints and28 full-X-span constraints, then timeout. Final64 full-span/258 distance cuts retained; not an impossibility certificate."
+    },
+    {
+      "check": "20261118-214840-365758",
+      "result": "5 harness checks passed in235.90s; NO accepted physical candidate",
+      "scope": "Common d3 direct full-span hits only: solver UNSAT unverified, not full-domain impossibility; distance stabilizer alternatives unrestricted."
+    },
+    {
+      "check": "20261118-215337-613518",
+      "result": "5 harness checks passed in444.33s; NO accepted physical candidate",
+      "scope": "Common d3 span-alternative budgets0/2/8 solver UNSAT unverified;24 yields one SAT incumbent and4 new universal full-span cuts, then timeout. Final62 full-span/2057 distance cuts."
+    },
+    {
+      "check": "20261118-215523-083948",
+      "result": "5 harness checks passed in690.85s; NO accepted physical candidate",
+      "scope": "d5 span-alternative budgets0/2/8/24 timeout;64 full-span/258 distance cuts retained."
+    },
+    {
+      "check": "20261118-214504-410951",
+      "result": "7 passed in1548.58s",
+      "scope": "All four full noisy d3 programs:79682576 atoms,11767951 measurements,11727820 detectors,12 exact output-frame pullbacks,9480 qubits,26832 layers;52x52 minimum reserved rectangular lattice,activation K155307542 including4189145 tail;cross-unit/collision negatives and preservation pass. Scope remains individual k0 programs, no full production acceptance."
+    },
+    {
+      "check": "20261118-221355-943896",
+      "result": "17 passed in257.63s",
+      "scope": "All28 real d3 retry prefixes k0..6: source-k0 gate/noise/record equality, full-success reset dominance, no neighbour-data resets, no failed internal record use after success, no mixed prefix operations, unchanged geometry and failed-prefix mutation negatives; protected files pass. Complete retry merge/output and legacy guard integration still separate."
+    }
+  ],
+  "running_checks": {},
+  "next": [
+    "Common d3 geometry and accepted d5 seam with distance>=15 and unchanged P2; no three-ancilla/capacity4 adoption. Timeouts are unresolved, not impossibility proofs.",
+    "All32 final side/cell signed instruments using an accepted common layout; individual d3 k0..6 full circuit packing has completed.",
+    "Complete runtime noise-policy, decoder, injection, production/packing final judges and final resource/comparison acceptance records."
+  ],
+  "failed_checks": [
+    {
+      "check": "20261118-210003-635788",
+      "result": "1 failed,4 passed in253.92s",
+      "cause": "Output verifier assumed final layer was H2 even when BA false; c3 correctly ends after post-round measurement. Earlier actual-input signed composition and all declared responses passed before this failure. Fixed verifier to use exact split_end suffix and reject unexpected suffix operations."
+    },
+    {
+      "check": "20261118-213009-722181",
+      "result": "1 failed,4 passed in52.51s",
+      "cause": "Full extraction used initial Production.q2i copy, missing87 later merge ancilla coordinates for c0. Final geometry now comes from prior complete body audit, bound to identical whole-program digest; original partial entries must agree and coverage must be exact."
+    },
+    {
+      "check": "20261118-215921-244875",
+      "result": "4 failed,6 passed in26.89s",
+      "cause": "Literal first-touch reset rule fails for all four real prefixes because frozen idle DEPOLARIZE1 touches uninitialized/unused master sites."
+    },
+    {
+      "check": "20261118-220106-050569",
+      "result": "1 failed,4 passed in24.69s",
+      "cause": "Same literal-rule failure, now recording exact first gates/reset locations."
+    },
+    {
+      "check": "20261118-220508-710615",
+      "result": "1 failed,13 passed in73.51s",
+      "cause": "c0 full noisy reset-dominance proof and unit negatives pass, but live prefix vs serialized artifact strict equality differs in rounded detector coordinates."
+    },
+    {
+      "check": "20261118-220741-487902",
+      "result": "1 failed,4 passed in71.20s",
+      "cause": "First difference isolated to DETECTOR coordinate15/7 vs stored2.14286;175-layer prefix gate/record counts match. Current test keeps all non-annotation arguments exact and checks canonical detector text."
+    },
+    {
+      "check": "20261118-221026-313658",
+      "result": "4 failed,13 passed in146.56s",
+      "cause": "All four full-success reset-dominance proofs and exact physical/noise/record prefix replays passed. Newly added retry test wrongly expected data resets at native-neighbour startup; native memory takes existing data state, resets only check ancillas. Corrected test requires NO neighbour-data reset throughout every retry prefix; physical circuit unchanged."
+    },
+    {
+      "check": "20261118-223940-639606",
+      "result": "1 failed,22 passed in1.89s",
+      "cause": "new correlated-noise fixture passed a third argument to two-argument sfc_op; corrected to parser construction, no physical source changed"
+    },
+    {
+      "check": "20261118-231040-146923",
+      "result": "1 failed,10 passed in1.66s",
+      "cause": "Compiler flattened source before checking trailing SHIFT_COORDS, concealing unsupported annotation. Fixed by requiring flat shift-free source while iterating original instructions. Rechecked controls and actual c0 in231139-248493."
+    },
+    {
+      "check": "20261118-232351-590868",
+      "result": "1 failed,4 passed in27.16s",
+      "cause": "common capacity4 diagnostic chose a cut-only checkpoint with no SAT incumbent; fixed by separately binding the prior concrete-incumbent file and latest cut seed."
+    },
+    {
+      "check": "20261118-232640-706595",
+      "result": "1 failed,6 passed in107.27s",
+      "cause": "new exhaustive fixture omitted old JointModel.z_columns; known real candidate and preservation passed. Fixture repaired and exhaustive test passed in232758-258831."
+    },
+    {
+      "check": "20261118-234437-058209",
+      "result": "interrupted after preserved d5 capacity2 diagnosis and capacity4 Z1282 distance1 rejection",
+      "cause": "Remaining identical candidate checks transferred to faster exact fixed-candidate verifier after its successful original-judgement controls; no evidence overwritten or adoption."
+    },
+    {
+      "check": "20261119-001125-230354",
+      "result": "1 failed,8 passed",
+      "reason": "Explicit full freeze suite reached existing unfinished external projection/padding ledgers; preservation and enumeration passed. No acceptance weakened."
+    },
+    {
+      "check": "20261119-001959-929572",
+      "result": "1 failed,5 passed",
+      "reason": "New mutation-control fixture assumed every fixed X row has a measurement coordinate; some have None. Fixture repaired to use the existing empty-centre convention; rerun pending.",
+      "resolution": "Repaired fixture and all real mutation controls pass in20261119-002212-611533."
+    },
+    {
+      "check": "20261119-003827-271093",
+      "result": "1 failed,4 passed in31.46s",
+      "reason": "Independent diagnostic fixture incorrectly treated intermediate SAT selections as already passing exact Z algebra; first selection correctly failed the old algebra assertion.",
+      "resolution": "Fixture now records exact R_a/R_b/independent-algebra rejection before attempting localization; all3 intermediate candidates rejected independently,5 harness tests passed in31.66s in20261119-003952-975351."
+    }
+  ],
+  "status": "Internal d3/d5 preserved. All28 individual d3 complete noisy retry programs (4 corners x k0..6), padding reservations, exact packing and output corrections verified. Common d3/d5 physical layouts and final32-case/runtime acceptance remain unresolved.",
+  "current_request": "미완료 된거 제대로 진행해 끝까지. Padding, packing 다.",
+  "new_verification": [
+    {
+      "check": "20261118-224006-906964",
+      "result": "23 passed in1.82s",
+      "scope": "complete retry guard, reset dominance, physical assembler AST preservation, R0"
+    },
+    {
+      "check": "20261118-224608-878837",
+      "result": "15 passed in1.88s",
+      "scope": "exact affine time/record/input-sign/output-frame transport and mutation negatives"
+    },
+    {
+      "check": "20261118-224011-462943",
+      "result": "5 passed in1018.53s",
+      "scope": "c0 complete k1 prefix/merge/post/logical instrument and full restart guard"
+    },
+    {
+      "check": "20261118-224156-776416",
+      "result": "5 passed in1071.05s",
+      "scope": "c1 complete k1"
+    },
+    {
+      "check": "20261118-224157-213235",
+      "result": "5 passed in1115.89s",
+      "scope": "c2 complete k1"
+    },
+    {
+      "check": "20261118-224157-163741",
+      "result": "5 passed in1092.08s",
+      "scope": "c3 complete k1"
+    },
+    {
+      "check": "20261118-225730-922117",
+      "result": "5 passed in2.37s",
+      "scope": "c0 exact signed input/body/output frame transport"
+    },
+    {
+      "check": "20261118-230238-217337",
+      "result": "8 passed in5.07s",
+      "scope": "c1/c2/c3 exact signed input/body/output frame transport and preservation"
+    },
+    {
+      "check": "20261118-230316-426142",
+      "result": "18 passed in3.63s",
+      "scope": "public post entry dispatches retries to full reset-dominance guard; k0 preserved"
+    },
+    {
+      "check": "20261118-230130-719211",
+      "result": "5 passed in149.37s",
+      "scope": "c0 native state/clock and two-round continuation k0..6; composed full noisy k1 exactly matches independent full assembly digest"
+    },
+    {
+      "check": "20261118-224118-608434",
+      "result": "5 harness checks passed in802.44s",
+      "scope": "common A timeout; NO candidate"
+    },
+    {
+      "check": "20261118-224117-827964",
+      "result": "5 harness checks passed in1310.12s",
+      "scope": "d5 four SAT incumbents, fullspan64->87; timeout, NO candidate"
+    },
+    {
+      "check": "20261118-224940-898928",
+      "result": "5 harness checks passed in379.23s",
+      "scope": "common B template budgets0/8/96 UNSAT-unverified,32 timeout; NO candidate"
+    },
+    {
+      "check": "20261118-225708-446030",
+      "result": "5 harness checks passed in229.88s",
+      "scope": "common B template budgets192/384 UNSAT-unverified; NO candidate"
+    },
+    {
+      "check": "20261118-225606-552818",
+      "result": "5 harness checks passed in377.80s",
+      "scope": "d5 all-local-X completion independently fails for four incumbents by ranks3/1/3/2; exported88 fullspan cuts; NO candidate"
+    },
+    {
+      "check": "20261118-230242-293183",
+      "result": "5 passed in151.16s",
+      "scope": "c1 full noisy k1 composition equals independent assembly; exact native continuation k0..6"
+    },
+    {
+      "check": "20261118-230243-226768",
+      "result": "5 passed in151.58s",
+      "scope": "c2 full noisy k1 composition equals independent assembly; exact native continuation k0..6"
+    },
+    {
+      "check": "20261118-230243-751038",
+      "result": "5 passed in149.40s",
+      "scope": "c3 full noisy k1 composition equals independent assembly; exact native continuation k0..6"
+    },
+    {
+      "check": "20261118-224741-903686",
+      "result": "6 passed in1226.18s",
+      "scope": "All28 actual retry prefixes packed with complete-program reservations and exact operation/noise/record projection; suffix projection remains separate"
+    },
+    {
+      "check": "20261118-230535-864932",
+      "result": "20 passed in35.14s",
+      "scope": "Optimized minimum lattice against unchanged brute-force and projection regressions, R0 and preservation"
+    },
+    {
+      "check": "20261118-230606-077284",
+      "result": "6 passed in433.93s",
+      "scope": "All28 retry-prefix packing repeated after optimization: exact same packed hash 9acd4fbb03c8c6c9d195f3a96ba68d811f3adc91ec0031d019b8d9b7602f1818"
+    },
+    {
+      "check": "20261118-230742-690090",
+      "result": "6 passed in105.09s",
+      "scope": "All-local-X completion accelerator preserves original acceptance AST and recovers known exact distance>=15 candidate"
+    },
+    {
+      "check": "20261118-231139-248493",
+      "result": "12 passed in149.34s",
+      "scope": "Composer rejects trailing SHIFT_COORDS before flattening; mutation controls and c0 actual composition repeated"
+    },
+    {
+      "check": "20261118-231637-164322",
+      "result": "8 passed in73.37s",
+      "scope": "All4 cases x4 neighbours x42 six-layer cycles: exact native state, pending operations, records and normalized clocks; pending-buffer mutation rejected"
+    },
+    {
+      "check": "20261118-231240-232437",
+      "result": "5 diagnostic harness checks passed in27.27s",
+      "scope": "Common d3 fixed-Z candidate at capacity3 has local-X rank deficit2; NO accepted candidate"
+    },
+    {
+      "check": "20261118-231242-013934",
+      "result": "5 diagnostic harness checks passed in32.03s",
+      "scope": "Four d5 fixed-Z candidates at capacity3 still have local-X span obstructions; NO accepted candidate"
+    },
+    {
+      "check": "20261118-231815-971657",
+      "result": "5 diagnostic harness checks passed in32.43s",
+      "scope": "User-authorized capacity4 diagnostic: four fixed-Z d5 candidates still have rank deficits1/3/1/1; NO accepted candidate or adoption"
+    },
+    {
+      "check": "20261118-231818-602443",
+      "result": "5 diagnostic harness checks passed in27.34s",
+      "scope": "User-authorized capacity4 diagnostic: common d3 fixed-Z candidate retains rank deficit2; NO accepted candidate or adoption"
+    },
+    {
+      "check": "20261118-232758-258831",
+      "result": "5 passed in2.54s",
+      "scope": "1024 witness/selection combinations: grouped closure equals original constraints and independent exhaustive GF(2) span"
+    },
+    {
+      "check": "20261118-230959-585720",
+      "result": "6 passed in1322.99s",
+      "scope": "Four complete noisy k1 programs:79932580 exact atoms,11793263 records,11753132 detectors,12 output corrections,9480 qubits,26874 layers,52x52 minimum declared rectangular lattice;activation K155468150;negative controls and preservation pass. Individual cases only."
+    },
+    {
+      "check": "20261118-232443-900460",
+      "result": "5 diagnostic harness checks passed in441.89s",
+      "scope": "Authorized capacity4 common repair:0/4 changes UNSAT-unverified,16/64 timeout; no accepted physical candidate or adoption"
+    },
+    {
+      "check": "20261118-232927-111535",
+      "result": "7 passed in121.25s",
+      "scope": "Grouped closure with8 explicit constraints recovers original X32/Z15 candidate;columns6676->5546;preservation passes"
+    },
+    {
+      "check": "20261118-233021-052615",
+      "result": "8 passed in4.39s",
+      "scope": "4096 witness/selection cases, including dependent/empty input-X groups and different PN supports with same syndrome;matches old encoding and independent exhaustive span"
+    },
+    {
+      "check": "20261118-231050-612608",
+      "result": "5 diagnostic harness checks passed in1372.79s",
+      "scope": "Capacity2 full-local completion search:7 SAT incumbents, fullspan88->99, then timeout. NO accepted physical candidate; 8th solver result unresolved."
+    },
+    {
+      "check": "20261118-232352-604406",
+      "result": "5 diagnostic harness checks passed in750.19s",
+      "scope": "Authorized capacity4 d5 Z repair budgets0/4/16/64 all timed out; no accepted candidate or adoption. Fixed-Z all-local-X impossibility for those concrete incumbents is separately evidenced."
+    },
+    {
+      "check": "20261118-233338-270980",
+      "result": "10 passed in6.58s",
+      "scope": "Sparse cached grouped incidence preserves4096 exhaustive equivalence cases, original acceptance-code AST, and protected files"
+    },
+    {
+      "check": "20261118-231743-717896",
+      "result": "5 passed in1384.03s",
+      "scope": "c0 maximum k6 whole program, fresh complete prefix, exact logical instrument, reset dominance and public post dispatch"
+    },
+    {
+      "check": "20261118-231746-947976",
+      "result": "5 passed in1448.23s",
+      "scope": "c1 maximum k6 whole program including approved32-layer2:2 post"
+    },
+    {
+      "check": "20261118-234250-280689",
+      "result": "6 passed in2.87s",
+      "scope": "c0/c1 k6 exact signed prefix/body/output transport with fresh prefix certificates"
+    },
+    {
+      "check": "20261118-234251-346696",
+      "result": "5 passed in149.29s",
+      "scope": "c0 full noisy k6 composer exactly equals independently assembled full program"
+    },
+    {
+      "check": "20261118-234251-894121",
+      "result": "5 passed in152.54s",
+      "scope": "c1 full noisy k6 composer exactly equals independently assembled full program"
+    },
+    {
+      "check": "20261118-233136-901442",
+      "result": "5 diagnostic harness checks passed in480.58s",
+      "scope": "Capacity2 d5 local repair radii2/4/8 (509/1291/6461 mutable Z checks) all solver UNSAT-unverified; not full-family impossibility"
+    },
+    {
+      "check": "20261118-234146-107560",
+      "result": "6 diagnostic harness checks passed in58.17s",
+      "scope": "Same two-ancilla geometry: omitted PN-only stabilizer products do not hit current obstruction in d5/common at either capacity2 or4; no physical domain/circuit change"
+    },
+    {
+      "check": "20261118-234721-694890",
+      "result": "5 diagnostic harness checks passed in39.21s",
+      "scope": "24 constructive capacity2 existing-Z additions: initial rank deficit2 reduced to1 for3 choices, but no complete local generator set; no accepted candidate"
+    },
+    {
+      "check": "20261118-234945-192883",
+      "result": "5 diagnostic harness checks passed in33.07s",
+      "scope": "Resumed four verified depth2 rank-deficit1 states; no new unseen extension in restricted same-data flux-closure strategy; no accepted candidate"
+    },
+    {
+      "check": "20261118-233657-958558",
+      "result": "5 diagnostic harness checks passed in1050.13s",
+      "scope": "Grouped capacity2 d5 restricted continuation:4 SAT incumbents;fullspan99->103;final solver timeout;no accepted candidate"
+    },
+    {
+      "check": "20261118-235334-934716",
+      "result": "5 diagnostic harness checks passed in198.42s",
+      "scope": "Pinned capacity4 local d5 Z1282 completion independently reconstructed but REJECTED exact Z distance1 at[0.5,-1.5]. Overall search status unresolved is not a per-candidate timeout."
+    },
+    {
+      "check": "20261118-235704-427424",
+      "result": "7 passed in60.87s",
+      "scope": "Direct fixed-candidate verification reproduces d3 X32/Z15, rejects missing X check, reproduces capacity4 d5 Z1, and preserves protected files"
+    },
+    {
+      "check": "20261118-234555-210782",
+      "result": "5 diagnostic harness checks passed in687.06s",
+      "scope": "Full declared capacity2 D4 domain with only necessary constraints: initial solver timeout; no accepted candidate, no impossibility proof"
+    },
+    {
+      "check": "20261118-235933-826500",
+      "result": "6 diagnostic harness checks passed in76.84s",
+      "scope": "Same-Z-flux diagnosis completed with original exact fixed verifier: d5 capacity2 12 trials no completion;capacity4 11 local completions ALL rejected exact Zdistance1;common capacity2 14 andcapacity4 11 trials no local completion. No adoption."
+    },
+    {
+      "check": "20261119-001248-477178",
+      "result": "10 passed in5.31s",
+      "scope": "1020 three-ancilla signed instruments; two independent complete flow paths, both zero auxiliaries, exhaustive small geometry enumeration including empty relay supports, gate/sign/record negatives, preservation"
+    },
+    {
+      "check": "20261119-001312-257315",
+      "result": "7 passed in63.03s",
+      "scope": "known d3 X32/Z15 preserved; real d5 capacity4 local completion rejected Z1; common d3 capacity2/4 rank deficits4/2"
+    },
+    {
+      "check": "20261119-001349-864970",
+      "result": "5 diagnostic harness checks passed in58.30s",
+      "scope": "15 distinct recent d5 fixed-Z selections x capacities2/4: six local completions, all exact Z1 orZ2 rejected; no adoption"
+    },
+    {
+      "check": "20261119-001614-496005",
+      "result": "5 diagnostic harness checks passed in90.63s",
+      "scope": "499 single existing-Z removals:181 failR_a,314 retain original short error,4 remove it but remain X-rank deficient; no accepted candidate"
+    },
+    {
+      "check": "20261119-001844-254917",
+      "result": "5 diagnostic harness checks passed in176.70s",
+      "scope": "106 existing-Z replacements:69 local completions all rejected exact Zdistance1(40) or2(29); no adoption"
+    },
+    {
+      "check": "20261119-002212-611533",
+      "result": "8 passed in352.18s",
+      "scope": "three-ancilla joint search preserves known d3 X32/Z15, rejects actual d5 Z1; real primitive/centre/group mutation controls and preservation pass"
+    },
+    {
+      "check": "20261119-002821-115334",
+      "result": "5 diagnostic harness checks passed in525.46s",
+      "scope": "Three-ancilla joint diagnosis:12493 primitives,14652 X rows; Z budget4 timeout;16 gives3 intermediate SAT states and18 projection constraints; no accepted candidate"
+    },
+    {
+      "check": "20261119-003952-975351",
+      "result": "5 passed in31.66s",
+      "scope": "Independent reconstruction rejects all3 joint intermediate states for exact input-check preservation/R_b failures; no candidate acceptance"
+    },
+    {
+      "check": "20261119-004117-894978",
+      "result": "5 diagnostic harness checks passed in482.55s",
+      "scope": "Exact-domain continuation retains18 projections;2 SAT states add10 projection constraints, then solver timeout; no accepted candidate"
+    },
+    {
+      "check": "20261119-005150-334712",
+      "result": "7 passed in324.02s",
+      "scope": "Early exact Z algebra and full local completion preserve d3 X32/Z15 and reject actual d5 Z1 on first SAT candidate without projection iterations; preservation passes"
+    },
+    {
+      "check": "20261119-005150-843129",
+      "result": "5 diagnostic harness checks passed in368.46s",
+      "scope": "Current joint code retains28 projection/17 full-span/4 distance constraints and independently adds1 R_b witness; initial solver timeout60s; no accepted candidate or adoption"
+    }
+  ],
+  "latest_implementation": {
+    "retry_assembler": "code/src/cultiv/_outer/_four_d4_retry.py",
+    "guard": "code/src/cultiv/_outer/_four_d4_retry_guard.py",
+    "transport": "code/src/cultiv/_outer/_four_d4_retry_transport.py",
+    "default_post_dispatch_updated": true,
+    "adoption": "full reset-dominance guard integrated; four individual k1 prefix/instrument/signed-output verified; overall production acceptance remains false",
+    "internal_d3_d5_padding_packing": "previously completed and preserved",
+    "overall_complete": false,
+    "native_cycle": "All4 x4 neighbours x42 cycles exact state, pending buffer and emission proof passed",
+    "maximum_retry_checks": "Independent c0/c1 k6 whole program, signed input/output frames and full noisy composition all passed",
+    "three_ancilla_diagnostic": {
+      "record": "d5_three_ancilla_diagnostic_result_20261119.json",
+      "primitive_verified": true,
+      "accepted_external_design": false,
+      "adoption_authorized": false
+    }
+  },
+  "diagnostic_authorization": {
+    "user_answer": "최대 4회 진단만 허용",
+    "maximum_sequential_checks_per_site": 4,
+    "ancillas_per_D4_primitive": 2,
+    "adoption_authorized": false,
+    "record": "d4_capacity4_diagnostic_authorization_20261118.json"
+  },
+  "evidence_bundle": "d4_retry_family_evidence_20261118.json",
+  "three_ancilla_diagnostic_authorization": {
+    "user_answer": "보조 3개 진단만 허용 (추천)",
+    "adoption_authorized": false,
+    "proposal": "d5_three_ancilla_diagnostic_proposal_20261119.json"
+  },
+  "latest_three_ancilla_diagnostic": "d5_three_ancilla_diagnostic_result_20261119.json",
+  "latest_external_implementation": "codex_external_implementation_20261119.json",
+  "remaining": [
+    "Common d3 geometry and accepted d5 seam with distance>=15 and unchanged P2; no three-ancilla/capacity4 adoption. Timeouts are unresolved, not impossibility proofs.",
+    "All32 final side/cell signed instruments using an accepted common layout; individual d3 k0..6 full circuit packing has completed.",
+    "Complete runtime noise-policy, decoder, injection, production/packing final judges and final resource/comparison acceptance records."
+  ],
+  "all28_complete_retry_packing": {
+    "check": "20261119-022150-489982",
+    "path": ".collab/checks/20261119-022150-489982/pytest-outer-diagnostic/all28_complete_retry_packing_coverage.json",
+    "sha256": "8f1503dfc19b6094535361d3c3425e74553c939b03b3aaff3c5f1e3851ef0714",
+    "complete_program_types": 28,
+    "packing_batches": 7,
+    "verified_operation_atoms": 563028116,
+    "verified_measurement_records": 82907209,
+    "verified_output_corrections": 84,
+    "pitch": [
+      52,
+      52
+    ],
+    "scope": "individual d3 candidate circuits only",
+    "production_acceptance": false
+  },
+  "pending_physical_design_decision": {
+    "status": "approved_diagnosis_implemented",
+    "user_answer": "1. 보조 3개 Z 검사 진단까지 확장 (추천)",
+    "scope": "three-ancilla Z candidate diagnosis; same coordinates, internal IC, capacity <=4, distance >=15 and P2",
+    "adoption_authorized": false
+  },
+  "three_ancilla_Z_user_approval": {
+    "status": "approved_diagnosis_implemented",
+    "user_answer": "1. 보조 3개 Z 검사 진단까지 확장 (추천)",
+    "scope": "three-ancilla Z candidate diagnosis; same coordinates, internal IC, capacity <=4, distance >=15 and P2",
+    "adoption_authorized": false
+  },
+  "three_ancilla_Z_diagnosis": {
+    "report": "code/docs/outer/three_ancilla_Z_diagnostic_result_20261119.json",
+    "status": "implemented_and_bounded_diagnosis_finished",
+    "running": [],
+    "adoption_authorized": false
+  }
+}

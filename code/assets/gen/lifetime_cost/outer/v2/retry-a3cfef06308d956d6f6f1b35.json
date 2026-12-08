@@ -1,0 +1,411 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "c": 2,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "d": 5
+ },
+ "kind": "retry",
+ "kind_fp": "fd804593a070d0ccd1cad836b339f2d334d47d75996e8ff45e602c15b2766c70",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "attempt_layers": 97,
+  "ok": false,
+  "open_items": [
+   "\u03a61-\u03a66 / \u03a8 on the actual windows: separate phi records (R6)"
+  ],
+  "phi_proof_status": "not_proved: one-direction draft (code/docs/outer/phi_lemma.md); premise P6 unverified; review pending",
+  "restart_negative": {
+   "note": null,
+   "rejected": true
+  },
+  "streams": {
+   "0": {
+    "attempt_layers": 97,
+    "declared_unmapped": [],
+    "detector_count_expected": 39832,
+    "detector_count_ok": false,
+    "determinism": {
+     "deterministic": false,
+     "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(241, 251), filter_coords=['D11913', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+     "n_detectors": 39798
+    },
+    "k": 0,
+    "k0_annotations_equal_production": false,
+    "k0_equals_production": false,
+    "k0_layers_equal_production": false,
+    "layers": 575,
+    "merge_wait": 0,
+    "mixed_before_B_if": 51,
+    "n_annotations_new": 39798,
+    "n_annotations_old": 39832,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": false,
+    "nt_period_breaks": [
+     99,
+     105,
+     112,
+     113,
+     118
+    ],
+    "nt_periodic_before_B_if": false,
+    "ok": false,
+    "phase_at_B_prep": 1,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": false,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": false,
+     "P4_same_round_operations": false,
+     "P5_no_coupling_before_B_if": false
+    },
+    "record_map": {
+     "delta_nt_rounds": 0,
+     "n_failed_block_records": 0,
+     "nt_rounds_new": 93,
+     "nt_rounds_old": 93
+    },
+    "restart_rule": {
+     "n_qubits": 168,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 34,
+    "wait_layers_failed_attempts": 0
+   },
+   "1": {
+    "attempt_layers": 97,
+    "declared_unmapped": [],
+    "detector_count_expected": 43640,
+    "detector_count_ok": false,
+    "determinism": {
+     "deterministic": false,
+     "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(342, 352), filter_coords=['D11689', 'D11714', 'D11939', ])\nor the command line API like this:\n    stim diagram ",
+     "n_detectors": 39798
+    },
+    "k": 1,
+    "layers": 672,
+    "merge_wait": 0,
+    "mixed_before_B_if": 51,
+    "n_annotations_new": 39798,
+    "n_annotations_old": 39832,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": false,
+    "nt_period_breaks": [
+     99,
+     105,
+     112,
+     113,
+     118
+    ],
+    "nt_periodic_before_B_if": false,
+    "ok": false,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": false,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": false,
+     "P4_same_round_operations": false,
+     "P5_no_coupling_before_B_if": false
+    },
+    "record_map": {
+     "delta_nt_rounds": 17,
+     "n_failed_block_records": 372,
+     "nt_rounds_new": 110,
+     "nt_rounds_old": 93
+    },
+    "restart_rule": {
+     "n_qubits": 168,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 35,
+    "wait_layers_failed_attempts": 97
+   },
+   "2": {
+    "attempt_layers": 97,
+    "declared_unmapped": [],
+    "detector_count_expected": 47224,
+    "detector_count_ok": false,
+    "determinism": {
+     "deterministic": false,
+     "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(439, 449), filter_coords=['D11689', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+     "n_detectors": 39798
+    },
+    "k": 2,
+    "layers": 769,
+    "merge_wait": 0,
+    "mixed_before_B_if": 51,
+    "n_annotations_new": 39798,
+    "n_annotations_old": 39832,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": false,
+    "nt_period_breaks": [
+     99,
+     105,
+     112,
+     113,
+     118
+    ],
+    "nt_periodic_before_B_if": false,
+    "ok": false,
+    "phase_at_B_prep": 3,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": false,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": false,
+     "P4_same_round_operations": false,
+     "P5_no_coupling_before_B_if": false
+    },
+    "record_map": {
+     "delta_nt_rounds": 33,
+     "n_failed_block_records": 744,
+     "nt_rounds_new": 126,
+     "nt_rounds_old": 93
+    },
+    "restart_rule": {
+     "n_qubits": 168,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 35,
+    "wait_layers_failed_attempts": 194
+   },
+   "3": {
+    "attempt_layers": 97,
+    "declared_unmapped": [],
+    "detector_count_expected": 50808,
+    "detector_count_ok": false,
+    "determinism": {
+     "deterministic": false,
+     "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(535, 545), filter_coords=['D11689', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+     "n_detectors": 39798
+    },
+    "k": 3,
+    "layers": 866,
+    "merge_wait": 0,
+    "mixed_before_B_if": 51,
+    "n_annotations_new": 39798,
+    "n_annotations_old": 39832,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": false,
+    "nt_period_breaks": [
+     99,
+     105,
+     112,
+     113,
+     118
+    ],
+    "nt_periodic_before_B_if": false,
+    "ok": false,
+    "phase_at_B_prep": 4,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": false,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": false,
+     "P4_same_round_operations": false,
+     "P5_no_coupling_before_B_if": false
+    },
+    "record_map": {
+     "delta_nt_rounds": 49,
+     "n_failed_block_records": 1116,
+     "nt_rounds_new": 142,
+     "nt_rounds_old": 93
+    },
+    "restart_rule": {
+     "n_qubits": 168,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 35,
+    "wait_layers_failed_attempts": 291
+   },
+   "4": {
+    "attempt_layers": 97,
+    "declared_unmapped": [],
+    "detector_count_expected": 54392,
+    "detector_count_ok": false,
+    "determinism": {
+     "deterministic": false,
+     "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(631, 641), filter_coords=['D11689', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+     "n_detectors": 39798
+    },
+    "k": 4,
+    "layers": 963,
+    "merge_wait": 0,
+    "mixed_before_B_if": 51,
+    "n_annotations_new": 39798,
+    "n_annotations_old": 39832,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": false,
+    "nt_period_breaks": [
+     99,
+     105,
+     112,
+     113,
+     118
+    ],
+    "nt_periodic_before_B_if": false,
+    "ok": false,
+    "phase_at_B_prep": 5,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": false,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": false,
+     "P4_same_round_operations": false,
+     "P5_no_coupling_before_B_if": false
+    },
+    "record_map": {
+     "delta_nt_rounds": 65,
+     "n_failed_block_records": 1488,
+     "nt_rounds_new": 158,
+     "nt_rounds_old": 93
+    },
+    "restart_rule": {
+     "n_qubits": 168,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 35,
+    "wait_layers_failed_attempts": 388
+   },
+   "5": {
+    "attempt_layers": 97,
+    "declared_unmapped": [],
+    "detector_count_expected": 57976,
+    "detector_count_ok": false,
+    "determinism": {
+     "deterministic": false,
+     "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(727, 737), filter_coords=['D11913', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+     "n_detectors": 39798
+    },
+    "k": 5,
+    "layers": 1060,
+    "merge_wait": 0,
+    "mixed_before_B_if": 51,
+    "n_annotations_new": 39798,
+    "n_annotations_old": 39832,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": false,
+    "nt_period_breaks": [
+     99,
+     105,
+     112,
+     113,
+     118
+    ],
+    "nt_periodic_before_B_if": false,
+    "ok": false,
+    "phase_at_B_prep": 0,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": false,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": false,
+     "P4_same_round_operations": false,
+     "P5_no_coupling_before_B_if": false
+    },
+    "record_map": {
+     "delta_nt_rounds": 81,
+     "n_failed_block_records": 1860,
+     "nt_rounds_new": 174,
+     "nt_rounds_old": 93
+    },
+    "restart_rule": {
+     "n_qubits": 168,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 35,
+    "wait_layers_failed_attempts": 485
+   },
+   "6": {
+    "attempt_layers": 97,
+    "declared_unmapped": [],
+    "detector_count_expected": 61560,
+    "detector_count_ok": false,
+    "determinism": {
+     "deterministic": false,
+     "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(823, 833), filter_coords=['D11913', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+     "n_detectors": 39798
+    },
+    "k": 6,
+    "layers": 1157,
+    "merge_wait": 0,
+    "mixed_before_B_if": 51,
+    "n_annotations_new": 39798,
+    "n_annotations_old": 39832,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": false,
+    "nt_period_breaks": [
+     99,
+     105,
+     112,
+     113,
+     118
+    ],
+    "nt_periodic_before_B_if": false,
+    "ok": false,
+    "phase_at_B_prep": 1,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": false,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": false,
+     "P4_same_round_operations": false,
+     "P5_no_coupling_before_B_if": false
+    },
+    "record_map": {
+     "delta_nt_rounds": 97,
+     "n_failed_block_records": 2232,
+     "nt_rounds_new": 190,
+     "nt_rounds_old": 93
+    },
+    "restart_rule": {
+     "n_qubits": 168,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 35,
+    "wait_layers_failed_attempts": 582
+   }
+  }
+ },
+ "payload_sha256": "d0aece6e02cf077d05adbfd9c7a9837e4ef296f49378f9ee0434fe3970eea629",
+ "snapshot_id": "1f128e70469810377c1947cbcf7908560ba53595f96fe3c583456ad72961471e",
+ "workers": []
+}

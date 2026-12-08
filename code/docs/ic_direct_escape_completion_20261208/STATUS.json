@@ -1,0 +1,536 @@
+{
+  "scientific_task_complete": false,
+  "all_positions_verified": false,
+  "IC_verified_sites": 141,
+  "retained_direct_sites": 39,
+  "missing_validated_direct_sites": 102,
+  "new_circuits_adopted": 0,
+  "cases": [
+    {
+      "case": "d3_D15",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 12,
+        "interior": 5
+      },
+      "total": 21,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 0
+      },
+      "retained_direct_total": 8,
+      "not_yet_validated": 13
+    },
+    {
+      "case": "d3_D19",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 16,
+        "interior": 13
+      },
+      "total": 33,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 2
+      },
+      "retained_direct_total": 6,
+      "not_yet_validated": 27
+    },
+    {
+      "case": "d3_D23",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 20,
+        "interior": 25
+      },
+      "total": 49,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 8,
+        "interior": 0
+      },
+      "retained_direct_total": 12,
+      "not_yet_validated": 37
+    },
+    {
+      "case": "d5_D15",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 1
+      },
+      "total": 9,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 0
+      },
+      "retained_direct_total": 4,
+      "not_yet_validated": 5
+    },
+    {
+      "case": "d5_D19",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 4
+      },
+      "total": 12,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 1
+      },
+      "retained_direct_total": 5,
+      "not_yet_validated": 7
+    },
+    {
+      "case": "d5_D23",
+      "frozen_sites": {
+        "corner": 4,
+        "edge": 8,
+        "interior": 5
+      },
+      "total": 17,
+      "retained_direct": {
+        "corner": 4,
+        "edge": 0,
+        "interior": 0
+      },
+      "retained_direct_total": 4,
+      "not_yet_validated": 13
+    }
+  ],
+  "preparation_diagnostics": [
+    {
+      "case": "d3_D15_j0075",
+      "baseline": {
+        "terms": 201,
+        "undetected": 0,
+        "collision_pairs": 3
+      },
+      "screen": {
+        "terms": 206,
+        "undetected": 0,
+        "collision_pairs": 0
+      },
+      "static_distances": {
+        "X": 15,
+        "Z": 15
+      },
+      "protection": {
+        "protected_roots": [
+          [
+            5.0,
+            5.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            8.0,
+            2.0
+          ],
+          [
+            8.0,
+            4.0
+          ]
+        ],
+        "added_data": 8,
+        "repetition_distance": 3,
+        "all_resource_endpoints_exterior_accessible": true
+      }
+    },
+    {
+      "case": "d5_D15_j0119",
+      "baseline": {
+        "terms": 215,
+        "undetected": 0,
+        "collision_pairs": 3
+      },
+      "screen": {
+        "terms": 231,
+        "undetected": 0,
+        "collision_pairs": 0
+      },
+      "static_distances": {
+        "X": 15,
+        "Z": 15
+      },
+      "protection": {
+        "protected_roots": [
+          [
+            9.0,
+            1.0
+          ],
+          [
+            10.0,
+            -2.0
+          ],
+          [
+            12.0,
+            -4.0
+          ],
+          [
+            12.0,
+            -2.0
+          ]
+        ],
+        "added_data": 16,
+        "repetition_distance": 5,
+        "all_resource_endpoints_exterior_accessible": true
+      }
+    },
+    {
+      "case": "d5_D15_j0280",
+      "baseline": {
+        "terms": 223,
+        "undetected": 0,
+        "collision_pairs": 2
+      },
+      "screen": {
+        "terms": 230,
+        "undetected": 0,
+        "collision_pairs": 0
+      },
+      "static_distances": {
+        "X": 15,
+        "Z": 15
+      },
+      "protection": {
+        "protected_roots": [
+          [
+            5.0,
+            -5.0
+          ],
+          [
+            5.0,
+            -3.0
+          ],
+          [
+            6.0,
+            -4.0
+          ],
+          [
+            6.0,
+            -2.0
+          ],
+          [
+            6.0,
+            0.0
+          ]
+        ],
+        "added_data": 20,
+        "repetition_distance": 5,
+        "all_resource_endpoints_exterior_accessible": true
+      }
+    }
+  ],
+  "physical_candidate_attempts": [
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical/d3_D15_j0075/audit.json",
+      "case": "d3_D15_j0075",
+      "scheme": "cat_v1",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 69730,
+      "source_snapshot": "8a1148a0bf201947f3e1359d6c971f42f3174c5a92eb356e70cf75af06f41984",
+      "circuit_sha256": "5a029836659fba7f3347c295ed3b99008e33ac346c89a0814477d33c8a080e1d",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 124842,
+        "kept": 38908,
+        "misdecoded": 1525,
+        "undetected": 1,
+        "opposite_observable_collisions": 89
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "scheme": "cat_v1",
+      "stage": "cat_layout",
+      "passed": false,
+      "ticks": null,
+      "source_snapshot": "8a1148a0bf201947f3e1359d6c971f42f3174c5a92eb356e70cf75af06f41984",
+      "circuit_sha256": null,
+      "signed_channel": null,
+      "single_faults": null
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical/d5_D15_j0280/audit.json",
+      "case": "d5_D15_j0280",
+      "scheme": "cat_v1",
+      "stage": "cat_layout",
+      "passed": false,
+      "ticks": null,
+      "source_snapshot": "8a1148a0bf201947f3e1359d6c971f42f3174c5a92eb356e70cf75af06f41984",
+      "circuit_sha256": null,
+      "signed_channel": null,
+      "single_faults": null
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/cat/d3_D15_j0075/audit.json",
+      "case": "d3_D15_j0075",
+      "scheme": "cat",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 69730,
+      "source_snapshot": "6107f75f71b8dbe9dde6d106ab91dc1a084d051dcf71f0beb79f2881c19e2ec3",
+      "circuit_sha256": "5a029836659fba7f3347c295ed3b99008e33ac346c89a0814477d33c8a080e1d",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 124842,
+        "kept": 38908,
+        "misdecoded": 1525,
+        "undetected": 1,
+        "opposite_observable_collisions": 89
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/cat/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "scheme": "cat",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 295071,
+      "source_snapshot": "6107f75f71b8dbe9dde6d106ab91dc1a084d051dcf71f0beb79f2881c19e2ec3",
+      "circuit_sha256": "bc8c77dea3dd17e05de97028b0cbe4eaed574b81c60cb99cc095a01f0d1c7a98",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 562474,
+        "kept": 159329,
+        "misdecoded": 16503,
+        "undetected": 0,
+        "opposite_observable_collisions": 7
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/cat/d5_D15_j0280/audit.json",
+      "case": "d5_D15_j0280",
+      "scheme": "cat",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 328836,
+      "source_snapshot": "f8a632af7db47eff6a6c0eeb7bbc6a6a5e0d863d771319a18fad0dd92c051585",
+      "circuit_sha256": "c94c88c8660ce0076b9501261c3292c6f7e268909b4c3ef1fd7f2dbbc05a2bce",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 572704,
+        "kept": 179355,
+        "misdecoded": 42888,
+        "undetected": 1,
+        "opposite_observable_collisions": 324
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/flagged/d3_D15_j0075/audit.json",
+      "case": "d3_D15_j0075",
+      "scheme": "flagged",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 11446,
+      "source_snapshot": "080fed86bd66fa1cb076950fddf81c51d65418f8686c5ffe2641cae280912224",
+      "circuit_sha256": "1a5032cc7a12d60c48128413e889ab7f00462d465c7bf9b409e3b96841cea143",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 41517,
+        "kept": 29084,
+        "misdecoded": 96,
+        "undetected": 0,
+        "opposite_observable_collisions": 29
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/flagged/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "scheme": "flagged",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 38434,
+      "source_snapshot": "080fed86bd66fa1cb076950fddf81c51d65418f8686c5ffe2641cae280912224",
+      "circuit_sha256": "95fb95cf7b7fcf2340c0949feb7a694cb8865402f04a5991adfb5645d416113c",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 148223,
+        "kept": 85216,
+        "misdecoded": 102,
+        "undetected": 0,
+        "opposite_observable_collisions": 3
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/flagged/d5_D15_j0280/audit.json",
+      "case": "d5_D15_j0280",
+      "scheme": "flagged",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 42949,
+      "source_snapshot": "080fed86bd66fa1cb076950fddf81c51d65418f8686c5ffe2641cae280912224",
+      "circuit_sha256": "04412802b13d798902e53dc6d8a712f01a59e11188ba89b0104fa7c00e6bffc2",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 141896,
+        "kept": 94989,
+        "misdecoded": 2505,
+        "undetected": 0,
+        "opposite_observable_collisions": 59
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/flagged_knownfirst/d3_D15_j0075/audit.json",
+      "case": "d3_D15_j0075",
+      "scheme": "flagged_knownfirst",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 11376,
+      "source_snapshot": "6107f75f71b8dbe9dde6d106ab91dc1a084d051dcf71f0beb79f2881c19e2ec3",
+      "circuit_sha256": "ea204d4308cacad5e035931891c217dbabbe0492feebe39bb6a5e4be93193974",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 41217,
+        "kept": 28687,
+        "misdecoded": 22,
+        "undetected": 1,
+        "opposite_observable_collisions": 29
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/flagged_knownfirst/d5_D15_j0119/audit.json",
+      "case": "d5_D15_j0119",
+      "scheme": "flagged_knownfirst",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 40639,
+      "source_snapshot": "6107f75f71b8dbe9dde6d106ab91dc1a084d051dcf71f0beb79f2881c19e2ec3",
+      "circuit_sha256": "1f270a9c2b84d7c2a8050a4d9f161bb4dcc1eb77f524b981dda71b7fc25097e0",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 144785,
+        "kept": 83010,
+        "misdecoded": 205,
+        "undetected": 0,
+        "opposite_observable_collisions": 12
+      }
+    },
+    {
+      "path": "code/docs/ic_direct_escape_completion_20261208/physical_v2/flagged_knownfirst/d5_D15_j0280/audit.json",
+      "case": "d5_D15_j0280",
+      "scheme": "flagged_knownfirst",
+      "stage": "single_site_rejected",
+      "passed": false,
+      "ticks": 42767,
+      "source_snapshot": "6107f75f71b8dbe9dde6d106ab91dc1a084d051dcf71f0beb79f2881c19e2ec3",
+      "circuit_sha256": "5bed06913dbde352b31fc42cf5ca63fc451ece376d3aa1115407c3680593f0ec",
+      "signed_channel": true,
+      "single_faults": {
+        "terms": 137698,
+        "kept": 92110,
+        "misdecoded": 1640,
+        "undetected": 0,
+        "opposite_observable_collisions": 81
+      }
+    }
+  ],
+  "new_parallel_branches_verified": false,
+  "d5_interior_flagged_counterexample": {
+    "path": "code/docs/ic_direct_escape_completion_20261208/d5_D15_j0119_flagged_remaining_faults.json",
+    "collision_pairs": 3,
+    "hard_kept_collision_pairs": 2,
+    "pairs": [
+      [
+        "error(0.000326581) D292",
+        "error(0.000193312) D292 L0"
+      ],
+      [
+        "error(1.33339e-05) D623 D630",
+        "error(2.00007e-05) D623 D630 L0"
+      ],
+      [
+        "error(2.66674e-05) D623",
+        "error(0.00455278) D623 L0"
+      ]
+    ]
+  },
+  "canonical_jobs_attempted": 3,
+  "research_scope": "Three canonical representatives only; no new rotated-site or parallel-branch acceptance",
+  "preserved_evidence_sha256": {
+    "code/docs/ic_inplace_direct_escape_20261208/contract.json": "cdccf4f72d158aca9afcc93325210ecdbfa22711368b603998cf0867a156bde3",
+    "code/docs/ic_inplace_direct_escape_20261208/STATUS.json": "59e12efbb3d39d7a7eda21d4915568bdac0ccf1054c9afd3116fea9a1c6d0e71",
+    "code/docs/ic_escape_validation_map_20261208/sites.csv": "a9a29150ca0f6ca2a0a7e80783840c388b29bb1e07fc3f2dfff3d8b436d1c160"
+  },
+  "new_million_shots": false,
+  "required_audits": [
+    "same physical IC prefix",
+    "fixed full-D domain",
+    "no IC-data reset",
+    "signed X/Y/Z channel",
+    "local collision-free measurement circuit",
+    "single-fault detection and decoder checks",
+    "all parallel winner branches"
+  ],
+  "next_design_proposal": {
+    "name": "post_data_cat_verification",
+    "implemented": false,
+    "user_decision_required": true,
+    "reason": "AGENTS.md: important physical design changes require concrete evidence and user judgment",
+    "sequence": [
+      "prepare cat",
+      "verify cat",
+      "couple cat to data",
+      "verify cat again (proposed addition)",
+      "measure cat"
+    ],
+    "constraints": "Same IC position, fixed full-D domain, allocation, noise and acceptance criteria",
+    "cost_analysis": {
+      "implemented": false,
+      "scientific_accepted": false,
+      "user_decision_required": true,
+      "scope": "Cost of repeating one existing cat verification round after data coupling, with identical paths",
+      "caveat": "No circuit synthesized or audited; costs do not imply fault tolerance or acceptance rate",
+      "rows": [
+        {
+          "case": "d3_D15_j0075",
+          "circuit_sha256": "5a029836659fba7f3347c295ed3b99008e33ac346c89a0814477d33c8a080e1d",
+          "original_ticks": 69730,
+          "current_preverification_rounds": 2,
+          "proposed_postverification_rounds": 1,
+          "added_CX": 22543,
+          "added_resets": 501,
+          "added_measurements": 501,
+          "added_ticks": 23545,
+          "proposed_total_ticks": 93275
+        },
+        {
+          "case": "d5_D15_j0119",
+          "circuit_sha256": "bc8c77dea3dd17e05de97028b0cbe4eaed574b81c60cb99cc095a01f0d1c7a98",
+          "original_ticks": 295071,
+          "current_preverification_rounds": 2,
+          "proposed_postverification_rounds": 1,
+          "added_CX": 94410,
+          "added_resets": 2218,
+          "added_measurements": 2218,
+          "added_ticks": 98846,
+          "proposed_total_ticks": 393917
+        },
+        {
+          "case": "d5_D15_j0280",
+          "circuit_sha256": "c94c88c8660ce0076b9501261c3292c6f7e268909b4c3ef1fd7f2dbbc05a2bce",
+          "original_ticks": 328836,
+          "current_preverification_rounds": 2,
+          "proposed_postverification_rounds": 1,
+          "added_CX": 100178,
+          "added_resets": 2022,
+          "added_measurements": 2022,
+          "added_ticks": 104222,
+          "proposed_total_ticks": 433058
+        }
+      ]
+    },
+    "limitation": "May expose cat faults after coupling; does not guarantee detection of dirty-bridge data faults"
+  },
+  "note": "Diagnostic tests and static distance certificates do not imply physical Escape acceptance."
+}

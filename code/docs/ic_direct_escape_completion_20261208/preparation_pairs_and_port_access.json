@@ -1,0 +1,476 @@
+[
+  {
+    "case": "d3_D15_j0075",
+    "scientific_accepted": false,
+    "initialization_terms": 201,
+    "undetected": 0,
+    "collision_pairs": 3,
+    "explanations": [
+      "ExplainedError {\n    dem_error_terms: D29[coords 5,5,4,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X20[coords 5,5]\n        Circuit location stack trace:\n            (after 41 TICKs)\n            at instruction #343 (X_ERROR) in the circuit\n            at target #1 of the instruction\n            resolving to X_ERROR(0.0001) 20[coords 5,5]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D29[coords 5,5,4,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: X28[coords 6,6]\n        Circuit location stack trace:\n            (after 41 TICKs)\n            at instruction #343 (X_ERROR) in the circuit\n            at target #3 of the instruction\n            resolving to X_ERROR(0.0001) 28[coords 6,6]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D35[coords 5,3,4,0,6]\n    CircuitErrorLocation {\n        flipped_pauli_product: Z26[coords 6,4]\n        Circuit location stack trace:\n            (after 41 TICKs)\n            at instruction #341 (Z_ERROR) in the circuit\n            at target #26 of the instruction\n            resolving to Z_ERROR(0.0001) 26[coords 6,4]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D35[coords 5,3,4,0,6] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Z34[coords 7,3]\n        Circuit location stack trace:\n            (after 41 TICKs)\n            at instruction #341 (Z_ERROR) in the circuit\n            at target #32 of the instruction\n            resolving to Z_ERROR(0.0001) 34[coords 7,3]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D44[coords 8,2,4,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X44[coords 8,2]\n        Circuit location stack trace:\n            (after 41 TICKs)\n            at instruction #343 (X_ERROR) in the circuit\n            at target #11 of the instruction\n            resolving to X_ERROR(0.0001) 44[coords 8,2]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D44[coords 8,2,4,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: X58[coords 9,3]\n        Circuit location stack trace:\n            (after 41 TICKs)\n            at instruction #343 (X_ERROR) in the circuit\n            at target #21 of the instruction\n            resolving to X_ERROR(0.0001) 58[coords 9,3]\n    }\n}"
+    ],
+    "initial_ports": {
+      "X": [
+        {
+          "support": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              9.0,
+              8.0
+            ]
+          ],
+          "inaccessible": []
+        },
+        {
+          "support": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              10.0,
+              5.0
+            ],
+            [
+              11.0,
+              5.0
+            ]
+          ],
+          "inaccessible": []
+        }
+      ],
+      "Z": [
+        {
+          "support": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              9.0,
+              8.0
+            ]
+          ],
+          "inaccessible": []
+        },
+        {
+          "support": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              10.0,
+              5.0
+            ],
+            [
+              11.0,
+              5.0
+            ]
+          ],
+          "inaccessible": []
+        }
+      ]
+    },
+    "inaccessible_IC_data": [],
+    "existing_protection": {
+      "original_unsafe": 1,
+      "repetition_distance": 3,
+      "added_data": 2,
+      "final_data": 227,
+      "all_single_preparation_omissions_verified": true,
+      "blocks": [
+        [
+          [
+            7.0,
+            4.0
+          ],
+          [
+            8.0,
+            3.0
+          ],
+          [
+            8.0,
+            4.0
+          ]
+        ]
+      ]
+    },
+    "seconds": 6.135128246038221
+  },
+  {
+    "case": "d5_D15_j0119",
+    "scientific_accepted": false,
+    "initialization_terms": 215,
+    "undetected": 0,
+    "collision_pairs": 3,
+    "explanations": [
+      "ExplainedError {\n    dem_error_terms: D134[coords 8,1,12,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X52[coords 9,1]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #570 (X_ERROR) in the circuit\n            at target #21 of the instruction\n            resolving to X_ERROR(0.0001) 52[coords 9,1]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D134[coords 8,1,12,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: X68[coords 10,2]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #570 (X_ERROR) in the circuit\n            at target #29 of the instruction\n            resolving to X_ERROR(0.0001) 68[coords 10,2]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D142[coords 9,-1,11,0,6]\n    CircuitErrorLocation {\n        flipped_pauli_product: Z66[coords 10,0]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #568 (Z_ERROR) in the circuit\n            at target #39 of the instruction\n            resolving to Z_ERROR(0.0001) 66[coords 10,0]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D142[coords 9,-1,11,0,6] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Z64[coords 10,-2]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #568 (Z_ERROR) in the circuit\n            at target #38 of the instruction\n            resolving to Z_ERROR(0.0001) 64[coords 10,-2]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D156[coords 12,-4,11,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X92[coords 12,-4]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #570 (X_ERROR) in the circuit\n            at target #44 of the instruction\n            resolving to X_ERROR(0.0001) 92[coords 12,-4]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D156[coords 12,-4,11,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: X112[coords 13,-3]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #570 (X_ERROR) in the circuit\n            at target #54 of the instruction\n            resolving to X_ERROR(0.0001) 112[coords 13,-3]\n    }\n}"
+    ],
+    "initial_ports": {
+      "X": [
+        {
+          "support": [
+            [
+              10.0,
+              -1.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              12.0,
+              2.0
+            ],
+            [
+              13.0,
+              3.0
+            ],
+            [
+              14.0,
+              5.0
+            ]
+          ],
+          "inaccessible": []
+        },
+        {
+          "support": [
+            [
+              10.0,
+              -1.0
+            ],
+            [
+              13.0,
+              -1.0
+            ],
+            [
+              14.0,
+              -1.0
+            ],
+            [
+              17.0,
+              -1.0
+            ],
+            [
+              18.0,
+              -1.0
+            ]
+          ],
+          "inaccessible": []
+        }
+      ],
+      "Z": [
+        {
+          "support": [
+            [
+              10.0,
+              -1.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              12.0,
+              2.0
+            ],
+            [
+              13.0,
+              3.0
+            ],
+            [
+              14.0,
+              5.0
+            ]
+          ],
+          "inaccessible": []
+        },
+        {
+          "support": [
+            [
+              10.0,
+              -1.0
+            ],
+            [
+              13.0,
+              -1.0
+            ],
+            [
+              14.0,
+              -1.0
+            ],
+            [
+              17.0,
+              -1.0
+            ],
+            [
+              18.0,
+              -1.0
+            ]
+          ],
+          "inaccessible": []
+        }
+      ]
+    },
+    "inaccessible_IC_data": [
+      [
+        14.0,
+        1.0
+      ]
+    ],
+    "existing_protection": {
+      "original_unsafe": 1,
+      "repetition_distance": 5,
+      "added_data": 4,
+      "final_data": 229,
+      "all_single_preparation_omissions_verified": true,
+      "blocks": [
+        [
+          [
+            10.0,
+            -3.0
+          ],
+          [
+            11.0,
+            -2.0
+          ],
+          [
+            12.0,
+            -3.0
+          ],
+          [
+            12.0,
+            -2.0
+          ],
+          [
+            13.0,
+            -2.0
+          ]
+        ]
+      ]
+    },
+    "seconds": 5.968224106996786
+  },
+  {
+    "case": "d5_D15_j0280",
+    "scientific_accepted": false,
+    "initialization_terms": 223,
+    "undetected": 0,
+    "collision_pairs": 2,
+    "explanations": [
+      "ExplainedError {\n    dem_error_terms: D113[coords 3,-3,11,0,6]\n    CircuitErrorLocation {\n        flipped_pauli_product: Z12[coords 4,-4]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #576 (Z_ERROR) in the circuit\n            at target #11 of the instruction\n            resolving to Z_ERROR(0.0001) 12[coords 4,-4]\n    }\n    CircuitErrorLocation {\n        flipped_pauli_product: Z6[coords 3,-3]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #576 (Z_ERROR) in the circuit\n            at target #7 of the instruction\n            resolving to Z_ERROR(0.0001) 6[coords 3,-3]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D113[coords 3,-3,11,0,6] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Z24[coords 5,-3]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #576 (Z_ERROR) in the circuit\n            at target #19 of the instruction\n            resolving to Z_ERROR(0.0001) 24[coords 5,-3]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D130[coords 6,-1,12,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X39[coords 6,0]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #578 (X_ERROR) in the circuit\n            at target #10 of the instruction\n            resolving to X_ERROR(0.0001) 39[coords 6,0]\n    }\n}",
+      "ExplainedError {\n    dem_error_terms: D130[coords 6,-1,12,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: X51[coords 7,-1]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #578 (X_ERROR) in the circuit\n            at target #17 of the instruction\n            resolving to X_ERROR(0.0001) 51[coords 7,-1]\n    }\n}"
+    ],
+    "initial_ports": {
+      "X": [
+        {
+          "support": [
+            [
+              5.0,
+              -8.0
+            ],
+            [
+              6.0,
+              -7.0
+            ],
+            [
+              7.0,
+              -5.0
+            ],
+            [
+              8.0,
+              -4.0
+            ],
+            [
+              9.0,
+              -2.0
+            ]
+          ],
+          "inaccessible": []
+        },
+        {
+          "support": [
+            [
+              5.0,
+              -8.0
+            ],
+            [
+              8.0,
+              -8.0
+            ],
+            [
+              9.0,
+              -8.0
+            ],
+            [
+              12.0,
+              -8.0
+            ],
+            [
+              13.0,
+              -8.0
+            ]
+          ],
+          "inaccessible": []
+        }
+      ],
+      "Z": [
+        {
+          "support": [
+            [
+              5.0,
+              -8.0
+            ],
+            [
+              6.0,
+              -7.0
+            ],
+            [
+              7.0,
+              -5.0
+            ],
+            [
+              8.0,
+              -4.0
+            ],
+            [
+              9.0,
+              -2.0
+            ]
+          ],
+          "inaccessible": []
+        },
+        {
+          "support": [
+            [
+              5.0,
+              -8.0
+            ],
+            [
+              8.0,
+              -8.0
+            ],
+            [
+              9.0,
+              -8.0
+            ],
+            [
+              12.0,
+              -8.0
+            ],
+            [
+              13.0,
+              -8.0
+            ]
+          ],
+          "inaccessible": []
+        }
+      ]
+    },
+    "inaccessible_IC_data": [
+      [
+        9.0,
+        -6.0
+      ]
+    ],
+    "existing_protection": {
+      "original_unsafe": 3,
+      "repetition_distance": 5,
+      "added_data": 12,
+      "final_data": 238,
+      "all_single_preparation_omissions_verified": true,
+      "blocks": [
+        [
+          [
+            4.0,
+            -3.0
+          ],
+          [
+            5.0,
+            -5.0
+          ],
+          [
+            5.0,
+            -4.0
+          ],
+          [
+            6.0,
+            -3.0
+          ],
+          [
+            7.0,
+            -4.0
+          ]
+        ],
+        [
+          [
+            3.0,
+            -2.0
+          ],
+          [
+            4.0,
+            -1.0
+          ],
+          [
+            5.0,
+            -2.0
+          ],
+          [
+            6.0,
+            -4.0
+          ],
+          [
+            7.0,
+            -2.0
+          ]
+        ],
+        [
+          [
+            5.0,
+            0.0
+          ],
+          [
+            6.0,
+            -2.0
+          ],
+          [
+            6.0,
+            1.0
+          ],
+          [
+            7.0,
+            0.0
+          ],
+          [
+            8.0,
+            -1.0
+          ]
+        ]
+      ]
+    },
+    "seconds": 6.34171982697444
+  }
+]

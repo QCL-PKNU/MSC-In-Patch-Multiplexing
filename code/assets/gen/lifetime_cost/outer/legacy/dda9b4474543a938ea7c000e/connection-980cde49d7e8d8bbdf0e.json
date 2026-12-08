@@ -1,0 +1,689 @@
+{
+ "key": {
+  "attempts": 0,
+  "c": 2,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "d": 3,
+  "stage": "retry stream on the evaluation chain (not adopted)"
+ },
+ "kind": "connection",
+ "payload": {
+  "boundaries": {
+   "B_conv": 480,
+   "B_if": 480,
+   "B_open": 42,
+   "B_out": 492,
+   "B_prep": 170
+  },
+  "composition": {
+   "B_prep_connection": {
+    "compiler_frame_b": 1,
+    "equivalent": {
+     "delta_size": 237,
+     "equivalent": true,
+     "reason": null
+    },
+    "s_prep": 1
+   },
+   "R_if_direct": {
+    "b": 1,
+    "n_r": 145,
+    "status": "ok"
+   },
+   "R_if_pred_equiv_direct": {
+    "delta_size": 0,
+    "equivalent": true,
+    "reason": null
+   },
+   "R_open": {
+    "b": 1,
+    "n_r": 0,
+    "status": "ok"
+   },
+   "kappa": 1
+  },
+  "declared_table": {},
+  "interface": {
+   "built": false,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "seam_status": "no_seam"
+  },
+  "interface_false_crosscheck": {
+   "draft_y_readout": {
+    "b_direct": 1,
+    "b_draft": 1,
+    "ok": true,
+    "reason": null,
+    "scope": "interface=False production path only (cross-check, never the IF-3 verdict)"
+   },
+   "ok": true,
+   "reason": null,
+   "xz_contract": {
+    "negatives": {
+     "logical_X_inserted_at_B_conv": true,
+     "logical_Z_inserted_at_B_conv": true
+    },
+    "ok": true,
+    "problems": [],
+    "rows": {
+     "X": {
+      "equivalent": {
+       "delta_size": 120,
+       "equivalent": true,
+       "reason": null
+      },
+      "n_tracker_records": 38
+     },
+     "Z": {
+      "equivalent": {
+       "delta_size": 205,
+       "equivalent": true,
+       "reason": null
+      },
+      "n_tracker_records": 90
+     }
+    },
+    "scope": "interface=False production path (shared with the IF-3 path up to B_conv); tracker state at B_if is not exposed"
+   }
+  },
+  "leakage": {
+   "determined_alone": [],
+   "tableau_seeds": [
+    0,
+    1
+   ]
+  },
+  "name": "d3_c2_k0",
+  "negatives": {
+   "misses": [],
+   "rows": {
+    "H_leak": true,
+    "contract_logical_X_inserted_at_B_conv": true,
+    "contract_logical_Z_inserted_at_B_conv": true,
+    "mid_logical_insertion": true,
+    "pending_deletion": true,
+    "record_drop": true,
+    "rounding": true,
+    "sigma_shift": true,
+    "wrong_correction_table": true,
+    "y_sign_forgery": true
+   }
+  },
+  "noisy_prefix_projection": {
+   "compared": "noise channels, measurement flip arguments, detectors and records",
+   "equal": false,
+   "padding_ops_before_b_open": 0,
+   "problems": [
+    "d3 IC0: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 2.0, 0.0, False]]] != ['DETECTOR', [2.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0]] []",
+    "d3 IC1: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 26.0, 0.0, False]]] != ['DETECTOR', [26.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0]] []",
+    "d3 IC2: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 14.0, 12.0, False]]] != ['DETECTOR', [14.0, 12.0, 0.0, 0.0, 0.0, 2.0], [0]] []",
+    "d3 IC3: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 14.0, -12.0, False]]] != ['DETECTOR', [14.0, -12.0, 0.0, 0.0, 0.0, 3.0], [0]] []"
+   ]
+  },
+  "notes": [],
+  "ok": false,
+  "output_tiles": {
+   "k_out": 1,
+   "n": 224,
+   "not_deterministic": []
+  },
+  "padding_ledger": {
+   "n_padding_sites": 24,
+   "n_used": 18,
+   "rows": {
+    "1,-1": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 176
+    },
+    "12,-14": {
+     "first_layer": 191,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 134
+    },
+    "12,12": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 142
+    },
+    "13,-15": {
+     "first_layer": 191,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 102
+    },
+    "13,11": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 201
+    },
+    "13,12": {
+     "first_layer": 44,
+     "first_op": "RX",
+     "n_measurements": 48,
+     "n_ops": 279
+    },
+    "13,13": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 145
+    },
+    "15,-11": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 189
+    },
+    "15,-12": {
+     "first_layer": 44,
+     "first_op": "RX",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "15,-13": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 143
+    },
+    "16,-12": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 141
+    },
+    "2,-1": {
+     "first_layer": 44,
+     "first_op": "R",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "2,-2": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 176
+    },
+    "25,-1": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 189
+    },
+    "26,-1": {
+     "first_layer": 44,
+     "first_op": "R",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "26,-2": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 141
+    },
+    "27,-1": {
+     "first_layer": 43,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 143
+    },
+    "3,-1": {
+     "first_layer": 43,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 189
+    }
+   },
+   "rule": "padding is reserved space; an outer use must start with an initialisation after B_open",
+   "violations": []
+  },
+  "prefix_projection": {
+   "problems": [],
+   "rows": {
+    "0": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    }
+   }
+  },
+  "problems": [
+   "IF-3 interface not built for this chain ({'built': False, 'seam_status': 'no_seam', 'normalisation_status': 'constructed_rot', 'rid': 'Sb|BR:sync,CW,first|r2|keep'}); section 1 evaluated at B_conv only"
+  ],
+  "retry_stream": {
+   "attempt_layers": 42,
+   "declared_unmapped": [],
+   "detector_count_expected": 36102,
+   "detector_count_ok": true,
+   "determinism": {
+    "deterministic": true,
+    "n_detectors": 36102
+   },
+   "k": 0,
+   "k0_annotations_equal_production": true,
+   "k0_equals_production": true,
+   "k0_layers_equal_production": true,
+   "layers": 492,
+   "merge_wait": 0,
+   "mixed_before_B_if": 0,
+   "n_annotations_new": 36102,
+   "n_annotations_old": 36102,
+   "n_steady_patterns_per_round": 224,
+   "nt_continuity_problems": [],
+   "nt_pattern_steady": true,
+   "nt_period_breaks": [],
+   "nt_periodic_before_B_if": true,
+   "ok": true,
+   "phase_at_B_prep": 2,
+   "premises": {
+    "P1_inserted_ops_local_to_N_T": true,
+    "P2_failed_records_not_referenced": true,
+    "P3_nt_periodic": true,
+    "P4_same_round_operations": true,
+    "P5_no_coupling_before_B_if": true
+   },
+   "record_map": {
+    "delta_nt_rounds": 0,
+    "n_failed_block_records": 0,
+    "nt_rounds_new": 80,
+    "nt_rounds_old": 80
+   },
+   "success_annotations_referencing_failed_records": 0,
+   "unmapped_annotations": 0,
+   "wait_layers_failed_attempts": 0
+  },
+  "section1": {
+   "X": {
+    "b": 0,
+    "c_L": [
+     "h_AX"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 74,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8368,
+     33337,
+     35163,
+     35164,
+     35165,
+     35166,
+     35167,
+     35168,
+     35169,
+     35170,
+     35171,
+     35172,
+     35173,
+     35174,
+     35175,
+     35176,
+     35177,
+     35178,
+     35963,
+     35964,
+     35965,
+     35966,
+     35967,
+     35968,
+     35969,
+     35971,
+     35972,
+     35973,
+     35974,
+     35975,
+     35976,
+     35977,
+     35979,
+     35980,
+     35981,
+     35982,
+     35983,
+     35984,
+     35987,
+     35988,
+     35989,
+     35990,
+     35991,
+     35992,
+     35995,
+     35996,
+     35997,
+     35998,
+     35999,
+     36003,
+     36004,
+     36005,
+     36006,
+     36007,
+     36011,
+     36012,
+     36013,
+     36014,
+     36019,
+     36020,
+     36021,
+     36022,
+     36027,
+     36028,
+     36029,
+     36035,
+     36036,
+     36037,
+     36043,
+     36044,
+     36051,
+     36052,
+     36059,
+     36067
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y": {
+    "b": 1,
+    "c_L": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 145,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8368,
+     8371,
+     12560,
+     14196,
+     15832,
+     17466,
+     19100,
+     20734,
+     33337,
+     34489,
+     35163,
+     35164,
+     35165,
+     35166,
+     35167,
+     35168,
+     35169,
+     35170,
+     35171,
+     35172,
+     35173,
+     35174,
+     35175,
+     35176,
+     35177,
+     35178,
+     35864,
+     35871,
+     35877,
+     35878,
+     35884,
+     35885,
+     35890,
+     35891,
+     35892,
+     35897,
+     35898,
+     35899,
+     35903,
+     35904,
+     35905,
+     35906,
+     35910,
+     35911,
+     35912,
+     35913,
+     35916,
+     35917,
+     35918,
+     35919,
+     35920,
+     35923,
+     35924,
+     35925,
+     35926,
+     35927,
+     35929,
+     35930,
+     35931,
+     35932,
+     35933,
+     35934,
+     35936,
+     35937,
+     35938,
+     35939,
+     35940,
+     35941,
+     35942,
+     35943,
+     35944,
+     35945,
+     35946,
+     35947,
+     35948,
+     35949,
+     35950,
+     35951,
+     35952,
+     35953,
+     35954,
+     35955,
+     35956,
+     35957,
+     35958,
+     35959,
+     35960,
+     35961,
+     35962,
+     35963,
+     35964,
+     35965,
+     35966,
+     35967,
+     35968,
+     35969,
+     35971,
+     35972,
+     35973,
+     35974,
+     35975,
+     35976,
+     35977,
+     35979,
+     35980,
+     35981,
+     35982,
+     35983,
+     35984,
+     35987,
+     35988,
+     35989,
+     35990,
+     35991,
+     35992,
+     35995,
+     35996,
+     35997,
+     35998,
+     35999,
+     36003,
+     36004,
+     36005,
+     36006,
+     36007,
+     36011,
+     36012,
+     36013,
+     36014,
+     36019,
+     36020,
+     36021,
+     36022,
+     36027,
+     36028,
+     36029,
+     36035,
+     36036,
+     36037,
+     36043,
+     36044,
+     36051,
+     36052,
+     36059,
+     36067
+    ],
+    "reason": null,
+    "status": "opposite_sign"
+   },
+   "Z": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 71,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     8371,
+     12560,
+     14196,
+     15832,
+     17466,
+     19100,
+     20734,
+     34489,
+     35864,
+     35871,
+     35877,
+     35878,
+     35884,
+     35885,
+     35890,
+     35891,
+     35892,
+     35897,
+     35898,
+     35899,
+     35903,
+     35904,
+     35905,
+     35906,
+     35910,
+     35911,
+     35912,
+     35913,
+     35916,
+     35917,
+     35918,
+     35919,
+     35920,
+     35923,
+     35924,
+     35925,
+     35926,
+     35927,
+     35929,
+     35930,
+     35931,
+     35932,
+     35933,
+     35934,
+     35936,
+     35937,
+     35938,
+     35939,
+     35940,
+     35941,
+     35942,
+     35943,
+     35944,
+     35945,
+     35946,
+     35947,
+     35948,
+     35949,
+     35950,
+     35951,
+     35952,
+     35953,
+     35954,
+     35955,
+     35956,
+     35957,
+     35958,
+     35959,
+     35960,
+     35961,
+     35962
+    ],
+    "reason": null,
+    "status": "holds"
+   }
+  },
+  "section1_meta": {
+   "h_coefficient_ambiguity_rank": 0,
+   "n_records": 36527,
+   "reduced": true,
+   "reduction_unavailable": null,
+   "spurious_solver_rows_touching_h": 0
+  },
+  "section2": {
+   "not_applicable": "IF-3 not built"
+  },
+  "stream_layers_sha256": "6873b2c6ace0ee5330276d7fef66e726c6796ea47bfa864a6fdf9b142896b475",
+  "time_maps": {
+   "B_conv": {
+    "layers": 480,
+    "ok": true,
+    "phase": 0
+   },
+   "B_if": {
+    "layers": 480,
+    "ok": true,
+    "phase": 0
+   },
+   "B_prep": {
+    "layers": 170,
+    "ok": true,
+    "phase": 2
+   }
+  },
+  "y_from_xz": {
+   "delta_size": 0,
+   "equivalent": true,
+   "reason": null
+  }
+ },
+ "payload_sha256": "268e38064b75bebb09972910a9391aba745413ad0c9678a30546504e9a64b4ee",
+ "source_fingerprint": "c07219abc9922af1805e9138a5aa038d7ee84874117a0507838f3503d342bf40"
+}

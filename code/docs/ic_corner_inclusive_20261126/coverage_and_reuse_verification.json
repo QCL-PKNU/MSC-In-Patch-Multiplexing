@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "d": 3,
+      "D": 15,
+      "all_frames": 2840,
+      "no_missing_frames": true,
+      "reused_evidence_hashes_checked": 163,
+      "independent_old_new_input_equality_checked_jobs": [
+        38,
+        40,
+        73,
+        93
+      ]
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "all_frames": 4648,
+      "no_missing_frames": true,
+      "reused_evidence_hashes_checked": 366,
+      "independent_old_new_input_equality_checked_jobs": [
+        34,
+        57,
+        67,
+        70
+      ]
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "all_frames": 6968,
+      "no_missing_frames": true,
+      "reused_evidence_hashes_checked": 629,
+      "independent_old_new_input_equality_checked_jobs": [
+        32,
+        34,
+        60,
+        112
+      ]
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "all_frames": 1896,
+      "no_missing_frames": true,
+      "reused_evidence_hashes_checked": 38,
+      "independent_old_new_input_equality_checked_jobs": [
+        15,
+        33
+      ]
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "all_frames": 3388,
+      "no_missing_frames": true,
+      "reused_evidence_hashes_checked": 121,
+      "independent_old_new_input_equality_checked_jobs": [
+        13,
+        93
+      ]
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "all_frames": 5388,
+      "no_missing_frames": true,
+      "reused_evidence_hashes_checked": 312,
+      "independent_old_new_input_equality_checked_jobs": [
+        13,
+        87
+      ]
+    }
+  ],
+  "note": "Input-equality regression covers each reflection/stage/status type present; every reused negative also has its allocation/pool inclusion certificate."
+}

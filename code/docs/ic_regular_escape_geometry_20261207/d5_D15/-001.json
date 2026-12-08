@@ -1,0 +1,96 @@
+{
+  "d": 5,
+  "D": 15,
+  "job": -1,
+  "origin_xy": [
+    0,
+    0
+  ],
+  "reflected_allocation": false,
+  "location_class": "corner",
+  "passed": false,
+  "attempts": [
+    {
+      "logical_sides": [
+        1,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 229,
+        "checks": 198,
+        "encoded_qubits": 31,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 68,
+        "added_checks": 0,
+        "candidate_pool": 225,
+        "pool_rank_upper_bound": 252,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4580 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 13193,
+        "constraints": 12521,
+        "candidate_checks": 183,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "logical_sides": [
+        1,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 229,
+        "checks": 198,
+        "encoded_qubits": 31,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 68,
+        "added_checks": 0,
+        "candidate_pool": 216,
+        "pool_rank_upper_bound": 251,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4580 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 13094,
+        "constraints": 12316,
+        "candidate_checks": 174,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        1
+      ],
+      "error": "ValueError(\"Tile stabilizer tile=gen.Tile(\\n        data_qubits=((5+3j), (2+3j), (3+4j), (3+2j), (4+4j), (4+2j)),\\n        measure_qubit=(4+3j),\\n        bases='Z',\\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\\n    ) anticommutes with obs=gen.PauliMap({0j: 'X', (1+1j): 'X', (2+2j): 'X', (3+3j): 'X', (4+4j): 'X', (5+5j): 'X', (6+6j): 'X', (7+7j): 'X', (8+8j): 'X', (9+9j): 'X', (10+10j): 'X', (11+11j): 'X', (12+12j): 'X', (13+13j): 'X', (14+14j): 'X'}).\")",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_geometry_20261207.py\", line 35, in worker\n    base=adaptive_base(d,D,o,A,reflected=reflected,logical_sides=(xs,zs),extent=1)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_geometry.py\", line 49, in adaptive_base\n    code=gen.StabilizerCode(stabilizers=fixed,logicals=[logicals]);code.verify()\n                                                                   ^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/gen/_chunk/_stabilizer_code.py\", line 638, in verify\n    raise ValueError(\nValueError: Tile stabilizer tile=gen.Tile(\n        data_qubits=((5+3j), (2+3j), (3+4j), (3+2j), (4+4j), (4+2j)),\n        measure_qubit=(4+3j),\n        bases='Z',\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\n    ) anticommutes with obs=gen.PauliMap({0j: 'X', (1+1j): 'X', (2+2j): 'X', (3+3j): 'X', (4+4j): 'X', (5+5j): 'X', (6+6j): 'X', (7+7j): 'X', (8+8j): 'X', (9+9j): 'X', (10+10j): 'X', (11+11j): 'X', (12+12j): 'X', (13+13j): 'X', (14+14j): 'X'}).\n"
+    },
+    {
+      "logical_sides": [
+        0,
+        0
+      ],
+      "error": "ValueError(\"Tile stabilizer tile=gen.Tile(\\n        data_qubits=((5+3j), (2+3j), (3+4j), (3+2j), (4+4j), (4+2j)),\\n        measure_qubit=(4+3j),\\n        bases='Z',\\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\\n    ) anticommutes with obs=gen.PauliMap({0j: 'X', (1+1j): 'X', (2+2j): 'X', (3+3j): 'X', (4+4j): 'X', (5+5j): 'X', (6+6j): 'X', (7+7j): 'X', (8+8j): 'X', (9+9j): 'X', (10+10j): 'X', (11+11j): 'X', (12+12j): 'X', (13+13j): 'X', (14+14j): 'X'}).\")",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_geometry_20261207.py\", line 35, in worker\n    base=adaptive_base(d,D,o,A,reflected=reflected,logical_sides=(xs,zs),extent=1)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_geometry.py\", line 49, in adaptive_base\n    code=gen.StabilizerCode(stabilizers=fixed,logicals=[logicals]);code.verify()\n                                                                   ^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/gen/_chunk/_stabilizer_code.py\", line 638, in verify\n    raise ValueError(\nValueError: Tile stabilizer tile=gen.Tile(\n        data_qubits=((5+3j), (2+3j), (3+4j), (3+2j), (4+4j), (4+2j)),\n        measure_qubit=(4+3j),\n        bases='Z',\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\n    ) anticommutes with obs=gen.PauliMap({0j: 'X', (1+1j): 'X', (2+2j): 'X', (3+3j): 'X', (4+4j): 'X', (5+5j): 'X', (6+6j): 'X', (7+7j): 'X', (8+8j): 'X', (9+9j): 'X', (10+10j): 'X', (11+11j): 'X', (12+12j): 'X', (13+13j): 'X', (14+14j): 'X'}).\n"
+    }
+  ],
+  "completed": true,
+  "seconds": 7.33932463999372
+}

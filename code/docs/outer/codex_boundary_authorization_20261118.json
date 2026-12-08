@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-18",
+  "mode": "Codex only",
+  "user_reply": "1번으로 진행",
+  "authorized": "Joint design, implementation and verification of the 17 missing row maps and an output-boundary Pauli-frame correction; continue padding/packing if verified.",
+  "preserve": ["physical gates and measurement results", "input boundary", "noise/slice definitions and probabilities", "logical and T information", "existing acceptance thresholds", "existing protected evidence"],
+  "forbidden": ["detector removal", "additional postselection", "unapproved physical circuit changes"],
+  "supersedes": "The pending boundary-scope decision in codex_only_progress_20261117.json",
+  "acceptance": "Authorization is not a successful circuit certificate. Any physical-design change requires a concrete proposal and a new user decision.",
+  "extension_user_reply": "추가 34개 행과 출력 2개까지 보정 진행 (추천)",
+  "extension": "Also repair the 34 existing body rows and output rows 8462 and 8470 listed in codex_only_progress_20261118.json, retaining the same physical/input/noise/logical/acceptance constraints. Total: 51 body rows and 3 output rows."
+}

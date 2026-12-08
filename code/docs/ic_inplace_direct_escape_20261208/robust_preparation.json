@@ -1,0 +1,34 @@
+[
+  {
+    "key": "d3_D15_j0075",
+    "seed": 5,
+    "solver": {
+      "status": "wall_timeout",
+      "rounds": [
+        {
+          "status": "timelimit",
+          "unsafe_preparations": 9,
+          "constraints": 2
+        }
+      ],
+      "seconds": 120.1728949790122
+    },
+    "physical_accepted": false
+  },
+  {
+    "key": "d5_D15_j0119",
+    "seed": 2,
+    "solver": {
+      "status": "infeasible",
+      "rounds": [
+        {
+          "status": "optimal",
+          "unsafe_preparations": 6,
+          "constraints": 2
+        }
+      ],
+      "seconds": 0.47493588202632964
+    },
+    "physical_accepted": false
+  }
+]

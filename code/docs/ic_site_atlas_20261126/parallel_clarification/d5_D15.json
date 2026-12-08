@@ -1,0 +1,121 @@
+{
+  "d": 5,
+  "D": 15,
+  "N": 5,
+  "prefix_matches_million_manifest": true,
+  "full_noisy_gate_traces_match_standalone": true,
+  "ticks": 96,
+  "CX_pairs": 2385,
+  "idle_only_unoccupied_qubits": 252,
+  "no_simultaneous_CX_collision": true,
+  "no_cross_site_detector_error_terms": true,
+  "reset_excludes_entire_winner_IC": true,
+  "selected": [
+    {
+      "site": 0,
+      "origin_xy": [
+        2.0,
+        0.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 168,
+      "loser_qubits_used_by_escape": 168
+    },
+    {
+      "site": 1,
+      "origin_xy": [
+        12.0,
+        -8.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 168,
+      "loser_qubits_used_by_escape": 166
+    },
+    {
+      "site": 2,
+      "origin_xy": [
+        22.0,
+        -4.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 168,
+      "loser_qubits_used_by_escape": 164
+    },
+    {
+      "site": 3,
+      "origin_xy": [
+        24.0,
+        4.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "vL"
+      ],
+      "loser_reset_qubits": 168,
+      "loser_qubits_used_by_escape": 165
+    },
+    {
+      "site": 4,
+      "origin_xy": [
+        12.0,
+        12.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 168,
+      "loser_qubits_used_by_escape": 167
+    }
+  ],
+  "corner_frame_count": 72,
+  "corner_frame_status_counts": {
+    "reference_local_support_outside_hardware": 64,
+    "no_witness_found": 4,
+    "construction_or_audit_failed": 4
+  },
+  "original_corner_IC_missing_xy": [
+    [
+      2.0,
+      4.0
+    ],
+    [
+      4.0,
+      6.0
+    ]
+  ],
+  "original_corner_whole_escape_missing_xy": [
+    [
+      2.0,
+      4.0
+    ],
+    [
+      3.0,
+      6.0
+    ],
+    [
+      4.0,
+      6.0
+    ],
+    [
+      5.0,
+      7.0
+    ],
+    [
+      5.0,
+      8.0
+    ],
+    [
+      6.0,
+      8.0
+    ]
+  ],
+  "scope": "Existing independent depolarizing model; ideal zero-duration loser cleanup; no added hardware."
+}

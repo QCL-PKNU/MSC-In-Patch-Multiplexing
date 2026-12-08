@@ -1,0 +1,105 @@
+주의 — 사용자 요구사항의 완료 판정 철회 (2026-11-22)
+아래 결과는 최종 패치 전체를 IC에 맞춰 이동한 기준 회로의 진단이다.
+사용자가 요구한 '공통 패치를 유지한 채 원래 변·내부 IC에서 escape'의
+구현·검증 결과가 아니다. 본문 수치와 로그는 역사적 진단으로 보존한다.
+수정된 요구사항에 대한 시도는 anchored_escape_attempt_20261122.txt를 참고한다.
+
+위치별 IC → 무작위 선택 → Escape 구현 및 검증 (2026-11-22)
+
+구현
+공개 진입점: code/src/cultiv/positioned_escape.py의 PositionedEscapeSampler.
+1. 지정한 위치들에서 IC를 병렬 실행한다. IC 지지집합이 겹치면 거부한다.
+2. 실제 IC 검출 결과로 성공 여부를 판단하고, 성공 후보 중 하나를 균등 선택한다.
+   모두 실패하면 winner=-1로 기록하고 escape를 실행하지 않는다.
+3. 선택된 IC의 물리 상태와 측정 기록을 유지하여 해당 위치의 escape를 이어간다.
+   IC/escape 사이에 이상적인 MPP로 상태를 다시 준비하지 않는다.
+4. 기존 Gidney desaturation/matching decoder의 doublet 및 색상별 postselection을
+   그대로 적용한다. Escape에서 폐기되면 다른 IC를 다시 선택하지 않는다.
+5. seed와 batch 크기가 같으면 선택과 노이즈 실행이 재현된다(동일 Stim/환경).
+
+배치의 의미
+IC가 최초 배치 영역의 코너·변·내부 어디에 있든, 선택된 IC를 기준으로
+Gidney grafted/final matchable 패치 전체를 일관되게 이동·회전·반사한다.
+각 승자에 따라 최종 패치의 외곽 위치도 달라진다. 고정 최종 외곽 안의
+임의 위치에 새로운 내부 graft topology를 만든 구현은 아니다.
+주변 논리 패치 접합은 모델에 넣지 않는다. 바깥쪽에 필요한 큐비트는 포함한다.
+allocation을 생략하면 모든 가능한 승자 footprint의 합집합을 할당한다.
+명시한 allocation이 부족하면 회로를 자르지 않고 필요한 위치와 함께 거부한다.
+여러 escape 패치를 동시에 실행하는 것은 아니다. 매 shot당 승자는 하나다.
+유지한 기존 가정: 근접 연결, crosstalk 없음, IC 전체 실행 후 판정,
+패자 cleanup reset은 이상적·추가 시간 0. 새로운 물리 스케줄 가정은 추가하지 않았다.
+
+검사 결과
+- 앞선 검사: d1=3,5; d2=15,17,19,21,25의 IC 176개 위치에서 hybrid/final
+  stabilizer 비가환 쌍 0. Gidney doublet은 물리 stabilizer 추가가 아닌 가상 노드.
+- 균등 선택, 전부 실패, 단일 성공 후보, escape 실패 후 재선택 금지 통과.
+- 단일 후보 및 회전·반사가 섞인 복수 후보에서 noisy 실행·seed 재현 통과.
+- d1=3,d2=15 및 d1=5,d2=19, 각 3개 위치에서 IC 끝에 X 오류를 삽입했다.
+  그 오류가 escape 검출기로 전달되었고, 독립적으로 이어 붙인 회로의
+  detector/observable 결과와 일치했다. 무잡음 각 128샷은 오류·폐기 0.
+- d1=3,5 × d2=15,17,19,21,25: 각 3개 후보, p=0.001, 256샷씩 실행.
+  모든 후보가 실제로 선택됐고, 선택은 성공한 IC에 한정되며 샷 회계가 일치했다.
+- d1=3,d2=25, 48개 후보: 무잡음 1024샷에서 모든 후보가 선택됨,
+  오류·폐기 0. 필요한 물리 위치의 합집합은 4196개(최적화 결과 아님).
+- d2=25의 noisy 다수 후보 실행(p=0.001, 각각 1024샷):
+  d1=3, 48후보: 모든 위치가 13~34회 선택됨. IC 전부 실패 0회,
+  escape 폐기 365회, 유지 659회, 디코딩 오류 6회. 할당 위치 4196개.
+  d1=5, 16후보: 모든 위치가 55~75회 선택됨. IC 전부 실패 43회,
+  escape 폐기 823회, 유지 158회, 디코딩 오류 0회. 할당 위치 3744개.
+  이 0회는 논리 오류율이 0이라는 뜻이 아니다. 후보 수의 최적화도 수행하지 않았다.
+- 기존 d1=3,d2=15의 12개 위치를 재검사: 근접 CNOT·동시 충돌 검사,
+  원래 단일 회로와 승자 detector error model의 일치, 이상 측정 부호 일치 통과.
+  공간 부족 및 겹친 IC 거부 검사도 통과.
+
+거리별 noisy 실행 기록 (성능 추정용이 아닌 실행 진단, gap 추가 cutoff 없음)
+d1  d2  후보  shots  폐기  디코딩 오류  할당 위치 수
+3   15   3     256    98      1             891
+3   17   3     256    89      3            1302
+3   19   3     256    92      2            1633
+3   21   3     256   110      0            1947
+3   25   3     256    91      1            2969
+5   15   3     256   238      0             823
+5   17   3     256   244      0             999
+5   19   3     256   240      0            1503
+5   21   3     256   239      0            1759
+5   25   3     256   239      0            2851
+각 행의 후보 좌표와 선택별 횟수, gap별 결과는 아래 로그의 JSON에 있다.
+
+검증 로그 (모두 기존 ./collab.sh check 경로)
+.collab/checks/20261122-125221-228999/pytest/
+  8 passed, 17.83초: 공통 4개 + 선택/실행/재현 4개.
+.collab/checks/20261122-125358-110171/pytest/
+  6 passed, 14.58초: 공통 4개 + 수정된 경계 오류 전달 2개.
+.collab/checks/20261122-125231-220124/pytest-outer-diagnostic/
+  거리별 10개와 48후보 무잡음 1개 및 공통 4개는 통과(15 passed).
+  이 실행에 포함된 경계 주입 테스트 2개는 초기 버전으로 실패했다.
+  초기 테스트는 set_pauli_flip으로 기존 랜덤 Pauli frame을 덮어썼다.
+  X_ERROR(1)로 오류를 합성하도록 수정한 뒤 위 별도 체크에서 두 검사 모두 통과.
+  초기 실패 로그는 보존하며, 해당 전체 실행을 '모두 통과'로 표기하지 않는다.
+.collab/checks/20261122-125448-396878/pytest-outer-diagnostic/
+  8 passed, 405.37초: 공통 4개 + 48/16후보 noisy 실행 2개 + 기존 분기/거부 2개.
+  adaptive_many_d3_D25.json, adaptive_many_d5_D25.json,
+  positioned_escape_branches_d3.json에 상세 결과가 있다.
+
+신규 테스트 19개와 기존 분기/할당 검사 2개, 공통 검사 4개는 분할 실행에서
+모두 통과한 결과를 확보했다. 초기 주입 테스트 실패는 위와 같이 수정·재검증했다.
+전체 새 테스트를 한 번에 실행하려면 다음 명령을 사용한다:
+./collab.sh check pytest-outer-diagnostic --target tests/test_positioned_escape_sampler.py
+
+사용 예시 (해당 worktree의 code/src가 PYTHONPATH인 환경)
+from cultiv.positioned_escape import PositionedEscapeSampler, SiteFrame
+sampler = PositionedEscapeSampler(
+    dcolor=5, dsurface=19,
+    frames=[SiteFrame(origin=1-1j), SiteFrame(origin=7+5j), SiteFrame(origin=13-1j)],
+    noise_strength=0.001, seed=123, batch_size=256,
+)
+stats = sampler.sample(1024)
+# sample_batch(n)은 후보별 성공, 승자, 최종 유지/오류, gap을 shot 단위로 반환.
+# sampler.branches.branch(i)는 승자를 i로 고정한 회로 진단용.
+# sampler.branches.allocation은 필요한 전체 물리 위치 집합.
+
+검증 한계
+기존 Clifford/Y proxy 기준이다. 이 소규모 샷 결과로 새로운 T-state 충실도,
+희귀 논리 오류율, 회로 fault distance 또는 비용 우위를 주장하지 않는다.
+수정된 실행 경로는 기존 논문 결과 CSV·로그와 분리되어 있다.
+논문용 k,d2 비교와 qubit-rounds 최적화는 이 실행 검증과 별도의 수치 분석이다.

@@ -1,0 +1,40 @@
+{
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 75,
+    "origin_xy": [
+      7.0,
+      5.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "edge"
+  },
+  "pool_size": 11598,
+  "scientific_task_complete": false,
+  "search": {
+    "feasible": false,
+    "solver_status": 1,
+    "solver_message": "SCIP timelimit; 404 redundant native XOR constraints; independently checked original linear constraints",
+    "candidate_checks": 7300,
+    "variables": 32711,
+    "constraints": 1718753,
+    "dependency_cuts": 0,
+    "quotient": {
+      "X": {
+        "dim": 129,
+        "columns": 2824,
+        "nonzero_relations": 4
+      },
+      "Z": {
+        "dim": 47,
+        "columns": 462,
+        "nonzero_relations": 4
+      }
+    },
+    "full_input_syndrome_required": true,
+    "fixed_product_initialization": true
+  },
+  "completed": true,
+  "seconds": 184.77686984598404
+}

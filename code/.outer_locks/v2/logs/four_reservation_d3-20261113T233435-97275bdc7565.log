@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/97275bdc7565152176cb8c0fbf0adf61e4729fec9783e3c703299d5441192888/src/cultiv/_outer/_snapshot_bootstrap.py", line 231, in <module>
+    sys.exit(main(sys.argv))
+             ^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/97275bdc7565152176cb8c0fbf0adf61e4729fec9783e3c703299d5441192888/src/cultiv/_outer/_snapshot_bootstrap.py", line 225, in main
+    res = fn(**args) if isinstance(args, dict) else fn(*args)
+          ^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/97275bdc7565152176cb8c0fbf0adf61e4729fec9783e3c703299d5441192888/src/cultiv/_outer/_four_seam.py", line 1164, in reservation_entry
+    raise RuntimeError(f'd{d}: common footprint record not current')
+RuntimeError: d3: common footprint record not current

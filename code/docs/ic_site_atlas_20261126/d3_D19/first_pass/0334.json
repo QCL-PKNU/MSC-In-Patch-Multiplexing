@@ -1,0 +1,58 @@
+{
+  "job": 334,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    18.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 15528,
+      "constraints": 39195,
+      "candidate_checks": 1626,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 360,
+        "checks": 358,
+        "encoded_qubits": 2,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 140,
+        "added_checks": 111,
+        "candidate_pool": 1628,
+        "pool_rank_upper_bound": 469,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 15368,
+      "constraints": 39104,
+      "candidate_checks": 1594,
+      "single_logical_required": true,
+      "dependency_cuts": 36,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 43.16692620143294
+}

@@ -10,3 +10,9 @@ code/.venv
 __pycache__/
 .pytest_cache/
 *.pyc
+
+# Local authentication and development environments
+.env
+.env.*
+!.env.example
+.venv/

@@ -1,0 +1,59 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "kind": "draft_fixtures"
+ },
+ "kind": "injection",
+ "kind_fp": "28a59d79402beb1f3a4ffc9af22eea1f29c3aa941ebeb9cf768afe9b89f6329a",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "draft_fixtures": {
+   "p3_fixtures": {
+    "keys": [
+     "depolarize2_one_fault",
+     "ok",
+     "p2_fake_lower_bound_detected",
+     "p2_true_lower_bound",
+     "p2_unmappable_evidence_only",
+     "p2_xor_cancellation",
+     "p2_y_is_two_mechanisms",
+     "repetition",
+     "wrong_location"
+    ],
+    "ok": true
+   },
+   "p3_p2_fixtures": {
+    "keys": [
+     "ok",
+     "p2_fake_lower_bound_detected",
+     "p2_true_lower_bound",
+     "p2_unmappable_evidence_only",
+     "p2_xor_cancellation",
+     "p2_y_is_two_mechanisms"
+    ],
+    "ok": true
+   },
+   "y_reconciliation_fixtures": {
+    "keys": [
+     "hand",
+     "ok",
+     "rows"
+    ],
+    "ok": true
+   }
+  },
+  "scope": "tool fixtures only; the per-cell all8 Y / ZZ tables and P3 bounds are separate records"
+ },
+ "payload_sha256": "b46f2d3c591e914e95fe59c6cced55c3c1310b395e12b2f07192f14a04e614d9",
+ "snapshot_id": "1f128e70469810377c1947cbcf7908560ba53595f96fe3c583456ad72961471e",
+ "workers": []
+}

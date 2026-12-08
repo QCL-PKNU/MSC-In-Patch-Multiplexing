@@ -1,0 +1,124 @@
+{
+ "key": {
+  "c": 0,
+  "d": 3
+ },
+ "kind": "policy",
+ "payload": {
+  "B1": true,
+  "B1_alignment": {
+   "B1": true,
+   "idle_layers": [
+    41
+   ],
+   "layers_compared": 168,
+   "n_problems": 0,
+   "problems": [],
+   "rule": "instruction-level layer alignment (noise excluded), harness excluded"
+  },
+  "B2": true,
+  "B2_detail": {
+   "only_pi": 0,
+   "only_ref": 0,
+   "pi_subsets": 467,
+   "ref_subsets": 467,
+   "ref_subsets_in_operational_prefix": 467
+  },
+  "B3": true,
+  "B3_mechanisms_flipping_prep": 0,
+  "B4": true,
+  "B4_detail": {
+   "B4": true,
+   "differences": [],
+   "locations": 6356,
+   "n_differences": 0,
+   "nontrivial": 92
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "source": "default_evaluation_chain"
+  },
+  "draft_policy_adopted_cell": true,
+  "frozen_mask_sha256": "f894a400fad207f5cd406bd2ea86bcf6c73dd2168294f2492a5e2f238833c98f",
+  "frozen_mask_size": 26,
+  "interface_built": true,
+  "interface_observables_in_mask": [],
+  "judgement_A_counts": {
+   "o": 26
+  },
+  "judgement_A_replacement_candidates": [],
+  "judgement_A_unresolved": [],
+  "no_interface_postselection": true,
+  "policy_adopted_cell": true,
+  "production_timeline": {
+   "aligned_approximation_equals_production": false,
+   "block_layers": [
+    1,
+    2,
+    6,
+    6,
+    6
+   ],
+   "conversion_start_layer": 170,
+   "merge_wait_equal": true,
+   "merge_wait_model": 1,
+   "merge_wait_production": 1,
+   "model_equals_production": true,
+   "n_events": 9,
+   "n_groups": 9,
+   "n_simultaneous": 0,
+   "ok": true,
+   "phase_at_conversion_start": 2
+  },
+  "retry_streams": {
+   "ok": true,
+   "problems": [],
+   "rows": {
+    "0": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": true
+    },
+    "1": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": true
+    },
+    "2": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": true
+    },
+    "3": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": true
+    },
+    "4": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": true
+    },
+    "5": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": true
+    },
+    "6": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": true
+    }
+   }
+  },
+  "retry_streams_checked": true,
+  "status": "complete",
+  "tool_errors": {}
+ },
+ "payload_sha256": "c840fcaf1a274b6d67075ea67fed3ee505348f3a5b573c49c2691bf6e7f675d6",
+ "source_fingerprint": "5740b97e7d4e7ab3f5b8991708940702da3fae56cfaf9353aa0e3e04f04759df"
+}

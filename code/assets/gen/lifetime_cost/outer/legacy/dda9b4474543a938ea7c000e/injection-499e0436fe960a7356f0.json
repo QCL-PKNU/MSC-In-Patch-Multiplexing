@@ -1,0 +1,2002 @@
+{
+ "key": {
+  "c": 0,
+  "d": 3,
+  "kind": "table"
+ },
+ "kind": "injection",
+ "payload": {
+  "c_full_diagnostics": {
+   "acceptance_status": "approved_p2_async_mapping_unresolved",
+   "actual_phase": 2,
+   "chain": {
+    "band": null,
+    "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+    "e_v_star": 0,
+    "normalisation_status": "standard_identity",
+    "rid": "identity",
+    "source": "default_evaluation_chain"
+   },
+   "label": "diagnostic comparison D-glob vs D-code; not acceptance; evaluation chain unless adopted",
+   "rows": {
+    "0": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 16896,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 18246,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "32": 225,
+       "33": 225,
+       "34": 225,
+       "35": 225,
+       "36": 225,
+       "37": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 29,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 0,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 6,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 12,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 18,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 24,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 24,
+      "merge_wait": 3,
+      "n_simultaneous": 0,
+      "n_t_rounds": 4,
+      "phase": 0
+     }
+    },
+    "1": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 16896,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 18246,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "32": 225,
+       "33": 225,
+       "34": 225,
+       "35": 225,
+       "36": 225,
+       "37": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 29,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 1,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 5,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 11,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 17,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 23,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 23,
+      "merge_wait": 2,
+      "n_simultaneous": 0,
+      "n_t_rounds": 4,
+      "phase": 1
+     }
+    },
+    "2": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 16671,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 18021,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "31": 225,
+       "32": 225,
+       "33": 225,
+       "34": 225,
+       "35": 225,
+       "36": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 28,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 2,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 4,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 10,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 16,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 22,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 22,
+      "merge_wait": 1,
+      "n_simultaneous": 0,
+      "n_t_rounds": 4,
+      "phase": 2
+     }
+    },
+    "3": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 16671,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 17121,
+      "only_in_D-glob": 450,
+      "only_in_D-glob_by_slice": {
+       "31": 225,
+       "32": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 28,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 3,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 3,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 9,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 15,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 21,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 21,
+      "merge_wait": 0,
+      "n_simultaneous": 4,
+      "n_t_rounds": 4,
+      "phase": 3
+     }
+    },
+    "4": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 16896,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 18476,
+      "only_in_D-glob": 1580,
+      "only_in_D-glob_by_slice": {
+       "31": 230,
+       "32": 225,
+       "33": 225,
+       "34": 225,
+       "35": 225,
+       "36": 225,
+       "37": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 28,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 4,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 2,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 8,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 14,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 20,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 26,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 26,
+      "merge_wait": 5,
+      "n_simultaneous": 0,
+      "n_t_rounds": 5,
+      "phase": 4
+     }
+    },
+    "5": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 12,
+        "U": 12,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 12
+       },
+       "3": {
+        "L": 14,
+        "U": 14,
+        "method": "graphlike_exact",
+        "passes": false,
+        "status": "exact",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 16671,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 18021,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "31": 225,
+       "32": 225,
+       "33": 225,
+       "34": 225,
+       "35": 225,
+       "36": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 28,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 5,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 1,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 7,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 13,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 19,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 25,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 25,
+      "merge_wait": 4,
+      "n_simultaneous": 1,
+      "n_t_rounds": 5,
+      "phase": 5
+     }
+    }
+   }
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "source": "default_evaluation_chain"
+  },
+  "interface_built": true,
+  "table": {
+   "N0": {
+    "count": 1,
+    "probability": 0.03661407617434746,
+    "used_as_verdict": false
+   },
+   "as_expected": true,
+   "harness_deterministic": {
+    "Y": true,
+    "ZZ": true
+   },
+   "harnesses": {
+    "Y": {
+     "declared_observable": "Y readout of the output (compiler frame; test-only destructive harness)",
+     "deterministic": true,
+     "harness": [
+      {
+       "kind": "Y",
+       "observable": "compiler Y frame xor conversion frames xor MPP(Y_out)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Y"
+        ],
+        [
+         0,
+         1,
+         "X"
+        ],
+        [
+         0,
+         2,
+         "X"
+        ],
+        [
+         0,
+         3,
+         "X"
+        ],
+        [
+         0,
+         4,
+         "X"
+        ],
+        [
+         0,
+         5,
+         "X"
+        ],
+        [
+         0,
+         6,
+         "X"
+        ],
+        [
+         0,
+         7,
+         "X"
+        ],
+        [
+         0,
+         8,
+         "X"
+        ],
+        [
+         0,
+         9,
+         "X"
+        ],
+        [
+         0,
+         10,
+         "X"
+        ],
+        [
+         0,
+         11,
+         "X"
+        ],
+        [
+         0,
+         12,
+         "X"
+        ],
+        [
+         0,
+         13,
+         "X"
+        ],
+        [
+         0,
+         14,
+         "X"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ]
+       ]
+      }
+     ],
+     "y_audit": {
+      "harness_deterministic": true,
+      "harness_noiseless_zero": true,
+      "role": "determinism diagnostic only; the signed Y decision is y_sign_reconciliation",
+      "xz_overlap": 1,
+      "y_in_frame_deterministic": true,
+      "y_in_frame_noiseless_zero": true
+     }
+    },
+    "ZZ": {
+     "declared_observable": "ZZ merge outcome m (corrected by the tracked record relation); test MPP(Z_P Z_N) closes it",
+     "deterministic": true,
+     "harness": [
+      {
+       "kind": "ZZ",
+       "observable": "m_corrected xor MPP(Z_P Z_N)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Z"
+        ],
+        [
+         0,
+         16,
+         "Z"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         1,
+         16,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         16,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         16,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         16,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         16,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         16,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         16,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         16,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         16,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         16,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         16,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         16,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         16,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         16,
+         "Z"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "injection_rows": {
+    "Y:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:O_logical_X_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:O_logical_Z_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:W_logical_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_logical_Z_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "ZZ:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:O_data_X_after_split": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:O_logical_X_after_split": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "ZZ:O_logical_Z_after_split": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:W_logical_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:W_logical_Z_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:strip_Z_after_RX": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    }
+   },
+   "label_p3": "P3 evidence (re-injected upper bounds); never P2",
+   "p3_bounds": {
+    "graphlike": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 20071,
+       "paulis": [
+        [
+         1,
+         "X"
+        ]
+       ],
+       "tick": 305
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    },
+    "heuristic": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 20071,
+       "paulis": [
+        [
+         1,
+         "X"
+        ]
+       ],
+       "tick": 305
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    }
+   },
+   "p3_p2_consistency": {
+    "check": "evaluated",
+    "counterexamples": [],
+    "models": "diagnostic D-glob / D-code at the actual N_T phase (C_full acceptance mapping unresolved)",
+    "rows": [
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-glob",
+      "p3_weight": 1,
+      "source": "graphlike",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 305 outside the window (B_prep 170, last event 297)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-code",
+      "p3_weight": 1,
+      "source": "graphlike",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 305 outside the window (B_prep 170, last event 297)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-glob",
+      "p3_weight": 1,
+      "source": "heuristic",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 305 outside the window (B_prep 170, last event 297)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-code",
+      "p3_weight": 1,
+      "source": "heuristic",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 305 outside the window (B_prep 170, last event 297)"
+      ]
+     }
+    ],
+    "rule": "counterexample iff (1) every fault mapped to concrete P2 mechanisms (Y = 2, pairs per qubit, XOR cancellation), (2) re-injected into the P2 window: no detector, observable flipped, (3) P2 count < sound L"
+   },
+   "p3_p2_counterexamples": 0,
+   "p3_sources_evaluated": [
+    "graphlike",
+    "heuristic"
+   ],
+   "p3_unverified": {},
+   "p3_upper_bound": 1,
+   "parallel_obs_conflict": {
+    "count": 98,
+    "used_as_verdict": false
+   },
+   "tool_errors": {},
+   "y_sign_reconciliation": {
+    "B1_alignment_ok": true,
+    "B1_mapping": {
+     "n_mapped": 121,
+     "n_unmapped": 0,
+     "unmapped": []
+    },
+    "B1_record_map": "g_of: reference / compiler record j -> production record (the map verified by the B1 alignment)",
+    "P_cand": "+X228Z256X258Z284X287Z311X314Z336X340Z360X363Z381X385Z401X404Z418X421Z433X436Z446X449Z457X460Z466X470Z474X477Z479Y483",
+    "P_ref": "+X228Z256X258Z284X287Z311X314Z336X340Z360X363Z381X385Z401X404Z418X421Z433X436Z446X449Z457X460Z466X470Z474X477Z479Y483",
+    "R_c": {
+     "P": "+X215Z243X245Z271X272Z296X299Z321X322Z342X345Z363X364Z380X383Z397X398Z410X413Z423X424Z432X435Z441X442Z446X449Z451Y452",
+     "b": 1,
+     "compiler_circuit_sha256": "2561e9d7afb0dc5798bc2c07cd7cde1491cf88e5d2a37ce9e9c3f3a774bfc2ee",
+     "r_n": 121
+    },
+    "R_p": {
+     "b": 1,
+     "n_records": 116,
+     "r": [
+      8141,
+      8144,
+      8145,
+      8149,
+      8150,
+      8151,
+      8152,
+      8153,
+      8154,
+      8155,
+      8159,
+      8160,
+      8161,
+      8162,
+      8163,
+      8168,
+      8169,
+      8170,
+      8171,
+      8172,
+      8173,
+      8179,
+      8180,
+      8181,
+      8182,
+      8183,
+      8184,
+      8185,
+      8192,
+      8193,
+      8194,
+      8195,
+      8196,
+      8197,
+      8198,
+      8206,
+      8207,
+      8208,
+      8209,
+      8210,
+      8211,
+      8219,
+      8220,
+      8221,
+      8222,
+      8223,
+      8230,
+      8231,
+      8232,
+      8233,
+      8239,
+      8240,
+      8241,
+      8246,
+      8247,
+      8251,
+      8260,
+      8261,
+      8264,
+      8265,
+      8266,
+      8267,
+      8271,
+      8272,
+      8273,
+      8274,
+      8275,
+      8280,
+      8281,
+      8282,
+      8283,
+      8284,
+      8285,
+      8291,
+      8292,
+      8293,
+      8294,
+      8295,
+      8296,
+      8297,
+      8304,
+      8305,
+      8306,
+      8307,
+      8308,
+      8309,
+      8310,
+      8311,
+      8319,
+      8320,
+      8321,
+      8322,
+      8323,
+      8324,
+      8325,
+      8332,
+      8333,
+      8334,
+      8335,
+      8336,
+      8337,
+      8343,
+      8344,
+      8345,
+      8346,
+      8347,
+      8352,
+      8353,
+      8354,
+      8355,
+      8359,
+      8360,
+      8361,
+      8364,
+      8365,
+      8367
+     ]
+    },
+    "R_ref": {
+     "b": 1,
+     "n_records": 121,
+     "r": [
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      17,
+      18,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      32,
+      33,
+      34,
+      35,
+      36,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      92,
+      93,
+      94,
+      95,
+      96,
+      103,
+      104,
+      105,
+      106,
+      112,
+      113,
+      114,
+      119,
+      120,
+      124,
+      132,
+      133,
+      136,
+      137,
+      138,
+      139,
+      143,
+      144,
+      145,
+      146,
+      147,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      215,
+      216,
+      217,
+      218,
+      219,
+      224,
+      225,
+      226,
+      227,
+      231,
+      232,
+      233,
+      236,
+      237,
+      239
+     ]
+    },
+    "chain": {
+     "band": null,
+     "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+     "e_v_star": 0,
+     "normalisation_status": "standard_identity",
+     "rid": "identity",
+     "source": "default_evaluation_chain"
+    },
+    "corner": 0,
+    "dcolor": 3,
+    "diagnostic": {
+     "compiler_frame_vs_unsigned_letters": "opposite_sign",
+     "holds_or_opposite": true,
+     "n_compiler_frame_records": 121,
+     "n_solved_production_records": 116,
+     "role": "diagnostic only; not used by the verdict",
+     "signed_Y_vs_letters_sign": 1
+    },
+    "equivalence": {
+     "compiler": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 237,
+      "equivalent": true,
+      "reason": null
+     },
+     "reference": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 237,
+      "equivalent": true,
+      "reason": null
+     }
+    },
+    "label": "Y proxy (stabilizer inject_Y) sign convention at B_prep; not an actual-T preparation claim",
+    "n_body_records": 2054,
+    "reasons": [],
+    "reference": {
+     "b_prep_records": 2054,
+     "harness_letters_equal_production_Y_in": true,
+     "n_harness_records_in_observable": 1,
+     "source": "production_sampler(d).e2e_remapped_circuits[c] (main baseline, inject_Y proxy, unitary style)"
+    },
+    "reference_circuit_sha256": "a8abded212107f8a89b6412ad76bf2dc1190177da5fcbf2d89f2664511dd331a",
+    "status": "consistent",
+    "xz_overlap": 1
+   },
+   "y_status": "consistent"
+  }
+ },
+ "payload_sha256": "805a213ee8f4776b6059e94802cbc126b2ae4acbce7a364b8c05c3a399fef97c",
+ "source_fingerprint": "929c341fb61eabc7725e81e759dff7777807bf837d479a2a3a1cda2186126d69"
+}

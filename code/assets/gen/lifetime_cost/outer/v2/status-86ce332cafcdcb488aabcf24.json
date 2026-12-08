@@ -1,0 +1,303 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {
+  "audit:{\"items\": [\"A1\", \"A2\", \"A3\", \"A4\", \"A5\"]}": "fe758a0de3d8707b3829bc8dd68c5152307fc3c0465bd7b3ebc3d48799f01b3b",
+  "connection:{\"attempts\": 0, \"c\": 0, \"d\": 3}": "cb98f29882fd5b4fbab2a10a60458bc12039c2ea7c98fd68c16aac874a4400c8",
+  "connection:{\"attempts\": 0, \"c\": 0, \"d\": 5}": "cfe2651901ef88e42fb742f2f3efd0ad54877019b7f83cb2ad5186c5eb355b72",
+  "connection:{\"attempts\": 0, \"c\": 1, \"d\": 3}": "f72e812064c9bf7582ed93aac74e6de589de3a5b985774cbad0b49dd76c47324",
+  "connection:{\"attempts\": 0, \"c\": 1, \"d\": 5}": "f182d8ed6b2b4b40420d208433866057ef99cb6ab398867cc9b66c14cbf59680",
+  "connection:{\"attempts\": 0, \"c\": 2, \"d\": 3}": "89ee69d4708472ac401a1657f2b797be2a6d28fb85eab31bdb5a7aec534d37f1",
+  "connection:{\"attempts\": 0, \"c\": 2, \"d\": 5}": "83aa60c66c0e7442ee5999f6859c3538edb0e6cec96f71c28852558ed1f92b5e",
+  "connection:{\"attempts\": 0, \"c\": 3, \"d\": 3}": "5c14ddcf47935f7df50ab2362c9d711f8a94c0b02444827922fc8339b4c61c47",
+  "connection:{\"attempts\": 0, \"c\": 3, \"d\": 5}": "5d641bfc4e085990e47f60aa17d3bc3778f8db1e1356259c6537af9fd488bcc6",
+  "connection:{\"attempts\": 1, \"c\": 0, \"d\": 3}": "b6c64b18c1082a70d251210a05bb27cfe9f995d85fde9c1a19c2059e708188b0",
+  "connection:{\"attempts\": 1, \"c\": 0, \"d\": 5}": "34ca0227a41d100822e1db7b1f71785596029f9526b2701e0cf00122b87ad4ce",
+  "connection:{\"attempts\": 1, \"c\": 1, \"d\": 3}": "8e01e479e2e5ae42d125f0b7408770ee8e292a5e748f31e5cce4c91273e1bb81",
+  "connection:{\"attempts\": 1, \"c\": 1, \"d\": 5}": "920d47db5cbe2a46a55a5f7808b325654c503d251519b33f105dee14bfb4194c",
+  "connection:{\"attempts\": 1, \"c\": 2, \"d\": 3}": "33fa6d09fcf2bd08450d723feab2eceaaa600a513a45c0f890783164922eb458",
+  "connection:{\"attempts\": 1, \"c\": 2, \"d\": 5}": "f35fa1929dfdb2767f873bd5cbfb54e6998cc2d8f04e8cfc7eda778f7f660fbe",
+  "connection:{\"attempts\": 1, \"c\": 3, \"d\": 3}": "d8d1c371f66aa294358421c78f7fcb54ca82770fd7bd0fff288ff609f6ca174a",
+  "connection:{\"attempts\": 1, \"c\": 3, \"d\": 5}": "4a00bdfe8de2730e69a91b40ab60d728510c5a937df6f15e9599c62a4b0edd57",
+  "connection:{\"attempts\": 2, \"c\": 0, \"d\": 3}": "61cc29f4b4faf3497fdb46a653241995a6196c3716caefa354a52c6ee96c7283",
+  "connection:{\"attempts\": 2, \"c\": 0, \"d\": 5}": "2859755a969712eb4a0bdc73498cf1f4fa30f82b89ea9df23baa3805ea2247e2",
+  "connection:{\"attempts\": 2, \"c\": 1, \"d\": 3}": "873700050f9538a1f385dcef9a54c4c6d9e48ee8df5ebc86fe6fd2ba86449de1",
+  "connection:{\"attempts\": 2, \"c\": 1, \"d\": 5}": "451253c2ce5a6cd0663ab0129926d09c2c7a0b3f7a4f2a08cfabde30bf7531a9",
+  "connection:{\"attempts\": 2, \"c\": 2, \"d\": 3}": "fd24b3cb2e4fac2b0886c849c9d6fb6bf8e7cc83f80e08069b959bc9dce0f258",
+  "connection:{\"attempts\": 2, \"c\": 2, \"d\": 5}": "b34623f17de2b257833ba80f04402ae6cecf4489a3a9326a9e78f21cc42cb7d7",
+  "connection:{\"attempts\": 2, \"c\": 3, \"d\": 3}": "7ecb2fd97abadd7a4b4cbc4701993d9d5483fd3a2ab0f8acee3ed122889bc0fd",
+  "connection:{\"attempts\": 2, \"c\": 3, \"d\": 5}": "d5dd7a8259c849c9da0fbe0f3517b1cca01bfd8e59b055bbc4321c57eebffebb",
+  "connection:{\"attempts\": 3, \"c\": 0, \"d\": 3}": "294c09c2a4594b44e890a3709ee6fa394efcf8fdec520d04562e31fcd144c442",
+  "connection:{\"attempts\": 3, \"c\": 0, \"d\": 5}": "092188fe298b5cdfbc016e3875897050e2d6d90e16c5e34f7d38b3abab640e4e",
+  "connection:{\"attempts\": 3, \"c\": 1, \"d\": 3}": "20e32ad4f6d1154b6c6ca24f51958afe8266ef8f87c27b87c0e2588cb1928446",
+  "connection:{\"attempts\": 3, \"c\": 1, \"d\": 5}": "e396d87a22ca719fe612ed36c118a686b9facdd3332e395e5edbadd7860b98cd",
+  "connection:{\"attempts\": 3, \"c\": 2, \"d\": 3}": "49b54a06805b385e727fb4757d2ba4f5ff1dc881329eb4de0b1dbb9d362b790d",
+  "connection:{\"attempts\": 3, \"c\": 2, \"d\": 5}": "732b9c93fb03d1b949cc2c81bc4beb8b9a54abdb4545d89e7993a54f24296883",
+  "connection:{\"attempts\": 3, \"c\": 3, \"d\": 3}": "f9be666504f118fb3ee37748115e31bc576abc6f60f5ea40492edf2ab4877d85",
+  "connection:{\"attempts\": 3, \"c\": 3, \"d\": 5}": "565dce0dd032ccadbb9758e9951414bb2d5ebf9a9da637670acba7a28d1e716b",
+  "connection:{\"attempts\": 4, \"c\": 0, \"d\": 3}": "37d649436bfb201c90425cc16c41c260e8c2907b6e127159481a84dbd4fbc06c",
+  "connection:{\"attempts\": 4, \"c\": 0, \"d\": 5}": "1170ecab95dfc5264f2d5bb637e1a6f455f409e93efc6d6c6c95e417f1ca4cfc",
+  "connection:{\"attempts\": 4, \"c\": 1, \"d\": 3}": "c5284dde5bf10c283a92ffb6cd219ec33cc52c267513b7fd9b6783efbc9755ec",
+  "connection:{\"attempts\": 4, \"c\": 1, \"d\": 5}": "0efa5963bf79f1742bacc41cab1279db6f797b7ef23c69a0121383b3be4381d7",
+  "connection:{\"attempts\": 4, \"c\": 2, \"d\": 3}": "882b87019f761cb6d9020b59830287d24c1da15e671a3eafcd0f791cb696ad02",
+  "connection:{\"attempts\": 4, \"c\": 2, \"d\": 5}": "5d634e39cad010f1b5bf49ecbed9991e8a63ef6dc0fa19ebddaee0e527b42bba",
+  "connection:{\"attempts\": 4, \"c\": 3, \"d\": 3}": "8f487c9dc4746b630a832ad429e410e68bcd4b74752c12523824b781d78fb73b",
+  "connection:{\"attempts\": 4, \"c\": 3, \"d\": 5}": "16c961806469a99f07199d35ecebb55eb170b38dab19357398b1397093929436",
+  "connection:{\"attempts\": 5, \"c\": 0, \"d\": 3}": "ef0f5d30d495f4b2dc742bf3263052b9335c9b2a9641ef89e64ba647737143f3",
+  "connection:{\"attempts\": 5, \"c\": 0, \"d\": 5}": "37c81f2a3cd75d14c879747f84bbbf22b0e9f68d974d17962e735e4487bf732f",
+  "connection:{\"attempts\": 5, \"c\": 1, \"d\": 3}": "8f46df437059cfb17392761129b364a7e4d9a052e72d5b1ccfdfd89db06d8cca",
+  "connection:{\"attempts\": 5, \"c\": 1, \"d\": 5}": "f0acb8efb290c52e744dd3440e7a9f2caddcc397a158ec39634d6c7ddf422dba",
+  "connection:{\"attempts\": 5, \"c\": 2, \"d\": 3}": "eb504db0058ca3a3212fbe034e3ef9e9b2e781c24e48316f848df493d5069660",
+  "connection:{\"attempts\": 5, \"c\": 2, \"d\": 5}": "51d3b496893ace988679a08b5df1fa502b5c1844c44afdb2a5ff257bc6a4e909",
+  "connection:{\"attempts\": 5, \"c\": 3, \"d\": 3}": "cac1210e5ee6a89a4706d31d30e1ab3285afa414ab94133edc22f18add21a8fc",
+  "connection:{\"attempts\": 5, \"c\": 3, \"d\": 5}": "9831bcfe0b413b7abb06005175f77a5b97d4715868519cb727e979f9a0bf90cf",
+  "connection:{\"attempts\": 6, \"c\": 0, \"d\": 3}": "644a807b209884d1bf5443c7817bcaa00bbb76b48246f7c7469a04ed175a85cf",
+  "connection:{\"attempts\": 6, \"c\": 0, \"d\": 5}": "531b75c28521f455874205b085f5b337051683eaa341ea27e27d25137eb18237",
+  "connection:{\"attempts\": 6, \"c\": 1, \"d\": 3}": "c5fd0774322773c6050d2175695f1680482562fda5675d820572abbc1aea921c",
+  "connection:{\"attempts\": 6, \"c\": 1, \"d\": 5}": "a724e9ac48e22e0086a763753aad0d27f625851b89c2104f3a5980fb7f3601c4",
+  "connection:{\"attempts\": 6, \"c\": 2, \"d\": 3}": "22835fc4828fcf50dcf202543dca1b6ac7008961fbd067c5ec124e9d0de358a6",
+  "connection:{\"attempts\": 6, \"c\": 2, \"d\": 5}": "875399d3bbf15d02be08df97edd33069cb7f181bd4adacb963d6f4e403748457",
+  "connection:{\"attempts\": 6, \"c\": 3, \"d\": 3}": "62937f437c3a6964946aae70b64e6d26fffcf58ccf638d7197d254f5bcfee9d3",
+  "connection:{\"attempts\": 6, \"c\": 3, \"d\": 5}": "24126e811110cacbd6d2c1fc90d4e0fcfa52d1c86dabf9af7c105778e45fe0ea",
+  "decoder:{\"c\": 0, \"d\": 3}": "aa429134da73fad5172682e9f606ea13fa3bb09c6c0a37bb19829a0000df89a3",
+  "decoder:{\"c\": 0, \"d\": 5}": "0dc2b8d0779025f4e68421d7bfcffc3bc594893acb80b21cb844d65507d68e86",
+  "decoder:{\"c\": 2, \"d\": 3}": "70848880a406a53414d89820a3ae16e63c67477a8e92e4139668715287420eb3",
+  "decoder:{\"c\": 2, \"d\": 5}": "108a213a556b9326e45244c0aaed363486bf0778051b1bf27982686f4dcc3af0",
+  "decoder:{\"c\": 3, \"d\": 3}": "0c4785452516cc623f834e25b2b5ae0731f50835267b7491bb38f83a061b6881",
+  "decoder:{\"c\": 3, \"d\": 5}": "8e65d2546bc8defd7972de647358da28b1fe124dd18025bf2866db8b9ee53c67",
+  "freeze:{\"record_combined\": \"7919764e268b1d7553b984a6219b4d98dfeb1624cb7204c6f0f950d7725dee82\"}": "4f29d3db650c3b3b959d57eabc532dea134cb9814e0de54a7db66510d5afeffc",
+  "injection:{\"c\": 0, \"d\": 3, \"kind\": \"table\"}": "447b99e3948e7cb6efa9c014ca2762caea5bfc3590aee96f9b1f3ed591250c4d",
+  "injection:{\"c\": 0, \"d\": 5, \"kind\": \"table\"}": "9d5b73d1b9dc17ea9124d512481173e341c50a356d13a9eb1e277901e70197af",
+  "injection:{\"c\": 2, \"d\": 3, \"kind\": \"table\"}": "daea725716760827acc317ec5a428b977e59c412cc59cd5601d73b87153be144",
+  "injection:{\"c\": 2, \"d\": 5, \"kind\": \"table\"}": "97e5361d6489473a8d2e3a2728128f0ea0a36f59e436cf53783a212cb103963a",
+  "injection:{\"c\": 3, \"d\": 3, \"kind\": \"table\"}": "814fa8deda2a80ace9efb5c9117f7add5790a4164808860ec895ac33b887205c",
+  "injection:{\"c\": 3, \"d\": 5, \"kind\": \"table\"}": "6c1797d7d3c2b0432dbbc1a0507b1ce0a62c7f11cdc23eddfb0e97e24298852e",
+  "injection:{\"kind\": \"draft_fixtures\"}": "ba37ce8c3d75e4af5b6ecfbe138801ad46c3ef7308884acea25a8a549030a477",
+  "internal_config:{\"d\": 3}": "a4da9c1917b2872b51d1b9cc78ecccba8f2e4493251bdce4d2b6efdde1c42cde",
+  "internal_config:{\"d\": 5}": "6663dd8f4451441502232dab01956aaf2f68cb346caecf3c9f02cb529a0513a0",
+  "packing:{\"d\": 3}": "d09f1b6d59fbcd17ae0708aca493b6435b49ccef179cdfcb366661dd702710fa",
+  "packing:{\"d\": 5}": "bdc565667a07e72177db6097700f0c9d9f8699016ae0e06a3d95ea5efcdd65b3",
+  "phi:{\"c\": 0, \"d\": 3}": "b9c750a825009afd9ee5ae6d7a2564fed12b90f60a92cb82ff061f5f426db8ad",
+  "phi:{\"c\": 0, \"d\": 5}": "5dd8729ac8b12b2bb7c2d8c71479440fae7d702c0b69e40b8144daae1974a298",
+  "phi:{\"c\": 1, \"d\": 3}": "61469d28a52df4ebd0f1134bb24010afd86eb68bd28978f294a0a2e0a9fe2e33",
+  "phi:{\"c\": 1, \"d\": 5}": "23752d5dd072c290fb68f46ad216ab1b6309e928a5d13a3f7d228fe5b887b11b",
+  "phi:{\"c\": 2, \"d\": 3}": "dd9e580ddc23f887663df4392875e7992833919ebef0bc498551caceed812850",
+  "phi:{\"c\": 2, \"d\": 5}": "697cd39b96388a5fb64cf528e0045d989fac30e3776073784248a8db72be72b8",
+  "phi:{\"c\": 3, \"d\": 3}": "9a8a517ec130740a3d3f01d78e1fa546c558c6f5b18e085cdc6bdc9135999216",
+  "phi:{\"c\": 3, \"d\": 5}": "a831249ab2829a9fa7a008b9b6cf93b22a3ee839d2562e6afa21c9d962100354",
+  "policy:{\"c\": 0, \"d\": 3}": "3e9462cf513d6055ff3f41faab80ee769ffa2d4c106a41b681fb374226df06f6",
+  "policy:{\"c\": 0, \"d\": 5}": "30b7b7cabc13689b8fd334522bbf4ef809f9f7bc9a25e57a169b0800a90f6a69",
+  "policy:{\"c\": 2, \"d\": 3}": "34cc41a2ba587d95781d571251ed4d1e5b498f1b53a428a7639d1fe754686b23",
+  "policy:{\"c\": 2, \"d\": 5}": "6c8cc4f465eaf6c653cbea566e5502265f244d055bc7c693e35fdce110adf5d7",
+  "policy:{\"c\": 3, \"d\": 3}": "88c83add0648e6ed5c08c2012395b3129e43b7818f381fcf228621d66c3538f5",
+  "policy:{\"c\": 3, \"d\": 5}": "2336d7d83a18b0afa21aff2d390b9c49822c414a5780a840a785a997a37d02df",
+  "resources:{\"d\": 3}": "8b74a335e633b0595dc215f89790e7ac1b9d3b527a08ce9a29e4e3f33f641d6e",
+  "resources:{\"d\": 5}": "0ab307b38cef81e80d991d8229e10a8515dbc00bfe4f2d0473f8e6dd62fc7bc6",
+  "retry:{\"c\": 0, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"standard_identity\", \"rid\": \"identity\", \"source\": \"default_evaluation_chain\"}, \"d\": 3}": "3880b7ef94d43009f7781804a30cab1e913b98c24de25052f4109869136cd10a",
+  "retry:{\"c\": 0, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"standard_identity\", \"rid\": \"identity\", \"source\": \"default_evaluation_chain\"}, \"d\": 5}": "692578afb61789a89227876e935ba24a0233ab4e8ba8fce09eb3f1dfbc2a4c7a",
+  "retry:{\"c\": 1, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"constructed_rot\", \"rid\": \"Sa|BR:sync,CCW,first|r2|keep\", \"source\": \"default_evaluation_chain\"}, \"d\": 3}": "364501ac2e038189ecfbc1c283996e16b1df3c75e55be609bcea4b6c208989cf",
+  "retry:{\"c\": 1, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"constructed_rot\", \"rid\": \"Sa|BR:sync,CCW,first|r2|keep\", \"source\": \"default_evaluation_chain\"}, \"d\": 5}": "1724ebc0133fcb1a2cc0469bdf3090dfee7743ca377cf08e15e699ab722159f9",
+  "retry:{\"c\": 2, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"constructed_rot\", \"rid\": \"Sb|BR:sync,CW,first|r2|keep\", \"source\": \"default_evaluation_chain\"}, \"d\": 3}": "87d2bd1dc84d51a652c558892162fbde825f7b5b045a9b3155672e4a8c92e5bd",
+  "retry:{\"c\": 2, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"constructed_rot\", \"rid\": \"Sb|BR:sync,CW,first|r2|keep\", \"source\": \"default_evaluation_chain\"}, \"d\": 5}": "7bb912f09b3929d78f2199bcaf7ceaaf779ccb4ed646d479d014cf7c0fd04354",
+  "retry:{\"c\": 3, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"constructed_rot\", \"rid\": \"Sb|BR:sync,CW,first|r2|keep\", \"source\": \"default_evaluation_chain\"}, \"d\": 3}": "df8b5c3677f74365b87a3cb639360c9dad23c5b45049f85530c5900c2b52435c",
+  "retry:{\"c\": 3, \"chain\": {\"band\": null, \"cid\": \"e00|o0,0|REG:tip_first,all,nbnb|r2\", \"e_v_star\": 0, \"normalisation_status\": \"constructed_rot\", \"rid\": \"Sb|BR:sync,CW,first|r2|keep\", \"source\": \"default_evaluation_chain\"}, \"d\": 5}": "bb36d7b839f33ad8fda409145c73d255c793312caaa3ea6e5971b98b866b6254"
+ },
+ "key": {
+  "kind": "derived_status"
+ },
+ "kind": "status",
+ "kind_fp": "b00901e9585d2b2c4064c1bbecf5437a53488ff71cb4e7b5191e4c9e6f28278b",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "C_full": "unresolved_user_decision (approved P2 asynchronous mapping; comparison-first, plan-26 / 2026-11-06)",
+  "adopted_bundle": null,
+  "blockers": [
+   "R3_audit: incomplete",
+   "R2_connection_evaluation_chain: incomplete",
+   "R2_connection_selected_chain: not_generated",
+   "R6_phi_actual: incomplete",
+   "R6_retry_phi: incomplete",
+   "R7_policy: incomplete",
+   "R7_decoder: incomplete",
+   "R8_injection_p3: incomplete",
+   "R4_cells: not_generated",
+   "R4_selection: not_generated",
+   "R5_p2_comparison: not_generated",
+   "R9_packing: incomplete",
+   "R10_resources: incomplete",
+   "C_full: unresolved_user_decision (approved P2 asynchronous mapping; comparison-first, plan-26 / 2026-11-06)"
+  ],
+  "full_goal_complete": false,
+  "labels": {
+   "distance_15": "never claimed for an individual internal d3 / d5 IC",
+   "finite_failures": "a failure inside a finite family is not a global impossibility",
+   "resources": "IC-conditioned accounting; not an error-free output cost",
+   "statistics": "internal Clifford IC statistics are not outer performance"
+  },
+  "stage_status": {
+   "R0_freeze": {
+    "n_records": 1,
+    "reasons": [],
+    "status": "complete"
+   },
+   "R10_resources": {
+    "n_records": 2,
+    "reasons": [
+     "d3: no comparison rows: no certified configuration",
+     "d5: no comparison rows: no certified configuration"
+    ],
+    "status": "incomplete"
+   },
+   "R1_internal_configuration": {
+    "n_records": 2,
+    "reasons": [],
+    "status": "complete"
+   },
+   "R2_connection_evaluation_chain": {
+    "n_records": 56,
+    "reasons": [
+     "d3 c2 k0: certificate_v2 fails (2 problems)",
+     "d3 c2 k0: final-entry negative o2_record_tampered not applicable (not_applicable_no_IF3)",
+     "d3 c2 k0: final-entry negative ref_nt_coupling_tampered not applicable (not_applicable_no_IF3)",
+     "d3 c2 k0: final-entry negative o3_xn_record_deleted not applicable (not_applicable_no_IF3)",
+     "d3 c2 k0: final-entry negative o_y_sign_forged not applicable (not_applicable_no_IF3)",
+     "d3 c2 k1: certificate_v2 fails (2 problems)",
+     "d3 c2 k2: certificate_v2 fails (2 problems)",
+     "d3 c2 k3: certificate_v2 fails (2 problems)",
+     "d3 c2 k4: certificate_v2 fails (2 problems)",
+     "d3 c2 k5: certificate_v2 fails (2 problems)",
+     "d3 c2 k6: certificate_v2 fails (2 problems)",
+     "d3 c3 k0: certificate_v2 fails (2 problems)"
+    ],
+    "status": "incomplete"
+   },
+   "R2_connection_selected_chain": {
+    "n_records": 0,
+    "reasons": [
+     "d3: no current selection record: selected-chain contracts (4 corners x k = 0..6) not generated",
+     "d5: no current selection record: selected-chain contracts (4 corners x k = 0..6) not generated"
+    ],
+    "status": "not_generated"
+   },
+   "R3_audit": {
+    "n_records": 1,
+    "reasons": [
+     "A3: obligation not verified: production pending-record / N_T timeline check per actual cell (production_timeline_check not run per cell)",
+     "A4: obligation not verified: 768 candidates per objective on the actual search path",
+     "A4: obligation not verified: search cap reached -> unresolved on the actual search path",
+     "A5: obligation not verified: G_load == G_read on actual cells",
+     "A5: obligation not verified: B1-B4 and the fault-history correspondence on actual cells (toys only)"
+    ],
+    "status": "incomplete"
+   },
+   "R4_cells": {
+    "n_records": 0,
+    "reasons": [
+     "d3 c0: no cell evidence",
+     "d3 c1: no cell evidence",
+     "d3 c2: no cell evidence",
+     "d3 c3: no cell evidence",
+     "d5 c0: no cell evidence",
+     "d5 c1: no cell evidence",
+     "d5 c2: no cell evidence",
+     "d5 c3: no cell evidence"
+    ],
+    "status": "not_generated"
+   },
+   "R4_selection": {
+    "n_records": 0,
+    "reasons": [
+     "d3: no selection evidence",
+     "d5: no selection evidence"
+    ],
+    "status": "not_generated"
+   },
+   "R5_p2_comparison": {
+    "n_records": 0,
+    "reasons": [
+     "d3: no p2_comparison evidence",
+     "d5: no p2_comparison evidence"
+    ],
+    "status": "not_generated"
+   },
+   "R6_phi_actual": {
+    "n_records": 8,
+    "reasons": [
+     "d3 c2: \u03a6 / \u03a8 premises not established",
+     "d5 c2: \u03a6 / \u03a8 premises not established",
+     "d3 c3: \u03a6 / \u03a8 premises not established",
+     "d5 c3: \u03a6 / \u03a8 premises not established"
+    ],
+    "status": "incomplete"
+   },
+   "R6_retry_phi": {
+    "n_records": 8,
+    "reasons": [
+     "retry streams / Phi premises incomplete (see retry records; N_T detector regeneration and the general Phi proof obligations are open)"
+    ],
+    "status": "incomplete"
+   },
+   "R7_decoder": {
+    "n_records": 6,
+    "reasons": [
+     "d3 c1: no decoder evidence",
+     "d3 c2: decoder not available",
+     "d3 c2: G_read not verified",
+     "d3 c3: decoder not available",
+     "d3 c3: G_read not verified",
+     "d5 c1: no decoder evidence",
+     "d5 c2: decoder not available",
+     "d5 c2: G_read not verified",
+     "d5 c3: decoder not available",
+     "d5 c3: G_read not verified"
+    ],
+    "status": "incomplete"
+   },
+   "R7_policy": {
+    "n_records": 6,
+    "reasons": [
+     "d3 c1: no policy evidence",
+     "d5 c1: no policy evidence",
+     "d5 c2: not adopted"
+    ],
+    "status": "incomplete"
+   },
+   "R8_injection_p3": {
+    "n_records": 6,
+    "reasons": [
+     "d3 c1: no injection evidence",
+     "d3 c2: ZZ injection rows missing",
+     "d3 c3: ZZ injection rows missing",
+     "d5 c1: no injection evidence",
+     "d5 c2: Y harness observable not deterministic",
+     "d5 c2: injection Y:O_logical_X_before_readout: detectors != expected observable_only",
+     "d5 c2: injection Y:O_logical_Z_before_readout: detectors != expected observable_only",
+     "d5 c2: injection Y:W_logical_X_at_B_prep: detectors != expected observable_only",
+     "d5 c2: injection Y:W_logical_Z_at_B_prep: detectors != expected observable_only",
+     "d5 c2: signed Y reconciliation 'unresolved' (only consistent passes)",
+     "d5 c2: ZZ injection rows missing",
+     "d5 c3: ZZ injection rows missing"
+    ],
+    "status": "incomplete"
+   },
+   "R9_packing": {
+    "n_records": 2,
+    "reasons": [
+     "d3: R9_complete false (scope evaluation_chain_tool_only)",
+     "d5: R9_complete false (scope evaluation_chain_tool_only)"
+    ],
+    "status": "incomplete"
+   }
+  }
+ },
+ "payload_sha256": "b33dd2c48385786b23a696d2f2e7a9f10aef43132e42fcadfff82fb87def5530",
+ "snapshot_id": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+ "workers": []
+}

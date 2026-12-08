@@ -1,0 +1,44 @@
+[
+  {
+    "key": "d3_D15_j0075",
+    "seed": 5,
+    "dual": true,
+    "solver": {
+      "status": "timelimit",
+      "nonzero_relations": {
+        "X": 2,
+        "Z": 2
+      },
+      "seconds": 45.000362227030564
+    },
+    "physical_accepted": false
+  },
+  {
+    "key": "d5_D15_j0119",
+    "seed": 2,
+    "dual": false,
+    "solver": {
+      "status": "timelimit",
+      "nonzero_relations": {
+        "X": 3,
+        "Z": 3
+      },
+      "seconds": 45.00026150600752
+    },
+    "physical_accepted": false
+  },
+  {
+    "key": "d5_D15_j0119",
+    "seed": 2,
+    "dual": true,
+    "solver": {
+      "status": "infeasible",
+      "nonzero_relations": {
+        "X": 3,
+        "Z": 3
+      },
+      "seconds": 0.008485832018777728
+    },
+    "physical_accepted": false
+  }
+]

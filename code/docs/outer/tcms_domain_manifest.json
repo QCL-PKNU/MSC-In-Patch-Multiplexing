@@ -1,0 +1,23 @@
+{
+ "title": "plan-33 rev 10 A1: approved TCMS domain manifest (hand-declared; read by an enumeration path independent of _four_seam.seam_domain)",
+ "placements": {"gaps": [1, 2, 3], "offsets": [0, -1, 1], "kappas": ["A", "B"],
+                "id": "g{gap}o{0|m1|p1}k{kappa}", "neighbour": "layout candidate beyond R_d: facing row at ceil(a_R) + gap, lateral [off, 14 + off], beta_s^N fixed before the winner"},
+ "region": ["R_d box (interior included)", "Res_s strictly before N's facing row"],
+ "sites": "every lattice point with both coordinates integer (class A) or both half-integer (class B)",
+ "forbidden": {
+  "D1": ["P data", "N data", "P tile centres", "N tile centres", "production ancillas"],
+  "D2": ["P data", "N data", "P tile centres", "N tile centres", "production ancillas"],
+  "D3": ["P data", "N data", "P tile centres", "N tile centres", "production ancillas"]
+ },
+ "forbidden_note": "forbidden for the free roles (strip / free ancilla); a production ancilla returns only as an ancilla-only site (rho) at D2 / D3",
+ "roles": "role one-hot at every level: each free site (class A or B) is strip data (RX), an ancilla or unused",
+ "ancilla_only_sites": {"D1": [], "D2": ["production ancillas in the region (rho, time-shared, K2 reset rule)"],
+                        "D3": ["production ancillas in the region (rho, time-shared, K2 reset rule)"]},
+ "window": "one centre ancilla a with unit-diagonal CX: support S subset of the four diagonal neighbours of a that are strip-capable sites or P / N data",
+ "operation": {"min_weight": 2, "min_strip_capable": 1, "basis": "Z (work frame) for Z_new; X tiles derived (deformation / flux)"},
+ "capacity": {"D1": 1, "D2": 1, "D3": 2},
+ "sigma": "D2 / D3: deformed X tiles of P may be realised by the approved E2 closure extension (judged by fg.realise)",
+ "d3_extras": ["lateral union (the R_d box already spans it at every level)", "two sub-rounds per ancilla",
+               "r_P weight <= w_min + 4 (not a restriction of the Z_new domain; the MILP uses the superset)"],
+ "not_in_domain": ["mixed-class checks (two centres, D4)", "replacement of P Z tiles", "REG", "non-CSS / twist"]
+}

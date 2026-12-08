@@ -1,0 +1,1017 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "c": 0,
+  "d": 3
+ },
+ "kind": "phi",
+ "kind_fp": "b37cd593904e82d4c65c907ec68df6672cac2a5cbf47f4eab0aef703bffb366f",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "blockers": [
+   "\u03a8 not generated"
+  ],
+  "builder_pin": {
+   "cultiv/_construction/_common_interface.py": "e188d74f2a19e8e2b639ac055731b42819d7713c579c1905cc735242f3c998cb",
+   "cultiv/_construction/_packed_certification.py": "2e20ad57816ae45beaf0d975c64b5c20727f0244b81fc04eb6983373ae4f29e1",
+   "cultiv/_construction/_pheno_window.py": "f0b637f0aaba54122d635f46e0a552aff6a60071125cdd2eb6794b0b74f0c2fd",
+   "cultiv/_construction/_surface_finish_interface.py": "f275f00d42198a9db3e331170d6adb54b6848afa0658bb67dcfe837a32dca6d4",
+   "cultiv/_construction/_surface_finish_timeline.py": "d6039041a180836f653a53e0f519ab0856c14064f9323c95b6293c531417d86d"
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "source": "default_evaluation_chain"
+  },
+  "claim": "finite k = 0..6 only while ok is false (R6)",
+  "map_pairs": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "ok": false,
+  "phases": {
+   "0": {
+    "models": {
+     "D-code": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31262,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31936,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     },
+     "D-glob": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 33952,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 34626,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     }
+    },
+    "ok": true,
+    "phase": 0,
+    "status": "evaluated"
+   },
+   "1": {
+    "models": {
+     "D-code": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31262,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31936,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     },
+     "D-glob": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 33952,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 34626,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     }
+    },
+    "ok": true,
+    "phase": 1,
+    "status": "evaluated"
+   },
+   "2": {
+    "models": {
+     "D-code": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31262,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31936,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     },
+     "D-glob": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 33952,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 34626,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     }
+    },
+    "ok": true,
+    "phase": 2,
+    "status": "evaluated"
+   },
+   "3": {
+    "models": {
+     "D-code": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31262,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31936,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     },
+     "D-glob": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 32152,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 32826,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     }
+    },
+    "ok": true,
+    "phase": 3,
+    "status": "evaluated"
+   },
+   "4": {
+    "models": {
+     "D-code": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31936,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 32610,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     },
+     "D-glob": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 35070,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 35744,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     }
+    },
+    "ok": true,
+    "phase": 4,
+    "status": "evaluated"
+   },
+   "5": {
+    "models": {
+     "D-code": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 31486,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 32160,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     },
+     "D-glob": {
+      "ok": true,
+      "pairs": {
+       "1->2": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 34176,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       },
+       "2->3": {
+        "map": {
+         "kinds": [
+          "flip",
+          "pauli"
+         ],
+         "n_mechanisms_checked": 34850,
+         "n_problems": 0,
+         "problems": []
+        },
+        "ok": true,
+        "premises": {
+         "phi2_slice_paulis_and_flips_only": true,
+         "phi3_prep_slice_contains_r1_slice_channels": true,
+         "phi4_r1_not_in_observables_or_probes": true,
+         "phi5_adjacent_round_detectors": true
+        },
+        "r1_labels": [
+         "N_wait"
+        ]
+       }
+      },
+      "phi1": {
+       "n_evaluated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "ok": true,
+       "pin_ok": true,
+       "theta_failures": {}
+      },
+      "phi6_independent_mechanism_model": true
+     }
+    },
+    "ok": true,
+    "phase": 5,
+    "status": "evaluated"
+   }
+  },
+  "phi_premises_ok": true,
+  "proven_builder_pin_equal": true,
+  "psi": {
+   "reason": "certificate(k) vs certificate(k + 6) under the record map not yet computed",
+   "status": "not_generated"
+  },
+  "streams": {
+   "attempt_layers": 42,
+   "b_prep_layer": 170,
+   "k": {
+    "0": {
+     "b_prep": 170,
+     "n_wait": 28,
+     "phase": 2
+    },
+    "1": {
+     "b_prep": 212,
+     "n_wait": 35,
+     "phase": 2
+    },
+    "2": {
+     "b_prep": 254,
+     "n_wait": 42,
+     "phase": 2
+    },
+    "3": {
+     "b_prep": 296,
+     "n_wait": 49,
+     "phase": 2
+    },
+    "4": {
+     "b_prep": 338,
+     "n_wait": 56,
+     "phase": 2
+    },
+    "5": {
+     "b_prep": 380,
+     "n_wait": 63,
+     "phase": 2
+    },
+    "6": {
+     "b_prep": 422,
+     "n_wait": 70,
+     "phase": 2
+    }
+   }
+  },
+  "theta_n_max": 14
+ },
+ "payload_sha256": "5052699dd49e3591430e548197f6c25bd7333b202dae6056babaf1fda8428cc5",
+ "snapshot_id": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+ "workers": [
+  {
+   "env_sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e/src/cultiv/_outer/__init__.py",
+   "pid": 1353051,
+   "sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "violations": []
+  },
+  {
+   "env_sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e/src/cultiv/_outer/__init__.py",
+   "pid": 1353053,
+   "sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "violations": []
+  },
+  {
+   "env_sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e/src/cultiv/_outer/__init__.py",
+   "pid": 1353050,
+   "sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "violations": []
+  },
+  {
+   "env_sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e/src/cultiv/_outer/__init__.py",
+   "pid": 1353049,
+   "sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "violations": []
+  },
+  {
+   "env_sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e/src/cultiv/_outer/__init__.py",
+   "pid": 1353052,
+   "sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "violations": []
+  },
+  {
+   "env_sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "outer_file": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e/src/cultiv/_outer/__init__.py",
+   "pid": 1353046,
+   "sid": "87492c9666466d7e20d7f5cf9e4e2c847a55201be7c3eda22387245cc54cdc2e",
+   "violations": []
+  }
+ ]
+}

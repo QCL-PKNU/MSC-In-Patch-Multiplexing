@@ -1,0 +1,55 @@
+{
+  "status": "prepared_for_user_judgment",
+  "scope": "d3c1N individually verified D4 candidate; actual post cadence only",
+  "evidence_check": "20261118-150250-872367",
+  "adopted_P_round": {
+    "d": 3,
+    "c": 1,
+    "P_round_layers": 16,
+    "P_round_records": 227,
+    "round_digest": "38e37b8596010a97a31de1b6ba834c2b379b09f0ac6b3cef1cf6877bd44e92fa",
+    "circuit_sha256": "38e37b8596010a97a31de1b6ba834c2b379b09f0ac6b3cef1cf6877bd44e92fa",
+    "fits_approved_12_layer_stage": false
+  },
+  "current_approved_post_layers": 24,
+  "proposed_post_layers": 32,
+  "P_rounds": 2,
+  "P_round_layers": 16,
+  "N_rounds": 2,
+  "N_active_layers_per_stage": 6,
+  "N_idle_layers_per_stage": 10,
+  "selected_N_completion_offsets": [
+    6,
+    22
+  ],
+  "selected_N_idle_offsets": [
+    [
+      6,
+      16
+    ],
+    [
+      22,
+      32
+    ]
+  ],
+  "selected_N_phase_at_split": 0,
+  "post_wait": "No extra elapsed-clock alignment: selected N has completed exactly two active native rounds and is already phase0. Spectators continue all32 layers.",
+  "unchanged": [
+    "Internal IC",
+    "Neighbour positions",
+    "D4 merge primitives and15 merge rounds",
+    "distance>=15",
+    "P2 criteria",
+    "c0,c2,c3 approved24-layer post cadence"
+  ],
+  "pending_verification": [
+    "Actual round preservation and causal records",
+    "All boundary states including H2",
+    "Complete actual production input/logical instrument",
+    "Body frame and all P2 mechanism correspondence",
+    "Resource ledger"
+  ],
+  "physical_implementation_started": false,
+  "adopted": false,
+  "full_goal_complete": false
+}

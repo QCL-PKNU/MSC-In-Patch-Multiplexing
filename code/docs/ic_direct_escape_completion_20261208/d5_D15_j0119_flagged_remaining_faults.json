@@ -1,0 +1,140 @@
+{
+  "source": "physical_v2/flagged/d5_D15_j0119/circuit.stim",
+  "circuit_sha256": "95fb95cf7b7fcf2340c0949feb7a694cb8865402f04a5991adfb5645d416113c",
+  "scientific_accepted": false,
+  "undetected": 0,
+  "collision_pairs": 3,
+  "hard_kept_collision_pairs": 2,
+  "pairs": [
+    [
+      "error(0.000326581) D292",
+      "error(0.000193312) D292 L0"
+    ],
+    [
+      "error(1.33339e-05) D623 D630",
+      "error(2.00007e-05) D623 D630 L0"
+    ],
+    [
+      "error(2.66674e-05) D623",
+      "error(0.00455278) D623 L0"
+    ]
+  ],
+  "explanations": [
+    {
+      "dem_terms": "ExplainedError {\n    dem_error_terms: D292[coords 7,2,12,3,7]\n    ",
+      "locations": [
+        {
+          "tick": 284,
+          "pauli": [
+            {
+              "pauli": "stim.target_x(70)",
+              "coords": [
+                7.0,
+                2.0
+              ]
+            }
+          ],
+          "detail": "CircuitErrorLocation {\n    flipped_pauli_product: X70[coords 7,2]\n    Circuit location stack trace:\n        (after 284 TICKs)\n        at instruction #1753 (DEPOLARIZE2) in the circuit\n        at targets #1 to #2 of the instruction\n        resolving to DEPOLARIZE2(0.0001) 70[coords 7,2] 69[coords 7,1]\n}"
+        }
+      ]
+    },
+    {
+      "dem_terms": "ExplainedError {\n    dem_error_terms: D292[coords 7,2,12,3,7] L0\n    ",
+      "locations": [
+        {
+          "tick": 96,
+          "pauli": [
+            {
+              "pauli": "stim.target_x(129)",
+              "coords": [
+                10.0,
+                2.0
+              ]
+            }
+          ],
+          "detail": "CircuitErrorLocation {\n    flipped_pauli_product: X129[coords 10,2]\n    Circuit location stack trace:\n        (after 96 TICKs)\n        at instruction #933 (X_ERROR) in the circuit\n        at target #31 of the instruction\n        resolving to X_ERROR(0.0001) 129[coords 10,2]\n}"
+        }
+      ]
+    },
+    {
+      "dem_terms": "ExplainedError {\n    dem_error_terms: D623[coords 7,-3,14,0,6]\n    ",
+      "locations": [
+        {
+          "tick": 1023,
+          "pauli": [
+            {
+              "pauli": "stim.target_z(84)",
+              "coords": [
+                8.0,
+                -2.0
+              ]
+            }
+          ],
+          "detail": "CircuitErrorLocation {\n    flipped_pauli_product: Z84[coords 8,-2]\n    Circuit location stack trace:\n        (after 1023 TICKs)\n        at instruction #4897 (DEPOLARIZE2) in the circuit\n        at targets #1 to #2 of the instruction\n        resolving to DEPOLARIZE2(0.0001) 66[coords 7,-2] 84[coords 8,-2]\n}"
+        }
+      ]
+    },
+    {
+      "dem_terms": "ExplainedError {\n    dem_error_terms: D623[coords 7,-3,14,0,6] D630[coords 8,-3,16,3,7]\n    ",
+      "locations": [
+        {
+          "tick": 1023,
+          "pauli": [
+            {
+              "pauli": "stim.target_x(66)",
+              "coords": [
+                7.0,
+                -2.0
+              ]
+            },
+            {
+              "pauli": "stim.target_y(84)",
+              "coords": [
+                8.0,
+                -2.0
+              ]
+            }
+          ],
+          "detail": "CircuitErrorLocation {\n    flipped_pauli_product: X66[coords 7,-2]*Y84[coords 8,-2]\n    Circuit location stack trace:\n        (after 1023 TICKs)\n        at instruction #4897 (DEPOLARIZE2) in the circuit\n        at targets #1 to #2 of the instruction\n        resolving to DEPOLARIZE2(0.0001) 66[coords 7,-2] 84[coords 8,-2]\n}"
+        }
+      ]
+    },
+    {
+      "dem_terms": "ExplainedError {\n    dem_error_terms: D623[coords 7,-3,14,0,6] D630[coords 8,-3,16,3,7] L0\n    ",
+      "locations": [
+        {
+          "tick": 710,
+          "pauli": [
+            {
+              "pauli": "stim.target_y(147)",
+              "coords": [
+                11.0,
+                -3.0
+              ]
+            }
+          ],
+          "detail": "CircuitErrorLocation {\n    flipped_pauli_product: Y147[coords 11,-3]\n    Circuit location stack trace:\n        (after 710 TICKs)\n        at instruction #3575 (DEPOLARIZE2) in the circuit\n        at targets #1 to #2 of the instruction\n        resolving to DEPOLARIZE2(0.0001) 173[coords 12,-3] 147[coords 11,-3]\n}"
+        }
+      ]
+    },
+    {
+      "dem_terms": "ExplainedError {\n    dem_error_terms: D623[coords 7,-3,14,0,6] L0\n    ",
+      "locations": [
+        {
+          "tick": 218,
+          "pauli": [
+            {
+              "pauli": "stim.target_z(101)",
+              "coords": [
+                9.0,
+                -3.0
+              ]
+            }
+          ],
+          "detail": "CircuitErrorLocation {\n    flipped_pauli_product: Z101[coords 9,-3]\n    Circuit location stack trace:\n        (after 218 TICKs)\n        at instruction #1471 (DEPOLARIZE2) in the circuit\n        at targets #3 to #4 of the instruction\n        resolving to DEPOLARIZE2(0.0001) 100[coords 9,-4] 101[coords 9,-3]\n}"
+        }
+      ]
+    }
+  ],
+  "seconds": 83.1085332960356
+}

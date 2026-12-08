@@ -1,0 +1,312 @@
+{
+  "status": "bounded_diagnosis_completed_no_accepted_physical_candidate",
+  "authorization": {
+    "answer": "보조 3개 진단만 허용 (추천)",
+    "diagnosis_only": true,
+    "adoption_authorized": false
+  },
+  "primitive": {
+    "complete_signed_cases": 1020,
+    "independent_flow_paths": 2,
+    "auxiliary_zero_records": 2,
+    "includes_empty_relay_support": true,
+    "max_sequential_layers": 19,
+    "negative_controls": "omitted CNOT, all three measurement signs, wrong record map; data reset and nonlocal/overlapping geometry prohibited"
+  },
+  "recent_d5": {
+    "unique_Z_selections": 15,
+    "capacity_trials": 30,
+    "local_completions": 6,
+    "accepted_distance_candidates": 0,
+    "completed_candidate_Z_distances": {
+      "1": 2,
+      "2": 4
+    }
+  },
+  "common_d3": {
+    "capacity2_missing_X_rank": 4,
+    "capacity4_missing_X_rank": 2
+  },
+  "single_Z_removal": {
+    "trials": 499,
+    "outcomes": {
+      "fails_R_a": 181,
+      "original_short_error_survives": 314,
+      "local_and_distance_diagnosed": 4
+    },
+    "accepted_candidates": 0
+  },
+  "existing_Z_replacement": {
+    "trials": 106,
+    "local_completions": 69,
+    "distance_status": {
+      "rejected_distance": 69
+    },
+    "accepted_candidates": 0
+  },
+  "evidence": {
+    "primitive_and_enumeration": {
+      "check": "20261119-001248-477178",
+      "path": ".collab/checks/20261119-001248-477178/pytest-outer-diagnostic/three_ancilla_primitive.json",
+      "sha256": "3f4009da6c240d67733c0692cb6ec9518c7a956473c7b32cdb7eb8ca2e13508c"
+    },
+    "d5_fixed_Z": {
+      "check": "20261119-001312-257315",
+      "path": ".collab/checks/20261119-001312-257315/pytest-outer-diagnostic/d5_three_ancilla_fixed_z.json",
+      "sha256": "8028620e7c2147381c2c713d5e3e6d2b9f619e60aa22efbcb797ad868d1785b5"
+    },
+    "common_fixed_Z": {
+      "check": "20261119-001312-257315",
+      "path": ".collab/checks/20261119-001312-257315/pytest-outer-diagnostic/common_three_ancilla_fixed_z.json",
+      "sha256": "9d0a70444b288038f76e2fe03bda4126918074010eeddc67bacc2ca03aeadd21"
+    },
+    "recent_d5_incumbents": {
+      "check": "20261119-001349-864970",
+      "path": ".collab/checks/20261119-001349-864970/pytest-outer-diagnostic/d5_three_ancilla_incumbents.json",
+      "sha256": "028aad388b84321c0d057b6aa1057e53da3d7ff76380bde00b52377c8c9b76ad"
+    },
+    "single_Z_removal": {
+      "check": "20261119-001614-496005",
+      "path": ".collab/checks/20261119-001614-496005/pytest-outer-diagnostic/d5_three_ancilla_remove_z.json",
+      "sha256": "a3ca1f4012953cebdd19fe9013ddd0e2be143dd9ead937d28c74a8ed6e49938f"
+    },
+    "existing_Z_replacement": {
+      "check": "20261119-001844-254917",
+      "path": ".collab/checks/20261119-001844-254917/pytest-outer-diagnostic/d5_three_ancilla_replace_z.json",
+      "sha256": "534330be1167045dd6f2fae3fc6c2cac8ed640c9784a1d8f63efea6554b2ca64"
+    },
+    "joint_initial": {
+      "check": "20261119-002821-115334",
+      "path": ".collab/checks/20261119-002821-115334/pytest-outer-diagnostic/three_joint_repair_summary.json",
+      "sha256": "6da30513d77198006d5173bfc9ac1afe78db810d145a8a56d42a834eaa718c0e"
+    },
+    "joint_independent_candidates": {
+      "check": "20261119-003952-975351",
+      "path": ".collab/checks/20261119-003952-975351/pytest-outer-diagnostic/three_joint_incumbents_verified.json",
+      "sha256": "511f3e34fbe85199de1ced71fa8eb8f7ddefb6e2ee4f92a74e6ba0f5f4c2e4ed"
+    },
+    "joint_resume_before_reordering": {
+      "check": "20261119-004117-894978",
+      "path": ".collab/checks/20261119-004117-894978/pytest-outer-diagnostic/three_joint_repair_summary.json",
+      "sha256": "bb8e9fa693116e80a8e85e488edefc607dde3eac08db0e64413a6a3604028a2e"
+    },
+    "joint_final": {
+      "check": "20261119-005150-843129",
+      "path": ".collab/checks/20261119-005150-843129/pytest-outer-diagnostic/three_joint_repair_summary.json",
+      "sha256": "fb0f42d431ed99702ae06b86bc56b5963c0fe7c7ae8432eb8f0b80fcc678d568"
+    },
+    "latest_restart_seed": {
+      "check": "20261119-005150-843129",
+      "path": ".collab/checks/20261119-005150-843129/pytest-outer-diagnostic/three_joint_repair_budget16.json",
+      "sha256": "0f8c019775acbd9d054fed9999098a6e399fff5858d8b55374565df2bccd4968"
+    }
+  },
+  "physical_acceptance": false,
+  "full_padding_packing_complete": false,
+  "P2_for_three_ancilla": "Not reached: no candidate passed static distance>=15. Existing P2 criteria unchanged.",
+  "scope_limit": "Results exclude these concrete candidates and restricted repairs only, not all three-ancilla layouts.",
+  "verification_failures": [
+    {
+      "check": "20261119-001125-230354",
+      "result": "1 failed,8 passed",
+      "reason": "Explicit full freeze suite reached existing unfinished external projection/padding ledgers; preservation and enumeration passed. No acceptance weakened."
+    },
+    {
+      "check": "20261119-001959-929572",
+      "result": "1 failed,5 passed",
+      "reason": "New mutation-control fixture assumed every fixed X row has a measurement coordinate; some have None. Fixture repaired to use the existing empty-centre convention; rerun pending.",
+      "resolution": "Repaired fixture and all real mutation controls pass in20261119-002212-611533."
+    },
+    {
+      "check": "20261119-003827-271093",
+      "result": "1 failed,4 passed in31.46s",
+      "reason": "Independent diagnostic fixture incorrectly treated intermediate SAT selections as already passing exact Z algebra; first selection correctly failed the old algebra assertion.",
+      "resolution": "Fixture now records exact R_a/R_b/independent-algebra rejection before attempting localization; all3 intermediate candidates rejected independently,5 harness tests passed in31.66s in20261119-003952-975351."
+    }
+  ],
+  "next": "Accepted common d3/d5 physical seam remains unresolved; prior short-distance candidates remain rejected and newer searches timed out. Continue within approved diagnostic scope or prepare a concrete physical design change for user judgment. No extra ancillas, coordinate changes, weakened criteria or adoption.",
+  "joint_controls": {
+    "check": "20261119-005150-334712",
+    "path": ".collab/checks/20261119-005150-334712/pytest-outer-diagnostic/three_joint_pinned_distance1.json",
+    "sha256": "430cf14b89a8d2cfefd5d76f7f33fe4a8f68d45b3d8ee6e0381f997c0ea7a258",
+    "result": "7 passed in324.02s",
+    "positive": "known d3 exact X32/Z15 preserved",
+    "negative": "actual three-ancilla d5 candidate rejected exact Z1 on first SAT candidate, zero projection-cut iterations; protected sources preserved",
+    "optimization": "exact R_b and complete local-X checks precede arbitrary SAT X-subset projection; acceptance unchanged"
+  },
+  "joint_controls_before_order_change": {
+    "check": "20261119-002212-611533",
+    "result": "8 passed in352.18s",
+    "positive": "known d3 exact X32/Z15 preserved",
+    "negative": "actual three-ancilla d5 local completion rejected exact Zdistance1; geometry/group mutation controls and preservation passed",
+    "path": ".collab/checks/20261119-002212-611533/pytest-outer-diagnostic/three_joint_pinned_distance1.json",
+    "sha256": "b3d908ee6fe942afdca54b4e97815e24363f70a8b75b4d6a3e2c476a005d325e"
+  },
+  "joint_diagnosis": {
+    "declared_three_ancilla_primitives": 12493,
+    "physical_X_candidates": 14652,
+    "initial_Z_change_budgets": [
+      4,
+      16
+    ],
+    "initial_results": "budget4 solver timeout; budget16 three SAT intermediates, all independently rejected for lost input checks (R_b), not physical candidates",
+    "first_resume": "two further SAT intermediates; projection constraints18->28; subsequent solver timeout",
+    "final_resume": "all28 projection constraints retained;17 full-span and4 short-error conditions; one historical R_b witness independently rechecked and added; solver timeout60s",
+    "accepted_candidates": 0,
+    "whole_family_impossibility_proved": false
+  },
+  "implementation_sha256": {
+    "code/src/cultiv/_outer/_four_three_ancilla.py": "ad57f831830dd113f6f313ac4d8e485d9ccb8d2e925cbfce33fca7ade5b92fb6",
+    "code/src/cultiv/_outer/_four_three_ancilla_diagnostic_test.py": "d7895b45ac8628dc985a6298680d6b9a546e7be390d2faf658d9ec2847abcf41",
+    "code/src/cultiv/_outer/_four_three_ancilla_enumeration_test.py": "6262bb9a8ba92d690bfb008cf24cdce57397834cd2f38d079527253d38227920",
+    "code/src/cultiv/_outer/_four_three_ancilla_fixed.py": "af6916202613e5fdc296cd4ce049b8772cc6fe52388ee3a3d1efcd0887eb7b92",
+    "code/src/cultiv/_outer/_four_three_ancilla_incumbents_test.py": "85f15c7e44d2dfd694b0e0caa525bfa36d4d02a6e9eed31b34f3ce6e08275895",
+    "code/src/cultiv/_outer/_four_three_ancilla_joint.py": "a2a20690abbab50cd1290a31f9bfdef3941c807cfd1044d1c9e99eb0d8cc033a",
+    "code/src/cultiv/_outer/_four_three_ancilla_joint_candidates_test.py": "ab8e346d4a691eb8261c1aa915372d876a7641adf6b0ebdce65fe1b55d398c19",
+    "code/src/cultiv/_outer/_four_three_ancilla_joint_test.py": "710e34ea212168602605088a116f2770179df928f162d05e54bfb08e4eee1ffc",
+    "code/src/cultiv/_outer/_four_three_ancilla_local.py": "fefdbed487c28e5c0a054522ddfb097c76d746d30eee858ffe454a025cab76e6",
+    "code/src/cultiv/_outer/_four_three_ancilla_local_controls_test.py": "2acbb1e9cf7997b7da6b5f6a7028815e56972b61f16fe4e4464ff7e5993d9dfd",
+    "code/src/cultiv/_outer/_four_three_ancilla_repair_test.py": "a57a86afe609c2e7c3c790fc7ab4e51f5950627f1354e5ad19436225fb0cd8da",
+    "code/src/cultiv/_outer/_four_three_ancilla_replace_z_test.py": "5c97ae9775b67089ddb0e3453de061a2b7396079242d29cd6dd79fddf4a060b0",
+    "code/src/cultiv/_outer/_four_three_ancilla_resume_test.py": "a66aa2bd0164ee2373ffb258fd93041b8858f27840552ef08270e662ca164967",
+    "code/src/cultiv/_outer/_four_three_ancilla_search_test.py": "58f5224d2d72af642bc84d83167c8d1c2543154a409d23b9b39a5e438cbccded",
+    "code/src/cultiv/_outer/_four_three_ancilla_test.py": "5558943989c4d3bd8bce711e598ca355f25480b134e66c50b0fab22c819be682"
+  },
+  "running_checks": {},
+  "approval_pending": false,
+  "latest_external_implementation": "codex_external_implementation_20261119.json",
+  "latest_completed_searches": [
+    {
+      "check": "20261119-012317-049043",
+      "scope": "d5 12493 three primitives,105 full-span conditions,388 short-error conditions, Z budgets16/32",
+      "result": "both solver timeouts; no impossibility claim"
+    },
+    {
+      "check": "20261119-012858-530149",
+      "scope": "common d3 all54406 declared three-site paths,39110 X candidates,62 full-span and2057 short-error conditions",
+      "result": "both solver timeouts; no impossibility claim"
+    },
+    {
+      "check": "20261119-014430-487311",
+      "scope": "d5 Z-first search, same12493 three primitives, budgets32/64",
+      "result": "both180-second solver timeouts; final exact acceptance unchanged; no impossibility claim"
+    },
+    {
+      "check": "20261119-015018-089348",
+      "scope": "common d3 Z-first search, all54406 declared three-site paths, budgets16/32",
+      "result": "both180-second solver timeouts; final exact acceptance unchanged; no impossibility claim"
+    },
+    {
+      "check": "20261119-015816-439655",
+      "scope": "d5 same three-ancilla X subset, restrict Z repair to radius2 around independently verified short errors; budgets16/32",
+      "result": "both180-second solver timeouts; no impossibility claim"
+    },
+    {
+      "check": "20261119-021821-260418",
+      "scope": "same d5 subset and necessary conditions, existing SMT backend",
+      "summary": {
+        "path": ".collab/checks/20261119-021821-260418/pytest-outer-diagnostic/three_joint_repair_summary.json",
+        "sha256": "594c833186d268793fb0fa36ed62500e979ace23ca8f6ce99436acdd66e2420d"
+      },
+      "status": "backend_error",
+      "reason": "SMT vector expansion overflow",
+      "physical_acceptance": false,
+      "impossibility_proved": false
+    },
+    {
+      "check": "20261119-021824-655800",
+      "scope": "same common d3 full X path domain and necessary conditions, existing SMT backend",
+      "summary": {
+        "path": ".collab/checks/20261119-021824-655800/pytest-outer-diagnostic/common_three_search_summary.json",
+        "sha256": "199bec508d9aa84988b91eae2c6a59e7ad4f204d37b3507d5eb1b306695a140d"
+      },
+      "status": "backend_error",
+      "reason": "SMT vector expansion overflow",
+      "physical_acceptance": false,
+      "impossibility_proved": false
+    },
+    {
+      "check": "20261119-022123-324977",
+      "scope": "all allowed d5 three-ancilla X paths, unchanged coordinates/capacity4/distance15/final judge",
+      "summary": {
+        "path": ".collab/checks/20261119-022123-324977/pytest-outer-diagnostic/three_joint_repair_summary.json",
+        "sha256": "e1efa04c468c6b4c784e7074308b9efe4fb41e29be1d2ffb92c250cadb7508a1"
+      },
+      "result": ".....                                                                    [100%]\n=============================== warnings summary ===============================\nsrc/cultiv/_outer/_four_three_ancilla_full_domain_test.py::test_d5_all_allowed_three_ancilla_paths\n  /root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/tools/d4_z3/z3/z3core.py:5: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n5 passed, 1 warning in 2304.71s (0:38:24)",
+      "history": [
+        {
+          "maximum_Z_changes": 32,
+          "status": "unresolved",
+          "solver_results": [
+            "unknown"
+          ],
+          "full_span_constraints": 105,
+          "distance_constraints": 388,
+          "distance_rejections": []
+        },
+        {
+          "maximum_Z_changes": 64,
+          "status": "unresolved",
+          "solver_results": [
+            "unknown"
+          ],
+          "full_span_constraints": 105,
+          "distance_constraints": 388,
+          "distance_rejections": []
+        }
+      ],
+      "physical_acceptance": false,
+      "impossibility_proved": false,
+      "n_declared_three_primitives": 104632,
+      "X_path_scope": "all allowed paths",
+      "n_X_candidates": 75013,
+      "model_class": "RelaxedThreeModel"
+    },
+    {
+      "check": "20261119-024550-421213",
+      "scope": "same d5 domain with explicit shared Boolean eligibility, finite-domain backend, budget16",
+      "summary": {
+        "path": ".collab/checks/20261119-024550-421213/pytest-outer-diagnostic/three_joint_repair_summary.json",
+        "sha256": "bd8cc41d0c69bfb6cdbf20b438ab69e512581dbe16a29f693c7eff4693f988b2"
+      },
+      "result": ".......                                                                  [100%]\n=============================== warnings summary ===============================\nsrc/cultiv/_outer/_four_three_ancilla_shared_search_test.py::test_d5_shared_eligibility_search\n  /root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/tools/d4_z3/z3/z3core.py:5: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html\n    import pkg_resources\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n7 passed, 1 warning in 705.20s (0:11:45)",
+      "history": [
+        {
+          "maximum_Z_changes": 16,
+          "status": "unresolved",
+          "solver_results": [
+            "unknown"
+          ],
+          "full_span_constraints": 105,
+          "distance_constraints": 388,
+          "distance_rejections": []
+        }
+      ],
+      "physical_acceptance": false,
+      "impossibility_proved": false,
+      "n_declared_three_primitives": 12493,
+      "X_path_scope": "six prior roots union",
+      "n_X_candidates": 14652,
+      "model_class": "SharedRelaxedThreeModel"
+    }
+  ],
+  "pending_physical_design_decision": {
+    "status": "approved_diagnosis_implemented",
+    "user_answer": "1. 보조 3개 Z 검사 진단까지 확장 (추천)",
+    "scope": "three-ancilla Z candidate diagnosis; same coordinates, internal IC, capacity <=4, distance >=15 and P2",
+    "adoption_authorized": false
+  },
+  "three_ancilla_Z_user_approval": {
+    "status": "approved_diagnosis_implemented",
+    "user_answer": "1. 보조 3개 Z 검사 진단까지 확장 (추천)",
+    "scope": "three-ancilla Z candidate diagnosis; same coordinates, internal IC, capacity <=4, distance >=15 and P2",
+    "adoption_authorized": false
+  },
+  "three_ancilla_Z_diagnosis": {
+    "report": "code/docs/outer/three_ancilla_Z_diagnostic_result_20261119.json",
+    "status": "implemented_and_bounded_diagnosis_finished",
+    "running": [],
+    "adoption_authorized": false
+  },
+  "full_goal_complete": false
+}

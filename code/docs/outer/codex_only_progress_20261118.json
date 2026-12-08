@@ -1,0 +1,256 @@
+{
+  "date": "2026-11-18",
+  "mode": "Codex only",
+  "status": "expanded_frame_verified_for_fixed_instance_pending_production_transfer",
+  "full_goal_complete": false,
+  "production_candidate_adopted": false,
+  "authorization": "codex_boundary_authorization_20261118.json: user authorized the additional 34 body rows and output rows 8462, 8470. Total authorized scope is 51 body rows plus 3 output rows; no scope decision is pending.",
+  "implemented": [
+    "_boundary_frame_algebra.py: exact affine parity solving and row-component factorization",
+    "_boundary_frame_algebra_test.py: exhaustive positive/negative controls",
+    "_four_boundary_frame_test.py: joint 18-row diagnostic, complete homogeneous response space, bound full-context reconstruction",
+    "_four_boundary_frame_validation_test.py: minimum F_j, full signed relations, all data/measurement responses, output Pauli and independent residual audit",
+    "_boundary_frame_repair.py: joint signed response repair and full-rank record-map construction",
+    "_boundary_frame_instrument.py: signed flow span, output-frame pullback and full hidden-coordinate elimination",
+    "_four_expanded_frame_test.py: expanded 54-row candidate independent of preparation reset values",
+    "_expanded_frame_instrument_test.py: signed instrument equality in both directions, independent complete symbolic path, causality and preterminal checks",
+    "_boundary_frame_candidate.py: bound candidate application rejecting stale inputs and scope/frame inconsistencies",
+    "boundary_frame_candidate_20261118.json: portable 54-row patch and three output Pauli frames, candidate only"
+  ],
+  "verification": [
+    {
+      "check": "20261118-065427-220273",
+      "result": "6 passed, 12.28s; joint diagnostic and controls"
+    },
+    {
+      "check": "20261118-065535-756010",
+      "result": "5 passed, 321.55s; actual context reconstruction"
+    },
+    {
+      "check": "20261118-065934-428754",
+      "result": "6 passed, 2.28s; affine/component exhaustive controls"
+    },
+    {
+      "check": "20261118-071022-562057",
+      "result": "10 passed, 47.53s; final combined validation diagnostics and configured baseline tests"
+    },
+    {
+      "check": "20261118-073021-459962",
+      "result": "5 passed, 42.81s; initial expanded candidate, subsequently superseded"
+    },
+    {
+      "check": "20261118-074022-280247",
+      "result": "5 passed, 35.41s; final expanded candidate, all data/measurement/sign equations and minimal F_j"
+    },
+    {
+      "check": "20261118-074134-749247",
+      "result": "5 passed, 9.45s; all 9231 mapped shared-input generators"
+    },
+    {
+      "check": "20261118-074304-385217",
+      "result": "8 passed, 9.68s; both-direction equality, causal/segment checks and signed projection controls"
+    },
+    {
+      "check": "20261118-074425-548424",
+      "result": "5 passed, 161.78s; original independent symbolic path, completeness and signed equality"
+    },
+    {
+      "check": "20261118-074519-737254",
+      "result": "5 passed, 9.70s; preterminal body instrument equality"
+    },
+    {
+      "check": "20261118-074920-964314",
+      "result": "6 passed, 198.20s; independent complete preterminal flow paths, signed equality and candidate application controls"
+    },
+    {
+      "check": "20261118-075149-192010",
+      "result": "5 passed, 6.60s; latest exact authorized-row checks, unchanged inputs/circuits and binding/scope/sign rejection controls"
+    }
+  ],
+  "tests_note": "Candidate claims above have explicit assertions. Historical diagnostic tests also record rejected candidates and must not be read as external acceptance. All checks run through collab.sh check; no Claude or collaborative run was started.",
+  "preserved_sha256": {
+    "code/src/cultiv/_outer/_four_seam.py": "1d620a6248780a731221483ecdbb078867914767c70d8b4ac7c525fb90809be2",
+    "code/src/cultiv/_outer/_four_seam_test.py": "4dbe52a73b6a0252187001c13c5f722a049481d09994c7a6c23a29ae5a8a6c7c",
+    "code/.outer_locks/ccmp_f1/cegar.json": "389d1dfbaae5c1149058801b17b236616c48227f175891e781bb08a7169fba4f"
+  },
+  "remaining": [
+    "Production-input and production-length transfer of the body/output Pauli frame",
+    "H1-H3, R-F1a/F1-c, O3 k0/k1 and all32 beyond this fixed candidate audit",
+    "External padding/packing collision and equivalence, decoder/resource accounting",
+    "Full acceptance; no production adoption has occurred"
+  ],
+  "initial18_candidate_result": {
+    "check": "20261118-070040-126903",
+    "candidate_sha256": "fa6991c53e78978b4320c7a56c422ea9f09a5a22a0571dfc77baf6f9b42dd823",
+    "actual_output_record_8489_preserved": true,
+    "input_row_340_preserved": true,
+    "physical_circuit_changed": false,
+    "n_target_detector_equations": 18,
+    "n_data_mechanisms_tested_per_target": 17166,
+    "target_data_mismatches": 0,
+    "window_record_map_rank": 8794,
+    "required_minimal_Fj_verified": 7888,
+    "required_Fj_without_solution": 0,
+    "output_frame_exists_preserving_other_terminal_pauli_correlations": true,
+    "limitations": "A candidate only. This is not a full signed-instrument, logical/T, production or padding/packing certificate."
+  },
+  "initial18_full_audit": {
+    "check": "20261118-071022-562057",
+    "n_signed_detector_and_observable_relations": 8310,
+    "signed_relation_mismatches": 0,
+    "measurement_mechanism_response_mismatches": 0,
+    "remaining_data_detector_mismatches": 34,
+    "remaining_detector_mechanism_mismatch_pairs": 388,
+    "residuals_are_independent_of_the_18_modified_rows": true,
+    "independent_gate_and_window_detecting_regions_verified": true,
+    "full_gate_record_response_matrix_recomputed": true,
+    "all_34_have_individual_unrestricted_deterministic_parity_solutions": true,
+    "individual_solutions_are_not_a_joint_accepted_map": true,
+    "not_claimed": "No evidence here that padding/packing is impossible or that physical gate changes are necessary."
+  },
+  "authorized_expansion": {
+    "additional_body_rows": 34,
+    "additional_output_rows": [
+      8462,
+      8470
+    ],
+    "fixed_input_rows": [
+      347,
+      355
+    ],
+    "families": [
+      {
+        "body_rows": [
+          710,
+          1175,
+          1640,
+          2105,
+          2570,
+          3035,
+          3500,
+          3965,
+          4430,
+          4895,
+          5360,
+          5825,
+          6290,
+          6755,
+          7220,
+          7684,
+          8133
+        ],
+        "output_row": 8462,
+        "fixed_endpoint_data_contradictions": 110
+      },
+      {
+        "body_rows": [
+          726,
+          1191,
+          1656,
+          2121,
+          2586,
+          3051,
+          3516,
+          3981,
+          4446,
+          4911,
+          5376,
+          5841,
+          6306,
+          6771,
+          7236,
+          7700,
+          8149
+        ],
+        "output_row": 8470,
+        "fixed_endpoint_data_contradictions": 142
+      }
+    ],
+    "why_output_rows_are_needed": "XOR of each family's 18 detector equations eliminates its 17 body rows; fixed endpoints still disagree on 110/142 data mechanisms. Input remains fixed, so the corresponding output frame must also change.",
+    "preserve": [
+      "physical gates",
+      "actual measurement records",
+      "input boundary",
+      "noise slices and source probabilities",
+      "logical/T information",
+      "existing acceptance thresholds"
+    ],
+    "authorization": "Approved by user: 추가 34개 행과 출력 2개까지 보정 진행 (추천)"
+  },
+  "candidate_result": {
+    "instance": "d3 c0 N g1o0kA",
+    "check": "20261118-074022-280247",
+    "candidate_sha256": "9bd487986c2c75b77d80eaccaccb8e9eb45545213e012e7bdea0649807d399aa",
+    "portable_patch": "boundary_frame_candidate_20261118.json",
+    "portable_patch_sha256": "be899b24bb08e1b3ed3ad25b997f43ec18c051b76a6d42f707837058c9b5e1f3",
+    "changed_body_rows": 51,
+    "changed_output_rows": [
+      8455,
+      8462,
+      8470
+    ],
+    "input_boundary_changed": false,
+    "physical_circuit_changed": false,
+    "acceptance_criteria_changed": false,
+    "n_signed_relations": 8310,
+    "n_data_mechanisms": 17166,
+    "n_measurement_mechanisms": 7888,
+    "signed_relation_mismatches": 0,
+    "data_response_mismatches": 0,
+    "measurement_response_mismatches": 0,
+    "rank": 8794,
+    "minimal_Fj_verified": 7888,
+    "unresolved_Fj": [],
+    "future_stage_dependencies": [],
+    "original_segment_violations": [],
+    "output_frames_depend_on_terminal_records": false,
+    "actual_output_records_retained": [
+      8489,
+      8496,
+      8504
+    ],
+    "limitations": "Fixed instance candidate only; production transfer, all32 and external padding/packing are not certified.",
+    "bound_application_verified": true,
+    "bound_application_check": "20261118-075149-192010"
+  },
+  "instrument_checks": {
+    "preparation_harness_difference": "build_ccmp adds two preparation RX groups. The ideal window uses preparation MPPs. Body comparison uses an auxiliary circuit with the same ideal preparation harness; production and original gate sources are unchanged.",
+    "rejected_initial_expanded_candidate": "Initial reset-dependent repair passed detector responses but failed 7 shared-input flow generators. It is superseded by the shared-input-independent candidate.",
+    "signed_shared_input_equal_both_directions": true,
+    "ideal_and_projected_gate_rank": 9231,
+    "independent_complete_paths_check": "20261118-074425-548424",
+    "independent_complete_paths_passed": true,
+    "preterminal_equal_both_directions": true,
+    "preterminal_rank": 8778,
+    "preterminal_independent_complete_paths": "passed: 20261118-074920-964314",
+    "not_claimed": "Arbitrary preparation-channel equality, production input transfer, or full padding/packing acceptance.",
+    "preterminal_independent_report": {
+      "problems": [],
+      "status": "complete_shared_input_instrument_only",
+      "full_goal_complete": false,
+      "candidate_sha256": "9bd487986c2c75b77d80eaccaccb8e9eb45545213e012e7bdea0649807d399aa",
+      "paths": {
+        "ideal": {
+          "signed_span_equal": true,
+          "rank": 8778,
+          "pauli_rank": 921,
+          "record_only_dimension": 7857,
+          "deterministic_measurements": 7857,
+          "symbolic_flows_sha256": "a0a7ba170d684bf2c72e819af2959964068e82adc62e5cb1608713cffd4f2dcf"
+        },
+        "shared_input_gate": {
+          "signed_span_equal": true,
+          "rank": 9279,
+          "pauli_rank": 1388,
+          "record_only_dimension": 7891,
+          "deterministic_measurements": 7891,
+          "symbolic_flows_sha256": "ed9d5661990454488fd9b6b0a68b000c33ae0fe9557fc738a296d689485635ae"
+        }
+      },
+      "projected_signed_instrument_equal": true,
+      "production_circuit_changed": false,
+      "limitations": "This certifies the fixed diagnostic instance and shared-input body, not production transfer or all32/padding/packing."
+    }
+  },
+  "approval_pending": false
+}

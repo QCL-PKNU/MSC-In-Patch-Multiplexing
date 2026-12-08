@@ -1,0 +1,33 @@
+{
+  "job": 62,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    7.0,
+    5.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [
+    [
+      12.0,
+      13.0
+    ]
+  ],
+  "location_class": "edge",
+  "passed": false,
+  "completed": true,
+  "source": {
+    "source_manifest": "code/docs/ic_edge_first_validation_20261207/source_snapshots/d578f431241c89cd535d7a413747f17f97d34ddb7038996a1514df7ac0edf0db/hashes.json",
+    "source_manifest_sha256": "0b6e9fbf0650448971ef1f58a7a3e2d30048757f03eadf20e6cd9bc813624445",
+    "test_source_snapshot": "code/docs/ic_edge_first_validation_20261207/source_snapshots/d578f431241c89cd535d7a413747f17f97d34ddb7038996a1514df7ac0edf0db/test_ic_edge_first_validation_20261207.py",
+    "test_source_sha256": "d684f5f0224ee44f1c51d3ea6d10520e986712ae8ed78d9e9b0c76b2f066e78c"
+  },
+  "old_status": "reference_local_support_outside_hardware",
+  "old_evidence": "code/docs/ic_corner_inclusive_20261126/d5_D23/jobs/0062.json",
+  "old_evidence_sha256": "0124575ba62290302707c2c3ae5ea1bca857055b64c9e7e4e47e6ef3e270eaa8",
+  "attempts": [],
+  "status": "construction_or_channel_audit_failed",
+  "error": "ValueError('required fixed graft qubits outside allocation: [[12.0, 13.0]]')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_edge_first_validation_20261207.py\", line 145, in candidate_worker\n    e,initial,final,evidence = study.construct(job,seconds=30)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 104, in construct\n    return OLD_CONSTRUCT(job,seconds=seconds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 215, in construct\n    base=make_base(d,D,o,A)\n         ^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 31, in cached_base\n    return BASE_BUILDER(d,D,o,A)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 134, in make_base\n    raise ValueError('required fixed graft qubits outside allocation: '+str(cmp.xy(required-A)))\nValueError: required fixed graft qubits outside allocation: [[12.0, 13.0]]\n",
+  "seconds": 16.35709083196707
+}

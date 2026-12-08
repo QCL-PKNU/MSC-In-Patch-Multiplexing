@@ -1,0 +1,801 @@
+{
+  "date": "2026-11-26",
+  "requested_objective_complete": false,
+  "conditions": {
+    "D": [
+      15,
+      19,
+      23
+    ],
+    "hardware_qubits": [
+      489,
+      761,
+      1097
+    ],
+    "p": 0.0001,
+    "gap": 20,
+    "new_hardware": 0
+  },
+  "rows": [
+    {
+      "d1": 3,
+      "D": 15,
+      "allocated_qubits": 489,
+      "achieved_parallel_ICs": 29,
+      "maximum_upper_bound": 30,
+      "maximum_proven": false,
+      "per_IC_qubits": 15,
+      "prefix_ticks": 41,
+      "individual_acceptance": 0.9669641379310345,
+      "individual_wilson95": [
+        0.9667578125125963,
+        0.9671692262314519
+      ],
+      "trials": 100000,
+      "at_least_one_IC_passed": 100000,
+      "any_pass_wilson95": [
+        0.999961586887417,
+        1.0
+      ],
+      "all_fail_probability_model": 1.1235274337755703e-43,
+      "all_fail_probability_model_interval": [
+        9.378911453703286e-44,
+        1.345854911171886e-43
+      ],
+      "final_Escape_gap20_probability": null,
+      "reason": "every selectable site needs an in-allocation validated Escape; unavailable for these maximal packings"
+    },
+    {
+      "d1": 3,
+      "D": 19,
+      "allocated_qubits": 761,
+      "achieved_parallel_ICs": 46,
+      "maximum_upper_bound": 48,
+      "maximum_proven": false,
+      "per_IC_qubits": 15,
+      "prefix_ticks": 41,
+      "individual_acceptance": 0.9671263043478261,
+      "individual_wilson95": [
+        0.9669629711035382,
+        0.9672888573986514
+      ],
+      "trials": 100000,
+      "at_least_one_IC_passed": 100000,
+      "any_pass_wilson95": [
+        0.999961586887417,
+        1.0
+      ],
+      "all_fail_probability_model": 5.957065625084845e-69,
+      "all_fail_probability_model_interval": [
+        4.742451065050697e-69,
+        7.482474188403844e-69
+      ],
+      "final_Escape_gap20_probability": null,
+      "reason": "every selectable site needs an in-allocation validated Escape; unavailable for these maximal packings"
+    },
+    {
+      "d1": 3,
+      "D": 23,
+      "allocated_qubits": 1097,
+      "achieved_parallel_ICs": 68,
+      "maximum_upper_bound": 70,
+      "maximum_proven": false,
+      "per_IC_qubits": 15,
+      "prefix_ticks": 41,
+      "individual_acceptance": 0.9671033823529411,
+      "individual_wilson95": [
+        0.9669690562503324,
+        0.9672371807033748
+      ],
+      "trials": 100000,
+      "at_least_one_IC_passed": 100000,
+      "any_pass_wilson95": [
+        0.999961586887417,
+        1.0
+      ],
+      "all_fail_probability_model": 1.466509238669003e-101,
+      "all_fail_probability_model_interval": [
+        1.1115426226449014e-101,
+        1.9347586755478434e-101
+      ],
+      "final_Escape_gap20_probability": null,
+      "reason": "every selectable site needs an in-allocation validated Escape; unavailable for these maximal packings"
+    },
+    {
+      "d1": 5,
+      "D": 15,
+      "allocated_qubits": 489,
+      "achieved_parallel_ICs": 9,
+      "maximum_upper_bound": 9,
+      "maximum_proven": true,
+      "per_IC_qubits": 42,
+      "prefix_ticks": 96,
+      "individual_acceptance": 0.84171,
+      "individual_wilson95": [
+        0.8409544314812402,
+        0.8424626514981136
+      ],
+      "trials": 100000,
+      "at_least_one_IC_passed": 100000,
+      "any_pass_wilson95": [
+        0.999961586887417,
+        1.0
+      ],
+      "all_fail_probability_model": 6.238516267053558e-08,
+      "all_fail_probability_model_interval": [
+        5.976566890983203e-08,
+        6.511696580235824e-08
+      ],
+      "final_Escape_gap20_probability": null,
+      "reason": "every selectable site needs an in-allocation validated Escape; unavailable for these maximal packings"
+    },
+    {
+      "d1": 5,
+      "D": 19,
+      "allocated_qubits": 761,
+      "achieved_parallel_ICs": 15,
+      "maximum_upper_bound": 15,
+      "maximum_proven": true,
+      "per_IC_qubits": 42,
+      "prefix_ticks": 96,
+      "individual_acceptance": 0.8423286666666666,
+      "individual_wilson95": [
+        0.841744587233207,
+        0.8429109927159817
+      ],
+      "trials": 100000,
+      "at_least_one_IC_passed": 100000,
+      "any_pass_wilson95": [
+        0.999961586887417,
+        1.0
+      ],
+      "all_fail_probability_model": 9.253181974439884e-13,
+      "all_fail_probability_model_interval": [
+        8.753604649075284e-13,
+        9.780894961780569e-13
+      ],
+      "final_Escape_gap20_probability": null,
+      "reason": "every selectable site needs an in-allocation validated Escape; unavailable for these maximal packings"
+    },
+    {
+      "d1": 5,
+      "D": 23,
+      "allocated_qubits": 1097,
+      "achieved_parallel_ICs": 22,
+      "maximum_upper_bound": 23,
+      "maximum_proven": false,
+      "per_IC_qubits": 42,
+      "prefix_ticks": 96,
+      "individual_acceptance": 0.8420168181818182,
+      "individual_wilson95": [
+        0.8415342703914751,
+        0.8424981715710441
+      ],
+      "trials": 100000,
+      "at_least_one_IC_passed": 100000,
+      "any_pass_wilson95": [
+        0.999961586887417,
+        1.0
+      ],
+      "all_fail_probability_model": 2.3412017503973997e-18,
+      "all_fail_probability_model_interval": [
+        2.1891886949150844e-18,
+        2.503674120918461e-18
+      ],
+      "final_Escape_gap20_probability": null,
+      "reason": "every selectable site needs an in-allocation validated Escape; unavailable for these maximal packings"
+    }
+  ],
+  "total_new_noisy_parallel_trials": 600000,
+  "statistics": "Wilson 95% intervals are individual, not simultaneous; pooled individual IC intervals rely on the verified independent circuit model",
+  "model_probability": "q_all_fail=(1-a)^N; tiny values are model extrapolations from estimated individual acceptance, not directly resolved by 100000 trials",
+  "output_quality": "Clifford/Y proxy; no claim of non-Clifford T-state fidelity",
+  "final_probability_formula": "P_final=P(any IC passes) * P(Escape postselection and gap>=20 | actual selected passing IC)",
+  "current_d3_supported_12_site_reference": {
+    "shots_per_D": 100,
+    "accepted_by_D": {
+      "15": 89,
+      "19": 92,
+      "23": 93
+    },
+    "source": "code/docs/escape_postselection_fix_20261125/report.txt",
+    "new_measurement": false,
+    "maximum_geometry_layout": false,
+    "warning": "not acceptance for the 29/46/68-site packings"
+  },
+  "d5_reference_escape_allocation": [
+    {
+      "d1": 5,
+      "D": 15,
+      "corner_reference_containment": [
+        {
+          "turn": 0,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              2.0,
+              4.0
+            ],
+            [
+              3.0,
+              6.0
+            ],
+            [
+              4.0,
+              6.0
+            ],
+            [
+              5.0,
+              7.0
+            ],
+            [
+              5.0,
+              8.0
+            ],
+            [
+              6.0,
+              8.0
+            ]
+          ]
+        },
+        {
+          "turn": 1,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              6.0,
+              -9.0
+            ],
+            [
+              6.0,
+              -8.0
+            ],
+            [
+              7.0,
+              -9.0
+            ],
+            [
+              8.0,
+              -11.0
+            ],
+            [
+              8.0,
+              -10.0
+            ],
+            [
+              10.0,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "turn": 2,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              22.0,
+              -8.0
+            ],
+            [
+              23.0,
+              -8.0
+            ],
+            [
+              23.0,
+              -7.0
+            ],
+            [
+              24.0,
+              -6.0
+            ],
+            [
+              25.0,
+              -6.0
+            ],
+            [
+              26.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "turn": 3,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              18.0,
+              12.0
+            ],
+            [
+              20.0,
+              10.0
+            ],
+            [
+              20.0,
+              11.0
+            ],
+            [
+              21.0,
+              9.0
+            ],
+            [
+              22.0,
+              8.0
+            ],
+            [
+              22.0,
+              9.0
+            ]
+          ]
+        }
+      ],
+      "selected_packing_whole_reference_Escape_containment": [
+        {
+          "candidate_index": 7,
+          "missing_qubits": 40
+        },
+        {
+          "candidate_index": 51,
+          "missing_qubits": 201
+        },
+        {
+          "candidate_index": 561,
+          "missing_qubits": 218
+        },
+        {
+          "candidate_index": 635,
+          "missing_qubits": 73
+        },
+        {
+          "candidate_index": 811,
+          "missing_qubits": 40
+        },
+        {
+          "candidate_index": 868,
+          "missing_qubits": 15
+        },
+        {
+          "candidate_index": 951,
+          "missing_qubits": 256
+        },
+        {
+          "candidate_index": 1518,
+          "missing_qubits": 15
+        },
+        {
+          "candidate_index": 1609,
+          "missing_qubits": 15
+        }
+      ],
+      "interpretation": "only unchanged whole-reference embeddings; arbitrary graft not tested"
+    },
+    {
+      "d1": 5,
+      "D": 19,
+      "corner_reference_containment": [
+        {
+          "turn": 0,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              2.0,
+              4.0
+            ],
+            [
+              3.0,
+              6.0
+            ],
+            [
+              4.0,
+              6.0
+            ],
+            [
+              5.0,
+              7.0
+            ],
+            [
+              5.0,
+              8.0
+            ],
+            [
+              6.0,
+              8.0
+            ]
+          ]
+        },
+        {
+          "turn": 1,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              10.0,
+              -13.0
+            ],
+            [
+              10.0,
+              -12.0
+            ],
+            [
+              11.0,
+              -13.0
+            ],
+            [
+              12.0,
+              -15.0
+            ],
+            [
+              12.0,
+              -14.0
+            ],
+            [
+              14.0,
+              -16.0
+            ]
+          ]
+        },
+        {
+          "turn": 2,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              30.0,
+              -8.0
+            ],
+            [
+              31.0,
+              -8.0
+            ],
+            [
+              31.0,
+              -7.0
+            ],
+            [
+              32.0,
+              -6.0
+            ],
+            [
+              33.0,
+              -6.0
+            ],
+            [
+              34.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "turn": 3,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              22.0,
+              16.0
+            ],
+            [
+              24.0,
+              14.0
+            ],
+            [
+              24.0,
+              15.0
+            ],
+            [
+              25.0,
+              13.0
+            ],
+            [
+              26.0,
+              12.0
+            ],
+            [
+              26.0,
+              13.0
+            ]
+          ]
+        }
+      ],
+      "selected_packing_whole_reference_Escape_containment": [
+        {
+          "candidate_index": 442,
+          "missing_qubits": 247
+        },
+        {
+          "candidate_index": 557,
+          "missing_qubits": 23
+        },
+        {
+          "candidate_index": 623,
+          "missing_qubits": 446
+        },
+        {
+          "candidate_index": 782,
+          "missing_qubits": 381
+        },
+        {
+          "candidate_index": 792,
+          "missing_qubits": 591
+        },
+        {
+          "candidate_index": 1463,
+          "missing_qubits": 638
+        },
+        {
+          "candidate_index": 1528,
+          "missing_qubits": 129
+        },
+        {
+          "candidate_index": 2039,
+          "missing_qubits": 480
+        },
+        {
+          "candidate_index": 2126,
+          "missing_qubits": 265
+        },
+        {
+          "candidate_index": 2139,
+          "missing_qubits": 581
+        },
+        {
+          "candidate_index": 2323,
+          "missing_qubits": 425
+        },
+        {
+          "candidate_index": 2421,
+          "missing_qubits": 501
+        },
+        {
+          "candidate_index": 2826,
+          "missing_qubits": 478
+        },
+        {
+          "candidate_index": 2877,
+          "missing_qubits": 248
+        },
+        {
+          "candidate_index": 3055,
+          "missing_qubits": 55
+        }
+      ],
+      "interpretation": "only unchanged whole-reference embeddings; arbitrary graft not tested"
+    },
+    {
+      "d1": 5,
+      "D": 23,
+      "corner_reference_containment": [
+        {
+          "turn": 0,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              2.0,
+              4.0
+            ],
+            [
+              3.0,
+              6.0
+            ],
+            [
+              4.0,
+              6.0
+            ],
+            [
+              5.0,
+              7.0
+            ],
+            [
+              5.0,
+              8.0
+            ],
+            [
+              6.0,
+              8.0
+            ]
+          ]
+        },
+        {
+          "turn": 1,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              14.0,
+              -17.0
+            ],
+            [
+              14.0,
+              -16.0
+            ],
+            [
+              15.0,
+              -17.0
+            ],
+            [
+              16.0,
+              -19.0
+            ],
+            [
+              16.0,
+              -18.0
+            ],
+            [
+              18.0,
+              -20.0
+            ]
+          ]
+        },
+        {
+          "turn": 2,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              38.0,
+              -8.0
+            ],
+            [
+              39.0,
+              -8.0
+            ],
+            [
+              39.0,
+              -7.0
+            ],
+            [
+              40.0,
+              -6.0
+            ],
+            [
+              41.0,
+              -6.0
+            ],
+            [
+              42.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "turn": 3,
+          "missing_qubits": 6,
+          "missing_xy": [
+            [
+              26.0,
+              20.0
+            ],
+            [
+              28.0,
+              18.0
+            ],
+            [
+              28.0,
+              19.0
+            ],
+            [
+              29.0,
+              17.0
+            ],
+            [
+              30.0,
+              16.0
+            ],
+            [
+              30.0,
+              17.0
+            ]
+          ]
+        }
+      ],
+      "selected_packing_whole_reference_Escape_containment": [
+        {
+          "candidate_index": 330,
+          "missing_qubits": 653
+        },
+        {
+          "candidate_index": 681,
+          "missing_qubits": 557
+        },
+        {
+          "candidate_index": 757,
+          "missing_qubits": 303
+        },
+        {
+          "candidate_index": 916,
+          "missing_qubits": 974
+        },
+        {
+          "candidate_index": 917,
+          "missing_qubits": 31
+        },
+        {
+          "candidate_index": 1220,
+          "missing_qubits": 785
+        },
+        {
+          "candidate_index": 1286,
+          "missing_qubits": 683
+        },
+        {
+          "candidate_index": 1630,
+          "missing_qubits": 653
+        },
+        {
+          "candidate_index": 2049,
+          "missing_qubits": 785
+        },
+        {
+          "candidate_index": 2352,
+          "missing_qubits": 31
+        },
+        {
+          "candidate_index": 2512,
+          "missing_qubits": 303
+        },
+        {
+          "candidate_index": 2588,
+          "missing_qubits": 557
+        },
+        {
+          "candidate_index": 3290,
+          "missing_qubits": 845
+        },
+        {
+          "candidate_index": 3431,
+          "missing_qubits": 853
+        },
+        {
+          "candidate_index": 3468,
+          "missing_qubits": 329
+        },
+        {
+          "candidate_index": 3660,
+          "missing_qubits": 115
+        },
+        {
+          "candidate_index": 3836,
+          "missing_qubits": 395
+        },
+        {
+          "candidate_index": 3920,
+          "missing_qubits": 762
+        },
+        {
+          "candidate_index": 4576,
+          "missing_qubits": 762
+        },
+        {
+          "candidate_index": 4660,
+          "missing_qubits": 395
+        },
+        {
+          "candidate_index": 5028,
+          "missing_qubits": 329
+        },
+        {
+          "candidate_index": 5065,
+          "missing_qubits": 853
+        }
+      ],
+      "interpretation": "only unchanged whole-reference embeddings; arbitrary graft not tested"
+    }
+  ],
+  "unresolved": [
+    "d3 exact geometric maxima",
+    "d5 D23 exact maximum if the bounds differ",
+    "in-allocation Escape for every selected maximum-packing IC",
+    "final accepted-output probability for maximum packings"
+  ],
+  "next_physical_design": {
+    "hardware": "keep the exact current coordinate set",
+    "no_assumed_translation_equivalence": true,
+    "need": "new d3/d5 grafts for additional IC positions, physical schedules, complete signed logical-channel and syndrome audits, fault and decoder audits before output sampling",
+    "unchanged_postselection_and_gap_required": true
+  },
+  "scientific_sources_match_prior_repair": true,
+  "source_sha256": {
+    "code/src/cultiv/ic_distance_comparison.py": "9abf27c800450e72d2048420a55971e955f33437089ff7b70612614a49ac70d2",
+    "tests/test_ic_distance_comparison_20261126.py": "494402242229937f93c71823474b4d39ebc79e8a8f903a488c25bbb6ea362306",
+    "tests/test_ic_distance_bounds_20261126.py": "1cc2c1acfe6c3a18c3af438523fe61e2fedbe05f541ef4f5723ce75a1d5e5421",
+    "tests/test_ic_distance_comparison_report_20261126.py": "ebe4920abf033db4798b50b5d9a6552507c0f9acc3c51bd70b420e26fa8db22e",
+    "code/src/cultiv/ic_capacity.py": "dbd5a0153cdd18d915e957ba500f823ccb33781df3945a72f3aa59b06d7caf56",
+    "code/src/cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+    "code/src/cultiv/_construction/_positioned_escape.py": "00283c69ed39685f906bd9e2e21e88e407b331435afcc435710c4771886b9309"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "user_authorization": "최대 4회 진단만 허용",
+  "adoption_authorized": false,
+  "physical_candidate_adopted": false,
+  "full_goal_complete": false,
+  "conclusion": "Capacity4 did not yield an accepted candidate in the examined fixed-Z or existing-Z-addition diagnoses; not a proof of whole-domain impossibility.",
+  "d5_capacity4_local_completions": 11,
+  "d5_completed_candidates_rejected_exact_Z_distance": 1,
+  "common_d3_existing_Z_addition_local_completion_count": 0,
+  "checks": [
+    {
+      "check": "20261118-231815-971657",
+      "path": ".collab/checks/20261118-231815-971657/pytest-outer-diagnostic/d5_capacity4_completion.json",
+      "sha256": "b820349ca8f231da57b2ea5ab76d33834b76e85007b6af65596dedb56fcef59c"
+    },
+    {
+      "check": "20261118-231818-602443",
+      "path": ".collab/checks/20261118-231818-602443/pytest-outer-diagnostic/common_capacity4_completion.json",
+      "sha256": "3b8f97e9f7cea1b4fb095ee1c0caf36cd81b96f312e9b2c731483525941b89cc"
+    },
+    {
+      "check": "20261118-232352-604406",
+      "path": ".collab/checks/20261118-232352-604406/pytest-outer-diagnostic/d5_capacity4_repair_summary.json",
+      "sha256": "335a0a2005af2b6dd5622e592a44e9b83bad1d9cff3ee287177ad8664854d478"
+    },
+    {
+      "check": "20261118-232443-900460",
+      "path": ".collab/checks/20261118-232443-900460/pytest-outer-diagnostic/common_capacity4_repair_summary.json",
+      "sha256": "8bb5fed775b6055a00832f2ac32cf04fb77a37200540f44f131d3d3ebca2e9f5"
+    },
+    {
+      "check": "20261118-235933-826500",
+      "path": ".collab/checks/20261118-235933-826500/pytest-outer-diagnostic/d5_flux_fast.json",
+      "sha256": "7546449fcbeadacde3bf226335e64acd49796ac2458d8abdb73489c6d487799e"
+    },
+    {
+      "check": "20261118-235933-826500",
+      "path": ".collab/checks/20261118-235933-826500/pytest-outer-diagnostic/common_flux_fast.json",
+      "sha256": "bfc1da5336660a9f9052dad084ce122d613a181f08bf32a4a54ea12c86ba761e"
+    },
+    {
+      "check": "20261118-235704-427424",
+      "path": ".collab/checks/20261118-235704-427424/pytest-outer-diagnostic/fixed_d5_capacity4_z1282.json",
+      "sha256": "396c692598dbae7a803fabf012f271fc7129054541e9bf866c1d5a1b86da40ae"
+    }
+  ],
+  "proposed_next_diagnostic": "d5_three_ancilla_diagnostic_proposal_20261119.json",
+  "three_ancilla_implementation_authorized": true,
+  "three_ancilla_implementation_started": true,
+  "three_ancilla_adoption_authorized": false,
+  "three_ancilla_diagnostic_result": "d5_three_ancilla_diagnostic_result_20261119.json"
+}

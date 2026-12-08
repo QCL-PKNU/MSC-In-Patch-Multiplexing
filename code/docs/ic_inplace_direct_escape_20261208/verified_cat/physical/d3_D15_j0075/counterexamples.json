@@ -1,0 +1,102 @@
+{
+  "scientific_accepted": false,
+  "circuit_sha256": "ef20ce060d490d49a6b9e5b3dddcbfcabd5be88d2f8d1d184723a2c62f8549ba",
+  "p": 0.0001,
+  "counts": {
+    "terms": 79141,
+    "hard_kept_wrong": 466,
+    "gap20_kept_wrong": 0
+  },
+  "opposite_observable_pairs": 58,
+  "wrong_examples": [
+    {
+      "term": "error(0.00112548) D178",
+      "gap": 0.2979177600575806,
+      "prediction": true,
+      "actual": false
+    },
+    {
+      "term": "error(6.66698e-06) D179 D433 D439 L0",
+      "gap": 3.345566437500937,
+      "prediction": false,
+      "actual": true
+    },
+    {
+      "term": "error(6.66698e-06) D179 D433 L0",
+      "gap": 3.345566437500937,
+      "prediction": false,
+      "actual": true
+    },
+    {
+      "term": "error(6.66698e-06) D180 D433 D439 L0",
+      "gap": 3.345566437500937,
+      "prediction": false,
+      "actual": true
+    },
+    {
+      "term": "error(6.66698e-06) D180 D433 L0",
+      "gap": 3.345566437500937,
+      "prediction": false,
+      "actual": true
+    },
+    {
+      "term": "error(0.000119993) D191 D475 D487 D498",
+      "gap": 0.5752657207116187,
+      "prediction": true,
+      "actual": false
+    },
+    {
+      "term": "error(2.00007e-05) D191 D475 D487 L0",
+      "gap": 0.5752657207116187,
+      "prediction": false,
+      "actual": true
+    },
+    {
+      "term": "error(6.66698e-06) D191 D475 D498 D513",
+      "gap": 0.5752657207116187,
+      "prediction": true,
+      "actual": false
+    },
+    {
+      "term": "error(6.66698e-06) D191 D475 D513 L0",
+      "gap": 0.5752657207116187,
+      "prediction": false,
+      "actual": true
+    },
+    {
+      "term": "error(0.00022663) D191 D487",
+      "gap": 0.5752657207116187,
+      "prediction": true,
+      "actual": false
+    }
+  ],
+  "collision_pair_terms": [
+    [
+      "error(1.33339e-05) D23 D427 D432 D621",
+      "error(6.66698e-06) D23 D427 D432 D621 L0"
+    ],
+    [
+      "error(1.33339e-05) D23 D427 D432",
+      "error(5.33338e-05) D23 D427 D432 L0"
+    ],
+    [
+      "error(0.000379881) D23 D432 D621",
+      "error(4.6667e-05) D23 D432 D621 L0"
+    ],
+    [
+      "error(0.000379881) D23 D432",
+      "error(0.000373217) D23 D432 L0"
+    ]
+  ],
+  "physical_explanations": [
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D427[coords 3,3,8,0,6] D432[coords 4,4,7,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X28[coords 4,3]*Z29[coords 4,4]\n        Circuit location stack trace:\n            (after 417 TICKs)\n            at instruction #2130 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 28[coords 4,3] 29[coords 4,4]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D427[coords 3,3,8,0,6] D432[coords 4,4,7,3,7] D621[coords 5,5,8,2,2]\n    CircuitErrorLocation {\n        flipped_pauli_product: Y28[coords 4,3]*Z29[coords 4,4]\n        Circuit location stack trace:\n            (after 417 TICKs)\n            at instruction #2130 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 28[coords 4,3] 29[coords 4,4]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D427[coords 3,3,8,0,6] D432[coords 4,4,7,3,7] D621[coords 5,5,8,2,2] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Z29[coords 4,4]*X30[coords 4,5]\n        Circuit location stack trace:\n            (after 430 TICKs)\n            at instruction #2182 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 29[coords 4,4] 30[coords 4,5]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D427[coords 3,3,8,0,6] D432[coords 4,4,7,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Y30[coords 4,5]\n        Circuit location stack trace:\n            (after 428 TICKs)\n            at instruction #2174 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 29[coords 4,4] 30[coords 4,5]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D432[coords 4,4,7,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X28[coords 4,3]\n        Circuit location stack trace:\n            (after 417 TICKs)\n            at instruction #2130 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 28[coords 4,3] 29[coords 4,4]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D432[coords 4,4,7,3,7] D621[coords 5,5,8,2,2]\n    CircuitErrorLocation {\n        flipped_pauli_product: Y28[coords 4,3]\n        Circuit location stack trace:\n            (after 417 TICKs)\n            at instruction #2130 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 28[coords 4,3] 29[coords 4,4]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D432[coords 4,4,7,3,7] D621[coords 5,5,8,2,2] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Y30[coords 4,5]\n        Circuit location stack trace:\n            (after 430 TICKs)\n            at instruction #2182 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 29[coords 4,4] 30[coords 4,5]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D23[coords 7,6,4,-1,-9] D432[coords 4,4,7,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: X42[coords 5,5]\n        Circuit location stack trace:\n            (after 426 TICKs)\n            at instruction #2166 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 42[coords 5,5] 57[coords 6,5]\n    }\n}"
+  ],
+  "note": "Gap-20 results are diagnostic only. The original strict single-fault acceptance criteria are unchanged."
+}

@@ -1,0 +1,247 @@
+....FFF                                                                  [100%]
+=================================== FAILURES ===================================
+_____________________ test_nearby_cat_layout[d3_D15_j0075] _____________________
+
+key = 'd3_D15_j0075'
+
+    @pytest.mark.parametrize('key',['d3_D15_j0075','d5_D15_j0119','d5_D15_j0280'])
+    def test_nearby_cat_layout(key):
+        from cultiv._construction._inplace_preparation_completion import cat_candidate_without_flag_prerouting
+        from cultiv._construction._inplace_nearby_cat import nearby_cat_candidate
+        from cultiv._construction._inplace_verified_cat import make_verified_cat_round
+        j,A,g,init,report=prepare_repaired_candidate(key,revision='nearby_cat_layout')
+        row=dict(case=key,post_data_cat_verification_added=False,scientific_accepted=False)
+        for name,code in [('grown',g.grown),('final',g.final)]:
+>           c=nearby_cat_candidate(g,cat_candidate_without_flag_prerouting(g,code,A,d=j['d'],D=j['D']),A)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+../tests/test_ic_direct_escape_existing_cat_layout_20261208.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+graft = EncodedSiteGraft(initial=gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_qubits...5j)}), frozenset({(6+4j), (5+2j), (6+3j)}), frozenset({(8+1j), (7+2j), (8+2j)}), frozenset({(10+3j), (8+4j), (9+4j)})))
+base = AnchoredGraftCandidate(target=gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_q...as=())], pool=[], frame=SiteFrame(origin=(7+5j), x_axis=1, reflected=False), dropped_surface=(), dcolor=3, dsurface=15)
+allocation = frozenset({0j, (1+0j), (2+0j), (3+0j), (4+0j), (5+0j), ...})
+
+    def nearby_cat_candidate(graft, base, allocation):
+        data=set(base.data);free=set(allocation)-data
+        protected=set(graft.initial.data_set)|set().union(*graft.preparation_blocks)
+        result=[]
+        for check in base.added:
+            order=sorted(check.data,key=lambda q:(q.real,q.imag))
+            options={}
+            for q in order:
+                paths={}
+                for a in sorted(free,key=lambda a:(abs(a-q),a.real,a.imag)):
+                    try:path=shortest_path(a,q,allocation,avoid=protected-{q})
+                    except ValueError:continue
+                    paths[a]=path
+                    if len(paths)>=40:break
+                options[q]=paths
+            pool=sorted(set().union(*(set(v) for v in options.values())),key=lambda q:(q.real,q.imag))
+            if len(pool)<len(order):raise ValueError('Insufficient distinct existing cat sites')
+            cost=np.full((len(order),len(pool)),1e12)
+            for i,q in enumerate(order):
+                for k,a in enumerate(pool):
+                    if a in options[q]:
+                        path=options[q][a]
+                        cost[i,k]=1000*sum(r in data for r in path[1:-1])+10*(len(path)-1)
+            rng=random.Random(20261208);found=None
+            for attempt in range(32):
+                trial=cost if attempt==0 else cost+np.array([
+                    [rng.random()*(10 if attempt<16 else 100) for _ in pool] for _ in order])
+                rows,cols=linear_sum_assignment(trial)
+                if len(rows)!=len(order) or any(cost[i,k]>=1e12 for i,k in zip(rows,cols)):continue
+                cats=tuple(pool[k] for k in cols);catset=set(cats)
+                try:
+                    paths=tuple(shortest_path(a,q,allocation,
+                        avoid=(protected-{q})|(catset-{a})) for a,q in zip(cats,order))
+                except ValueError:continue
+                for root in sorted(catset,key=lambda r:(sum(abs(r-q) for q in cats),r.real,r.imag)):
+                    try:
+                        prep=tuple(shortest_path(root,q,allocation,avoid=protected|(catset-{root,q}))
+                                   for q in cats if q!=root)
+                    except ValueError:continue
+                    for verifier in sorted(free-catset,key=lambda r:(sum(abs(r-q) for q in cats),r.real,r.imag)):
+                        try:
+                            verification=tuple(shortest_path(verifier,q,allocation,
+                                avoid=protected|(catset-{q})) for q in cats)
+                        except ValueError:continue
+                        found=(cats,root,verifier,prep,verification,paths);break
+                    if found:break
+                if found:break
+>           if found is None:raise ValueError(f'No nearby existing-cat layout for {check.basis} {order}')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           ValueError: No nearby existing-cat layout for Z [(5+2j), (6+3j), (6+4j), (7+3j), (7+5j), (8+6j), (9+8j), (10+3j)]
+
+src/cultiv/_construction/_inplace_nearby_cat.py:59: ValueError
+_____________________ test_nearby_cat_layout[d5_D15_j0119] _____________________
+
+key = 'd5_D15_j0119'
+
+    @pytest.mark.parametrize('key',['d3_D15_j0075','d5_D15_j0119','d5_D15_j0280'])
+    def test_nearby_cat_layout(key):
+        from cultiv._construction._inplace_preparation_completion import cat_candidate_without_flag_prerouting
+        from cultiv._construction._inplace_nearby_cat import nearby_cat_candidate
+        from cultiv._construction._inplace_verified_cat import make_verified_cat_round
+        j,A,g,init,report=prepare_repaired_candidate(key,revision='nearby_cat_layout')
+        row=dict(case=key,post_data_cat_verification_added=False,scientific_accepted=False)
+        for name,code in [('grown',g.grown),('final',g.final)]:
+>           c=nearby_cat_candidate(g,cat_candidate_without_flag_prerouting(g,code,A,d=j['d'],D=j['D']),A)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+../tests/test_ic_direct_escape_existing_cat_layout_20261208.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+graft = EncodedSiteGraft(initial=gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_qubits...), frozenset({(12-4j), (13-4j), (11-6j), (13-6j), (12-5j)}), frozenset({(15-4j), (12-2j), (16-3j), (13-2j), (15-2j)})))
+base = AnchoredGraftCandidate(target=gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_q...s=())], pool=[], frame=SiteFrame(origin=(10-1j), x_axis=1, reflected=False), dropped_surface=(), dcolor=5, dsurface=15)
+allocation = frozenset({0j, (1+0j), (2+0j), (3+0j), (4+0j), (5+0j), ...})
+
+    def nearby_cat_candidate(graft, base, allocation):
+        data=set(base.data);free=set(allocation)-data
+        protected=set(graft.initial.data_set)|set().union(*graft.preparation_blocks)
+        result=[]
+        for check in base.added:
+            order=sorted(check.data,key=lambda q:(q.real,q.imag))
+            options={}
+            for q in order:
+                paths={}
+                for a in sorted(free,key=lambda a:(abs(a-q),a.real,a.imag)):
+                    try:path=shortest_path(a,q,allocation,avoid=protected-{q})
+                    except ValueError:continue
+                    paths[a]=path
+                    if len(paths)>=40:break
+                options[q]=paths
+            pool=sorted(set().union(*(set(v) for v in options.values())),key=lambda q:(q.real,q.imag))
+            if len(pool)<len(order):raise ValueError('Insufficient distinct existing cat sites')
+            cost=np.full((len(order),len(pool)),1e12)
+            for i,q in enumerate(order):
+                for k,a in enumerate(pool):
+                    if a in options[q]:
+                        path=options[q][a]
+                        cost[i,k]=1000*sum(r in data for r in path[1:-1])+10*(len(path)-1)
+            rng=random.Random(20261208);found=None
+            for attempt in range(32):
+                trial=cost if attempt==0 else cost+np.array([
+                    [rng.random()*(10 if attempt<16 else 100) for _ in pool] for _ in order])
+                rows,cols=linear_sum_assignment(trial)
+                if len(rows)!=len(order) or any(cost[i,k]>=1e12 for i,k in zip(rows,cols)):continue
+                cats=tuple(pool[k] for k in cols);catset=set(cats)
+                try:
+                    paths=tuple(shortest_path(a,q,allocation,
+                        avoid=(protected-{q})|(catset-{a})) for a,q in zip(cats,order))
+                except ValueError:continue
+                for root in sorted(catset,key=lambda r:(sum(abs(r-q) for q in cats),r.real,r.imag)):
+                    try:
+                        prep=tuple(shortest_path(root,q,allocation,avoid=protected|(catset-{root,q}))
+                                   for q in cats if q!=root)
+                    except ValueError:continue
+                    for verifier in sorted(free-catset,key=lambda r:(sum(abs(r-q) for q in cats),r.real,r.imag)):
+                        try:
+                            verification=tuple(shortest_path(verifier,q,allocation,
+                                avoid=protected|(catset-{q})) for q in cats)
+                        except ValueError:continue
+                        found=(cats,root,verifier,prep,verification,paths);break
+                    if found:break
+                if found:break
+>           if found is None:raise ValueError(f'No nearby existing-cat layout for {check.basis} {order}')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           ValueError: No nearby existing-cat layout for X [(7+0j), (7+1j), (7+2j), (8+0j), (8+1j), (9+0j), (9+1j), (9+2j)]
+
+src/cultiv/_construction/_inplace_nearby_cat.py:59: ValueError
+_____________________ test_nearby_cat_layout[d5_D15_j0280] _____________________
+
+key = 'd5_D15_j0280'
+
+    @pytest.mark.parametrize('key',['d3_D15_j0075','d5_D15_j0119','d5_D15_j0280'])
+    def test_nearby_cat_layout(key):
+        from cultiv._construction._inplace_preparation_completion import cat_candidate_without_flag_prerouting
+        from cultiv._construction._inplace_nearby_cat import nearby_cat_candidate
+        from cultiv._construction._inplace_verified_cat import make_verified_cat_round
+        j,A,g,init,report=prepare_repaired_candidate(key,revision='nearby_cat_layout')
+        row=dict(case=key,post_data_cat_verification_added=False,scientific_accepted=False)
+        for name,code in [('grown',g.grown),('final',g.final)]:
+>           c=nearby_cat_candidate(g,cat_candidate_without_flag_prerouting(g,code,A,d=j['d'],D=j['D']),A)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+../tests/test_ic_direct_escape_existing_cat_layout_20261208.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+graft = EncodedSiteGraft(initial=gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_qubits...), (6-4j)}), frozenset({(6-2j), (3+0j), (4+1j), (3+2j), (7+2j)}), frozenset({(6+0j), (4+3j), (9+2j), (6+3j), (8+3j)})))
+base = AnchoredGraftCandidate(target=gen.StabilizerCode(
+    patch=gen.Patch(tiles=[
+        gen.Tile(
+                data_q...as=())], pool=[], frame=SiteFrame(origin=(5-8j), x_axis=1, reflected=False), dropped_surface=(), dcolor=5, dsurface=15)
+allocation = frozenset({0j, (1+0j), (2+0j), (3+0j), (4+0j), (5+0j), ...})
+
+    def nearby_cat_candidate(graft, base, allocation):
+        data=set(base.data);free=set(allocation)-data
+        protected=set(graft.initial.data_set)|set().union(*graft.preparation_blocks)
+        result=[]
+        for check in base.added:
+            order=sorted(check.data,key=lambda q:(q.real,q.imag))
+            options={}
+            for q in order:
+                paths={}
+                for a in sorted(free,key=lambda a:(abs(a-q),a.real,a.imag)):
+                    try:path=shortest_path(a,q,allocation,avoid=protected-{q})
+                    except ValueError:continue
+                    paths[a]=path
+                    if len(paths)>=40:break
+                options[q]=paths
+            pool=sorted(set().union(*(set(v) for v in options.values())),key=lambda q:(q.real,q.imag))
+            if len(pool)<len(order):raise ValueError('Insufficient distinct existing cat sites')
+            cost=np.full((len(order),len(pool)),1e12)
+            for i,q in enumerate(order):
+                for k,a in enumerate(pool):
+                    if a in options[q]:
+                        path=options[q][a]
+                        cost[i,k]=1000*sum(r in data for r in path[1:-1])+10*(len(path)-1)
+            rng=random.Random(20261208);found=None
+            for attempt in range(32):
+                trial=cost if attempt==0 else cost+np.array([
+                    [rng.random()*(10 if attempt<16 else 100) for _ in pool] for _ in order])
+                rows,cols=linear_sum_assignment(trial)
+                if len(rows)!=len(order) or any(cost[i,k]>=1e12 for i,k in zip(rows,cols)):continue
+                cats=tuple(pool[k] for k in cols);catset=set(cats)
+                try:
+                    paths=tuple(shortest_path(a,q,allocation,
+                        avoid=(protected-{q})|(catset-{a})) for a,q in zip(cats,order))
+                except ValueError:continue
+                for root in sorted(catset,key=lambda r:(sum(abs(r-q) for q in cats),r.real,r.imag)):
+                    try:
+                        prep=tuple(shortest_path(root,q,allocation,avoid=protected|(catset-{root,q}))
+                                   for q in cats if q!=root)
+                    except ValueError:continue
+                    for verifier in sorted(free-catset,key=lambda r:(sum(abs(r-q) for q in cats),r.real,r.imag)):
+                        try:
+                            verification=tuple(shortest_path(verifier,q,allocation,
+                                avoid=protected|(catset-{q})) for q in cats)
+                        except ValueError:continue
+                        found=(cats,root,verifier,prep,verification,paths);break
+                    if found:break
+                if found:break
+>           if found is None:raise ValueError(f'No nearby existing-cat layout for {check.basis} {order}')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           ValueError: No nearby existing-cat layout for Z [(2+0j), (3-1j), (3+1j), (4+0j)]
+
+src/cultiv/_construction/_inplace_nearby_cat.py:59: ValueError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_direct_escape_existing_cat_layout_20261208.py::test_nearby_cat_layout[d3_D15_j0075]
+FAILED ../tests/test_ic_direct_escape_existing_cat_layout_20261208.py::test_nearby_cat_layout[d5_D15_j0119]
+FAILED ../tests/test_ic_direct_escape_existing_cat_layout_20261208.py::test_nearby_cat_layout[d5_D15_j0280]
+3 failed, 4 passed in 53.33s

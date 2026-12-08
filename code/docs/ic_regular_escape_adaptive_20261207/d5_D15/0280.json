@@ -1,0 +1,144 @@
+{
+  "d": 5,
+  "D": 15,
+  "job": 280,
+  "origin_xy": [
+    5.0,
+    -8.0
+  ],
+  "reflected_allocation": true,
+  "location_class": "edge",
+  "passed": false,
+  "attempts": [
+    {
+      "logical_sides": [
+        1,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 227,
+        "checks": 205,
+        "encoded_qubits": 22,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 25,
+        "added_checks": 0,
+        "candidate_pool": 113,
+        "pool_rank_upper_bound": 243,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4540 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 12332,
+        "constraints": 10929,
+        "candidate_checks": 106,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "logical_sides": [
+        1,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 227,
+        "checks": 205,
+        "encoded_qubits": 22,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 25,
+        "added_checks": 0,
+        "candidate_pool": 113,
+        "pool_rank_upper_bound": 243,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4540 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 12332,
+        "constraints": 10929,
+        "candidate_checks": 106,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 227,
+        "checks": 205,
+        "encoded_qubits": 22,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 25,
+        "added_checks": 0,
+        "candidate_pool": 102,
+        "pool_rank_upper_bound": 240,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4540 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 12211,
+        "constraints": 10736,
+        "candidate_checks": 95,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 227,
+        "checks": 205,
+        "encoded_qubits": 22,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 25,
+        "added_checks": 0,
+        "candidate_pool": 102,
+        "pool_rank_upper_bound": 240,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4540 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 12211,
+        "constraints": 10736,
+        "candidate_checks": 95,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    }
+  ],
+  "completed": true,
+  "seconds": 5.563975189987104
+}

@@ -1,0 +1,108 @@
+위치별 Escape 구현·검증 기록 — 2026-11-22
+
+[범위 정정 — 같은 날 후속 사용자 설명]
+사용자는 필요한 바깥 큐비트를 허용하며, 해당 escape 패치 자체에 Gidney 원리를
+적용하라고 명확히 했다. 아래의 '고정 공통 외곽'은 당시 내가 추가로 해석한
+조건이며 현재 요구사항이 아니다. 고정 표준 surface 격자와 이동 접합부를
+섞은 후보의 실패를 내부 IC 자체의 escape 실패로 해석하면 안 된다.
+Doublet 가상 노드는 그 후보에 사용되지 않았으며, 충돌의 원인도 아니다.
+후속 검증은 escape_patch_only_recheck_20261122.txt를 따른다.
+아래는 이전 검증의 구성과 결과를 보존한 기록이다.
+
+최종 요구사항
+성공한 IC의 위치가 코너·변·내부 어디이든, 미리 정한 공통 외곽 경계
+안에서 Gidney 방식의 escape와 matchable code 전환을 수행한다.
+사용자가 경계 질문에 설명을 요청했을 때, 이전 대화에 따라 이 요구사항으로
+해석한다고 알렸다. 외곽 확장을 사용자가 승인한 것으로 해석하지 않았다.
+
+상태
+요구사항 미완료. 고정 외곽에서의 임의 위치 접합을 해결한 회로는 아직 없다.
+전체 escape 패치를 좌표 변환하는 구현과 연속된 IC→escape 분기는 검증했다.
+그러나 이것을 고정 경계 내부 접합의 성공으로 간주하지 않는다.
+고정 경계 후보 두 종류(직접 접합부 이동, 충돌 surface check 제거)는 실패했다.
+이는 이 두 구성의 실패이며, 일반적인 내부 grafting 불가능성 증명이 아니다.
+
+추가한 코드
+code/src/cultiv/_construction/_positioned_escape.py
+- SiteFrame: 정수 격자 평행이동, 90도 회전, 반사.
+- 기존 기준 회로를 먼저 만든 뒤 모든 chunk/flow 좌표를 함께 변환한다.
+  위치를 방향 벡터로 오인하지 않으며, IC와 escape 사이 MPP 경계를 추가하지 않는다.
+- 요구 큐비트가 명시된 할당 영역 밖에 있으면 EscapeOutsideAllocation로 거부한다.
+- 병렬 IC prefix와 각 고정 승자 escape suffix의 측정 기록을 연결한다.
+  승자를 실제 detector 결과로 무작위 선택하는 새 샘플러는 구현하지 않았다.
+- noise는 기존 shared sampler 규약(병렬 prefix에 한 번, 단일 연결 회로의 suffix,
+  패자 정리 reset은 이상적·추가 시간 없음)을 유지한다.
+- 전체 패치 위치도 변하는 구현이다. 고정 외곽에서의 내부 graft 생성기가 아니다.
+
+code/src/cultiv/_construction/_fixed_boundary_graft_candidate.py
+- Gidney의 국소 접합 tile은 IC에 맞춰 옮기고, 주변 surface 격자는 고정한 후보.
+- stabilizer의 X/Z 교환성, data/ancilla 역할 충돌, 영역 포함 여부를 검사한다.
+- 보수적 수정은 충돌하는 surface check를 제거한다. 이때 정적 CSS rank로
+  논리 자유도가 늘어남을 검사하며, 이를 정상 코드로 채택하지 않는다.
+- 후보 전용 모듈이다. 실패 후보의 measurement 회로를 생성하거나 실행하지 않는다.
+
+검증된 범위
+1. 8개 격자 대칭 × (d1,d2)=(3,15),(5,19): 이동한 escape chunk flow 검증,
+   원래와 동일한 게이트 연산, 근접 2큐비트 게이트, CNOT layer 충돌 검사,
+   무잡음 detector/observable 검사.
+2. 병렬 IC 후 고정 승자 분기: (3,15)의 12개 위치와 (5,19)의 9개 위치.
+   분기별 무잡음 64샷에서 detector/observable flip 0.
+   raw 측정 parity도 단일 연결 회로와 비교하여 reference sample에 가려지는
+   부호 차이를 검사했다.
+   p=0.001 독립 균일 잡음에서 승자 detector/observable로 투영한 전체 오류 모델은
+   단일 연결 회로와 동일한 error signature를 갖는다.
+   최대 확률 차이: d1=3은 0, d1=5는 2.42861286636753e-17.
+   각 위치에서 기존 desaturation/matching decoder 생성에 성공했다.
+3. IC 진단과 동일한 176개 위치의 요구 공간을 계산했다.
+   d1=3,5; d2=15,17,19,21,25. 동일 방향의 전체 escape 이동은
+   이 위치들에서 기준 surface-code 할당 영역을 모두 벗어났다.
+   이 결과는 다른 접합 구조나 다른 IC 방향까지 불가능하다는 뜻이 아니다.
+
+대표 공간 사례
+d1=5, d2=19, 기존 3×3 IC 배열:
+- 기준 할당: 721개 물리 위치.
+- 가운데 IC에 전체 escape 패치를 맞춰 옮기면 영역 밖 위치 409개 필요.
+- 9개 가능한 escape와 기존 할당의 합집합: 1977개 위치.
+이 합집합은 특정 구성의 공간 요구량일 뿐 최소 공간/최적 packing 결과가 아니다.
+
+고정 외곽 후보의 실제 실패
+d1=5, d2=19, 내부 IC (physical origin=13-1j):
+- hybrid 단계: X/Z stabilizer 비가환 쌍 26개, data/ancilla 역할 충돌 3개.
+- final 단계: 비가환 쌍 23개, 역할 충돌 4개.
+- 두 단계 모두 이 사례에서는 모든 위치가 기준 영역 안에 들어간다.
+  따라서 공간이 있다는 사실만으로 접합 stabilizer 구성이 해결되지는 않았다.
+- 충돌 surface check를 제거하면 교환성과 역할 충돌은 해결되지만,
+  정적 후보의 논리 큐비트 수가 각각 27, 28이 되어 단일 논리 코드가 아니다.
+- d1=3과 경계 인접/변의 후보도 같은 종류의 문제를 보였다.
+
+검사 로그 (이 worktree 기준)
+- .collab/checks/20261122-121603-394586/pytest/
+  첫 묶음은 300초 제한으로 중단. 두 대칭 변환 진단 JSON은 생성됐으나
+  이 실행 전체를 통과로 보고하지 않는다. 이후 검사를 나눠 실행했다.
+- .collab/checks/20261122-122151-225303/pytest/
+  공간 진단: 5 passed, 189.58초 (공통 검사 포함).
+  positioned_escape_footprints.json
+- .collab/checks/20261122-122155-009825/pytest-outer-diagnostic/
+  21개 승자 분기 진단: 6 passed, 182.08초 (공통 검사 포함).
+  positioned_escape_branches_d3.json, positioned_escape_branches_d5.json
+  positioned_escape_d3_D15_winner6.stim, positioned_escape_d5_D19_winner4.stim
+- .collab/checks/20261122-122449-202073/pytest/
+  고정 경계 후보 및 충돌 제거 수정 진단: 5 passed, 2.75초 (공통 검사 포함).
+  fixed_boundary_graft_candidates.json
+  여기서 pytest 통과는 실패 진단의 검사가 실행됐다는 뜻이며,
+  후보 escape 회로가 합격했다는 뜻이 아니다.
+- .collab/checks/20261122-122718-405160/pytest/
+  최종 회귀: 9 passed, 121.37초 (공통 검사 포함).
+  위치 검증/영역 거부, 16개 대칭 변환의 flow·연산 검사,
+  최종 기준 코드의 code-capacity graphlike 거리 15/19를 확인했다.
+  기존 matching decoder의 빈 syndrome 디코딩과 p=0.001, seed=0,
+  각 64샷의 실행 검사도 통과했다. 64샷으로 희귀 논리 오류율을 주장하지 않는다.
+  escape_isometries_d3.json, escape_isometries_d5.json
+  positioned_escape_reference_distance_d3.json
+  positioned_escape_reference_distance_d5.json
+
+범위와 보존
+기존 논문 결과, 보호 CSV/log, 기존 production 생성기·샘플러는 변경하지 않았다.
+현재 IC의 Y-basis stabilizer proxy와 기존 noise 규약을 기준으로 한 구조 검증이다.
+새로운 T-state 충실도, 임의 위치의 fault distance, qubit-rounds 이득은 주장하지 않는다.
+고정 경계 접합 규칙과 그 측정 회로가 완성돼야 사용자 요청이 완료된다.

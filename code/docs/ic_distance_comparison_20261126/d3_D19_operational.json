@@ -1,0 +1,127 @@
+{
+  "d": 3,
+  "D": 19,
+  "parallel_ICs": 12,
+  "shots": 10000,
+  "planned_shots": 10000,
+  "seed": 202611261019,
+  "p": 0.0001,
+  "gap_threshold": 20,
+  "capacity_scope": "maximum over already audited allocation-contained isometries only",
+  "winner": "uniform among actual passing ICs; one Escape attempt; no retry",
+  "simulation": "Clifford/Y proxy",
+  "loser_reset": "ideal zero-duration",
+  "crosstalk": false,
+  "allocation_qubits": 761,
+  "single_hashes": [
+    "2dbb1c0785fd3a724aee8ba1f63b6ec4703b4a5786dc187c7cadb55cd532f509",
+    "d03537c790bcac7f77f8dd4e1276d11a7abda5a023ef1eea69fae3d654c0bb4e",
+    "8989c4dbd1e89b30c0cf736aff9017768acbe3984b03f3e31b3d1a576411a3a1",
+    "229f77349e02dd52bc88704f04553c68c7e93fb0580d8ade626c8b06526d4a11",
+    "a8e4f023077e642eb45106cfaae241b1259606114963b8fa6b109661e416751a",
+    "57338f0e1482f09623e7e33897990b79904fe3f6b9837acc7f06b79704ff8a8f",
+    "551daeb9b3a1f228a783e98dae889d2dd5ddc44c3271eacf957bb3ffc7bade68",
+    "0715bc88be690301b19d713f2ba364df11eb15514c09515fed98df952ca1b0dc",
+    "b567bded83993a2c5007b467cda78d15e72baeed930bf2ac9df6f99146d6217a",
+    "e21edd146400169787c0aac35bf396d313a236998416bed8547d6b712e3c0dce",
+    "75bd43d169594ef07a2594febd9dd1225744c0405631cd01354ed25a7e8cb1ac",
+    "4c753f90ab2ab2161a480b6711c6afdca952d205ff396bf25696370d4eded0ba"
+  ],
+  "prefix_sha256": "0eec56e16023462686a7c25f559e1a2ceed774ea2c737c6d83c61af160e1e189",
+  "at_least_one_IC_passed": 10000,
+  "gap20_accepted": 9123,
+  "gap20_errors": 0,
+  "probability": 0.9123,
+  "wilson95": [
+    0.9065965642806005,
+    0.9176867906629395
+  ],
+  "seconds": 95.08480185456574,
+  "by_site": [
+    {
+      "kind": "corner",
+      "turn": 0,
+      "chosen": 852,
+      "accepted": 809,
+      "errors": 0
+    },
+    {
+      "kind": "corner",
+      "turn": 1,
+      "chosen": 822,
+      "accepted": 786,
+      "errors": 0
+    },
+    {
+      "kind": "corner",
+      "turn": 2,
+      "chosen": 819,
+      "accepted": 780,
+      "errors": 0
+    },
+    {
+      "kind": "corner",
+      "turn": 3,
+      "chosen": 812,
+      "accepted": 775,
+      "errors": 0
+    },
+    {
+      "kind": "edge",
+      "turn": 0,
+      "chosen": 855,
+      "accepted": 799,
+      "errors": 0
+    },
+    {
+      "kind": "edge",
+      "turn": 1,
+      "chosen": 856,
+      "accepted": 790,
+      "errors": 0
+    },
+    {
+      "kind": "edge",
+      "turn": 2,
+      "chosen": 820,
+      "accepted": 767,
+      "errors": 0
+    },
+    {
+      "kind": "edge",
+      "turn": 3,
+      "chosen": 778,
+      "accepted": 734,
+      "errors": 0
+    },
+    {
+      "kind": "interior",
+      "turn": 0,
+      "chosen": 844,
+      "accepted": 724,
+      "errors": 0
+    },
+    {
+      "kind": "interior",
+      "turn": 1,
+      "chosen": 815,
+      "accepted": 676,
+      "errors": 0
+    },
+    {
+      "kind": "interior",
+      "turn": 2,
+      "chosen": 863,
+      "accepted": 744,
+      "errors": 0
+    },
+    {
+      "kind": "interior",
+      "turn": 3,
+      "chosen": 864,
+      "accepted": 739,
+      "errors": 0
+    }
+  ],
+  "completed": true
+}

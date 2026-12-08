@@ -1,0 +1,311 @@
+{
+  "date": "2026-11-26",
+  "scope": "IC-only synchronous execution and finite geometry packing",
+  "allocation": "unchanged union of qubits in the previous twelve-site corner/edge/staged-interior hardware, including its existing protrusions",
+  "candidate_definition": "all integer translations, four rotations and reflections of the unchanged 15-qubit d1=3 IC; entire footprints pairwise disjoint",
+  "noise_model": "existing gen.NoiseModel.uniform_depolarizing(1e-4), applied after merging IC circuits; idle errors included; crosstalk absent",
+  "simulation": "existing Clifford/Y proxy; no new T-state fidelity or Escape claim",
+  "extra_padding": 0,
+  "extra_hardware_qubits": 0,
+  "rows": [
+    {
+      "D": 15,
+      "d1": 3,
+      "allocated_qubits": 489,
+      "verified_parallel_ICs": 29,
+      "global_upper_bound": 30,
+      "maximum_proven": false,
+      "active_IC_qubits": 435,
+      "parallel_ticks": 41,
+      "noise_p": 0.0001,
+      "shots": 20000,
+      "IC_attempts": 580000,
+      "IC_passes": 560913,
+      "mean_individual_IC_acceptance": 0.9670913793103448,
+      "at_least_one_IC_passed": 20000,
+      "all_ICs_passed": 7584
+    },
+    {
+      "D": 19,
+      "d1": 3,
+      "allocated_qubits": 761,
+      "verified_parallel_ICs": 46,
+      "global_upper_bound": 48,
+      "maximum_proven": false,
+      "active_IC_qubits": 690,
+      "parallel_ticks": 41,
+      "noise_p": 0.0001,
+      "shots": 20000,
+      "IC_attempts": 920000,
+      "IC_passes": 889751,
+      "mean_individual_IC_acceptance": 0.9671206521739131,
+      "at_least_one_IC_passed": 20000,
+      "all_ICs_passed": 4349
+    },
+    {
+      "D": 23,
+      "d1": 3,
+      "allocated_qubits": 1097,
+      "verified_parallel_ICs": 68,
+      "global_upper_bound": 70,
+      "maximum_proven": false,
+      "active_IC_qubits": 1020,
+      "parallel_ticks": 41,
+      "noise_p": 0.0001,
+      "shots": 20000,
+      "IC_attempts": 1360000,
+      "IC_passes": 1315224,
+      "mean_individual_IC_acceptance": 0.9670764705882353,
+      "at_least_one_IC_passed": 20000,
+      "all_ICs_passed": 2019
+    }
+  ],
+  "sources": [
+    {
+      "D": 15,
+      "packing_source": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-095728-327441/pytest-outer-diagnostic/packing_D15.json",
+      "execution_source": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100140-537279/pytest/pilot_execution_D15.json",
+      "upper_bound_sources": [
+        "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100433-004978/pytest/dual_covers.json"
+      ]
+    },
+    {
+      "D": 19,
+      "packing_source": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100044-479553/pytest-outer-diagnostic/symmetric_D19.json",
+      "execution_source": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100815-415423/pytest/execution_D19.json",
+      "upper_bound_sources": [
+        "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100433-004978/pytest/dual_covers.json"
+      ]
+    },
+    {
+      "D": 23,
+      "packing_source": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100044-479553/pytest-outer-diagnostic/symmetric_D23.json",
+      "execution_source": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100815-415423/pytest/execution_D23.json",
+      "upper_bound_sources": [
+        "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100433-004978/pytest/dual_covers.json"
+      ]
+    }
+  ],
+  "optimization_runs": [
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-095728-327441/pytest-outer-diagnostic/packing_D15.json",
+      "D": 15,
+      "lower_bound": 29,
+      "upper_bound": 30,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "elapsed_seconds": 60.039660435169935
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-095728-327441/pytest-outer-diagnostic/packing_D19.json",
+      "D": 19,
+      "lower_bound": 46,
+      "upper_bound": 48,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "elapsed_seconds": 60.049724996089935
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-095728-327441/pytest-outer-diagnostic/packing_D23.json",
+      "D": 23,
+      "lower_bound": 20,
+      "upper_bound": 70,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "elapsed_seconds": 60.069235414266586
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100044-479553/pytest-outer-diagnostic/symmetric_D15.json",
+      "D": 15,
+      "lower_bound": 28,
+      "restricted_symmetry_upper_bound": 28,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_seconds": 11.836095551028848
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100044-479553/pytest-outer-diagnostic/symmetric_D19.json",
+      "D": 19,
+      "lower_bound": 46,
+      "restricted_symmetry_upper_bound": 46,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_seconds": 30.690449688583612
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100044-479553/pytest-outer-diagnostic/symmetric_D23.json",
+      "D": 23,
+      "lower_bound": 68,
+      "restricted_symmetry_upper_bound": 68,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_seconds": 89.22741761431098
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100557-098242/pytest-outer-diagnostic/refined_D15.json",
+      "D": 15,
+      "lower_bound": 29,
+      "upper_bound": 30,
+      "solver_status": "HighsModelStatus.kTimeLimit",
+      "solver_message": "Time limit reached",
+      "elapsed_seconds": 600.0294084567577
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100600-605379/pytest-outer-diagnostic/refined_D19.json",
+      "D": 19,
+      "lower_bound": 46,
+      "upper_bound": 48,
+      "solver_status": "HighsModelStatus.kTimeLimit",
+      "solver_message": "Time limit reached",
+      "elapsed_seconds": 600.0131949670613
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100604-377273/pytest-outer-diagnostic/refined_D23.json",
+      "D": 23,
+      "lower_bound": 68,
+      "upper_bound": 70,
+      "solver_status": "HighsModelStatus.kTimeLimit",
+      "solver_message": "Time limit reached",
+      "elapsed_seconds": 600.0201342813671
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100904-562045/pytest-outer-diagnostic/local_D19.json",
+      "D": 19,
+      "lower_bound": 46,
+      "upper_bound": null,
+      "restricted_upper_bound": 47,
+      "solver_status": "HighsModelStatus.kTimeLimit",
+      "solver_message": "Time limit reached",
+      "elapsed_seconds": 8.035333145409822
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-100904-562045/pytest-outer-diagnostic/local_D23.json",
+      "D": 23,
+      "lower_bound": 68,
+      "upper_bound": null,
+      "restricted_upper_bound": 68,
+      "solver_status": "HighsModelStatus.kOptimal",
+      "solver_message": "Optimal",
+      "elapsed_seconds": 0.43370977230370045
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101934-740278/pytest-outer-diagnostic/enlarge_D19.json",
+      "D": 19,
+      "lower_bound": 46,
+      "restricted_symmetry_upper_bound": 46,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_seconds": 30.690449688583612
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101934-740278/pytest-outer-diagnostic/enlarge_D23.json",
+      "D": 23,
+      "lower_bound": 68,
+      "restricted_symmetry_upper_bound": 68,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "elapsed_seconds": 89.22741761431098
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101605-686937/pytest-outer-diagnostic/scip_D15.json",
+      "D": 15,
+      "lower_bound": 29,
+      "upper_bound": 30,
+      "solver_status": "timelimit",
+      "elapsed_seconds": 600.0019198171794
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101609-268308/pytest-outer-diagnostic/scip_D19.json",
+      "D": 19,
+      "lower_bound": 46,
+      "upper_bound": 48,
+      "solver_status": "timelimit",
+      "elapsed_seconds": 600.0026014819741
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101612-785091/pytest-outer-diagnostic/scip_D23.json",
+      "D": 23,
+      "lower_bound": 68,
+      "upper_bound": 70,
+      "solver_status": "timelimit",
+      "elapsed_seconds": 600.0031442400068
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101050-276115/pytest-outer-diagnostic/sat_D15_target30.json",
+      "D": 15,
+      "sat": null,
+      "target": 30,
+      "elapsed_seconds": 240.18664627335966
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101050-276115/pytest-outer-diagnostic/sat_D19_target47.json",
+      "D": 19,
+      "sat": null,
+      "target": 47,
+      "elapsed_seconds": 240.43036694079638
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101050-276115/pytest-outer-diagnostic/sat_D23_target69.json",
+      "D": 23,
+      "sat": null,
+      "target": 69,
+      "elapsed_seconds": 240.9010927937925
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101259-967666/pytest-outer-diagnostic/sat_D15_target30.json",
+      "D": 15,
+      "sat": null,
+      "target": 30,
+      "elapsed_seconds": 240.07351690530777
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101303-609136/pytest-outer-diagnostic/sat_D19_target47.json",
+      "D": 19,
+      "sat": null,
+      "target": 47,
+      "elapsed_seconds": 240.1641987748444
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101307-056216/pytest-outer-diagnostic/sat_D23_target69.json",
+      "D": 23,
+      "sat": null,
+      "target": 69,
+      "elapsed_seconds": 240.33749124780297
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101616-449975/pytest-outer-diagnostic/clique_cover_D15.json",
+      "D": 15,
+      "upper_bound": 30,
+      "elapsed_seconds": 1.5901901610195637
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101616-449975/pytest-outer-diagnostic/clique_cover_D19.json",
+      "D": 19,
+      "upper_bound": 48,
+      "elapsed_seconds": 3.248237891122699
+    },
+    {
+      "path": "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/.collab/checks/20261126-101616-449975/pytest-outer-diagnostic/clique_cover_D23.json",
+      "D": 23,
+      "upper_bound": 70,
+      "elapsed_seconds": 6.758554952219129
+    }
+  ],
+  "bound_certificate": "nonnegative integer weight on each allocated qubit; every enumerated placement has weight >= scale; total weight // scale bounds the number of disjoint ICs",
+  "validation": [
+    "all physical CX nearest-neighbor and contained within one IC",
+    "no simultaneous CX qubit collisions",
+    "every active wire has exactly the same gates, idle noise, gate noise and operation ordering as mapped standalone IC",
+    "every projected detector-error model, including its local observable, equals standalone exactly",
+    "no detector-error mechanism couples two ICs",
+    "256 noiseless shots per layout have no detector events",
+    "20000 actual noisy synchronous-circuit shots per layout"
+  ],
+  "limitations": [
+    "upper bound differing from a feasible count means the absolute maximum remains unproven",
+    "newly packed sites have no Escape verification in this task; existing twelve-site Escape support is unchanged",
+    "all-success in finite trials is not a statement of probability exactly one",
+    "capacity depends on the stated finite hardware set and unchanged independent IC circuit; arbitrary new exterior qubits are excluded",
+    "layout colors identify IC membership, not stabilizer color or Pauli type"
+  ]
+}

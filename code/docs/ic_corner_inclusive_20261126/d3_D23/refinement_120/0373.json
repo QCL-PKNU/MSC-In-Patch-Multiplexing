@@ -1,0 +1,6362 @@
+{
+  "job": 373,
+  "d": 3,
+  "D": 23,
+  "origin_xy": [
+    19.0,
+    -19.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "edge",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "first_pass_sha256": "b3b26c9ab26d90b0efdd3761b9a31917fb6599293eef5450cc32ab99d6c9c6fe",
+  "refinement_seconds": 120,
+  "preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 4224 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 20961,
+        "constraints": 51799,
+        "candidate_checks": 1991,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 12,
+    "backend": "SCIP"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 20961,
+      "constraints": 51799,
+      "candidate_checks": 1991,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 528,
+        "checks": 525,
+        "encoded_qubits": 3,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 146,
+        "added_checks": 132,
+        "candidate_pool": 1993,
+        "pool_rank_upper_bound": 660,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 20901,
+      "constraints": 51761,
+      "candidate_checks": 1979,
+      "single_logical_required": true,
+      "dependency_cuts": 9,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 528,
+        "checks": 527,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 146,
+        "added_checks": 134,
+        "candidate_pool": 1993,
+        "pool_rank_upper_bound": 660,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      }
+    },
+    "schedule": [
+      3,
+      2
+    ],
+    "first_recipe": {
+      "selected": [
+        {
+          "basis": "X",
+          "data": [
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "ancillas": [
+            [
+              0.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              1.0,
+              -1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              0.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              2.0,
+              0.0
+            ]
+          ],
+          "ancillas": [
+            [
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              2.0,
+              -2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              2.0,
+              -3.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              3.0,
+              -3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              2.0,
+              -3.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              3.0,
+              -1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              2.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              2.0,
+              2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              2.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              3.0,
+              1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              2.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              4.0,
+              -2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              3.0,
+              -2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              4.0,
+              0.0
+            ]
+          ],
+          "ancillas": [
+            [
+              3.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              3.0,
+              3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              3.0,
+              2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              4.0,
+              2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              3.0,
+              2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              4.0,
+              -4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              4.0,
+              -5.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              5.0,
+              -5.0
+            ]
+          ],
+          "ancillas": [
+            [
+              4.0,
+              -5.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              5.0,
+              -3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              4.0,
+              -3.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              5.0,
+              -1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              4.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              5.0,
+              1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              4.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              5.0,
+              3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              4.0,
+              3.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              6.0,
+              -4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              5.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              6.0,
+              -2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              5.0,
+              -2.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              6.0,
+              0.0
+            ]
+          ],
+          "ancillas": [
+            [
+              5.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              6.0,
+              2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              5.0,
+              2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              5.0,
+              5.0
+            ]
+          ],
+          "ancillas": [
+            [
+              5.0,
+              4.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              6.0,
+              4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              5.0,
+              4.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              6.0,
+              -6.0
+            ]
+          ],
+          "ancillas": [
+            [
+              6.0,
+              -7.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              7.0,
+              -7.0
+            ]
+          ],
+          "ancillas": [
+            [
+              6.0,
+              -7.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              7.0,
+              -5.0
+            ]
+          ],
+          "ancillas": [
+            [
+              6.0,
+              -5.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              7.0,
+              -3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              6.0,
+              -3.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              7.0,
+              -1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              6.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              7.0,
+              1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              6.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              7.0,
+              3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              6.0,
+              3.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              8.0,
+              -6.0
+            ]
+          ],
+          "ancillas": [
+            [
+              7.0,
+              -6.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              8.0,
+              -4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              7.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              8.0,
+              -2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              7.0,
+              -2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              8.0,
+              0.0
+            ]
+          ],
+          "ancillas": [
+            [
+              7.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              8.0,
+              2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              7.0,
+              2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              8.0,
+              4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              7.0,
+              4.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              8.0,
+              -8.0
+            ]
+          ],
+          "ancillas": [
+            [
+              8.0,
+              -9.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              9.0,
+              -9.0
+            ]
+          ],
+          "ancillas": [
+            [
+              8.0,
+              -9.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              9.0,
+              -7.0
+            ]
+          ],
+          "ancillas": [
+            [
+              8.0,
+              -7.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              9.0,
+              -5.0
+            ]
+          ],
+          "ancillas": [
+            [
+              8.0,
+              -5.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              9.0,
+              -3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              8.0,
+              -3.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              9.0,
+              -1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              8.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              9.0,
+              1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              8.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              10.0,
+              -8.0
+            ]
+          ],
+          "ancillas": [
+            [
+              9.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              10.0,
+              -6.0
+            ]
+          ],
+          "ancillas": [
+            [
+              9.0,
+              -6.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              10.0,
+              -4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              9.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              10.0,
+              -2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              9.0,
+              -2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              10.0,
+              0.0
+            ]
+          ],
+          "ancillas": [
+            [
+              9.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              9.0,
+              2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              10.0,
+              -10.0
+            ]
+          ],
+          "ancillas": [
+            [
+              10.0,
+              -11.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              11.0,
+              -11.0
+            ]
+          ],
+          "ancillas": [
+            [
+              10.0,
+              -11.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              11.0,
+              -9.0
+            ]
+          ],
+          "ancillas": [
+            [
+              10.0,
+              -9.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              11.0,
+              -7.0
+            ]
+          ],
+          "ancillas": [
+            [
+              10.0,
+              -7.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              11.0,
+              -5.0
+            ]
+          ],
+          "ancillas": [
+            [
+              10.0,
+              -5.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              11.0,
+              -3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              10.0,
+              -3.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              11.0,
+              -1.0
+            ]
+          ],
+          "ancillas": [
+            [
+              10.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              12.0,
+              -10.0
+            ]
+          ],
+          "ancillas": [
+            [
+              11.0,
+              -10.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              12.0,
+              -8.0
+            ]
+          ],
+          "ancillas": [
+            [
+              11.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              12.0,
+              -6.0
+            ]
+          ],
+          "ancillas": [
+            [
+              11.0,
+              -6.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              12.0,
+              -4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              11.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              12.0,
+              -2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              11.0,
+              -2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              11.0,
+              1.0
+            ],
+            [
+              12.0,
+              0.0
+            ]
+          ],
+          "ancillas": [
+            [
+              11.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              12.0,
+              -12.0
+            ]
+          ],
+          "ancillas": [
+            [
+              12.0,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              13.0,
+              -13.0
+            ]
+          ],
+          "ancillas": [
+            [
+              12.0,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              13.0,
+              -11.0
+            ]
+          ],
+          "ancillas": [
+            [
+              12.0,
+              -11.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              13.0,
+              -9.0
+            ]
+          ],
+          "ancillas": [
+            [
+              12.0,
+              -9.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              13.0,
+              -7.0
+            ]
+          ],
+          "ancillas": [
+            [
+              12.0,
+              -7.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              13.0,
+              -5.0
+            ]
+          ],
+          "ancillas": [
+            [
+              12.0,
+              -5.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              13.0,
+              -3.0
+            ]
+          ],
+          "ancillas": [
+            [
+              12.0,
+              -3.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              14.0,
+              -12.0
+            ]
+          ],
+          "ancillas": [
+            [
+              13.0,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              14.0,
+              -10.0
+            ]
+          ],
+          "ancillas": [
+            [
+              13.0,
+              -10.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              14.0,
+              -8.0
+            ]
+          ],
+          "ancillas": [
+            [
+              13.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              14.0,
+              -6.0
+            ]
+          ],
+          "ancillas": [
+            [
+              13.0,
+              -6.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              14.0,
+              -4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              13.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              13.0,
+              -1.0
+            ],
+            [
+              14.0,
+              -2.0
+            ]
+          ],
+          "ancillas": [
+            [
+              13.0,
+              -2.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              14.0,
+              -14.0
+            ]
+          ],
+          "ancillas": [
+            [
+              14.0,
+              -15.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              15.0,
+              -15.0
+            ]
+          ],
+          "ancillas": [
+            [
+              14.0,
+              -15.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              15.0,
+              -13.0
+            ]
+          ],
+          "ancillas": [
+            [
+              14.0,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              15.0,
+              -11.0
+            ]
+          ],
+          "ancillas": [
+            [
+              14.0,
+              -11.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              15.0,
+              -9.0
+            ]
+          ],
+          "ancillas": [
+            [
+              14.0,
+              -9.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              15.0,
+              -7.0
+            ]
+          ],
+          "ancillas": [
+            [
+              14.0,
+              -7.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              15.0,
+              -5.0
+            ]
+          ],
+          "ancillas": [
+            [
+              14.0,
+              -5.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              16.0,
+              -14.0
+            ]
+          ],
+          "ancillas": [
+            [
+              15.0,
+              -14.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              16.0,
+              -12.0
+            ]
+          ],
+          "ancillas": [
+            [
+              15.0,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              16.0,
+              -10.0
+            ]
+          ],
+          "ancillas": [
+            [
+              15.0,
+              -10.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              16.0,
+              -8.0
+            ]
+          ],
+          "ancillas": [
+            [
+              15.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              16.0,
+              -6.0
+            ]
+          ],
+          "ancillas": [
+            [
+              15.0,
+              -6.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              15.0,
+              -3.0
+            ],
+            [
+              16.0,
+              -4.0
+            ]
+          ],
+          "ancillas": [
+            [
+              15.0,
+              -4.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              16.0,
+              -16.0
+            ]
+          ],
+          "ancillas": [
+            [
+              16.0,
+              -17.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              17.0,
+              -17.0
+            ]
+          ],
+          "ancillas": [
+            [
+              16.0,
+              -17.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              17.0,
+              -15.0
+            ]
+          ],
+          "ancillas": [
+            [
+              16.0,
+              -15.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              17.0,
+              -13.0
+            ]
+          ],
+          "ancillas": [
+            [
+              16.0,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              17.0,
+              -11.0
+            ]
+          ],
+          "ancillas": [
+            [
+              16.0,
+              -11.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              17.0,
+              -9.0
+            ]
+          ],
+          "ancillas": [
+            [
+              16.0,
+              -9.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              17.0,
+              -7.0
+            ]
+          ],
+          "ancillas": [
+            [
+              16.0,
+              -7.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              18.0,
+              -16.0
+            ]
+          ],
+          "ancillas": [
+            [
+              17.0,
+              -16.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              18.0,
+              -14.0
+            ]
+          ],
+          "ancillas": [
+            [
+              17.0,
+              -14.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              18.0,
+              -12.0
+            ]
+          ],
+          "ancillas": [
+            [
+              17.0,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              18.0,
+              -10.0
+            ]
+          ],
+          "ancillas": [
+            [
+              17.0,
+              -10.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              18.0,
+              -8.0
+            ]
+          ],
+          "ancillas": [
+            [
+              17.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              17.0,
+              -5.0
+            ],
+            [
+              18.0,
+              -6.0
+            ]
+          ],
+          "ancillas": [
+            [
+              17.0,
+              -6.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              18.0,
+              -18.0
+            ]
+          ],
+          "ancillas": [
+            [
+              18.0,
+              -19.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              19.0,
+              -17.0
+            ]
+          ],
+          "ancillas": [
+            [
+              18.0,
+              -17.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              19.0,
+              -15.0
+            ]
+          ],
+          "ancillas": [
+            [
+              18.0,
+              -15.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              19.0,
+              -13.0
+            ]
+          ],
+          "ancillas": [
+            [
+              18.0,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              19.0,
+              -11.0
+            ]
+          ],
+          "ancillas": [
+            [
+              18.0,
+              -11.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              19.0,
+              -9.0
+            ]
+          ],
+          "ancillas": [
+            [
+              18.0,
+              -9.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              19.0,
+              -19.0
+            ],
+            [
+              20.0,
+              -20.0
+            ]
+          ],
+          "ancillas": [
+            [
+              19.0,
+              -20.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              20.0,
+              -14.0
+            ]
+          ],
+          "ancillas": [
+            [
+              19.0,
+              -14.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              20.0,
+              -12.0
+            ]
+          ],
+          "ancillas": [
+            [
+              19.0,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              20.0,
+              -10.0
+            ]
+          ],
+          "ancillas": [
+            [
+              19.0,
+              -10.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              19.0,
+              -7.0
+            ],
+            [
+              20.0,
+              -8.0
+            ]
+          ],
+          "ancillas": [
+            [
+              19.0,
+              -8.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              21.0,
+              -21.0
+            ]
+          ],
+          "ancillas": [
+            [
+              20.0,
+              -21.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              21.0,
+              -15.0
+            ]
+          ],
+          "ancillas": [
+            [
+              20.0,
+              -16.0
+            ],
+            [
+              20.0,
+              -15.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              21.0,
+              -13.0
+            ]
+          ],
+          "ancillas": [
+            [
+              20.0,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              21.0,
+              -11.0
+            ]
+          ],
+          "ancillas": [
+            [
+              20.0,
+              -11.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              22.0,
+              -22.0
+            ]
+          ],
+          "ancillas": [
+            [
+              21.0,
+              -22.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              22.0,
+              -12.0
+            ]
+          ],
+          "ancillas": [
+            [
+              21.0,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              21.0,
+              -9.0
+            ],
+            [
+              22.0,
+              -10.0
+            ]
+          ],
+          "ancillas": [
+            [
+              21.0,
+              -10.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              23.0,
+              -21.0
+            ]
+          ],
+          "ancillas": [
+            [
+              22.0,
+              -21.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              23.0,
+              -15.0
+            ],
+            [
+              24.0,
+              -16.0
+            ]
+          ],
+          "ancillas": [
+            [
+              22.0,
+              -16.0
+            ],
+            [
+              23.0,
+              -16.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              23.0,
+              -13.0
+            ]
+          ],
+          "ancillas": [
+            [
+              22.0,
+              -14.0
+            ],
+            [
+              22.0,
+              -13.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              24.0,
+              -14.0
+            ]
+          ],
+          "ancillas": [
+            [
+              22.0,
+              -14.0
+            ],
+            [
+              23.0,
+              -14.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              23.0,
+              -11.0
+            ],
+            [
+              24.0,
+              -12.0
+            ]
+          ],
+          "ancillas": [
+            [
+              23.0,
+              -12.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              23.0,
+              -19.0
+            ],
+            [
+              24.0,
+              -20.0
+            ],
+            [
+              24.0,
+              -18.0
+            ],
+            [
+              25.0,
+              -19.0
+            ]
+          ],
+          "ancillas": [
+            [
+              24.0,
+              -19.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              25.0,
+              -17.0
+            ]
+          ],
+          "ancillas": [
+            [
+              24.0,
+              -17.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              23.0,
+              -17.0
+            ],
+            [
+              24.0,
+              -18.0
+            ],
+            [
+              24.0,
+              -16.0
+            ]
+          ],
+          "ancillas": [
+            [
+              24.0,
+              -17.0
+            ]
+          ]
+        },
+        {
+          "basis": "X",
+          "data": [
+            [
+              25.0,
+              -15.0
+            ]
+          ],
+          "ancillas": [
+            [
+              24.0,
+              -15.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              25.0,
+              -19.0
+            ],
+            [
+              26.0,
+              -18.0
+            ]
+          ],
+          "ancillas": [
+            [
+              25.0,
+              -18.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              26.0,
+              -16.0
+            ]
+          ],
+          "ancillas": [
+            [
+              25.0,
+              -16.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              25.0,
+              -13.0
+            ],
+            [
+              26.0,
+              -14.0
+            ]
+          ],
+          "ancillas": [
+            [
+              25.0,
+              -14.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              26.0,
+              -18.0
+            ],
+            [
+              27.0,
+              -17.0
+            ]
+          ],
+          "ancillas": [
+            [
+              26.0,
+              -17.0
+            ]
+          ]
+        },
+        {
+          "basis": "Z",
+          "data": [
+            [
+              27.0,
+              -17.0
+            ],
+            [
+              27.0,
+              -15.0
+            ],
+            [
+              28.0,
+              -16.0
+            ]
+          ],
+          "ancillas": [
+            [
+              27.0,
+              -16.0
+            ]
+          ]
+        }
+      ],
+      "initialization": [
+        {
+          "xy": [
+            0.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            1.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            1.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            2.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            2.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            2.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            3.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            3.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            3.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            3.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            4.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            4.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            4.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            4.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            4.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            5.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            5.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            5.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            5.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            5.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            5.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            6.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            6.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            6.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            6.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            6.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            6.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            6.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            7.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            8.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            9.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            10.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            11.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            12.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            13.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            14.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            15.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            16.0,
+            16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            17.0,
+            17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            18.0,
+            18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            19.0,
+            19.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            -20.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            20.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            20.0,
+            20.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -21.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            21.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            19.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            21.0,
+            21.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            -22.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            22.0,
+            -20.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            22.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            20.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            22.0,
+            22.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -21.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            23.0,
+            -17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            19.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            23.0,
+            21.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -20.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            24.0,
+            -18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            24.0,
+            20.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -19.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            25.0,
+            19.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            26.0,
+            18.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -15.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            27.0,
+            -13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            27.0,
+            17.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            28.0,
+            16.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            -15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            -13.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            29.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            29.0,
+            15.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            -14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            30.0,
+            14.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            -13.0
+          ],
+          "basis": "Z"
+        },
+        {
+          "xy": [
+            31.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            31.0,
+            13.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            -12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            32.0,
+            12.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            -11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            33.0,
+            11.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            -10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            34.0,
+            10.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            -9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            35.0,
+            9.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            -8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            36.0,
+            8.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            -7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            37.0,
+            7.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            38.0,
+            -6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            38.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            38.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            38.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            38.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            38.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            38.0,
+            6.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            39.0,
+            -5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            39.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            39.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            39.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            39.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            39.0,
+            5.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            40.0,
+            -4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            40.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            40.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            40.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            40.0,
+            4.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            41.0,
+            -3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            41.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            41.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            41.0,
+            3.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            42.0,
+            -2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            42.0,
+            0.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            42.0,
+            2.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            43.0,
+            -1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            43.0,
+            1.0
+          ],
+          "basis": "X"
+        },
+        {
+          "xy": [
+            44.0,
+            0.0
+          ],
+          "basis": "X"
+        }
+      ]
+    },
+    "grown": {
+      "status": "candidate_only",
+      "data_qubits": 528,
+      "checks": 527,
+      "encoded_qubits": 1,
+      "anticommuting_pairs": 0,
+      "removed_surface_checks": 146,
+      "added_checks": 134,
+      "candidate_pool": 1993,
+      "pool_rank_upper_bound": 660,
+      "target_distance": 23,
+      "initial_data_unchanged": true
+    },
+    "final": {
+      "status": "candidate_only",
+      "data_qubits": 528,
+      "checks": 527,
+      "encoded_qubits": 1,
+      "anticommuting_pairs": 0,
+      "removed_surface_checks": 146,
+      "added_checks": 134,
+      "candidate_pool": 1993,
+      "pool_rank_upper_bound": 661,
+      "target_distance": 23,
+      "initial_data_unchanged": true
+    }
+  },
+  "audit": {
+    "complete_channel": {
+      "initialization": "solved_product_bases",
+      "harness_only": true,
+      "X": {
+        "preserved": true,
+        "measurement_indices": [
+          84,
+          2178,
+          2193,
+          2249,
+          2265,
+          2626,
+          2631,
+          2636
+        ],
+        "negative_sign": false
+      },
+      "Y": {
+        "preserved": true,
+        "measurement_indices": [
+          84,
+          2178,
+          2193,
+          2249,
+          2265,
+          2331,
+          2332,
+          2333,
+          2334,
+          2335,
+          2336,
+          2337,
+          2338,
+          2339,
+          2340,
+          2341,
+          2342,
+          2343,
+          2344,
+          2345,
+          2346,
+          2347,
+          2348,
+          2349,
+          2350,
+          2351,
+          2352,
+          2353,
+          2354,
+          2355,
+          2356,
+          2357,
+          2358,
+          2359,
+          2360,
+          2361,
+          2362,
+          2363,
+          2364,
+          2365,
+          2366,
+          2367,
+          2368,
+          2369,
+          2370,
+          2371,
+          2372,
+          2373,
+          2374,
+          2375,
+          2376,
+          2377,
+          2378,
+          2379,
+          2380,
+          2381,
+          2382,
+          2383,
+          2384,
+          2385,
+          2386,
+          2387,
+          2389,
+          2391,
+          2392,
+          2393,
+          2394,
+          2395,
+          2396,
+          2397,
+          2398,
+          2399,
+          2400,
+          2401,
+          2402,
+          2403,
+          2404,
+          2405,
+          2406,
+          2408,
+          2409,
+          2410,
+          2411,
+          2412,
+          2413,
+          2414,
+          2415,
+          2416,
+          2417,
+          2418,
+          2419,
+          2420,
+          2421,
+          2422,
+          2423,
+          2424,
+          2425,
+          2426,
+          2427,
+          2428,
+          2429,
+          2430,
+          2431,
+          2432,
+          2433,
+          2434,
+          2435,
+          2436,
+          2437,
+          2438,
+          2439,
+          2440,
+          2441,
+          2442,
+          2443,
+          2444,
+          2445,
+          2446,
+          2447,
+          2448,
+          2449,
+          2450,
+          2451,
+          2452,
+          2453,
+          2454,
+          2455,
+          2456,
+          2457,
+          2458,
+          2459,
+          2460,
+          2461,
+          2462,
+          2463,
+          2464,
+          2465,
+          2466,
+          2467,
+          2468,
+          2469,
+          2470,
+          2471,
+          2472,
+          2473,
+          2474,
+          2475,
+          2476,
+          2477,
+          2478,
+          2479,
+          2480,
+          2481,
+          2482,
+          2483,
+          2484,
+          2485,
+          2486,
+          2487,
+          2488,
+          2489,
+          2490,
+          2491,
+          2492,
+          2493,
+          2494,
+          2495,
+          2496,
+          2497,
+          2498,
+          2499,
+          2500,
+          2501,
+          2502,
+          2503,
+          2504,
+          2505,
+          2506,
+          2507,
+          2508,
+          2509,
+          2510,
+          2511,
+          2512,
+          2513,
+          2514,
+          2515,
+          2516,
+          2517,
+          2518,
+          2519,
+          2520,
+          2521,
+          2522,
+          2523,
+          2524,
+          2525,
+          2526,
+          2527,
+          2528,
+          2529,
+          2547,
+          2559,
+          2571,
+          2583,
+          2595,
+          2607,
+          2619,
+          2626,
+          2630,
+          2631,
+          2636,
+          2638,
+          2641,
+          2644,
+          2645,
+          2649,
+          2650,
+          2665,
+          2666,
+          2667
+        ],
+        "negative_sign": true
+      },
+      "Z": {
+        "preserved": true,
+        "measurement_indices": [
+          2331,
+          2332,
+          2333,
+          2334,
+          2335,
+          2336,
+          2337,
+          2338,
+          2339,
+          2340,
+          2341,
+          2342,
+          2343,
+          2344,
+          2345,
+          2346,
+          2347,
+          2348,
+          2349,
+          2350,
+          2351,
+          2352,
+          2353,
+          2354,
+          2355,
+          2356,
+          2357,
+          2358,
+          2359,
+          2360,
+          2361,
+          2362,
+          2363,
+          2364,
+          2365,
+          2366,
+          2367,
+          2368,
+          2369,
+          2370,
+          2371,
+          2372,
+          2373,
+          2374,
+          2375,
+          2376,
+          2377,
+          2378,
+          2379,
+          2380,
+          2381,
+          2382,
+          2383,
+          2384,
+          2385,
+          2386,
+          2387,
+          2389,
+          2391,
+          2392,
+          2393,
+          2394,
+          2395,
+          2396,
+          2397,
+          2398,
+          2399,
+          2400,
+          2401,
+          2402,
+          2403,
+          2404,
+          2405,
+          2406,
+          2408,
+          2409,
+          2410,
+          2411,
+          2412,
+          2413,
+          2414,
+          2415,
+          2416,
+          2417,
+          2418,
+          2419,
+          2420,
+          2421,
+          2422,
+          2423,
+          2424,
+          2425,
+          2426,
+          2427,
+          2428,
+          2429,
+          2430,
+          2431,
+          2432,
+          2433,
+          2434,
+          2435,
+          2436,
+          2437,
+          2438,
+          2439,
+          2440,
+          2441,
+          2442,
+          2443,
+          2444,
+          2445,
+          2446,
+          2447,
+          2448,
+          2449,
+          2450,
+          2451,
+          2452,
+          2453,
+          2454,
+          2455,
+          2456,
+          2457,
+          2458,
+          2459,
+          2460,
+          2461,
+          2462,
+          2463,
+          2464,
+          2465,
+          2466,
+          2467,
+          2468,
+          2469,
+          2470,
+          2471,
+          2472,
+          2473,
+          2474,
+          2475,
+          2476,
+          2477,
+          2478,
+          2479,
+          2480,
+          2481,
+          2482,
+          2483,
+          2484,
+          2485,
+          2486,
+          2487,
+          2488,
+          2489,
+          2490,
+          2491,
+          2492,
+          2493,
+          2494,
+          2495,
+          2496,
+          2497,
+          2498,
+          2499,
+          2500,
+          2501,
+          2502,
+          2503,
+          2504,
+          2505,
+          2506,
+          2507,
+          2508,
+          2509,
+          2510,
+          2511,
+          2512,
+          2513,
+          2514,
+          2515,
+          2516,
+          2517,
+          2518,
+          2519,
+          2520,
+          2521,
+          2522,
+          2523,
+          2524,
+          2525,
+          2526,
+          2527,
+          2528,
+          2529,
+          2547,
+          2559,
+          2571,
+          2583,
+          2595,
+          2607,
+          2619,
+          2630,
+          2638,
+          2641,
+          2644,
+          2645,
+          2649,
+          2650,
+          2665,
+          2666,
+          2667
+        ],
+        "negative_sign": false
+      },
+      "quantum_channel_preserved": true
+    },
+    "ideal_256_passed": true,
+    "single_faults": {
+      "terms": 42177,
+      "kept": 40435,
+      "misdecoded": 19,
+      "undetected": 1,
+      "opposite_observable_collisions": 134
+    },
+    "passed": false
+  },
+  "status": "fault_audit_failed",
+  "seconds": 254.20667906291783
+}

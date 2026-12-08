@@ -1,0 +1,1105 @@
+{
+  "d": 3,
+  "D": 23,
+  "N": 49,
+  "completed": true,
+  "source": {
+    "source_manifest": "code/docs/ic_edge_first_validation_20261207/source_snapshots/d578f431241c89cd535d7a413747f17f97d34ddb7038996a1514df7ac0edf0db/hashes.json",
+    "source_manifest_sha256": "0b6e9fbf0650448971ef1f58a7a3e2d30048757f03eadf20e6cd9bc813624445",
+    "test_source_snapshot": "code/docs/ic_edge_first_validation_20261207/source_snapshots/d578f431241c89cd535d7a413747f17f97d34ddb7038996a1514df7ac0edf0db/test_ic_edge_first_validation_20261207.py",
+    "test_source_sha256": "d684f5f0224ee44f1c51d3ea6d10520e986712ae8ed78d9e9b0c76b2f066e78c",
+    "branch_source_sha256": "08386f63f121d119f55af34f1cf987194a9153f5abe7ba45303ec09cf80077f6",
+    "branch_source_snapshot": "code/docs/ic_edge_first_validation_20261207/source_snapshots/08386f63f121d119f55af34f1cf987194a9153f5abe7ba45303ec09cf80077f6.py"
+  },
+  "layout_sha256": "4da44fa2c2e825e12031d0e5b51c0f5a90cd081896e9626d3eaf839b8e77d3ab",
+  "job_evidence_sha256": {
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/0001.json": "6ef7ba789b5849ba8cff52f4eb84226edba774c0b90684aadd369757c3c18bb7",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/0332.json": "426f24bb0e34fa77b0382861ec319f3d71bfb016a254c7f7bdaa7957d907aca3",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/0230.json": "9568e5c1d2713dcb372a1ff94447a43f9ec6a84d2b2febb41f564033213329af",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/0148.json": "7b672dd22eb9c463fafbfd966c3ccccadf6a7bb42a21f9bba9de65e9070383dd",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/0084.json": "fa5bac223c6b326d0c7cb5334cccd54ca8abf1041627322fcf1080c876844cd4",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/0038.json": "177b1e430bc47c6aa22ea3fada7a164b59873e6132143e8d68405eaa35168a06",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1274.json": "3d453dd674cb91cb21ee5c9a540d106f4c5cbfd1f27d54391a4cdabc5f772a27",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1427.json": "ae99758f4e1f7f82a8c8d69b33438f85ae411496dae5d8e33704353720d35747",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1270.json": "60e4e9f83a06900b0eab9ea482d8517b0ad64b5e9fb2c43b1fd26c69175d540b",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1127.json": "47648e75aacfa0216cd31141e19150864f70844eaa7a0493f36d9d05e96ebe22",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1423.json": "ba6556c891124914c18952d4c55c2ea9ed3edfa9e836474bbb75a14206f172bc",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1013.json": "e6caca0d2de48faacbf55b17a75e0685bf48b746d6eacafc7dc0119d1167bf81",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1266.json": "ff35c4fd43a7a8a3a24b4e6f3d1456641c8fd11ea188e1c360ea31aebebec16c",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1551.json": "ddf092949bf29d53b8159bf0b61e62bc15cedece424d0cc977a8fa0e1f7e35e2",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1123.json": "ea42a7817d0ebdde1629fdca2692ff76fa4d26cbaabc38455c89a2d90ea58be7",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1419.json": "2497651bc0030ad84308a9da0a570fbb6527fb251558126f0bc8d65753446e06",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1644.json": "672264b7f7e045106e668ef800da706a09a9b440707927cf1310291a96cbdd06",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1009.json": "63c511c4c4202884a56c385f9ad3e00a6795b7122ec97b3438e58611285595d5",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1262.json": "888d957c343360c36c8f7790657ed7614cbeffb9c32339659d99fa0442691c3b",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1547.json": "d9dbcd3035dc436abf03918085f70e86303a1956308ef47be4d54f371322cc52",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1119.json": "cf25a6f2c8c9c2eed3fc75668590d8001c899bf3e01647bfde65e2fa30401aa0",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1415.json": "20706f615edde305252c6746c3b288e0be5880831c9126f88cbd27d40ae38f4d",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1640.json": "4bbb96ca53e0e6a6821d5ea91469d2354a710189dba45b16d63ad474649008ec",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1005.json": "fec173a78017ddb7d2995bd45347e0d5a2af7468390e7e1029ffc897136e92d0",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1258.json": "eeb78c68a4f4bc83ed185ae3a8afa40ebb7f2ad3270cd462a74321bd49be2392",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1543.json": "3c6fe17cbd79f025d0b63b0b32139a43919738af1a16c7f62c2cd2a1bb7b6c8a",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1115.json": "dcd3a5ba15533e65cddf36f4be609b30a5f39dcd126714402d9180dd0a487554",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1411.json": "383f9c469d067e668d8c87c14de8f38010763266be3465a4868085d1be4dd3cd",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1254.json": "a06b040940a0befbe51aa98f6b7fbfd3dbcf781e769cd17dc29593a780f13338",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1407.json": "7139aef3b0ebd97d4756a68521674cb73494c4c23531f8769bd0aa440d37caab",
+    "code/docs/ic_edge_first_validation_20261207/d3_D23/jobs/1250.json": "5a9f92af812083dbae9c11f257b49df33a15da3b9babf1ec264e429e3dc91041"
+  },
+  "sites": [
+    {
+      "site": 0,
+      "index": 1,
+      "job": 1,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "turn": 0,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 2.8571428560830725e-06,
+      "observable_frame_correction_local_records": [],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 711,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "d477ea75892a9c70d59aacb9d2835b80b4497de859a3385392a19556ff7fae13",
+      "canonical_circuit_evidence_sha256": "d22110b06a56c0b1fb5a7dd6cd837dd9b79923d3bb71f737cf582130ade70204",
+      "selected_trials": 203,
+      "escape_tested_trials": 203,
+      "accepted_trials": 195,
+      "accepted_errors": 0
+    },
+    {
+      "site": 1,
+      "index": 1251,
+      "job": 1,
+      "origin_xy": [
+        22.0,
+        -22.0
+      ],
+      "turn": 1,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 2.8571428565271617e-06,
+      "observable_frame_correction_local_records": [],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 711,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "24fd182e168676b692e81ab494ac33e3b08bc9e03cc1ff4bdd7065d822aad799",
+      "canonical_circuit_evidence_sha256": "d22110b06a56c0b1fb5a7dd6cd837dd9b79923d3bb71f737cf582130ade70204",
+      "selected_trials": 201,
+      "escape_tested_trials": 201,
+      "accepted_trials": 190,
+      "accepted_errors": 0
+    },
+    {
+      "site": 2,
+      "index": 2611,
+      "job": 1,
+      "origin_xy": [
+        44.0,
+        0.0
+      ],
+      "turn": 2,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 2.857142852974448e-06,
+      "observable_frame_correction_local_records": [],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 711,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "cc4e48d306ee0cb689dbe513959cae8f88000714516e39818e3a08263fa04ee3",
+      "canonical_circuit_evidence_sha256": "d22110b06a56c0b1fb5a7dd6cd837dd9b79923d3bb71f737cf582130ade70204",
+      "selected_trials": 225,
+      "escape_tested_trials": 225,
+      "accepted_trials": 213,
+      "accepted_errors": 0
+    },
+    {
+      "site": 3,
+      "index": 3103,
+      "job": 1,
+      "origin_xy": [
+        22.0,
+        22.0
+      ],
+      "turn": 3,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 2.8571428565271617e-06,
+      "observable_frame_correction_local_records": [],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 711,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "b46405ffa57a33d51860b76b4edd75ec955805edae20a77c7e3c45f852156863",
+      "canonical_circuit_evidence_sha256": "d22110b06a56c0b1fb5a7dd6cd837dd9b79923d3bb71f737cf582130ade70204",
+      "selected_trials": 192,
+      "escape_tested_trials": 192,
+      "accepted_trials": 181,
+      "accepted_errors": 0
+    },
+    {
+      "site": 4,
+      "index": 893,
+      "job": 332,
+      "origin_xy": [
+        7.0,
+        -5.0
+      ],
+      "turn": 1,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 216,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 5,
+      "index": 2280,
+      "job": 332,
+      "origin_xy": [
+        27.0,
+        -15.0
+      ],
+      "turn": 2,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 201,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 6,
+      "index": 3461,
+      "job": 332,
+      "origin_xy": [
+        37.0,
+        5.0
+      ],
+      "turn": 3,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 213,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 7,
+      "index": 332,
+      "job": 332,
+      "origin_xy": [
+        17.0,
+        15.0
+      ],
+      "turn": 0,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 220,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 8,
+      "index": 929,
+      "job": 230,
+      "origin_xy": [
+        10.0,
+        -8.0
+      ],
+      "turn": 1,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285856557e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 701,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "3026730bae24ded8bdc7274b97d87df0e7e69103691db7a102f3d3e85b2bb9a3",
+      "canonical_circuit_evidence_sha256": "b279aba63ca3624f67b9c4811df09c8f7b77b35e96eed008b18557df0e9d8dbc",
+      "selected_trials": 205,
+      "escape_tested_trials": 205,
+      "accepted_trials": 188,
+      "accepted_errors": 0
+    },
+    {
+      "site": 9,
+      "index": 2382,
+      "job": 230,
+      "origin_xy": [
+        30.0,
+        -12.0
+      ],
+      "turn": 2,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285856557e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 699,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "453d9b1e2120ae5a425b5aeb5c752af378a3c46545beea54270db22bd275aa4e",
+      "canonical_circuit_evidence_sha256": "b279aba63ca3624f67b9c4811df09c8f7b77b35e96eed008b18557df0e9d8dbc",
+      "selected_trials": 201,
+      "escape_tested_trials": 201,
+      "accepted_trials": 186,
+      "accepted_errors": 0
+    },
+    {
+      "site": 10,
+      "index": 3425,
+      "job": 230,
+      "origin_xy": [
+        34.0,
+        8.0
+      ],
+      "turn": 3,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285856557e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 700,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "7fc86bd891329dafb7df9d057d52e9a6ee494e17571de1d1fe3622c748eb6eed",
+      "canonical_circuit_evidence_sha256": "b279aba63ca3624f67b9c4811df09c8f7b77b35e96eed008b18557df0e9d8dbc",
+      "selected_trials": 213,
+      "escape_tested_trials": 213,
+      "accepted_trials": 195,
+      "accepted_errors": 0
+    },
+    {
+      "site": 11,
+      "index": 230,
+      "job": 230,
+      "origin_xy": [
+        14.0,
+        12.0
+      ],
+      "turn": 0,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285856557e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 699,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "34cc5dc2dcd0dfbc31361c3457ef00e430d7bd9464561e3a88294466c7f1a297",
+      "canonical_circuit_evidence_sha256": "b279aba63ca3624f67b9c4811df09c8f7b77b35e96eed008b18557df0e9d8dbc",
+      "selected_trials": 188,
+      "escape_tested_trials": 188,
+      "accepted_trials": 174,
+      "accepted_errors": 0
+    },
+    {
+      "site": 12,
+      "index": 982,
+      "job": 148,
+      "origin_xy": [
+        13.0,
+        -11.0
+      ],
+      "turn": 1,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 216,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 13,
+      "index": 2464,
+      "job": 148,
+      "origin_xy": [
+        33.0,
+        -9.0
+      ],
+      "turn": 2,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 205,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 14,
+      "index": 3372,
+      "job": 148,
+      "origin_xy": [
+        31.0,
+        11.0
+      ],
+      "turn": 3,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 190,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 15,
+      "index": 148,
+      "job": 148,
+      "origin_xy": [
+        11.0,
+        9.0
+      ],
+      "turn": 0,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 224,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 16,
+      "index": 1053,
+      "job": 84,
+      "origin_xy": [
+        16.0,
+        -14.0
+      ],
+      "turn": 1,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285678921e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 701,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "180179f7dbb1219037a8d8bbdb37d16b1a98f21c3f51a8190d0e80077b4691c4",
+      "canonical_circuit_evidence_sha256": "01c8d849666b8e8323dabd2052665a5af3faff90351369f8d3bc642d8f99305f",
+      "selected_trials": 207,
+      "escape_tested_trials": 207,
+      "accepted_trials": 188,
+      "accepted_errors": 0
+    },
+    {
+      "site": 17,
+      "index": 2528,
+      "job": 84,
+      "origin_xy": [
+        36.0,
+        -6.0
+      ],
+      "turn": 2,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285146014e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 698,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "e9ab69bbc4d77b0ed5896e88ef66f29104fa196eb825f5cc070c114d3dc4d7a6",
+      "canonical_circuit_evidence_sha256": "01c8d849666b8e8323dabd2052665a5af3faff90351369f8d3bc642d8f99305f",
+      "selected_trials": 212,
+      "escape_tested_trials": 212,
+      "accepted_trials": 193,
+      "accepted_errors": 0
+    },
+    {
+      "site": 18,
+      "index": 3301,
+      "job": 84,
+      "origin_xy": [
+        28.0,
+        14.0
+      ],
+      "turn": 3,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285678921e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 700,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "8960568ef1cfb78dbbe3b89c62b621a233af284d60ae4d78cdacc5fc21ef9286",
+      "canonical_circuit_evidence_sha256": "01c8d849666b8e8323dabd2052665a5af3faff90351369f8d3bc642d8f99305f",
+      "selected_trials": 216,
+      "escape_tested_trials": 216,
+      "accepted_trials": 186,
+      "accepted_errors": 0
+    },
+    {
+      "site": 19,
+      "index": 84,
+      "job": 84,
+      "origin_xy": [
+        8.0,
+        6.0
+      ],
+      "turn": 0,
+      "reflected": false,
+      "canonical_status": "validated",
+      "passed": true,
+      "status": "validated_with_all_ICs_present",
+      "ideal_256_shots": true,
+      "full_prefix_matches_frozen_IC_run": true,
+      "max_saved_detector_spatial_roundoff": 4.285714285678921e-05,
+      "observable_frame_correction_local_records": [
+        7
+      ],
+      "projected_full_DEM_equals_single": true,
+      "max_probability_delta": 0.0,
+      "loser_reset_qubits": 720,
+      "loser_qubits_reused_by_Escape": 699,
+      "winner_IC_data_never_reset": true,
+      "no_cross_IC_fault_terms": true,
+      "circuit_sha256": "504032005f01e2ccf206378d797718aa43464906ecd651ee9ab02adc6f282d94",
+      "canonical_circuit_evidence_sha256": "01c8d849666b8e8323dabd2052665a5af3faff90351369f8d3bc642d8f99305f",
+      "selected_trials": 217,
+      "escape_tested_trials": 217,
+      "accepted_trials": 203,
+      "accepted_errors": 0
+    },
+    {
+      "site": 20,
+      "index": 1145,
+      "job": 38,
+      "origin_xy": [
+        19.0,
+        -17.0
+      ],
+      "turn": 1,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 201,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 21,
+      "index": 2574,
+      "job": 38,
+      "origin_xy": [
+        39.0,
+        -3.0
+      ],
+      "turn": 2,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 190,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 22,
+      "index": 3209,
+      "job": 38,
+      "origin_xy": [
+        25.0,
+        17.0
+      ],
+      "turn": 3,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 194,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 23,
+      "index": 38,
+      "job": 38,
+      "origin_xy": [
+        5.0,
+        3.0
+      ],
+      "turn": 0,
+      "reflected": false,
+      "canonical_status": "no_witness_in_current_constructor",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 214,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 24,
+      "index": 4430,
+      "job": 1274,
+      "origin_xy": [
+        9.0,
+        -3.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 192,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 25,
+      "index": 4474,
+      "job": 1427,
+      "origin_xy": [
+        11.0,
+        1.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 229,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 26,
+      "index": 4516,
+      "job": 1270,
+      "origin_xy": [
+        13.0,
+        -3.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 187,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 27,
+      "index": 4568,
+      "job": 1127,
+      "origin_xy": [
+        15.0,
+        -7.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 190,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 28,
+      "index": 4576,
+      "job": 1423,
+      "origin_xy": [
+        15.0,
+        1.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 198,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 29,
+      "index": 4628,
+      "job": 1013,
+      "origin_xy": [
+        17.0,
+        -11.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 199,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 30,
+      "index": 4636,
+      "job": 1266,
+      "origin_xy": [
+        17.0,
+        -3.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 197,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 31,
+      "index": 4644,
+      "job": 1551,
+      "origin_xy": [
+        17.0,
+        5.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 237,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 32,
+      "index": 4703,
+      "job": 1123,
+      "origin_xy": [
+        19.0,
+        -7.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 215,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 33,
+      "index": 4711,
+      "job": 1419,
+      "origin_xy": [
+        19.0,
+        1.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 184,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 34,
+      "index": 4719,
+      "job": 1644,
+      "origin_xy": [
+        19.0,
+        9.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 206,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 35,
+      "index": 4775,
+      "job": 1009,
+      "origin_xy": [
+        21.0,
+        -11.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 182,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 36,
+      "index": 4783,
+      "job": 1262,
+      "origin_xy": [
+        21.0,
+        -3.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 219,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 37,
+      "index": 4791,
+      "job": 1547,
+      "origin_xy": [
+        21.0,
+        5.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 211,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 38,
+      "index": 4857,
+      "job": 1119,
+      "origin_xy": [
+        23.0,
+        -7.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 208,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 39,
+      "index": 4865,
+      "job": 1415,
+      "origin_xy": [
+        23.0,
+        1.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 209,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 40,
+      "index": 4873,
+      "job": 1640,
+      "origin_xy": [
+        23.0,
+        9.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 198,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 41,
+      "index": 4925,
+      "job": 1005,
+      "origin_xy": [
+        25.0,
+        -11.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 198,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 42,
+      "index": 4933,
+      "job": 1258,
+      "origin_xy": [
+        25.0,
+        -3.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 192,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 43,
+      "index": 4941,
+      "job": 1543,
+      "origin_xy": [
+        25.0,
+        5.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 191,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 44,
+      "index": 4994,
+      "job": 1115,
+      "origin_xy": [
+        27.0,
+        -7.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 207,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 45,
+      "index": 5002,
+      "job": 1411,
+      "origin_xy": [
+        27.0,
+        1.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 186,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 46,
+      "index": 5055,
+      "job": 1254,
+      "origin_xy": [
+        29.0,
+        -3.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 198,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 47,
+      "index": 5107,
+      "job": 1407,
+      "origin_xy": [
+        31.0,
+        1.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 201,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    },
+    {
+      "site": 48,
+      "index": 5143,
+      "job": 1250,
+      "origin_xy": [
+        33.0,
+        -3.0
+      ],
+      "turn": 1,
+      "reflected": true,
+      "canonical_status": "construction_or_channel_audit_failed",
+      "passed": false,
+      "status": "escape_unresolved",
+      "selected_trials": 202,
+      "escape_tested_trials": 0,
+      "accepted_trials": 0,
+      "accepted_errors": 0
+    }
+  ],
+  "validated_branches": 12,
+  "unresolved_branches": 37,
+  "all_sites_escape_validated": false,
+  "adaptive_trials": 10000,
+  "noise_p": 0.0001,
+  "gap": 20,
+  "trials_with_tested_Escape": 2480,
+  "trials_with_unresolved_winner": 7520,
+  "no_passing_IC": 0,
+  "trials_sha256": "ec22b57d58e064b2dfef0264a1845100ea86aad2e31d5dec4b2780d6acf43dcb",
+  "protocol": "All ICs run; select uniformly from actual passing ICs; reset all losers; same-state Escape once when implemented.",
+  "missing_branches": "Explicitly unresolved; never reselect, count as a failure, or infer an overall acceptance rate.",
+  "scope": "Clifford/Y proxy, existing independent depolarizing model, ideal zero-duration loser resets."
+}

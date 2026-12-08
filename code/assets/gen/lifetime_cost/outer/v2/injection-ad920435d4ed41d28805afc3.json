@@ -1,0 +1,771 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {
+  "connection:{\"attempts\": 0, \"c\": 0, \"d\": 3}": "cb98f29882fd5b4fbab2a10a60458bc12039c2ea7c98fd68c16aac874a4400c8",
+  "connection:{\"attempts\": 0, \"c\": 0, \"d\": 5}": "cfe2651901ef88e42fb742f2f3efd0ad54877019b7f83cb2ad5186c5eb355b72",
+  "connection:{\"attempts\": 0, \"c\": 1, \"d\": 3}": "f72e812064c9bf7582ed93aac74e6de589de3a5b985774cbad0b49dd76c47324",
+  "connection:{\"attempts\": 0, \"c\": 1, \"d\": 5}": "f182d8ed6b2b4b40420d208433866057ef99cb6ab398867cc9b66c14cbf59680",
+  "connection:{\"attempts\": 0, \"c\": 2, \"d\": 3}": "89ee69d4708472ac401a1657f2b797be2a6d28fb85eab31bdb5a7aec534d37f1",
+  "connection:{\"attempts\": 0, \"c\": 2, \"d\": 5}": "83aa60c66c0e7442ee5999f6859c3538edb0e6cec96f71c28852558ed1f92b5e",
+  "connection:{\"attempts\": 0, \"c\": 3, \"d\": 3}": "5c14ddcf47935f7df50ab2362c9d711f8a94c0b02444827922fc8339b4c61c47",
+  "connection:{\"attempts\": 0, \"c\": 3, \"d\": 5}": "5d641bfc4e085990e47f60aa17d3bc3778f8db1e1356259c6537af9fd488bcc6",
+  "connection:{\"attempts\": 1, \"c\": 0, \"d\": 3}": "b6c64b18c1082a70d251210a05bb27cfe9f995d85fde9c1a19c2059e708188b0",
+  "connection:{\"attempts\": 1, \"c\": 0, \"d\": 5}": "34ca0227a41d100822e1db7b1f71785596029f9526b2701e0cf00122b87ad4ce",
+  "connection:{\"attempts\": 1, \"c\": 1, \"d\": 3}": "8e01e479e2e5ae42d125f0b7408770ee8e292a5e748f31e5cce4c91273e1bb81",
+  "connection:{\"attempts\": 1, \"c\": 1, \"d\": 5}": "920d47db5cbe2a46a55a5f7808b325654c503d251519b33f105dee14bfb4194c",
+  "connection:{\"attempts\": 1, \"c\": 2, \"d\": 3}": "33fa6d09fcf2bd08450d723feab2eceaaa600a513a45c0f890783164922eb458",
+  "connection:{\"attempts\": 1, \"c\": 2, \"d\": 5}": "f35fa1929dfdb2767f873bd5cbfb54e6998cc2d8f04e8cfc7eda778f7f660fbe",
+  "connection:{\"attempts\": 1, \"c\": 3, \"d\": 3}": "d8d1c371f66aa294358421c78f7fcb54ca82770fd7bd0fff288ff609f6ca174a",
+  "connection:{\"attempts\": 1, \"c\": 3, \"d\": 5}": "4a00bdfe8de2730e69a91b40ab60d728510c5a937df6f15e9599c62a4b0edd57",
+  "connection:{\"attempts\": 2, \"c\": 0, \"d\": 3}": "61cc29f4b4faf3497fdb46a653241995a6196c3716caefa354a52c6ee96c7283",
+  "connection:{\"attempts\": 2, \"c\": 0, \"d\": 5}": "2859755a969712eb4a0bdc73498cf1f4fa30f82b89ea9df23baa3805ea2247e2",
+  "connection:{\"attempts\": 2, \"c\": 1, \"d\": 3}": "873700050f9538a1f385dcef9a54c4c6d9e48ee8df5ebc86fe6fd2ba86449de1",
+  "connection:{\"attempts\": 2, \"c\": 1, \"d\": 5}": "451253c2ce5a6cd0663ab0129926d09c2c7a0b3f7a4f2a08cfabde30bf7531a9",
+  "connection:{\"attempts\": 2, \"c\": 2, \"d\": 3}": "fd24b3cb2e4fac2b0886c849c9d6fb6bf8e7cc83f80e08069b959bc9dce0f258",
+  "connection:{\"attempts\": 2, \"c\": 2, \"d\": 5}": "b34623f17de2b257833ba80f04402ae6cecf4489a3a9326a9e78f21cc42cb7d7",
+  "connection:{\"attempts\": 2, \"c\": 3, \"d\": 3}": "7ecb2fd97abadd7a4b4cbc4701993d9d5483fd3a2ab0f8acee3ed122889bc0fd",
+  "connection:{\"attempts\": 2, \"c\": 3, \"d\": 5}": "d5dd7a8259c849c9da0fbe0f3517b1cca01bfd8e59b055bbc4321c57eebffebb",
+  "connection:{\"attempts\": 3, \"c\": 0, \"d\": 3}": "294c09c2a4594b44e890a3709ee6fa394efcf8fdec520d04562e31fcd144c442",
+  "connection:{\"attempts\": 3, \"c\": 0, \"d\": 5}": "092188fe298b5cdfbc016e3875897050e2d6d90e16c5e34f7d38b3abab640e4e",
+  "connection:{\"attempts\": 3, \"c\": 1, \"d\": 3}": "20e32ad4f6d1154b6c6ca24f51958afe8266ef8f87c27b87c0e2588cb1928446",
+  "connection:{\"attempts\": 3, \"c\": 1, \"d\": 5}": "e396d87a22ca719fe612ed36c118a686b9facdd3332e395e5edbadd7860b98cd",
+  "connection:{\"attempts\": 3, \"c\": 2, \"d\": 3}": "49b54a06805b385e727fb4757d2ba4f5ff1dc881329eb4de0b1dbb9d362b790d",
+  "connection:{\"attempts\": 3, \"c\": 2, \"d\": 5}": "732b9c93fb03d1b949cc2c81bc4beb8b9a54abdb4545d89e7993a54f24296883",
+  "connection:{\"attempts\": 3, \"c\": 3, \"d\": 3}": "f9be666504f118fb3ee37748115e31bc576abc6f60f5ea40492edf2ab4877d85",
+  "connection:{\"attempts\": 3, \"c\": 3, \"d\": 5}": "565dce0dd032ccadbb9758e9951414bb2d5ebf9a9da637670acba7a28d1e716b",
+  "connection:{\"attempts\": 4, \"c\": 0, \"d\": 3}": "37d649436bfb201c90425cc16c41c260e8c2907b6e127159481a84dbd4fbc06c",
+  "connection:{\"attempts\": 4, \"c\": 0, \"d\": 5}": "1170ecab95dfc5264f2d5bb637e1a6f455f409e93efc6d6c6c95e417f1ca4cfc",
+  "connection:{\"attempts\": 4, \"c\": 1, \"d\": 3}": "c5284dde5bf10c283a92ffb6cd219ec33cc52c267513b7fd9b6783efbc9755ec",
+  "connection:{\"attempts\": 4, \"c\": 1, \"d\": 5}": "0efa5963bf79f1742bacc41cab1279db6f797b7ef23c69a0121383b3be4381d7",
+  "connection:{\"attempts\": 4, \"c\": 2, \"d\": 3}": "882b87019f761cb6d9020b59830287d24c1da15e671a3eafcd0f791cb696ad02",
+  "connection:{\"attempts\": 4, \"c\": 2, \"d\": 5}": "5d634e39cad010f1b5bf49ecbed9991e8a63ef6dc0fa19ebddaee0e527b42bba",
+  "connection:{\"attempts\": 4, \"c\": 3, \"d\": 3}": "8f487c9dc4746b630a832ad429e410e68bcd4b74752c12523824b781d78fb73b",
+  "connection:{\"attempts\": 4, \"c\": 3, \"d\": 5}": "16c961806469a99f07199d35ecebb55eb170b38dab19357398b1397093929436",
+  "connection:{\"attempts\": 5, \"c\": 0, \"d\": 3}": "ef0f5d30d495f4b2dc742bf3263052b9335c9b2a9641ef89e64ba647737143f3",
+  "connection:{\"attempts\": 5, \"c\": 0, \"d\": 5}": "37c81f2a3cd75d14c879747f84bbbf22b0e9f68d974d17962e735e4487bf732f",
+  "connection:{\"attempts\": 5, \"c\": 1, \"d\": 3}": "8f46df437059cfb17392761129b364a7e4d9a052e72d5b1ccfdfd89db06d8cca",
+  "connection:{\"attempts\": 5, \"c\": 1, \"d\": 5}": "f0acb8efb290c52e744dd3440e7a9f2caddcc397a158ec39634d6c7ddf422dba",
+  "connection:{\"attempts\": 5, \"c\": 2, \"d\": 3}": "eb504db0058ca3a3212fbe034e3ef9e9b2e781c24e48316f848df493d5069660",
+  "connection:{\"attempts\": 5, \"c\": 2, \"d\": 5}": "51d3b496893ace988679a08b5df1fa502b5c1844c44afdb2a5ff257bc6a4e909",
+  "connection:{\"attempts\": 5, \"c\": 3, \"d\": 3}": "cac1210e5ee6a89a4706d31d30e1ab3285afa414ab94133edc22f18add21a8fc",
+  "connection:{\"attempts\": 5, \"c\": 3, \"d\": 5}": "9831bcfe0b413b7abb06005175f77a5b97d4715868519cb727e979f9a0bf90cf",
+  "connection:{\"attempts\": 6, \"c\": 0, \"d\": 3}": "644a807b209884d1bf5443c7817bcaa00bbb76b48246f7c7469a04ed175a85cf",
+  "connection:{\"attempts\": 6, \"c\": 0, \"d\": 5}": "531b75c28521f455874205b085f5b337051683eaa341ea27e27d25137eb18237",
+  "connection:{\"attempts\": 6, \"c\": 1, \"d\": 3}": "c5fd0774322773c6050d2175695f1680482562fda5675d820572abbc1aea921c",
+  "connection:{\"attempts\": 6, \"c\": 1, \"d\": 5}": "a724e9ac48e22e0086a763753aad0d27f625851b89c2104f3a5980fb7f3601c4",
+  "connection:{\"attempts\": 6, \"c\": 2, \"d\": 3}": "22835fc4828fcf50dcf202543dca1b6ac7008961fbd067c5ec124e9d0de358a6",
+  "connection:{\"attempts\": 6, \"c\": 2, \"d\": 5}": "875399d3bbf15d02be08df97edd33069cb7f181bd4adacb963d6f4e403748457",
+  "connection:{\"attempts\": 6, \"c\": 3, \"d\": 3}": "62937f437c3a6964946aae70b64e6d26fffcf58ccf638d7197d254f5bcfee9d3",
+  "connection:{\"attempts\": 6, \"c\": 3, \"d\": 5}": "24126e811110cacbd6d2c1fc90d4e0fcfa52d1c86dabf9af7c105778e45fe0ea"
+ },
+ "key": {
+  "c": 3,
+  "d": 3,
+  "kind": "table"
+ },
+ "kind": "injection",
+ "kind_fp": "28a59d79402beb1f3a4ffc9af22eea1f29c3aa941ebeb9cf768afe9b89f6329a",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "c_full_diagnostics": {
+   "acceptance_status": "approved_p2_async_mapping_unresolved",
+   "actual_phase": 2,
+   "chain": {
+    "band": null,
+    "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+    "e_v_star": 0,
+    "normalisation_status": "constructed_rot",
+    "rid": "Sb|BR:sync,CW,first|r2|keep",
+    "source": "default_evaluation_chain"
+   },
+   "label": "diagnostic comparison D-glob vs D-code; not acceptance; evaluation chain unless adopted",
+   "rows": {
+    "0": {
+     "phase": 0,
+     "status": "no_seam"
+    },
+    "1": {
+     "phase": 1,
+     "status": "no_seam"
+    },
+    "2": {
+     "phase": 2,
+     "status": "no_seam"
+    },
+    "3": {
+     "phase": 3,
+     "status": "no_seam"
+    },
+    "4": {
+     "phase": 4,
+     "status": "no_seam"
+    },
+    "5": {
+     "phase": 5,
+     "status": "no_seam"
+    }
+   }
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "interface_built": false,
+  "table": {
+   "N0": {
+    "count": null,
+    "probability": null,
+    "used_as_verdict": false
+   },
+   "as_expected": true,
+   "harness_deterministic": {
+    "Y": true,
+    "ZZ": null
+   },
+   "harnesses": {
+    "Y": {
+     "declared_observable": "Y readout of the output (compiler frame; test-only destructive harness)",
+     "deterministic": true,
+     "harness": [
+      {
+       "kind": "Y",
+       "observable": "compiler Y frame xor conversion frames xor MPP(Y_out)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Y"
+        ],
+        [
+         0,
+         1,
+         "X"
+        ],
+        [
+         0,
+         2,
+         "X"
+        ],
+        [
+         0,
+         3,
+         "X"
+        ],
+        [
+         0,
+         4,
+         "X"
+        ],
+        [
+         0,
+         5,
+         "X"
+        ],
+        [
+         0,
+         6,
+         "X"
+        ],
+        [
+         0,
+         7,
+         "X"
+        ],
+        [
+         0,
+         8,
+         "X"
+        ],
+        [
+         0,
+         9,
+         "X"
+        ],
+        [
+         0,
+         10,
+         "X"
+        ],
+        [
+         0,
+         11,
+         "X"
+        ],
+        [
+         0,
+         12,
+         "X"
+        ],
+        [
+         0,
+         13,
+         "X"
+        ],
+        [
+         0,
+         14,
+         "X"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ]
+       ]
+      }
+     ],
+     "y_audit": {
+      "harness_deterministic": true,
+      "harness_noiseless_zero": true,
+      "role": "determinism diagnostic only; the signed Y decision is y_sign_reconciliation",
+      "xz_overlap": 1,
+      "y_in_frame_deterministic": true,
+      "y_in_frame_noiseless_zero": true
+     }
+    },
+    "ZZ": "interface not built (no typed seam) -> ZZ harness cases not applicable"
+   },
+   "injection_rows": {
+    "Y:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:O_logical_X_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:O_logical_Z_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:W_logical_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_logical_Z_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    }
+   },
+   "label_p3": "P3 evidence (re-injected upper bounds); never P2",
+   "p3_bounds": {
+    "graphlike": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 39849,
+       "paulis": [
+        [
+         6,
+         "Z"
+        ]
+       ],
+       "tick": 487
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    },
+    "heuristic": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 39849,
+       "paulis": [
+        [
+         6,
+         "Z"
+        ]
+       ],
+       "tick": 487
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    }
+   },
+   "p3_p2_consistency": {
+    "check": "evaluated",
+    "counterexamples": [],
+    "models": "diagnostic D-glob / D-code at the actual N_T phase (C_full acceptance mapping unresolved)",
+    "rows": [
+     {
+      "evidence_only": true,
+      "source": "graphlike",
+      "status": "no_c_full_window"
+     },
+     {
+      "evidence_only": true,
+      "source": "heuristic",
+      "status": "no_c_full_window"
+     }
+    ],
+    "rule": "counterexample iff (1) every fault mapped to concrete P2 mechanisms (Y = 2, pairs per qubit, XOR cancellation), (2) re-injected into the P2 window: no detector, observable flipped, (3) P2 count < sound L"
+   },
+   "p3_p2_counterexamples": 0,
+   "p3_sources_evaluated": [
+    "graphlike",
+    "heuristic"
+   ],
+   "p3_unverified": {},
+   "p3_upper_bound": 1,
+   "parallel_obs_conflict": {
+    "count": null,
+    "used_as_verdict": false
+   },
+   "tool_errors": {},
+   "y_sign_reconciliation": {
+    "B1_alignment_ok": true,
+    "B1_mapping": {
+     "n_mapped": 121,
+     "n_unmapped": 0,
+     "unmapped": []
+    },
+    "B1_record_map": "g_of: reference / compiler record j -> production record (the map verified by the B1 alignment)",
+    "P_cand": "+Z1Z6Z14Z23Z35Z48Z63Z80Z99Z121Z144Z170Z197Z226Y256X284X311X336X360X381X401X418X433X446X457X466X474X479X483",
+    "P_ref": "+Z1Z6Z14Z23Z35Z48Z63Z80Z99Z121Z144Z170Z197Z226Y256X284X311X336X360X381X401X418X433X446X457X466X474X479X483",
+    "R_c": {
+     "P": "+Z16Z19Z26Z33Z44Z55Z70Z85Z104Z125Z148Z171Z195Z218Y243X271X296X321X342X363X380X397X410X423X432X441X446X451X452",
+     "b": 1,
+     "compiler_circuit_sha256": "94e3b8df7ce10bf787c4c0da004e7baef010cffc8ec10020a6a0cff088f2b1c8",
+     "r_n": 121
+    },
+    "R_p": {
+     "b": 1,
+     "n_records": 116,
+     "r": [
+      8199,
+      8200,
+      8201,
+      8202,
+      8203,
+      8204,
+      8205,
+      8206,
+      8207,
+      8208,
+      8209,
+      8210,
+      8211,
+      8212,
+      8213,
+      8214,
+      8215,
+      8216,
+      8217,
+      8218,
+      8219,
+      8220,
+      8221,
+      8222,
+      8223,
+      8224,
+      8225,
+      8226,
+      8227,
+      8228,
+      8229,
+      8230,
+      8231,
+      8232,
+      8233,
+      8234,
+      8235,
+      8236,
+      8237,
+      8238,
+      8239,
+      8240,
+      8241,
+      8242,
+      8243,
+      8244,
+      8245,
+      8246,
+      8247,
+      8248,
+      8249,
+      8250,
+      8251,
+      8252,
+      8253,
+      8254,
+      8255,
+      8256,
+      8257,
+      8258,
+      8259,
+      8260,
+      8261,
+      8262,
+      8263,
+      8264,
+      8265,
+      8266,
+      8267,
+      8268,
+      8269,
+      8270,
+      8271,
+      8272,
+      8273,
+      8274,
+      8275,
+      8276,
+      8277,
+      8278,
+      8279,
+      8280,
+      8281,
+      8282,
+      8283,
+      8284,
+      8285,
+      8286,
+      8287,
+      8288,
+      8289,
+      8290,
+      8292,
+      8294,
+      8295,
+      8296,
+      8297,
+      8298,
+      8299,
+      8300,
+      8301,
+      8302,
+      8303,
+      8304,
+      8307,
+      8308,
+      8309,
+      8310,
+      8311,
+      8312,
+      8313,
+      8314,
+      8315,
+      8316,
+      8317,
+      8318
+     ]
+    },
+    "R_ref": {
+     "b": 1,
+     "n_records": 121,
+     "r": [
+      7,
+      8,
+      9,
+      12,
+      13,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190
+     ]
+    },
+    "chain": {
+     "band": null,
+     "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+     "e_v_star": 0,
+     "normalisation_status": "constructed_rot",
+     "rid": "Sb|BR:sync,CW,first|r2|keep",
+     "source": "default_evaluation_chain"
+    },
+    "corner": 3,
+    "dcolor": 3,
+    "diagnostic": {
+     "compiler_frame_vs_unsigned_letters": "opposite_sign",
+     "holds_or_opposite": true,
+     "n_compiler_frame_records": 121,
+     "n_solved_production_records": 116,
+     "role": "diagnostic only; not used by the verdict",
+     "signed_Y_vs_letters_sign": 1
+    },
+    "equivalence": {
+     "compiler": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 237,
+      "equivalent": true,
+      "reason": null
+     },
+     "reference": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 237,
+      "equivalent": true,
+      "reason": null
+     }
+    },
+    "label": "Y proxy (stabilizer inject_Y) sign convention at B_prep; not an actual-T preparation claim",
+    "n_body_records": 2054,
+    "reasons": [],
+    "reference": {
+     "b_prep_records": 2054,
+     "harness_letters_equal_production_Y_in": true,
+     "n_harness_records_in_observable": 1,
+     "source": "production_sampler(d).e2e_remapped_circuits[c] (main baseline, inject_Y proxy, unitary style)"
+    },
+    "reference_circuit_sha256": "90f68fc210376068438462cf7183208d906dfb2fdfaa8111352521300611f88d",
+    "status": "consistent",
+    "xz_overlap": 1
+   },
+   "y_status": "consistent"
+  }
+ },
+ "payload_sha256": "ee4fccce14858c251b2216db0f5851533331ac96dac1f2805f6dd18f9d30f6ca",
+ "snapshot_id": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+ "workers": []
+}

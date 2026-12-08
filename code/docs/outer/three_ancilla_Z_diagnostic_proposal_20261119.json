@@ -1,0 +1,71 @@
+{
+  "status": "approved_and_implemented_diagnosis_only",
+  "decision": "Extend existing three-ancilla path circuits from X-only physical candidate synthesis to Z parity candidates as well, diagnosis only.",
+  "current_scope": "three-ancilla X and Z diagnosis implemented; capacity4, original coordinates, internal IC, distance15 and P2 unchanged; no adoption",
+  "concrete_change": {
+    "coordinates": "same strip, live data and reserved ancilla sites",
+    "primitive": "existing Primitive.circuit(basis=Z), three distinct ancillas on two unit-diagonal edges, disjoint adjacent data supports of weight at most8; up to19 sequential layers",
+    "synthesis": "append validated three-ancilla Z rows and their three-centre resource loads to a separate diagnostic domain; rebuild target algebra and every witness condition against this new Z domain; old solver clauses and old row indices cannot be reused",
+    "X_candidates": "same approved one/two/three-ancilla X checks",
+    "capacity": "maximum4 sequential checks per approved site; unchanged live-data/reset exclusion"
+  },
+  "unchanged_acceptance": [
+    "internal d3/d5 and protected sources",
+    "neighbour positions and physical adjacency",
+    "exact input/output signed instruments",
+    "exact static distance>=15",
+    "unchanged P2 and post P:N cadence",
+    "no adoption without full validation and separate user judgment"
+  ],
+  "evidence": {
+    "previous_result": "code/docs/outer/d5_three_ancilla_diagnostic_result_20261119.json",
+    "previous_result_sha256": "870c798fa1c452a65e097be63a2868f47b8cd6aabf7b896aeced455178b14f6e",
+    "concrete_d5_trials": {
+      "unique_Z_selections": 15,
+      "capacity_trials": 30,
+      "local_completions": 6,
+      "accepted_distance_candidates": 0,
+      "completed_candidate_Z_distances": {
+        "1": 2,
+        "2": 4
+      }
+    },
+    "existing_primitive_verification": {
+      "complete_signed_cases": 1020,
+      "independent_flow_paths": 2,
+      "auxiliary_zero_records": 2,
+      "includes_empty_relay_support": true,
+      "max_sequential_layers": 19,
+      "negative_controls": "omitted CNOT, all three measurement signs, wrong record map; data reset and nonlocal/overlapping geometry prohibited"
+    },
+    "latest_X_only_diagnostics": "codex_external_implementation_20261119.json",
+    "completed_full_X_path_diagnosis": {
+      "check": "20261119-022123-324977",
+      "X_paths": 104632,
+      "X_candidates": 75013,
+      "result": "Z change budgets32/64 both solver timeouts; no accepted candidate and no impossibility proof"
+    },
+    "completed_shared_expression_diagnosis": {
+      "check": "20261119-024550-421213",
+      "result": "budget16 solver timeout; physical acceptance remains false"
+    },
+    "previous_result_sha256_at_proposal": "f93d0d569123dbdabb23bb083dd6f164a9497b18844a3c50dd89df04aa951e8d"
+  },
+  "rationale": "Changing only available X rows has not produced an accepted code. Additional physically local Z generators may remove short undetected modes while preserving the logical instrument; this is a hypothesis requiring independent algebra, distance and circuit checks, not a proven remedy.",
+  "no_impossibility_claim": true,
+  "adoption_authorized": false,
+  "full_goal_complete": false,
+  "approval_rule": {
+    "path": "AGENTS.md",
+    "quote": "과학적 수용 기준·보호 데이터·기존 검증 증거는 유지하며, 중요한 연구 기준·물리 설계 변경은 구체적 근거를 준비한 뒤 사용자 판단을 받습니다.",
+    "application": "The existing user-approved three-ancilla diagnosis specifically targeted missing X checks; adding three-ancilla Z merge checks changes the physical design domain."
+  },
+  "three_ancilla_Z_user_approval": {
+    "status": "approved_diagnosis_implemented",
+    "user_answer": "1. 보조 3개 Z 검사 진단까지 확장 (추천)",
+    "scope": "three-ancilla Z candidate diagnosis; same coordinates, internal IC, capacity <=4, distance >=15 and P2",
+    "adoption_authorized": false
+  },
+  "implementation_result": "code/docs/outer/three_ancilla_Z_diagnostic_result_20261119.json",
+  "scope_at_proposal": "Three-ancilla X completion and capacity4 diagnostic, with existing D4b Z candidate rows."
+}

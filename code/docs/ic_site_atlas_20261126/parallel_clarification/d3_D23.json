@@ -1,0 +1,465 @@
+{
+  "d": 3,
+  "D": 23,
+  "N": 36,
+  "prefix_matches_million_manifest": true,
+  "full_noisy_gate_traces_match_standalone": true,
+  "ticks": 41,
+  "CX_pairs": 2916,
+  "idle_only_unoccupied_qubits": 556,
+  "no_simultaneous_CX_collision": true,
+  "no_cross_site_detector_error_terms": true,
+  "reset_excludes_entire_winner_IC": true,
+  "selected": [
+    {
+      "site": 0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "location": "corner",
+      "touched_boundaries": [
+        "u0",
+        "v0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 504
+    },
+    {
+      "site": 1,
+      "origin_xy": [
+        4.0,
+        -2.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 501
+    },
+    {
+      "site": 2,
+      "origin_xy": [
+        4.0,
+        2.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 3,
+      "origin_xy": [
+        6.0,
+        6.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 4,
+      "origin_xy": [
+        8.0,
+        -8.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "v0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 497
+    },
+    {
+      "site": 5,
+      "origin_xy": [
+        8.0,
+        -4.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 6,
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 496
+    },
+    {
+      "site": 7,
+      "origin_xy": [
+        10.0,
+        4.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 8,
+      "origin_xy": [
+        10.0,
+        8.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 495
+    },
+    {
+      "site": 9,
+      "origin_xy": [
+        14.0,
+        -12.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "v0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 495
+    },
+    {
+      "site": 10,
+      "origin_xy": [
+        16.0,
+        -16.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "v0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 11,
+      "origin_xy": [
+        18.0,
+        -12.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 12,
+      "origin_xy": [
+        20.0,
+        -18.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "v0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 13,
+      "origin_xy": [
+        22.0,
+        -22.0
+      ],
+      "location": "corner",
+      "touched_boundaries": [
+        "uL",
+        "v0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 504
+    },
+    {
+      "site": 14,
+      "origin_xy": [
+        22.0,
+        -14.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 496
+    },
+    {
+      "site": 15,
+      "origin_xy": [
+        24.0,
+        -18.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 501
+    },
+    {
+      "site": 16,
+      "origin_xy": [
+        26.0,
+        -14.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 17,
+      "origin_xy": [
+        30.0,
+        -14.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 497
+    },
+    {
+      "site": 18,
+      "origin_xy": [
+        34.0,
+        -8.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 495
+    },
+    {
+      "site": 19,
+      "origin_xy": [
+        34.0,
+        -4.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 20,
+      "origin_xy": [
+        36.0,
+        0.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 496
+    },
+    {
+      "site": 21,
+      "origin_xy": [
+        36.0,
+        4.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 22,
+      "origin_xy": [
+        36.0,
+        8.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "vL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 497
+    },
+    {
+      "site": 23,
+      "origin_xy": [
+        38.0,
+        -6.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 24,
+      "origin_xy": [
+        40.0,
+        -2.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "uL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 25,
+      "origin_xy": [
+        40.0,
+        2.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 501
+    },
+    {
+      "site": 26,
+      "origin_xy": [
+        44.0,
+        0.0
+      ],
+      "location": "corner",
+      "touched_boundaries": [
+        "uL",
+        "vL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 504
+    },
+    {
+      "site": 27,
+      "origin_xy": [
+        14.0,
+        14.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "u0"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 497
+    },
+    {
+      "site": 28,
+      "origin_xy": [
+        18.0,
+        14.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 29,
+      "origin_xy": [
+        20.0,
+        18.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 501
+    },
+    {
+      "site": 30,
+      "origin_xy": [
+        22.0,
+        14.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 496
+    },
+    {
+      "site": 31,
+      "origin_xy": [
+        22.0,
+        22.0
+      ],
+      "location": "corner",
+      "touched_boundaries": [
+        "u0",
+        "vL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 504
+    },
+    {
+      "site": 32,
+      "origin_xy": [
+        24.0,
+        18.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "vL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 33,
+      "origin_xy": [
+        26.0,
+        12.0
+      ],
+      "location": "interior",
+      "touched_boundaries": [],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 499
+    },
+    {
+      "site": 34,
+      "origin_xy": [
+        28.0,
+        16.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "vL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 500
+    },
+    {
+      "site": 35,
+      "origin_xy": [
+        30.0,
+        12.0
+      ],
+      "location": "edge",
+      "touched_boundaries": [
+        "vL"
+      ],
+      "loser_reset_qubits": 525,
+      "loser_qubits_used_by_escape": 495
+    }
+  ],
+  "corner_frame_count": 56,
+  "corner_frame_status_counts": {
+    "reference_local_support_outside_hardware": 44,
+    "validated": 4,
+    "no_witness_found": 4,
+    "construction_or_audit_failed": 4
+  },
+  "original_corner_IC_missing_xy": [],
+  "original_corner_whole_escape_missing_xy": [],
+  "scope": "Existing independent depolarizing model; ideal zero-duration loser cleanup; no added hardware."
+}

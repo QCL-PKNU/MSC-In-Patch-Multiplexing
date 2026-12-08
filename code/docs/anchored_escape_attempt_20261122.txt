@@ -1,0 +1,106 @@
+공통 패치를 고정한 변·내부 Escape 구현 시도 — 2026-11-22
+
+최종 판정: 미완성. 검증한 후보는 목표 거리 15의 Escape로 채택할 수 없다.
+아래 pytest 통과는 진단/반례 검사가 정상 수행됐다는 뜻이다.
+과학적 수용 조건을 통과한 escape 후보 수는 0개다.
+
+이번에 지킨 요구사항
+- IC는 최초의 물리 위치에서 시작한다. IC를 코너로 취급하려고 목표 패치를
+  평행이동·회전·재배치하지 않는다.
+- 공통 목표는 원점이 고정된 surface-code 격자와 출력 논리 연산자다.
+  seed를 바꿔도 목표 격자의 tile/좌표가 같은지 별도 검사했다.
+- 공통 격자의 먼 부분을 유지하고 IC 주변 접합 안정자를 교체한다.
+  마지막 후보군에서는 수정 영역을 고정된 왼쪽/아래쪽 경계까지 확장했다.
+- 주변 논리 패치와의 접합은 넣지 않았다. 초기 IC 데이터 큐비트를 reset하지 않는다.
+- 물리 회로의 새 접합 측정에는 인접 보조 큐비트 1~2개와 근접 CNOT만 사용한다.
+  측정을 순차 실행하는 추가 TICK을 명시했다. 기존 Gidney 시간 비용과 같다고
+  가정하지 않는다. 새로 만든 후보의 긴 스케줄은 성능 최적화 결과가 아니다.
+
+구현 파일
+code/src/cultiv/_construction/_anchored_graft.py
+- make_anchored_graft_candidate: 공통 격자 고정, local Gidney/국소 경계 재설계 후보.
+- make_candidate_round: 실제 근접 CNOT 안정자 측정 회로. flow 검증 포함.
+- solve_product_initialization: IC의 X/Z 논리를 출력 논리로 연결하는 RX/RZ 배치 탐색.
+- input_channel_certificate: X/Y/Z 논리 전달을 GF(2) flow로 풀고 Stim signed has_flow로 대조.
+- make_connected_candidate: 실제 unitary IC chunks와 후보 회로를 한 번에 컴파일.
+- distance_witness: 목표 출력 논리에 작용하는 미검출 Pauli 오류의 MILP 탐색·증거 확인.
+이 모듈과 산출물은 experimental candidate이며 기존 생산 샘플러에 채택하지 않았다.
+
+단계별 결과
+1. Gidney 국소 경계 모양을 유지하고 주변 체크만 교체:
+   d1=3,d2=15 및 d1=5,d2=19에서 코너 대조군 2개와 변·내부 8개 후보 검사.
+   수정된 물리 라운드는 통과하고 비가환 쌍은 0개지만, 변·내부 후보는
+   코너용 초기화 규칙으로 입력 논리를 공통 출력으로 전달하지 못했다.
+   짧은 논리 오류 경로도 발견됐다. 코너 대조군의 X/Y/Z 전달은 모두 통과.
+2. 코너 전용 경계 안정자 자체도 변경:
+   d1=3/5의 변·내부, 공통 격자 두 checkerboard 선택, 세 후보 정렬,
+   세 seed를 조합한 72개 후보를 검사했다. 이 탐색은 완전 탐색이 아니다.
+   각 checkerboard 선택은 별도의 고정 목표 실험이며 승자별로 바꾸는 정책이 아니다.
+3. 초기화 기저를 따로 계산:
+   d1=3 변 후보 하나에서 X/Y/Z 상태 전달 가능. 보호 거리는 목표보다 짧았다.
+   MILP infeasible은 해당 후보와 X/Z product 초기화 조건 안에서의 결과다.
+   제한 시간에 멈춘 계산은 미결이며 불가능으로 세지 않는다.
+4. 접합 수정 영역을 공통 경계까지 확장:
+   추가 24개 후보 중 d1=3 내부 후보 하나에서도 X/Y/Z 상태 전달 가능.
+   이 후보 역시 목표보다 짧은 논리 오류 경로가 남았다.
+
+실제 IC를 연결한 최종 후보 2개
+공통 목표 거리: 15. d1=3. 측정 3라운드. Clifford/Y proxy.
+
+위치    IC 원점       무잡음 실행       검증된 X 오류 경로   전체 큐비트/TICK
+변      (7,5)        128/128 정상      가중치 4             444 / 3932
+내부    (9,-1)       128/128 정상      가중치 6             430 / 3980
+
+두 회로 모두:
+- IC와 성장/측정 사이에 MPP나 재준비를 삽입하지 않았다.
+- IC 데이터 큐비트를 성장 단계에서 reset하지 않는다.
+- 실제 회로의 IC 입력 X/Y/Z가 고정 공통 출력 논리로 전달되는 signed flow가 있다.
+- 비결정적 detector를 허용하지 않고 detector error model 생성이 된다.
+- 무잡음 128샷의 detector/observable flip은 모두 0이다.
+- 명시적으로 반복 측정하는 안정자 집합의 정적 논리 자유도는 3이다.
+  전체 측정 기록의 추가 제약과 이를 모니터링하는 설계를 완성한 것은 아니다.
+
+거리 실패의 직접 증거
+변 후보의 X 오류 위치:
+  (11,11), (12,12), (13,13), (14,14)
+내부 후보의 X 오류 위치:
+  (15,3), (16,4), (17,5), (18,6), (20,6), (22,6)
+각 Pauli 연산자가 반복 측정 안정자 모두와 가환하고 출력 Z 논리와 반가환함을 확인.
+모든 최종 안정자/논리 readout보다 앞에 이 오류들을 삽입한 실제 연결 회로에서:
+  각 128샷 모두 detector flip 0, observable flip 1.
+따라서 해당 보호 논리의 코드 거리 상한은 각각 4와 6이다. 목표 15를 만족하지 못한다.
+이것은 오류율 추정치나 전체 회로 fault distance의 하한 인증이 아니다.
+
+검증기 자체의 대조
+- 원점 코너 후보가 기존 Gidney hybrid 안정자와 동일함을 검사.
+- 입력 IC 데이터를 의도적으로 reset한 나쁜 회로에서는 X/Y/Z 전달 검증이 모두 실패.
+- MILP가 반환한 짧은 오류를 Pauli 가환 관계로 독립 대조.
+- 초기 검사에서 발견한 반복 측정 키 충돌을 수정했고, 국소 측정과 surface 측정을
+  순차 실행하도록 바꾼 뒤 물리 flow 검사를 다시 통과했다.
+
+실행 증거 (모두 ./collab.sh check)
+.collab/checks/20261122-225041-032632/pytest-outer-diagnostic/
+  10 passed, 109.19초. 기본 후보 6개 매개변수 검사 + 공통 4개.
+.collab/checks/20261122-225246-619993/pytest-outer-diagnostic/
+  8 passed, 134.24초. 72개 경계 재설계 후보를 기록한 검사 4개 + 공통 4개.
+.collab/checks/20261122-225510-910278/pytest-outer-diagnostic/
+  6 passed, 27.82초. 초기화 탐색 2개 + 공통 4개.
+.collab/checks/20261122-225736-879661/pytest-outer-diagnostic/
+  6 passed, 26.99초. 경계 연결 영역 탐색 2개 + 공통 4개.
+.collab/checks/20261122-230308-719433/pytest/
+  9 passed, 8.62초. 실제 IC 연결/오류 주입 2개 + 검증기 대조 3개 + 공통 4개.
+  anchored_connected_edge.stim / anchored_connected_interior.stim
+  anchored_connected_edge.json / anchored_connected_interior.json
+  마지막 로그의 주입 검사는 모든 최종 안정자 readout 이전에 오류를 넣는다.
+
+아직 해결되지 않은 것
+- 같은 공통 패치에서 IC 위치를 유지하면서 목표 거리까지 보호 거리를 올리는 접합.
+- 그 접합에서 최종 matchable 구성으로 전환하는 회로와 decoder 검증.
+- 새 위치들 전체에 대한 adaptive 실행과 논문용 오류율·qubit-rounds 비교.
+위 항목이 끝나기 전에는 generality/scalability가 해결됐다고 주장하지 않는다.
+현재 실패는 조사한 후보군의 실패이며, 변·내부 Escape 자체의 불가능 증명이 아니다.
+
+Gidney 원리 참고
+https://arxiv.org/html/2409.17595v1#S2.SS4
+원문은 grafted code의 거리 증가, 반복 안정자 측정 후 matchable 코드 전환을
+구분한다. 이번에도 상태 전달만으로 완료 판정하지 않고 목표 거리를 별도로 검사했다.

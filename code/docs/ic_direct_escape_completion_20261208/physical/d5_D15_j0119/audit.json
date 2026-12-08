@@ -1,0 +1,210 @@
+{
+  "case": "d5_D15_j0119",
+  "passed": false,
+  "stage": "cat_layout",
+  "source_snapshot": "8a1148a0bf201947f3e1359d6c971f42f3174c5a92eb356e70cf75af06f41984",
+  "seconds": 16.068461293005385,
+  "input": {
+    "d": 5,
+    "D": 15,
+    "job": 119,
+    "origin_xy": [
+      10.0,
+      -1.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "interior"
+  },
+  "preparation": {
+    "case": "d5_D15_j0119",
+    "baseline": {
+      "terms": 215,
+      "undetected": 0,
+      "collision_pairs": 3
+    },
+    "attempts": [
+      {
+        "roots": [
+          [
+            9.0,
+            1.0
+          ],
+          [
+            10.0,
+            -2.0
+          ],
+          [
+            12.0,
+            -4.0
+          ]
+        ],
+        "screen": {
+          "terms": 228,
+          "undetected": 0,
+          "collision_pairs": 0
+        },
+        "protection": {
+          "protected_roots": [
+            [
+              9.0,
+              1.0
+            ],
+            [
+              10.0,
+              -2.0
+            ],
+            [
+              12.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -2.0
+            ]
+          ],
+          "added_data": 16,
+          "repetition_distance": 5,
+          "all_resource_endpoints_exterior_accessible": true
+        },
+        "distances": {
+          "X": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                -14.0
+              ],
+              [
+                15.0,
+                -13.0
+              ],
+              [
+                16.0,
+                -12.0
+              ],
+              [
+                17.0,
+                -11.0
+              ],
+              [
+                18.0,
+                -10.0
+              ],
+              [
+                19.0,
+                -9.0
+              ],
+              [
+                20.0,
+                -8.0
+              ],
+              [
+                21.0,
+                -7.0
+              ],
+              [
+                22.0,
+                -6.0
+              ],
+              [
+                23.0,
+                -5.0
+              ],
+              [
+                24.0,
+                -4.0
+              ],
+              [
+                25.0,
+                -3.0
+              ],
+              [
+                26.0,
+                -2.0
+              ],
+              [
+                27.0,
+                -1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          },
+          "Z": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                14.0
+              ],
+              [
+                15.0,
+                13.0
+              ],
+              [
+                16.0,
+                12.0
+              ],
+              [
+                17.0,
+                11.0
+              ],
+              [
+                18.0,
+                10.0
+              ],
+              [
+                19.0,
+                9.0
+              ],
+              [
+                20.0,
+                8.0
+              ],
+              [
+                21.0,
+                7.0
+              ],
+              [
+                22.0,
+                6.0
+              ],
+              [
+                23.0,
+                5.0
+              ],
+              [
+                24.0,
+                4.0
+              ],
+              [
+                25.0,
+                3.0
+              ],
+              [
+                26.0,
+                2.0
+              ],
+              [
+                27.0,
+                1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "physical_accepted": false,
+    "preparation_screen_passed": true
+  },
+  "error": "ValueError('no verified-cat layout for Z [(6+1j), (7+1j), (8+0j), (6+0j), (7-1j)]')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_direct_escape_physical_completion_20261208.py\", line 37, in test_repaired_cat_physical\n    first = verified_cat_candidate(g,first,A)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_verified_cat.py\", line 80, in verified_cat_candidate\n    if found is None:raise ValueError(f'no verified-cat layout for {check.basis} {order}')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: no verified-cat layout for Z [(6+1j), (7+1j), (8+0j), (6+0j), (7-1j)]\n"
+}

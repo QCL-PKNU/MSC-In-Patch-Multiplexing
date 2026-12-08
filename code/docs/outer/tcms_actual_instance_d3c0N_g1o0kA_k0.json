@@ -1,0 +1,264 @@
+{
+ "d": 3,
+ "c": 0,
+ "side": "N",
+ "cand": "g1o0kA",
+ "kind": "regular",
+ "seam": {
+  "status": "evaluated",
+  "map": "direct",
+  "pi": [
+   "Z_P Z_N"
+  ],
+  "span": "overlap",
+  "band": [
+   "A",
+   "A"
+  ],
+  "gap": 1,
+  "d1": true
+ },
+ "round_circuit": {
+  "ok": true,
+  "digest": "31ecde0625a44fc6922620664e08554ba5aa8e563127c11696c25ea2dd47292d",
+  "reason": null
+ },
+ "combination": {
+  "ba": false,
+  "relabel": false,
+  "h_eff": false
+ },
+ "ctx": {
+  "status": "ok",
+  "layout": {
+   "N": "g1o0kA",
+   "S": "g1o0kA",
+   "E": "g1o0kA",
+   "W": "g1o0kA"
+  },
+  "rule": "ctx[s] = cand; other sides: first valid (2) candidate in declared order, jointly disjoint and outside R_d"
+ },
+ "runs": {
+  "0": {
+   "table": {
+    "T0": 5,
+    "start_s": {
+     "N": 2,
+     "S": 3,
+     "E": 1,
+     "W": 0
+    },
+    "A": 42,
+    "k": 0,
+    "T_success": 5,
+    "B_open_global": 47,
+    "B_prep_global": 175,
+    "offsets": {
+     "N": 3,
+     "S": 2,
+     "E": 4,
+     "W": 5
+    }
+   },
+   "segments": {
+    "prefix": 42,
+    "escape": 128,
+    "g_pad": 13,
+    "pre_merge": 12,
+    "merge": 21722,
+    "split": 12
+   },
+   "wait": 0,
+   "marks": {
+    "B_open": 47,
+    "B_prep": 175,
+    "B_P": 188,
+    "B_merge_start": 200,
+    "B_merge_end": 21922,
+    "B_split_end": 21934
+   },
+   "boundary_state_problems": [],
+   "ledger": {
+    "failed_block_layers": 0,
+    "wait_layers": 0,
+    "neighbour_layers_failed_attempts": {
+     "N": 0,
+     "S": 0,
+     "E": 0,
+     "W": 0
+    },
+    "neighbour_resets_failed_attempts": {
+     "N": 0,
+     "S": 0,
+     "E": 0,
+     "W": 0
+    }
+   },
+   "frame": {
+    "ba": false,
+    "relabel": false,
+    "h_eff": false,
+    "work_digest": "31ecde0625a44fc6922620664e08554ba5aa8e563127c11696c25ea2dd47292d",
+    "phys_digest": "31ecde0625a44fc6922620664e08554ba5aa8e563127c11696c25ea2dd47292d",
+    "h_layers": []
+   },
+   "contract": {
+    "target": "Z_PZ_N",
+    "complement": "X_PX_N",
+    "ba": false,
+    "relabel": false,
+    "h_eff": false,
+    "consistent": true,
+    "work": {
+     "target": "Z_PZ_N",
+     "complement": "X_PX_N"
+    }
+   },
+   "n_qubits": 2301,
+   "n_records": 2473797,
+   "program_digest": "8a7534e2b814ec9cb8572d60cc383ad7dcb16ec89f0b88691a960126b3ea46fc",
+   "assembly": {
+    "merge_rounds": 15,
+    "merge_blocks": 15,
+    "g_pad_reset_layers": 1,
+    "g_pad_round_layers": 12,
+    "adopted_gpad_round_layers": 12,
+    "gpad_round": {
+     "digest": "fbadd6d7a32575fb283e49a97d23bc6ebc8238c96e79f26173d9114e52aa0803",
+     "path": "greedy"
+    }
+   },
+   "decomposition": {
+    "ok": true,
+    "mixed_ops": 0,
+    "spectators": [
+     "E",
+     "S",
+     "W"
+    ]
+   },
+   "prefix_contract": {
+    "ok": true,
+    "n_relations": 225,
+    "failed": [],
+    "n_failed": 0,
+    "snapshot": "agree",
+    "snapshot_mismatch": [],
+    "status": "certified",
+    "reason": null
+   },
+   "physical_round_flows": [],
+   "pn_part": {
+    "n_qubits": 933,
+    "n_records": 9269,
+    "n_cut_layer": 170
+   },
+   "program_flow": {
+    "ok": true,
+    "flow_space": {
+     "status": "complete",
+     "completeness": {
+      "choi_state": true,
+      "record_relations": true
+     },
+     "reason": null
+    },
+    "logical_instrument": {
+     "ok": true,
+     "measured": [
+      "Z_PZ_N"
+     ],
+     "complement_lost": [],
+     "mapped_wrong": [],
+     "target": "Z_PZ_N"
+    },
+    "target_claim": {
+     "ok": true,
+     "records": [
+      33906,
+      37722,
+      49163,
+      59707,
+      71148,
+      81692,
+      93133,
+      103677,
+      115118,
+      125662,
+      137103,
+      147647,
+      159088,
+      169632,
+      181073,
+      191393
+     ],
+     "sign": 0
+    },
+    "frame": {
+     "ba": false,
+     "relabel": false,
+     "h_eff": false,
+     "work_digest": "31ecde0625a44fc6922620664e08554ba5aa8e563127c11696c25ea2dd47292d",
+     "phys_digest": "31ecde0625a44fc6922620664e08554ba5aa8e563127c11696c25ea2dd47292d",
+     "h_layers": []
+    },
+    "contract": {
+     "target": "Z_PZ_N",
+     "complement": "X_PX_N",
+     "ba": false,
+     "relabel": false,
+     "h_eff": false,
+     "consistent": true,
+     "work": {
+      "target": "Z_PZ_N",
+      "complement": "X_PX_N"
+     }
+    },
+    "schedule": {
+     "table": {
+      "T0": 5,
+      "start_s": {
+       "N": 2,
+       "S": 3,
+       "E": 1,
+       "W": 0
+      },
+      "A": 42,
+      "k": 0,
+      "T_success": 5,
+      "B_open_global": 47,
+      "B_prep_global": 175,
+      "offsets": {
+       "N": 3,
+       "S": 2,
+       "E": 4,
+       "W": 5
+      }
+     },
+     "boundary_state_problems": []
+    },
+    "prefix_contract": {
+     "status": "certified",
+     "n_relations": 225,
+     "snapshot": "agree"
+    },
+    "merge_rounds": 15,
+    "merge_blocks": 15,
+    "status": "certified"
+   },
+   "merge_rounds": 15,
+   "window_ledger": {
+    "ok": false,
+    "status": "blocked_window_map",
+    "reason": "stage body:17 of no known code"
+   },
+   "ok": false,
+   "status": "failed"
+  }
+ },
+ "contract_path_agreement": {
+  "ok": false,
+  "reason": "TypeError: unhashable type: 'list'"
+ },
+ "status": "not_certified"
+}

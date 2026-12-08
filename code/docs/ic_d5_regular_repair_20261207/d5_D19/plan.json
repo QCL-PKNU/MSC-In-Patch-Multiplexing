@@ -1,0 +1,51 @@
+{
+  "jobs": [
+    {
+      "job": 1,
+      "d": 5,
+      "D": 19,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "corner"
+    },
+    {
+      "job": 81,
+      "d": 5,
+      "D": 19,
+      "origin_xy": [
+        8.0,
+        6.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "edge"
+    }
+  ],
+  "source_sha256": {
+    "code/docs/ic_corner_inclusive_20261126/d5_D19/inventory.json": "09dd8164672ec09a1b9a9f48b1a439a8a6c826a641143f0b3546e0335eac1c11",
+    "code/docs/ic_corner_inclusive_20261126/d5_D19/packing.json": "377c94f247e9cd2788cdda0386f2db8aaa19145668e03ad919d96f54478296dd",
+    "code/docs/ic_corner_inclusive_20261126/d3_D19/inventory.json": "18c5efba074ff57c1ae06fd79e9095fe1dd24e449be3e0a20333d27fed24fd1d"
+  },
+  "layout_sha256": "1c607de2503b16054e163990c8027c35a83c5a447717600de3cd3a25dff947f9",
+  "counts": {
+    "N": 8,
+    "corner": 4,
+    "edge": 4,
+    "interior": 0
+  },
+  "edge_family": [
+    false,
+    1,
+    1.0
+  ],
+  "edge_pitch": null,
+  "end_gaps": [
+    1.5,
+    1.5
+  ],
+  "full_IC_only_reference_counts": 10
+}

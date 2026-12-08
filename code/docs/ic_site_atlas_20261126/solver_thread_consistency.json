@@ -1,0 +1,43 @@
+{
+  "mixed_settings": [
+    {
+      "threads": 0,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "solution": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "threads": 1,
+      "status": 4,
+      "message": "(HiGHS Status 0: Not Set)",
+      "solution": null
+    }
+  ],
+  "consistent_settings": [
+    {
+      "threads": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "solution": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "threads": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "solution": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "reproduced_conflict": true
+}

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620/src/cultiv/_outer/_snapshot_bootstrap.py", line 231, in <module>
+    sys.exit(main(sys.argv))
+             ^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620/src/cultiv/_outer/_snapshot_bootstrap.py", line 225, in main
+    res = fn(**args) if isinstance(args, dict) else fn(*args)
+          ^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620/src/cultiv/_outer/_four_seam.py", line 6163, in actual_instance_control_entry
+    out = actual_instance_control(d, c, side, cand, ks=(k,))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620/src/cultiv/_outer/_four_seam.py", line 6140, in actual_instance_control
+    ai = actual_instance(d, c, side, m_work=m, rc=rc['rc'], ba=ba, relabel=relabel, strip=[tuple(q) for q in row['strip_sites']],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620/src/cultiv/_outer/_four_seam.py", line 5536, in actual_instance
+    return _actual_instance(d, c, side, m_work=m_work, rc=rc, ba=ba, relabel=relabel, strip=strip, n_code=n_code, ctx_layout=ctx_layout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620/src/cultiv/_outer/_four_seam.py", line 5595, in _actual_instance
+    gp_map = _round_index_map(rc_gp, q2i)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620/src/cultiv/_outer/_four_seam.py", line 5465, in _round_index_map
+    for i, k in rc['i2k'].items():
+                ~~^^^^^^^
+KeyError: 'i2k'

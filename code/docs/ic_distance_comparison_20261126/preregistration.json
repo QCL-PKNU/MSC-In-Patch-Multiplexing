@@ -1,0 +1,26 @@
+{
+  "dcolors": [
+    3,
+    5
+  ],
+  "D": [
+    15,
+    19,
+    23
+  ],
+  "p": 0.0001,
+  "IC_shots_per_layout": 100000,
+  "seed_base": 202611260100,
+  "existing_allocation_qubits": [
+    489,
+    761,
+    1097
+  ],
+  "new_hardware_qubits": 0,
+  "IC_circuit": "unchanged existing unitary cultivation, connected prefix, all actual IC detectors",
+  "statistical_interval": "individual Wilson 95%; not simultaneous",
+  "final_acceptance_definition": "one attempt, uniform actual passing winner, no retry, Escape postselection and gap>=20",
+  "final_probability_requires": "a validated in-allocation Escape for every selectable site",
+  "new_Escape_construction": false,
+  "simulation": "Clifford/Y proxy"
+}

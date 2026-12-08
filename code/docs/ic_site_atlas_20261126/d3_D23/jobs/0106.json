@@ -1,0 +1,105 @@
+{
+  "job": 106,
+  "d": 3,
+  "D": 23,
+  "origin_xy": [
+    10.0,
+    -4.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 120,
+  "first_pass_sha256": "75123c1baf5593f561d861c68d305652d3cb747f7f2e2eba75d340bd21f7c7f8",
+  "same_constraints_preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 4224 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 15448,
+        "constraints": 25478,
+        "candidate_checks": 830,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 527,
+          "encoded_qubits": 1,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 89,
+          "added_checks": 61,
+          "candidate_pool": 832,
+          "pool_rank_upper_bound": 586,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "third_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 4232 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 14866,
+        "constraints": 23549,
+        "candidate_checks": 710,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds_per_solve": 12,
+    "backend": "SCIP with redundant XOR constraints"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "SCIP timelimit; 4224 redundant native XOR constraints; independently checked original linear constraints",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 15448,
+      "constraints": 25478,
+      "candidate_checks": 830,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 528,
+        "checks": 527,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 89,
+        "added_checks": 61,
+        "candidate_pool": 832,
+        "pool_rank_upper_bound": 586,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      }
+    },
+    "third_search": {
+      "solver_status": 2,
+      "solver_message": "SCIP infeasible; 4232 redundant native XOR constraints; independently checked original linear constraints",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 14866,
+      "constraints": 23549,
+      "candidate_checks": 710,
+      "single_logical_required": true,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 17.815869515761733
+}

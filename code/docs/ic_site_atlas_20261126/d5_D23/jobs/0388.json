@@ -1,0 +1,38 @@
+{
+  "job": 388,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    20.0,
+    -9.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 20,
+  "first_pass_sha256": "17a16990d9c55b8eee052a6985e7d7329afb2a46c4f3c28b8b5d1dfd291a94f8",
+  "same_constraints_preflight": {
+    "backend": "HiGHS",
+    "reason": "Repeat the failed initial 20-second solve with consistent threads"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 2,
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 65370,
+      "constraints": 121896,
+      "candidate_checks": 3664,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 4.400531595572829
+}

@@ -1,0 +1,52 @@
+{
+  "d": 5,
+  "D": 23,
+  "job": 62,
+  "origin_xy": [
+    7.0,
+    5.0
+  ],
+  "reflected_allocation": false,
+  "location_class": "edge",
+  "passed": false,
+  "attempts": [
+    {
+      "logical_sides": [
+        1,
+        1
+      ],
+      "reflected_target": false,
+      "error": "ValueError('local graft requires unavailable qubits: [(12+13j)]')",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_phase_20261207.py\", line 41, in construct\n    base=make_regular_base(d,D,origin,A,reflected=reflected,logical_sides=(xs,zs))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 131, in make_regular_base\n    return flip_candidate(_unflipped_base(*args,**kwargs))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 68, in _unflipped_base\n    raise ValueError('local graft requires unavailable qubits: '+str(sorted(lp.used_set-allocation,key=lambda q:(q.real,q.imag))))\nValueError: local graft requires unavailable qubits: [(12+13j)]\n"
+    },
+    {
+      "logical_sides": [
+        1,
+        0
+      ],
+      "reflected_target": false,
+      "error": "ValueError('local graft requires unavailable qubits: [(12+13j)]')",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_phase_20261207.py\", line 41, in construct\n    base=make_regular_base(d,D,origin,A,reflected=reflected,logical_sides=(xs,zs))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 131, in make_regular_base\n    return flip_candidate(_unflipped_base(*args,**kwargs))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 68, in _unflipped_base\n    raise ValueError('local graft requires unavailable qubits: '+str(sorted(lp.used_set-allocation,key=lambda q:(q.real,q.imag))))\nValueError: local graft requires unavailable qubits: [(12+13j)]\n"
+    },
+    {
+      "logical_sides": [
+        0,
+        1
+      ],
+      "reflected_target": false,
+      "error": "ValueError('local graft requires unavailable qubits: [(12+13j)]')",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_phase_20261207.py\", line 41, in construct\n    base=make_regular_base(d,D,origin,A,reflected=reflected,logical_sides=(xs,zs))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 131, in make_regular_base\n    return flip_candidate(_unflipped_base(*args,**kwargs))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 68, in _unflipped_base\n    raise ValueError('local graft requires unavailable qubits: '+str(sorted(lp.used_set-allocation,key=lambda q:(q.real,q.imag))))\nValueError: local graft requires unavailable qubits: [(12+13j)]\n"
+    },
+    {
+      "logical_sides": [
+        0,
+        0
+      ],
+      "reflected_target": false,
+      "error": "ValueError('local graft requires unavailable qubits: [(12+13j)]')",
+      "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_phase_20261207.py\", line 41, in construct\n    base=make_regular_base(d,D,origin,A,reflected=reflected,logical_sides=(xs,zs))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 131, in make_regular_base\n    return flip_candidate(_unflipped_base(*args,**kwargs))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_regular_graft_phase.py\", line 68, in _unflipped_base\n    raise ValueError('local graft requires unavailable qubits: '+str(sorted(lp.used_set-allocation,key=lambda q:(q.real,q.imag))))\nValueError: local graft requires unavailable qubits: [(12+13j)]\n"
+    }
+  ],
+  "completed": true,
+  "seconds": 16.469773740973324
+}

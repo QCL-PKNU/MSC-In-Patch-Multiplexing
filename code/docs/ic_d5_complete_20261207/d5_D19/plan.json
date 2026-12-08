@@ -1,0 +1,319 @@
+{
+  "jobs": [
+    {
+      "job": 1,
+      "d": 5,
+      "D": 19,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "corner"
+    },
+    {
+      "job": 122,
+      "d": 5,
+      "D": 19,
+      "origin_xy": [
+        10.0,
+        8.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "edge"
+    },
+    {
+      "job": 560,
+      "d": 5,
+      "D": 19,
+      "origin_xy": [
+        11.0,
+        4.0
+      ],
+      "reflected_allocation": true,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 571,
+      "d": 5,
+      "D": 19,
+      "origin_xy": [
+        11.0,
+        -7.0
+      ],
+      "reflected_allocation": true,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 716,
+      "d": 5,
+      "D": 19,
+      "origin_xy": [
+        17.0,
+        -1.0
+      ],
+      "reflected_allocation": true,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    }
+  ],
+  "counts": {
+    "N": 11,
+    "corner": 4,
+    "edge": 4,
+    "interior": 3
+  },
+  "layout_sha256": "4c89a5a18f4b4efca5029d5744ef403a85afdaf0cf0588b91459b0e7f3d807d0",
+  "edge_candidates_compared": [
+    {
+      "edge_indices": [
+        38,
+        736,
+        1233,
+        1383
+      ],
+      "interior_count": 1,
+      "imbalance": 1.5,
+      "family": [
+        false,
+        0,
+        0.0
+      ],
+      "first": 6.0
+    },
+    {
+      "edge_indices": [
+        52,
+        757,
+        1219,
+        1362
+      ],
+      "interior_count": 1,
+      "imbalance": 0.5,
+      "family": [
+        false,
+        0,
+        0.0
+      ],
+      "first": 7.0
+    },
+    {
+      "edge_indices": [
+        67,
+        775,
+        1204,
+        1344
+      ],
+      "interior_count": 1,
+      "imbalance": 2.5,
+      "family": [
+        false,
+        0,
+        0.0
+      ],
+      "first": 8.0
+    },
+    {
+      "edge_indices": [
+        122,
+        444,
+        1149,
+        1675
+      ],
+      "interior_count": 3,
+      "imbalance": 4.0,
+      "family": [
+        false,
+        1,
+        1.0
+      ],
+      "first": 9.0
+    },
+    {
+      "edge_indices": [
+        81,
+        467,
+        1190,
+        1652
+      ],
+      "interior_count": 2,
+      "imbalance": 0.0,
+      "family": [
+        false,
+        1,
+        1.0
+      ],
+      "first": 11.0
+    },
+    {
+      "edge_indices": [
+        1734,
+        2468,
+        2926,
+        3038
+      ],
+      "interior_count": 2,
+      "imbalance": 0.0,
+      "family": [
+        true,
+        0,
+        0.5
+      ],
+      "first": 5.5
+    },
+    {
+      "edge_indices": [
+        1748,
+        2485,
+        2912,
+        3021
+      ],
+      "interior_count": 2,
+      "imbalance": 2.0,
+      "family": [
+        true,
+        0,
+        0.5
+      ],
+      "first": 6.5
+    },
+    {
+      "edge_indices": [
+        1704,
+        2383,
+        2956,
+        3123
+      ],
+      "interior_count": 3,
+      "imbalance": 7.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 2.0
+    },
+    {
+      "edge_indices": [
+        1712,
+        2407,
+        2948,
+        3099
+      ],
+      "interior_count": 2,
+      "imbalance": 5.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 3.0
+    },
+    {
+      "edge_indices": [
+        1722,
+        2430,
+        2938,
+        3076
+      ],
+      "interior_count": 2,
+      "imbalance": 3.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 4.0
+    },
+    {
+      "edge_indices": [
+        1735,
+        2451,
+        2925,
+        3055
+      ],
+      "interior_count": 2,
+      "imbalance": 1.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 5.0
+    },
+    {
+      "edge_indices": [
+        1749,
+        2469,
+        2911,
+        3037
+      ],
+      "interior_count": 2,
+      "imbalance": 1.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 6.0
+    },
+    {
+      "edge_indices": [
+        1766,
+        2486,
+        2894,
+        3020
+      ],
+      "interior_count": 2,
+      "imbalance": 3.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 7.0
+    },
+    {
+      "edge_indices": [
+        1800,
+        2163,
+        2860,
+        3343
+      ],
+      "interior_count": 1,
+      "imbalance": 1.5,
+      "family": [
+        true,
+        1,
+        0.0
+      ],
+      "first": 9.0
+    },
+    {
+      "edge_indices": [
+        1761,
+        2195,
+        2899,
+        3311
+      ],
+      "interior_count": 1,
+      "imbalance": 2.5,
+      "family": [
+        true,
+        1,
+        0.0
+      ],
+      "first": 11.0
+    }
+  ],
+  "source_sha256": {
+    "code/docs/ic_corner_inclusive_20261126/d5_D19/inventory.json": "09dd8164672ec09a1b9a9f48b1a439a8a6c826a641143f0b3546e0335eac1c11",
+    "code/docs/ic_corner_inclusive_20261126/d5_D19/packing.json": "377c94f247e9cd2788cdda0386f2db8aaa19145668e03ad919d96f54478296dd",
+    "code/docs/ic_corner_inclusive_20261126/d3_D19/inventory.json": "18c5efba074ff57c1ae06fd79e9095fe1dd24e449be3e0a20333d27fed24fd1d",
+    "code/docs/ic_edge_first_layout_20261207/d5_D19.json": "596e0f85d36aaa70658115b395307c42f616b7b8f40fee2822416c4cd1956a32"
+  }
+}

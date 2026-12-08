@@ -1,0 +1,179 @@
+{
+  "d": 5,
+  "D": 23,
+  "parallel_ICs": 4,
+  "shots": 10000,
+  "planned_shots": 10000,
+  "seed": 202611265023,
+  "p": 0.0001,
+  "gap_threshold": 20,
+  "packing": {
+    "candidate_count": 8,
+    "contained_candidates": 4,
+    "selected": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "maximum_in_this_family": 4,
+    "optimal": true,
+    "candidates": [
+      {
+        "origin_xy": [
+          4.0,
+          0.0
+        ],
+        "axis_xy": [
+          1.0,
+          0.0
+        ],
+        "reflected": false,
+        "turn": 0
+      },
+      {
+        "origin_xy": [
+          22.0,
+          -18.0
+        ],
+        "axis_xy": [
+          0.0,
+          1.0
+        ],
+        "reflected": false,
+        "turn": 1
+      },
+      {
+        "origin_xy": [
+          40.0,
+          0.0
+        ],
+        "axis_xy": [
+          -1.0,
+          0.0
+        ],
+        "reflected": false,
+        "turn": 2
+      },
+      {
+        "origin_xy": [
+          22.0,
+          18.0
+        ],
+        "axis_xy": [
+          0.0,
+          -1.0
+        ],
+        "reflected": false,
+        "turn": 3
+      }
+    ]
+  },
+  "approved_reference_final_encoded_qubits": 2,
+  "target_logical_XYZ_preserved": true,
+  "capacity_scope": "maximum over isometries of audited origin-4 d5 graft; not over every new graft",
+  "winner": "uniform among actual passing ICs; one Escape attempt; no retry",
+  "simulation": "Clifford/Y proxy",
+  "loser_reset": "ideal zero-duration",
+  "crosstalk": false,
+  "physical_rounds": {
+    "growth": 5,
+    "final": 2
+  },
+  "third_interface_verified": false,
+  "ideal_trials": 128,
+  "physical_prefix_checks": {
+    "disjoint_IC_supports": true,
+    "no_cross_IC_CX": true,
+    "no_CX_resource_collision": true,
+    "local_CX": true,
+    "CX_pairs": 1908,
+    "parallel_prefix_ticks": 96
+  },
+  "continuity": [
+    {
+      "site": 0,
+      "branch_DEM_matches_standalone": true,
+      "max_probability_difference": 0.0
+    },
+    {
+      "site": 1,
+      "branch_DEM_matches_standalone": true,
+      "max_probability_difference": 0.0
+    },
+    {
+      "site": 2,
+      "branch_DEM_matches_standalone": true,
+      "max_probability_difference": 0.0
+    },
+    {
+      "site": 3,
+      "branch_DEM_matches_standalone": true,
+      "max_probability_difference": 0.0
+    }
+  ],
+  "allocation_qubits": 1097,
+  "single_hashes": [
+    "152bb10e09be41854a5ee10b44c14ae9546eeaf74ef018abafe1bf220b369553",
+    "606ca0137f3281c5013afb7cd5d31a57a0adf1bee4e2ecd61c8e08cf03eab60a",
+    "f0eed26476e237f84c90f72026889d3baf39ce4334d43ee581a39afb7407ad7d",
+    "3b0739dfabc5d09a6ff545c078ad0f83ee557d8008703f58984a7c2f7d793d2c"
+  ],
+  "prefix_sha256": "a283ee4ce23013e8260b613f513f0c4399188d3f6706aeaf110e6d713f2f9464",
+  "at_least_one_IC_passed": 9991,
+  "gap20_accepted": 7109,
+  "gap20_errors": 0,
+  "probability": 0.7109,
+  "wilson95": [
+    0.7019349638257566,
+    0.719703065661492
+  ],
+  "seconds": 69.3716117888689,
+  "by_site": [
+    {
+      "origin_xy": [
+        4.0,
+        0.0
+      ],
+      "turn": 0,
+      "reflected": false,
+      "chosen": 2484,
+      "accepted": 1753,
+      "errors": 0
+    },
+    {
+      "origin_xy": [
+        22.0,
+        -18.0
+      ],
+      "turn": 1,
+      "reflected": false,
+      "chosen": 2504,
+      "accepted": 1794,
+      "errors": 0
+    },
+    {
+      "origin_xy": [
+        40.0,
+        0.0
+      ],
+      "turn": 2,
+      "reflected": false,
+      "chosen": 2497,
+      "accepted": 1772,
+      "errors": 0
+    },
+    {
+      "origin_xy": [
+        22.0,
+        18.0
+      ],
+      "turn": 3,
+      "reflected": false,
+      "chosen": 2506,
+      "accepted": 1790,
+      "errors": 0
+    }
+  ],
+  "completed": true
+}

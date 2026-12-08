@@ -1,0 +1,211 @@
+{
+  "input": {
+    "d": 5,
+    "D": 15,
+    "job": 119,
+    "origin_xy": [
+      10.0,
+      -1.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "interior"
+  },
+  "source_snapshot": "c7a75556ec5a90146a16baa9455c660ab6de80afcbaaa6bb504a39c786899d7f",
+  "passed": false,
+  "stage": "physical_rounds",
+  "seconds": 5.678533406986389,
+  "preparation_pattern": {
+    "anchor_xy": [
+      12.0,
+      0.0
+    ],
+    "orientation": "xy",
+    "dx": -1,
+    "dy": 1,
+    "rule": "quadrants",
+    "flip": true
+  },
+  "preparation_search": {
+    "tested": 140,
+    "compatible": 12
+  },
+  "preparation_protection": {
+    "original_unsafe": 1,
+    "repetition_distance": 5,
+    "added_data": 4,
+    "final_data": 229,
+    "all_single_preparation_omissions_verified": true,
+    "blocks": [
+      [
+        [
+          10.0,
+          -3.0
+        ],
+        [
+          11.0,
+          -2.0
+        ],
+        [
+          12.0,
+          -3.0
+        ],
+        [
+          12.0,
+          -2.0
+        ],
+        [
+          13.0,
+          -2.0
+        ]
+      ]
+    ]
+  },
+  "distances": {
+    "X": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          -14.0
+        ],
+        [
+          15.0,
+          -13.0
+        ],
+        [
+          16.0,
+          -12.0
+        ],
+        [
+          17.0,
+          -11.0
+        ],
+        [
+          18.0,
+          -10.0
+        ],
+        [
+          19.0,
+          -9.0
+        ],
+        [
+          20.0,
+          -8.0
+        ],
+        [
+          21.0,
+          -7.0
+        ],
+        [
+          22.0,
+          -6.0
+        ],
+        [
+          23.0,
+          -5.0
+        ],
+        [
+          24.0,
+          -4.0
+        ],
+        [
+          25.0,
+          -3.0
+        ],
+        [
+          26.0,
+          -2.0
+        ],
+        [
+          27.0,
+          -1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    },
+    "Z": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          14.0
+        ],
+        [
+          15.0,
+          13.0
+        ],
+        [
+          16.0,
+          12.0
+        ],
+        [
+          17.0,
+          11.0
+        ],
+        [
+          18.0,
+          10.0
+        ],
+        [
+          19.0,
+          9.0
+        ],
+        [
+          20.0,
+          8.0
+        ],
+        [
+          21.0,
+          7.0
+        ],
+        [
+          22.0,
+          6.0
+        ],
+        [
+          23.0,
+          5.0
+        ],
+        [
+          24.0,
+          4.0
+        ],
+        [
+          25.0,
+          3.0
+        ],
+        [
+          26.0,
+          2.0
+        ],
+        [
+          27.0,
+          1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "grown": {
+    "data": 254,
+    "rank_X": 120,
+    "rank_Z": 133,
+    "k": 1
+  },
+  "final": {
+    "data": 254,
+    "rank_X": 117,
+    "rank_Z": 135,
+    "k": 2
+  },
+  "error": "ValueError('no parity path avoiding protected data for X check [(10-3j), (11-3j), (11-2j), (12-4j), (12-3j), (12-2j), (13-4j), (13-3j), (13-2j), (14-3j)]')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_inplace_compact_physical_20261208.py\", line 40, in run_compact_physical\n    first=physical_candidate(g,g.grown,A,d=d,D=D,protect_resource_data=True);final=physical_candidate(g,g.final,A,d=d,D=D,protect_resource_data=True)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_encoded_site_circuit.py\", line 78, in physical_candidate\n    if not choices:raise ValueError(f'no parity path avoiding protected data for {t.basis} check {sorted(t.data_set,key=lambda q:(q.real,q.imag))}')\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: no parity path avoiding protected data for X check [(10-3j), (11-3j), (11-2j), (12-4j), (12-3j), (12-2j), (13-4j), (13-3j), (13-2j), (14-3j)]\n"
+}

@@ -1,0 +1,45 @@
+{
+  "job": 559,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    26.0,
+    -8.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "status": "no_witness_found",
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 69956,
+      "constraints": 137140,
+      "candidate_checks": 4140,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "reused_no_witness": {
+    "source": "code/docs/ic_site_atlas_20261126/d5_D23/jobs/0545.json",
+    "sha256": "a3ac9bd615427ba4f05a47b9b3d49b5deb62d8c76ef0788e2a79f338f20d321b",
+    "certificate": {
+      "first_pool": 4144,
+      "third_pool": null,
+      "all_fixed_and_pool_qubits_in_old_allocation": true,
+      "previous_solver_status": 1,
+      "previous_refinement_seconds": 20,
+      "meaning": "Same constructor inputs; preserves previous unknown or constructor-specific infeasibility, not a global exclusion."
+    }
+  },
+  "seconds": 1.131101991981268
+}

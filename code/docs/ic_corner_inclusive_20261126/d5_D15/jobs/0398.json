@@ -1,0 +1,20 @@
+{
+  "job": 398,
+  "d": 5,
+  "D": 15,
+  "origin_xy": [
+    12.0,
+    -4.0
+  ],
+  "reflected_allocation": true,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "status": "construction_or_audit_failed",
+  "error": "ValueError('required fixed graft qubits outside allocation: [[1.0, 2.0], [12.0, -13.0], [16.0, 13.0], [27.0, -2.0]]')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 181, in worker\n    e,initial,final,evidence=construct(job)\n                             ^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 104, in construct\n    return OLD_CONSTRUCT(job,seconds=seconds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 215, in construct\n    base=make_base(d,D,o,A)\n         ^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 31, in cached_base\n    return BASE_BUILDER(d,D,o,A)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 134, in make_base\n    raise ValueError('required fixed graft qubits outside allocation: '+str(cmp.xy(required-A)))\nValueError: required fixed graft qubits outside allocation: [[1.0, 2.0], [12.0, -13.0], [16.0, 13.0], [27.0, -2.0]]\n",
+  "seconds": 0.6224244944751263
+}

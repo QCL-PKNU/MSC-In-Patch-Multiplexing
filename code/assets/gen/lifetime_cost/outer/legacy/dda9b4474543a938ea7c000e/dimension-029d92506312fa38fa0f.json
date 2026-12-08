@@ -1,0 +1,4423 @@
+{
+ "key": {
+  "c": 3,
+  "d": 5,
+  "dimension": "16x16"
+ },
+ "kind": "dimension",
+ "payload": {
+  "norm_domains": {
+   "d5/c3/[-1, 14, -1, 14]/N[0, 14, 17, 31]": {
+    "D0": 768,
+    "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+    "D1_per_variant": {
+     "seq,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     }
+    },
+    "D1_valid": 0,
+    "D2_distinct": 0,
+    "D2_p1_pass": null,
+    "dedup_of": {},
+    "n_p1_failed": 0,
+    "p1_failed": [],
+    "p1_filter": "deferred_per_candidate",
+    "rejections": {
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+     "construction_invalid:GROW_E lost a logical": 96,
+     "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+     "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+    }
+   },
+   "d5/c3/[-1, 14, 0, 15]/N[0, 14, 17, 31]": {
+    "D0": 768,
+    "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+    "D1_per_variant": {
+     "seq,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     }
+    },
+    "D1_valid": 0,
+    "D2_distinct": 0,
+    "D2_p1_pass": null,
+    "dedup_of": {},
+    "n_p1_failed": 0,
+    "p1_failed": [],
+    "p1_filter": "deferred_per_candidate",
+    "rejections": {
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+     "construction_invalid:GROW_E lost a logical": 96,
+     "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+     "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+    }
+   },
+   "d5/c3/[0, 15, -1, 14]/N[0, 14, 17, 31]": {
+    "D0": 768,
+    "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+    "D1_per_variant": {
+     "seq,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     }
+    },
+    "D1_valid": 0,
+    "D2_distinct": 0,
+    "D2_p1_pass": null,
+    "dedup_of": {},
+    "n_p1_failed": 0,
+    "p1_failed": [],
+    "p1_filter": "deferred_per_candidate",
+    "rejections": {
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+     "construction_invalid:GROW_E lost a logical": 96,
+     "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+     "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+    }
+   },
+   "d5/c3/[0, 15, 0, 15]/N[0, 14, 17, 31]": {
+    "D0": 768,
+    "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+    "D1_per_variant": {
+     "seq,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "seq,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CCW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,first": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     },
+     "sync,CW,last": {
+      "construction_invalid": 72,
+      "occupancy_rejected": 24
+     }
+    },
+    "D1_valid": 0,
+    "D2_distinct": 0,
+    "D2_p1_pass": null,
+    "dedup_of": {},
+    "n_p1_failed": 0,
+    "p1_failed": [],
+    "p1_filter": "deferred_per_candidate",
+    "rejections": {
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+     "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+     "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+     "construction_invalid:GROW_E lost a logical": 96,
+     "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+     "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+    }
+   }
+  },
+  "seam_records": {},
+  "search_scope": "draft unit order; stops at the first chain neither eliminated nor certified (exact winner status while C_full is unresolved); later chains not evaluated",
+  "transfer_log": [
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_first,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_first,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_first,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_last,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_last,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_last,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_first,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_first,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_first,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_last,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_last,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_last,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,all,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_first,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_first,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_first,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_last,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_last,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,-1|REG:tip_last,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_first,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_first,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_first,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_last,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_last,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,-1|REG:tip_last,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     -1,
+     14
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_first,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o-1,0|REG:tip_last,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 15 (walk ind": 16,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 30 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 33 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 1 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 29 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 45 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 48 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 76 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 92 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 31 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 3 pos 78 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 2 (walk index": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 49 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 13 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 60 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 2 pos 49 (walk inde": 24,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 256,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     -1,
+     14,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_first,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E1_exact_information_loss_dpi",
+    "cid": "e11|o0,0|REG:tip_last,all,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "identity_certificate": {
+     "classification": "information_loss",
+     "status": "fail_R4"
+    },
+    "rid": "*"
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,all,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "domain": {
+     "D0": 768,
+     "D0_formula": "4 directions x 6 cases x 8 BR_E (sync/seq x CW/CCW x first/last) x 2 r_mid x 2 RECOLOUR = 768",
+     "D1_per_variant": {
+      "seq,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "seq,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CCW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,first": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      },
+      "sync,CW,last": {
+       "construction_invalid": 72,
+       "occupancy_rejected": 24
+      }
+     },
+     "D1_valid": 0,
+     "D2_distinct": 0,
+     "D2_p1_pass": null,
+     "dedup_of": {},
+     "n_p1_failed": 0,
+     "p1_failed": [],
+     "p1_filter": "deferred_per_candidate",
+     "rejections": {
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 1 (walk inde": 32,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 45 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 48 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 0 pos 92 (walk ind": 24,
+      "construction_invalid:BR_E: run rule: odd=first cut 1 pos 14 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 61 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=first cut 2 pos 80 (walk ind": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 34 (walk inde": 16,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 45 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 0 pos 92 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 17 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 45 (walk inde": 8,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 64 (walk inde": 24,
+      "construction_invalid:BR_E: run rule: odd=last cut 1 pos 93 (walk inde": 8,
+      "construction_invalid:GROW_E lost a logical": 96,
+      "construction_invalid:no delta pair keeps the run rule and k = 1": 224,
+      "occupancy_rejected:workspace intersects the fixed neighbour / gap /": 192
+     }
+    },
+    "eliminated": true,
+    "reason": "no constructible normalisation of the actual target",
+    "rid": null,
+    "target": [
+     0,
+     15,
+     0,
+     15
+    ]
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_first,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 9000}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1200}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 9000}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1200}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 9000}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1200}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 9000}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1200}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 9000}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,-1|REG:tip_last,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1200}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_first,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 3315}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 442}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 3315}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 442}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 3315}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 442}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 3315}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 442}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 3315}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o-1,0|REG:tip_last,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 442}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2955}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_first,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 394}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8070}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1076}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8070}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1076}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8070}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1076}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8070}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1076}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8070}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,-1|REG:tip_last,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1076}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 2910}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_first,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 388}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,XX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8895}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,XX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1186}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,XZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8895}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,XZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1186}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,ZX|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8895}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,ZX|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1186}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,ZZ|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8895}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,ZZ|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1186}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,nbnb|r15",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 8895}",
+    "rid": null
+   },
+   {
+    "basis": "E0_construction_invalid",
+    "cid": "e11|o0,0|REG:tip_last,1,nbnb|r2",
+    "corner": 3,
+    "dimension": "16x16",
+    "eliminated": true,
+    "reason": "R14 occupancy: {'non_unit_edge': 1186}",
+    "rid": null
+   }
+  ],
+  "win": {
+   "adopted_chain": null,
+   "basis_counts": {
+    "E0_construction_invalid": 104,
+    "E1_exact_information_loss_dpi": 56
+   },
+   "chains": [],
+   "chains_evaluated": 0,
+   "eliminations": [
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_first,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,all,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_first,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_first,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_last,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,all,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_last,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_last,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_first,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,all,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_first,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_first,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_last,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,all,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_last,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_last,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,XZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,XZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,XZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,XX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,XZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,ZX|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,ZZ|r2",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,all,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_first,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,all,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_first,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_first,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_last,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,all,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_last,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,-1|REG:tip_last,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_first,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,all,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_first,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_first,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_last,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,all,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_last,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,-1|REG:tip_last,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,XZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_first,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,XZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o-1,0|REG:tip_last,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,XZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_first,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,XX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,XZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,ZX|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E1_exact_information_loss_dpi",
+     "cid": "e11|o0,0|REG:tip_last,all,ZZ|r15",
+     "rid": "*"
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,all,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_first,1,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,-1|REG:tip_last,1,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_first,1,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o-1,0|REG:tip_last,1,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_first,1,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,-1|REG:tip_last,1,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_first,1,nbnb|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,XX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,XX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,XZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,XZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,ZX|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,ZX|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,ZZ|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,ZZ|r2",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,nbnb|r15",
+     "rid": null
+    },
+    {
+     "basis": "E0_construction_invalid",
+     "cid": "e11|o0,0|REG:tip_last,1,nbnb|r2",
+     "rid": null
+    }
+   ],
+   "first_unresolved": null,
+   "n_rows": 160,
+   "reason": "every chain eliminated by E0-E3 on its actual target",
+   "row_status_counts": {
+    "construction_invalid": 80,
+    "failed": 80
+   },
+   "status": "failed"
+  }
+ },
+ "payload_sha256": "586d9175ef9f3372b2e72033fe79c1dc6c30a784fd10d89e268fb6ad36054ad0",
+ "source_fingerprint": "5249a6282778b76c1c99941251251de498d654987bfd895a6a314f5b7ff4b038"
+}

@@ -1,0 +1,75 @@
+{
+  "jobs": [
+    {
+      "job": 1,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "corner"
+    },
+    {
+      "job": 106,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        10.0,
+        -2.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 116,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        10.0,
+        8.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "edge"
+    },
+    {
+      "job": 339,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        18.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    }
+  ],
+  "source_sha256": {
+    "code/docs/ic_corner_inclusive_20261126/d5_D23/inventory.json": "f6486d71aae9a68d472c58d5d9ef2e1e6f231ab426bc024de4ea2aca1de6a373",
+    "code/docs/ic_corner_inclusive_20261126/d5_D23/packing.json": "c9dcdbffecc2f58d0aff92640151520a50146e31a968e7b889b892f960ce0c67",
+    "code/docs/ic_corner_inclusive_20261126/d3_D23/inventory.json": "a13dcdb03b9d23ea07eabf075417c5d65d4e5b2b404c1ea81126c5d27827d3e1"
+  },
+  "layout_sha256": "71ac561f010ef7e327c7dee027cbdcfe3803c137355758f19361a4858b1128f0",
+  "counts": {
+    "N": 10,
+    "corner": 4,
+    "edge": 4,
+    "interior": 2
+  },
+  "edge_family": [
+    false,
+    1,
+    1.0
+  ],
+  "edge_pitch": null,
+  "end_gaps": [
+    3.5,
+    3.5
+  ],
+  "full_IC_only_reference_counts": 16
+}

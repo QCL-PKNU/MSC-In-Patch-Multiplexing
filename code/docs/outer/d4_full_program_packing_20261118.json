@@ -1,0 +1,185 @@
+{
+  "scope": "complete individual d3 k0 programs packed together; not common-layout or whole-production acceptance",
+  "check": "20261118-214504-410951",
+  "result": "7 passed in1548.58s",
+  "full_goal_complete": false,
+  "production_acceptance": false,
+  "report": {
+    "scope": "complete individual d3 programs: internal preparation, all four neighbour memories, merge/post and H2 when present; k=0 schedules",
+    "mode": "all_noisy",
+    "source_programs": {
+      "d3c0W": {
+        "program_digest": "eba1c8cfcd012e69e7c21a00a0e57c2afb123560072b05fa0904008ae01d63b9",
+        "prior_complete_program_check": "20261118-140628-438358",
+        "layout": {
+          "N": "g1o0kA",
+          "S": "g1o0kA",
+          "E": "g1o0kA",
+          "W": "g3o0kB"
+        },
+        "geometry_audit_sha256": "b883f45567e223d4f90fdea7177771659da9bd2bc485e9ca1d960c2c57d3ff3e",
+        "frame_sha256": "ca70cfea6e69731d8f55122394b4f198674588b912c6a52b4f4fca5ffb34fc9c"
+      },
+      "d3c1N": {
+        "program_digest": "13d269e70c1d7e18923ced8a147f8169d2c2dfab1b2c9703c5cb221ec01fb887",
+        "prior_complete_program_check": "20261118-182702-448379",
+        "layout": {
+          "N": "g3o0kA",
+          "S": "g1o0kA",
+          "E": "g1o0kA",
+          "W": "g1o0kA"
+        },
+        "geometry_audit_sha256": "c5172bf824bd8181732ea970b1c824cc248d2069ca306d058c59db8230859d78",
+        "frame_sha256": "4039760f621125cf160e020cbcf12dd8600a57183ecd7240c9f1f3095f3cf580"
+      },
+      "d3c2N": {
+        "program_digest": "6547082a95d413eb88157897ba880e44ee89db687da77c5c2280a2ee99f4e597",
+        "prior_complete_program_check": "20261118-204204-757439",
+        "layout": {
+          "N": "g3o0kB",
+          "S": "g1o0kA",
+          "E": "g1o0kA",
+          "W": "g1o0kA"
+        },
+        "geometry_audit_sha256": "126d507fe08e86ecfd818ba391d370b36c01420d8f4de41e895d3785aa94d66d",
+        "frame_sha256": "103bd39c3ef8104f07a934ca2e644b1b1c2480a8f674976a48d54bb246cc2ca5"
+      },
+      "d3c3S": {
+        "program_digest": "3c437c881459b94b38ae90209d57b2bc27d4515e656c77acf78c9c6c300cb662",
+        "prior_complete_program_check": "20261118-204206-416004",
+        "layout": {
+          "N": "g1o0kA",
+          "S": "g3o0kA",
+          "E": "g1o0kA",
+          "W": "g1o0kA"
+        },
+        "geometry_audit_sha256": "9f8fb69fae3a1cbb491a6198c37e3fe3003262d4b10ab87fdc19f23012b39338",
+        "frame_sha256": "e732e842d616e3a42df53af600ec527d2fd60472cb52b61eb70fcdca3845fad9"
+      }
+    },
+    "lattice": {
+      "pitch": [
+        52,
+        52
+      ],
+      "area": 2704,
+      "candidates_checked": 2704,
+      "family": "positive integer rectangular lattices",
+      "coverage": "all nonzero lattice translations",
+      "minimality": "exhaustive_in_declared_family"
+    },
+    "placements": {
+      "d3c0W": {
+        "translation": [
+          0,
+          0
+        ],
+        "start_tick": 0
+      },
+      "d3c1N": {
+        "translation": [
+          52,
+          0
+        ],
+        "start_tick": 3
+      },
+      "d3c2N": {
+        "translation": [
+          0,
+          52
+        ],
+        "start_tick": 7
+      },
+      "d3c3S": {
+        "translation": [
+          52,
+          52
+        ],
+        "start_tick": 10
+      }
+    },
+    "projection": {
+      "exact_atom_projection": true,
+      "atoms": {
+        "d3c0W": 19399958,
+        "d3c1N": 19967138,
+        "d3c2N": 20465819,
+        "d3c3S": 19849661
+      },
+      "records": 11767951,
+      "detectors": 11727820,
+      "physical_acceptance": false
+    },
+    "frame_projection": {
+      "exact_output_frame_pullback": true,
+      "corrections": 12
+    },
+    "packed_digest": "ed8d533a0b68c0c2cdc158743cffdb8243527be3693163aeb264a7e00449ef68",
+    "n_qubits": 9480,
+    "n_records": 11767951,
+    "n_layers": 26832,
+    "activation_K": 155307542,
+    "tail_K": {
+      "d3c0W": 2053200,
+      "d3c1N": 962255,
+      "d3c2N": 0,
+      "d3c3S": 1173690
+    },
+    "activation_label": "uncertified_configuration",
+    "collision_negative_rejected": true,
+    "cross_unit_gate_negative_rejected": true,
+    "production_acceptance": false,
+    "common_layout_accepted": false,
+    "full_goal_complete": false,
+    "remaining": "common layout/d5/all32 cases/retry-policy/noise-policy/final production acceptance"
+  },
+  "evidence": {
+    "full_actual_packing.json": {
+      "path": ".collab/checks/20261118-214504-410951/pytest-outer-diagnostic/full_actual_packing.json",
+      "sha256": "4acd239d501017b9520913e2acc3f5fe77abc70c0be29a8a24cc9630a67fdbf2"
+    },
+    "full_packed_program.stim": {
+      "path": ".collab/checks/20261118-214504-410951/pytest-outer-diagnostic/full_packed_program.stim",
+      "sha256": "ed8d533a0b68c0c2cdc158743cffdb8243527be3693163aeb264a7e00449ef68"
+    },
+    "full_packed_output_frames.json": {
+      "path": ".collab/checks/20261118-214504-410951/pytest-outer-diagnostic/full_packed_output_frames.json",
+      "sha256": "bf3868eb9b5dfa6d84687b6c5c87e199e6b34e388e1795470d29c7bceaad272a"
+    }
+  },
+  "source_noisy_programs": {
+    "d3c0W": {
+      "source_check": "20261118-212400-350370",
+      "noisy_program_digest": "504d4e7a1c3369f40b2c392da827fa98a9940ea66be61e11c7d11d680d7608b9",
+      "noiseless_program_digest": "eba1c8cfcd012e69e7c21a00a0e57c2afb123560072b05fa0904008ae01d63b9",
+      "noise_scope": "unchanged frozen internal IC/Escape channels; native suffix as assembled; no adopted full noise-policy claim",
+      "geometry_note": "initial extraction map is superseded by hash-bound final body-audit map in report"
+    },
+    "d3c1N": {
+      "source_check": "20261118-212400-350370",
+      "noisy_program_digest": "8891527d6838153e32d79f952c2a5792e682d04a69cc5163c7bdcb31507231e9",
+      "noiseless_program_digest": "13d269e70c1d7e18923ced8a147f8169d2c2dfab1b2c9703c5cb221ec01fb887",
+      "noise_scope": "unchanged frozen internal IC/Escape channels; native suffix as assembled; no adopted full noise-policy claim",
+      "geometry_note": "initial extraction map is superseded by hash-bound final body-audit map in report"
+    },
+    "d3c3S": {
+      "source_check": "20261118-212401-664355",
+      "noisy_program_digest": "c9b4d0644a51c0ec4338509896e0102e7535eb446626fc770e769688ecf6ef5e",
+      "noiseless_program_digest": "3c437c881459b94b38ae90209d57b2bc27d4515e656c77acf78c9c6c300cb662",
+      "noise_scope": "unchanged frozen internal IC/Escape channels; native suffix as assembled; no adopted full noise-policy claim",
+      "geometry_note": "initial extraction map is superseded by hash-bound final body-audit map in report"
+    },
+    "d3c2N": {
+      "source_check": "20261118-212401-664355",
+      "noisy_program_digest": "a95dc06aa8367baf8b67c5e906bbcc55c1803e4072d7cd366ca2e119b87ad88d",
+      "noiseless_program_digest": "6547082a95d413eb88157897ba880e44ee89db687da77c5c2280a2ee99f4e597",
+      "noise_scope": "unchanged frozen internal IC/Escape channels; native suffix as assembled; no adopted full noise-policy claim",
+      "geometry_note": "initial extraction map is superseded by hash-bound final body-audit map in report"
+    }
+  },
+  "implementation": {
+    "_four_packing.py": "afed981480c38fcd7d4a5744273c031c6a30261406b7a3af94a77298fc273a35",
+    "_four_packing_projection.py": "4bdab529ae92389dae2e71341a86bbaca4b7ec3912a67d14f423fa649f2418f8",
+    "_four_d4_full_packing_test.py": "9059b9ab1873d85832933497619759851ff929dfb9eb2b3000bd3b3c608ba510"
+  }
+}

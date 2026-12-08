@@ -1,0 +1,557 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {
+  "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"E\"}": "538b364217d4409ab31653aa4858b280b29b9e3e7996fbd30939067d38d50b15",
+  "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"N\"}": "f897180184acbd7e45eece5da43dd48657b72112b4c46d513ea82edd76387c4d",
+  "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"S\"}": "19d98bdc0e1448e09123843d0642869c98d1e4732d1156e46f3e63b44f6eaa1a",
+  "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"W\"}": "c80b9e6c74d0afbc12db5be42abc0d64275044654a5e9f7a4507cac4e8752186",
+  "four_patch:{\"c\": 0, \"d\": 3}": "0177d44088fd659aa259a59a16d15f36e9926b40b3c69ba5ebd138424038385b",
+  "four_patch:{\"d\": 3, \"footprint\": \"common\"}": "9f80af744f9f03f2f25664faea1013716b96fd82f7534c96d2a3e8447c428041"
+ },
+ "key": {
+  "c": 0,
+  "cand": "g1o0kA",
+  "d": 3,
+  "side": "N"
+ },
+ "kind": "four_interface_eval",
+ "kind_fp": "a2eaf5699a8d788f54fde2e63961a838e146cbfe9f1d605a0a2fac6a43be30ce",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "band": [
+   "A",
+   "A"
+  ],
+  "beta_N": "X",
+  "beta_P": "X",
+  "c": 0,
+  "cand": "g1o0kA",
+  "ctx": {
+   "layout": {
+    "E": "g1o0kA",
+    "N": "g1o0kA",
+    "S": "g1o0kA",
+    "W": "g1o0kA"
+   },
+   "rule": "ctx[s] = cand; other sides: first valid (2) candidate in declared order, jointly disjoint and outside R_d",
+   "status": "ok"
+  },
+  "ctx_digest": "4d9e109af0c666dc21b435a0c6fbc8ce293d2cd9ce67f7d6158caf066840bdc8",
+  "ctx_inputs": {
+   "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"E\"}": "538b364217d4409ab31653aa4858b280b29b9e3e7996fbd30939067d38d50b15",
+   "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"N\"}": "f897180184acbd7e45eece5da43dd48657b72112b4c46d513ea82edd76387c4d",
+   "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"S\"}": "19d98bdc0e1448e09123843d0642869c98d1e4732d1156e46f3e63b44f6eaa1a",
+   "four_layout_candidate:{\"cand\": \"g1o0kA\", \"d\": 3, \"side\": \"W\"}": "c80b9e6c74d0afbc12db5be42abc0d64275044654a5e9f7a4507cac4e8752186",
+   "four_patch:{\"c\": 0, \"d\": 3}": "0177d44088fd659aa259a59a16d15f36e9926b40b3c69ba5ebd138424038385b",
+   "four_patch:{\"d\": 3, \"footprint\": \"common\"}": "9f80af744f9f03f2f25664faea1013716b96fd82f7534c96d2a3e8447c428041",
+   "four_reservation:{\"d\": 3}": "caf16a0428c92489051370ef577f4907419f2076f37c1b27ecbb93d2d1577306"
+  },
+  "d": 3,
+  "d1": true,
+  "g_c_commute": true,
+  "gap": 1,
+  "grafted": false,
+  "instrument": {
+   "certificate": {
+    "O1_strip_records": [],
+    "declared_instrument": "<Z_RP Z_P, Z_RN Z_N, X_RP X_RN X_P X_N, (-1)^m Z_RP Z_RN>, S(R_P R_N) = 1 bit",
+    "forbidden": {
+     "X_RN_XN": false,
+     "X_RP_XP": false,
+     "X_RP_X_RN": false,
+     "Z_RN": false,
+     "Z_RP": false
+    },
+    "m_in_group_at_first_merge_round": true,
+    "memberships": {
+     "X_RP_X_RN_XP_XN": true,
+     "Z_RN_ZN": true,
+     "Z_RP_ZP": true,
+     "Z_RP_Z_RN": true
+    },
+    "ok": true,
+    "reference_pair_entropy_bits": 1,
+    "split_correction_observable": "O3_XRP_XRN_XP_XN",
+    "split_correction_records_from_strip_MX": [
+     7442
+    ],
+    "split_correction_strip_sites": [
+     [
+      14,
+      15
+     ]
+    ]
+   },
+   "exact_observables": {
+    "ok": true,
+    "rows": {
+     "O1_ZRP_ZP": {
+      "cross_check_agrees": true,
+      "exact": "holds"
+     },
+     "O2_ZRN_ZN": {
+      "cross_check_agrees": true,
+      "exact": "holds"
+     },
+     "O3_XRP_XRN_XP_XN": {
+      "cross_check_agrees": true,
+      "exact": "holds"
+     },
+     "O4_ZRP_ZRN": {
+      "cross_check_agrees": true,
+      "exact": "holds"
+     }
+    }
+   },
+   "independent_group": {
+    "mixed": [],
+    "ok": true,
+    "problems": [],
+    "rank": 4,
+    "rows": [
+     {
+      "css": true,
+      "label": "Z_RP_ZP",
+      "ok": true,
+      "opposite_fails": true,
+      "pauli": "+______________Z______________________________Z_______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z_________________Z",
+      "records": [
+       452
+      ],
+      "sign": 0,
+      "status": "holds"
+     },
+     {
+      "css": true,
+      "label": "Z_RN_ZN",
+      "ok": true,
+      "opposite_fails": true,
+      "pauli": "+________________Z______________________________Z_______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________________________Z______________Z_",
+      "records": [
+       225
+      ],
+      "sign": 0,
+      "status": "holds"
+     },
+     {
+      "css": true,
+      "label": "X_RP_X_RN_XP_XN",
+      "ok": true,
+      "opposite_fails": true,
+      "pauli": "+________________XXXXXXXXXXXXXXX____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________XXXXXXXXXXXXXXX________________XX",
+      "records": [
+       112,
+       128,
+       144,
+       160,
+       176,
+       192,
+       208,
+       224,
+       451,
+       7442,
+       8125,
+       8157,
+       8189,
+       8221,
+       8253,
+       8285,
+       8317
+      ],
+      "sign": 0,
+      "status": "holds"
+     },
+     {
+      "css": true,
+      "label": "Z_RP_Z_RN",
+      "ok": true,
+      "opposite_fails": true,
+      "pauli": "+__________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________ZZ",
+      "records": [
+       225,
+       452,
+       6977,
+       6978,
+       7000,
+       7016,
+       7031,
+       7046,
+       7061,
+       7076,
+       7091,
+       7106,
+       7121,
+       7136,
+       7151,
+       7166,
+       7181,
+       7196
+      ],
+      "sign": 0,
+      "status": "holds"
+     }
+    ]
+   },
+   "m_formula": {
+    "difference_in_detector_span": true,
+    "independent_records": [
+     467,
+     468,
+     490,
+     506,
+     521,
+     536,
+     551,
+     566,
+     581,
+     596,
+     611,
+     626,
+     641,
+     656,
+     671,
+     686
+    ],
+    "ok": true,
+    "tracker_records": [
+     467,
+     468,
+     490,
+     506,
+     521,
+     536,
+     551,
+     566,
+     581,
+     596,
+     611,
+     626,
+     641,
+     656,
+     671,
+     686
+    ]
+   },
+   "n_detectors": 8306,
+   "n_records": 8794,
+   "ok": true,
+   "split_gf2": {
+    "consistent": true,
+    "empty_set_solves": false,
+    "given_sites": [
+     [
+      14,
+      15
+     ]
+    ],
+    "given_sites_in_strip": true,
+    "given_sites_solve": true,
+    "n_equations": 241,
+    "n_strip": 15,
+    "rule": "H_Z(lx + S) in span{H_Z t: t X tile of P or N}"
+   },
+   "strip": 15,
+   "window": {
+    "0": {
+     "L": 15,
+     "U": 15,
+     "method": "graphlike_exact",
+     "passes": true,
+     "status": "exact",
+     "value": 15
+    },
+    "1": {
+     "L": 15,
+     "U": 15,
+     "method": "graphlike_exact",
+     "passes": true,
+     "status": "exact",
+     "value": 15
+    },
+    "2": {
+     "L": 15,
+     "U": 15,
+     "method": "graphlike_exact",
+     "passes": true,
+     "status": "exact",
+     "value": 15
+    },
+    "3": {
+     "L": 15,
+     "U": 15,
+     "method": "graphlike_exact",
+     "passes": true,
+     "status": "exact",
+     "value": 15
+    }
+   },
+   "window_all_pass": true
+  },
+  "k": 1,
+  "layout": {
+   "R_d": [
+    -1,
+    14.5,
+    -1,
+    15
+   ],
+   "cand": "g1o0kA",
+   "n_digest": "cf4a49a9235b6c141ca07502d37a1a3bf341a8c0ba90a86219a61099565556ca"
+  },
+  "map": "direct",
+  "merge_certificate": {
+   "ok": true,
+   "problems": []
+  },
+  "n_colouring": null,
+  "offset": null,
+  "oriented_equals_direct": true,
+  "p1": {
+   "X": {
+    "method": "graphlike_bfs_shortest_odd_cycle",
+    "status": "exact",
+    "value": 31
+   },
+   "Z": {
+    "method": "graphlike_bfs_shortest_odd_cycle",
+    "status": "exact",
+    "value": 15
+   }
+  },
+  "p1_ok": true,
+  "pi": [
+   "Z_P Z_N"
+  ],
+  "pi_mixed": false,
+  "pi_work": [
+   "Z_PZ_N"
+  ],
+  "realisation": {
+   "closure_extensions": [],
+   "digest": "31ecde0625a44fc6922620664e08554ba5aa8e563127c11696c25ea2dd47292d",
+   "layer_conflicts": 0,
+   "n_bad_edges": 0,
+   "n_kept_production_flows": 437,
+   "n_primitives": 247,
+   "ok": true,
+   "path": "greedy",
+   "problems": [],
+   "search": null,
+   "search_status": "accepted"
+  },
+  "seam_centres": [
+   [
+    -0.5,
+    15.5
+   ],
+   [
+    0.5,
+    14.5
+   ],
+   [
+    0.5,
+    15.5
+   ],
+   [
+    1.5,
+    14.5
+   ],
+   [
+    1.5,
+    15.5
+   ],
+   [
+    2.5,
+    14.5
+   ],
+   [
+    2.5,
+    15.5
+   ],
+   [
+    3.5,
+    14.5
+   ],
+   [
+    3.5,
+    15.5
+   ],
+   [
+    4.5,
+    14.5
+   ],
+   [
+    4.5,
+    15.5
+   ],
+   [
+    5.5,
+    14.5
+   ],
+   [
+    5.5,
+    15.5
+   ],
+   [
+    6.5,
+    14.5
+   ],
+   [
+    6.5,
+    15.5
+   ],
+   [
+    7.5,
+    14.5
+   ],
+   [
+    7.5,
+    15.5
+   ],
+   [
+    8.5,
+    14.5
+   ],
+   [
+    8.5,
+    15.5
+   ],
+   [
+    9.5,
+    14.5
+   ],
+   [
+    9.5,
+    15.5
+   ],
+   [
+    10.5,
+    14.5
+   ],
+   [
+    10.5,
+    15.5
+   ],
+   [
+    11.5,
+    14.5
+   ],
+   [
+    11.5,
+    15.5
+   ],
+   [
+    12.5,
+    14.5
+   ],
+   [
+    12.5,
+    15.5
+   ],
+   [
+    13.5,
+    14.5
+   ],
+   [
+    13.5,
+    15.5
+   ],
+   [
+    14.5,
+    14.5
+   ]
+  ],
+  "seam_workspace_in_reservation": true,
+  "side": "N",
+  "span": "overlap",
+  "split": {
+   "n_extra": 0,
+   "n_missing": 0,
+   "p_extra": 0,
+   "p_missing": 0,
+   "restored": true,
+   "stray_tiles": 0
+  },
+  "status": "evaluated",
+  "strip_sites": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ],
+   [
+    2,
+    15
+   ],
+   [
+    3,
+    15
+   ],
+   [
+    4,
+    15
+   ],
+   [
+    5,
+    15
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    7,
+    15
+   ],
+   [
+    8,
+    15
+   ],
+   [
+    9,
+    15
+   ],
+   [
+    10,
+    15
+   ],
+   [
+    11,
+    15
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    13,
+    15
+   ],
+   [
+    14,
+    15
+   ]
+  ],
+  "theta": {
+   "E": 0,
+   "N": 0,
+   "S": 0,
+   "W": 0
+  },
+  "theta_g": 0
+ },
+ "payload_sha256": "343d3fda5023e6bf94918768baa90a835d60bc8dae2a21b2596c6a53306bc877",
+ "snapshot_id": "704da102f953358ee498a862c6b8327196854b89293e543254e1d4c86689852c",
+ "workers": []
+}

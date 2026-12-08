@@ -1,0 +1,31 @@
+d,D,variant,N,corner,edge,interior,audited_sites,sites_requiring_escape,upper,optimal,lattice,central_exception
+3,15,current,20,4,7,9,20,0,,,,
+3,15,audited_C4,20,4,8,8,20,0,20,True,,
+3,15,geometry_C4,28,4,16,8,4,24,28,True,,
+3,15,periodic_geometry,21,4,8,9,12,9,,,"{'a': 5, 'b': 4, 'shear': 3, 'phase': [1, 0]}",535
+3,15,aligned_grid,23,4,6,13,4,19,,,"{'a': 8, 'b': 2, 'shear': 4, 'phase': [7, 1]}",
+3,19,current,28,4,12,12,28,0,,,,
+3,19,audited_C4,28,4,8,16,28,0,28,True,,
+3,19,geometry_C4,48,4,20,24,4,44,48,True,,
+3,19,periodic_geometry,33,4,12,17,4,29,,,"{'a': 5, 'b': 4, 'shear': 2, 'phase': [3, 3]}",875
+3,19,aligned_grid,37,4,8,25,10,27,,,"{'a': 8, 'b': 2, 'shear': 4, 'phase': [0, 0]}",
+3,23,current,36,4,16,16,36,0,,,,
+3,23,audited_C4,36,4,16,16,36,0,36,True,,
+3,23,geometry_C4,68,4,24,40,4,64,68,True,,
+3,23,periodic_geometry,45,4,8,33,20,25,,,"{'a': 5, 'b': 4, 'shear': 2, 'phase': [1, 2]}",1311
+3,23,aligned_grid,56,4,8,44,4,52,,,"{'a': 8, 'b': 2, 'shear': 4, 'phase': [6, 1]}",
+5,15,current,5,4,0,1,5,0,,,,
+5,15,audited_C4,4,4,0,0,4,0,4,True,,
+5,15,geometry_C4,8,4,4,0,4,4,8,True,,
+5,15,periodic_geometry,5,4,0,1,4,1,,,,365
+5,15,aligned_grid,7,4,0,3,4,3,,,"{'a': 12, 'b': 5, 'shear': 6, 'phase': [3, 2]}",
+5,19,current,9,4,2,3,9,0,,,,
+5,19,audited_C4,8,4,0,4,8,0,8,True,,
+5,19,geometry_C4,12,4,0,8,4,8,12,True,,
+5,19,periodic_geometry,12,4,4,4,8,4,,,"{'a': 9, 'b': 7, 'shear': 7, 'phase': [6, 5]}",
+5,19,aligned_grid,11,4,1,6,4,7,,,"{'a': 12, 'b': 5, 'shear': 6, 'phase': [1, 1]}",
+5,23,current,14,4,3,7,14,0,,,,
+5,23,audited_C4,12,4,4,4,12,0,12,True,,
+5,23,geometry_C4,20,4,8,8,4,16,20,True,,
+5,23,periodic_geometry,16,4,8,4,12,4,,,"{'a': 11, 'b': 6, 'shear': 6, 'phase': [1, 0]}",
+5,23,aligned_grid,15,4,2,9,6,9,,,"{'a': 12, 'b': 5, 'shear': 6, 'phase': [6, 3]}",

@@ -1,0 +1,28 @@
+{
+  "reason": "Restart with independently checked tensor-factor exact backward decisions; global two-sign cross-check and complete snapshot unchanged. Avoid repeating every valid relation in a one-sign negative control.",
+  "previous_test_sha256": "c8083e1bb1a65d7e6b3fd614525ef38dbafd4f7d44fdb66102d1431c6ca04fa7",
+  "superseded_incomplete_checks": [
+    "20261119-013148-909602",
+    "20261119-013152-550602",
+    "20261119-013354-088067",
+    "20261119-013358-528198"
+  ],
+  "already_emitted_certificates": [
+    {
+      "path": ".collab/checks/20261119-013148-909602/pytest-outer-diagnostic/d3c0W_retry2_prefix_certificate.json",
+      "sha256": "d7df33a37e1ba23f9c3eebffd9fc8ecc110bb8f51be0f572a09b24dcece8df79"
+    },
+    {
+      "path": ".collab/checks/20261119-013152-550602/pytest-outer-diagnostic/d3c1N_retry2_prefix_certificate.json",
+      "sha256": "7729132eac5f7e0f779c6522eb49e0056e9870ff87f6e4dd05b15ab3211f124e"
+    },
+    {
+      "path": ".collab/checks/20261119-013354-088067/pytest-outer-diagnostic/d3c2N_retry2_prefix_certificate.json",
+      "sha256": "f445ae6ad2cdb4aadfa5ebd0ddf89b2f353e26dec6fbf5541a6c0b7a1eefed5d"
+    },
+    {
+      "path": ".collab/checks/20261119-013358-528198/pytest-outer-diagnostic/d3c3S_retry2_prefix_certificate.json",
+      "sha256": "0d8e850715f5f8527d6ab97f92b92ebb99f2963fcab9aa7f92f2bd06e628e128"
+    }
+  ]
+}

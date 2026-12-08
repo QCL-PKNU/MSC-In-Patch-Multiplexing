@@ -1,0 +1,107 @@
+{
+  "jobs": [
+    {
+      "job": 1,
+      "d": 5,
+      "D": 15,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "corner"
+    },
+    {
+      "job": 258,
+      "d": 5,
+      "D": 15,
+      "origin_xy": [
+        4.0,
+        2.0
+      ],
+      "reflected_allocation": true,
+      "local_missing_xy": [],
+      "location_class": "edge"
+    }
+  ],
+  "counts": {
+    "N": 8,
+    "corner": 4,
+    "edge": 4,
+    "interior": 0
+  },
+  "layout_sha256": "37644197aa9348414ce3559cd4f2af769a433884171fa87b6f9dbf68f182fe08",
+  "edge_candidates_compared": [
+    {
+      "edge_indices": [
+        952,
+        1342,
+        1654,
+        1738
+      ],
+      "interior_count": 0,
+      "imbalance": 4.0,
+      "family": [
+        true,
+        0,
+        0.5
+      ],
+      "first": 1.5
+    },
+    {
+      "edge_indices": [
+        958,
+        1359,
+        1648,
+        1721
+      ],
+      "interior_count": 0,
+      "imbalance": 2.0,
+      "family": [
+        true,
+        0,
+        0.5
+      ],
+      "first": 2.5
+    },
+    {
+      "edge_indices": [
+        959,
+        1343,
+        1647,
+        1737
+      ],
+      "interior_count": 0,
+      "imbalance": 3.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 2.0
+    },
+    {
+      "edge_indices": [
+        969,
+        1360,
+        1637,
+        1720
+      ],
+      "interior_count": 0,
+      "imbalance": 1.0,
+      "family": [
+        true,
+        0,
+        1.0
+      ],
+      "first": 3.0
+    }
+  ],
+  "source_sha256": {
+    "code/docs/ic_corner_inclusive_20261126/d5_D15/inventory.json": "ca41817e6e654bbb27b3505894db3f79bf756cb4f4ee82c188e6135fb5ba7083",
+    "code/docs/ic_corner_inclusive_20261126/d5_D15/packing.json": "8cf96eea7e02a503698cae1c2eb63d2e9770d96fc54833d68cf2b112cdb82eda",
+    "code/docs/ic_corner_inclusive_20261126/d3_D15/inventory.json": "f7546d576ec0f297a664749ecca266342e3234d32f5a8b2e4db4810a2f8e6015",
+    "code/docs/ic_edge_first_layout_20261207/d5_D15.json": "f12a57a810ed37ca9ac9bf4b3961b507396cf2cd6d1ca037e5fb26ff5b8797d1"
+  }
+}

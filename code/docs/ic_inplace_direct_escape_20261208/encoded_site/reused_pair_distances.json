@@ -1,0 +1,1432 @@
+[
+  {
+    "key": "d3_D15_j0075",
+    "preferred_classical_contraction_basis": "X",
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 14,
+        "exact": true,
+        "witness_xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            2.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            5.0,
+            5.0
+          ],
+          [
+            6.0,
+            6.0
+          ],
+          [
+            9.0,
+            7.0
+          ],
+          [
+            9.0,
+            9.0
+          ],
+          [
+            10.0,
+            10.0
+          ],
+          [
+            11.0,
+            11.0
+          ],
+          [
+            12.0,
+            12.0
+          ],
+          [
+            13.0,
+            13.0
+          ],
+          [
+            14.0,
+            14.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 15,
+        "exact": true,
+        "witness_xy": [
+          [
+            14.0,
+            14.0
+          ],
+          [
+            15.0,
+            13.0
+          ],
+          [
+            16.0,
+            12.0
+          ],
+          [
+            17.0,
+            11.0
+          ],
+          [
+            18.0,
+            10.0
+          ],
+          [
+            19.0,
+            9.0
+          ],
+          [
+            20.0,
+            8.0
+          ],
+          [
+            21.0,
+            7.0
+          ],
+          [
+            22.0,
+            6.0
+          ],
+          [
+            23.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0
+          ],
+          [
+            25.0,
+            3.0
+          ],
+          [
+            26.0,
+            2.0
+          ],
+          [
+            27.0,
+            1.0
+          ],
+          [
+            28.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 228,
+      "rank_X": 115,
+      "rank_Z": 112,
+      "k": 1
+    },
+    "final": {
+      "data": 228,
+      "rank_X": 114,
+      "rank_Z": 113,
+      "k": 1
+    },
+    "classically_removed_sites": 3
+  },
+  {
+    "key": "d3_D15_j0075",
+    "preferred_classical_contraction_basis": "Z",
+    "scientific_task_complete": false,
+    "error": "AssertionError()",
+    "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_inplace_encoded_site_geometry_20261208.py\", line 16, in test_reused_pair_contraction_distances\n    row.update(distances={b:exact_graphlike_target_distance(g.final,b) for b in 'XZ'},\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_encoded_site.py\", line 302, in exact_graphlike_target_distance\n    assert len(qs)==length\n           ^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  {
+    "key": "d3_D15_j0075",
+    "preferred_classical_contraction_basis": null,
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 14,
+        "exact": true,
+        "witness_xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            2.0,
+            2.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            8.0,
+            4.0
+          ],
+          [
+            9.0,
+            7.0
+          ],
+          [
+            9.0,
+            9.0
+          ],
+          [
+            10.0,
+            10.0
+          ],
+          [
+            11.0,
+            11.0
+          ],
+          [
+            12.0,
+            12.0
+          ],
+          [
+            13.0,
+            13.0
+          ],
+          [
+            14.0,
+            14.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 14,
+        "exact": true,
+        "witness_xy": [
+          [
+            7.0,
+            7.0
+          ],
+          [
+            8.0,
+            -8.0
+          ],
+          [
+            8.0,
+            -6.0
+          ],
+          [
+            8.0,
+            -4.0
+          ],
+          [
+            8.0,
+            -2.0
+          ],
+          [
+            8.0,
+            0.0
+          ],
+          [
+            8.0,
+            2.0
+          ],
+          [
+            8.0,
+            4.0
+          ],
+          [
+            9.0,
+            -9.0
+          ],
+          [
+            10.0,
+            -10.0
+          ],
+          [
+            11.0,
+            -11.0
+          ],
+          [
+            12.0,
+            -12.0
+          ],
+          [
+            13.0,
+            -13.0
+          ],
+          [
+            14.0,
+            -14.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 228,
+      "rank_X": 114,
+      "rank_Z": 113,
+      "k": 1
+    },
+    "final": {
+      "data": 228,
+      "rank_X": 113,
+      "rank_Z": 114,
+      "k": 1
+    },
+    "classically_removed_sites": 3
+  },
+  {
+    "key": "d3_D15_j0425",
+    "preferred_classical_contraction_basis": "X",
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 13,
+        "exact": true,
+        "witness_xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            6.0,
+            0.0
+          ],
+          [
+            9.0,
+            -9.0
+          ],
+          [
+            9.0,
+            -7.0
+          ],
+          [
+            9.0,
+            -5.0
+          ],
+          [
+            9.0,
+            -3.0
+          ],
+          [
+            10.0,
+            -10.0
+          ],
+          [
+            11.0,
+            -11.0
+          ],
+          [
+            12.0,
+            -12.0
+          ],
+          [
+            13.0,
+            -13.0
+          ],
+          [
+            14.0,
+            -14.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 15,
+        "exact": true,
+        "witness_xy": [
+          [
+            14.0,
+            -14.0
+          ],
+          [
+            15.0,
+            -13.0
+          ],
+          [
+            16.0,
+            -12.0
+          ],
+          [
+            17.0,
+            -11.0
+          ],
+          [
+            18.0,
+            -10.0
+          ],
+          [
+            19.0,
+            -9.0
+          ],
+          [
+            20.0,
+            -8.0
+          ],
+          [
+            21.0,
+            -7.0
+          ],
+          [
+            22.0,
+            -6.0
+          ],
+          [
+            23.0,
+            -5.0
+          ],
+          [
+            24.0,
+            -4.0
+          ],
+          [
+            25.0,
+            -3.0
+          ],
+          [
+            26.0,
+            -2.0
+          ],
+          [
+            27.0,
+            -1.0
+          ],
+          [
+            28.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 228,
+      "rank_X": 115,
+      "rank_Z": 112,
+      "k": 1
+    },
+    "final": {
+      "data": 228,
+      "rank_X": 114,
+      "rank_Z": 113,
+      "k": 1
+    },
+    "classically_removed_sites": 3
+  },
+  {
+    "key": "d3_D15_j0425",
+    "preferred_classical_contraction_basis": "Z",
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 15,
+        "exact": true,
+        "witness_xy": [
+          [
+            14.0,
+            14.0
+          ],
+          [
+            15.0,
+            13.0
+          ],
+          [
+            16.0,
+            12.0
+          ],
+          [
+            17.0,
+            11.0
+          ],
+          [
+            18.0,
+            10.0
+          ],
+          [
+            19.0,
+            9.0
+          ],
+          [
+            20.0,
+            8.0
+          ],
+          [
+            21.0,
+            7.0
+          ],
+          [
+            22.0,
+            6.0
+          ],
+          [
+            23.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0
+          ],
+          [
+            25.0,
+            3.0
+          ],
+          [
+            26.0,
+            2.0
+          ],
+          [
+            27.0,
+            1.0
+          ],
+          [
+            28.0,
+            0.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 13,
+        "exact": true,
+        "witness_xy": [
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            5.0,
+            -1.0
+          ],
+          [
+            7.0,
+            -1.0
+          ],
+          [
+            12.0,
+            0.0
+          ],
+          [
+            12.0,
+            2.0
+          ],
+          [
+            12.0,
+            4.0
+          ],
+          [
+            12.0,
+            6.0
+          ],
+          [
+            12.0,
+            8.0
+          ],
+          [
+            12.0,
+            10.0
+          ],
+          [
+            12.0,
+            12.0
+          ],
+          [
+            13.0,
+            13.0
+          ],
+          [
+            14.0,
+            14.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 228,
+      "rank_X": 112,
+      "rank_Z": 115,
+      "k": 1
+    },
+    "final": {
+      "data": 228,
+      "rank_X": 111,
+      "rank_Z": 116,
+      "k": 1
+    },
+    "classically_removed_sites": 3
+  },
+  {
+    "key": "d3_D15_j0425",
+    "preferred_classical_contraction_basis": null,
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 14,
+        "exact": true,
+        "witness_xy": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            4.0,
+            2.0
+          ],
+          [
+            6.0,
+            2.0
+          ],
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            -9.0
+          ],
+          [
+            9.0,
+            -7.0
+          ],
+          [
+            9.0,
+            -5.0
+          ],
+          [
+            9.0,
+            -3.0
+          ],
+          [
+            9.0,
+            1.0
+          ],
+          [
+            10.0,
+            -10.0
+          ],
+          [
+            11.0,
+            -11.0
+          ],
+          [
+            12.0,
+            -12.0
+          ],
+          [
+            13.0,
+            -13.0
+          ],
+          [
+            14.0,
+            -14.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 14,
+        "exact": true,
+        "witness_xy": [
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            5.0,
+            -1.0
+          ],
+          [
+            7.0,
+            -1.0
+          ],
+          [
+            8.0,
+            2.0
+          ],
+          [
+            8.0,
+            4.0
+          ],
+          [
+            8.0,
+            6.0
+          ],
+          [
+            8.0,
+            8.0
+          ],
+          [
+            9.0,
+            9.0
+          ],
+          [
+            10.0,
+            10.0
+          ],
+          [
+            11.0,
+            11.0
+          ],
+          [
+            12.0,
+            12.0
+          ],
+          [
+            13.0,
+            13.0
+          ],
+          [
+            14.0,
+            14.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 228,
+      "rank_X": 114,
+      "rank_Z": 113,
+      "k": 1
+    },
+    "final": {
+      "data": 228,
+      "rank_X": 113,
+      "rank_Z": 114,
+      "k": 1
+    },
+    "classically_removed_sites": 3
+  },
+  {
+    "key": "d5_D15_j0280",
+    "preferred_classical_contraction_basis": "X",
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 11,
+        "exact": true,
+        "witness_xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            2.0,
+            -2.0
+          ],
+          [
+            3.0,
+            -3.0
+          ],
+          [
+            4.0,
+            -4.0
+          ],
+          [
+            6.0,
+            -4.0
+          ],
+          [
+            10.0,
+            -6.0
+          ],
+          [
+            13.0,
+            -13.0
+          ],
+          [
+            13.0,
+            -11.0
+          ],
+          [
+            13.0,
+            -9.0
+          ],
+          [
+            14.0,
+            -14.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 15,
+        "exact": true,
+        "witness_xy": [
+          [
+            14.0,
+            -14.0
+          ],
+          [
+            15.0,
+            -13.0
+          ],
+          [
+            16.0,
+            -12.0
+          ],
+          [
+            17.0,
+            -11.0
+          ],
+          [
+            18.0,
+            -10.0
+          ],
+          [
+            19.0,
+            -9.0
+          ],
+          [
+            20.0,
+            -8.0
+          ],
+          [
+            21.0,
+            -7.0
+          ],
+          [
+            22.0,
+            -6.0
+          ],
+          [
+            23.0,
+            -5.0
+          ],
+          [
+            24.0,
+            -4.0
+          ],
+          [
+            25.0,
+            -3.0
+          ],
+          [
+            26.0,
+            -2.0
+          ],
+          [
+            27.0,
+            -1.0
+          ],
+          [
+            28.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 235,
+      "rank_X": 121,
+      "rank_Z": 113,
+      "k": 1
+    },
+    "final": {
+      "data": 235,
+      "rank_X": 118,
+      "rank_Z": 115,
+      "k": 2
+    },
+    "classically_removed_sites": 8
+  },
+  {
+    "key": "d5_D15_j0280",
+    "preferred_classical_contraction_basis": "Z",
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 15,
+        "exact": true,
+        "witness_xy": [
+          [
+            14.0,
+            14.0
+          ],
+          [
+            15.0,
+            13.0
+          ],
+          [
+            16.0,
+            12.0
+          ],
+          [
+            17.0,
+            11.0
+          ],
+          [
+            18.0,
+            10.0
+          ],
+          [
+            19.0,
+            9.0
+          ],
+          [
+            20.0,
+            8.0
+          ],
+          [
+            21.0,
+            7.0
+          ],
+          [
+            22.0,
+            6.0
+          ],
+          [
+            23.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0
+          ],
+          [
+            25.0,
+            3.0
+          ],
+          [
+            26.0,
+            2.0
+          ],
+          [
+            27.0,
+            1.0
+          ],
+          [
+            28.0,
+            0.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 13,
+        "exact": true,
+        "witness_xy": [
+          [
+            5.0,
+            -8.0
+          ],
+          [
+            8.0,
+            -2.0
+          ],
+          [
+            8.0,
+            0.0
+          ],
+          [
+            8.0,
+            2.0
+          ],
+          [
+            8.0,
+            4.0
+          ],
+          [
+            8.0,
+            6.0
+          ],
+          [
+            8.0,
+            8.0
+          ],
+          [
+            9.0,
+            9.0
+          ],
+          [
+            10.0,
+            10.0
+          ],
+          [
+            11.0,
+            11.0
+          ],
+          [
+            12.0,
+            12.0
+          ],
+          [
+            13.0,
+            13.0
+          ],
+          [
+            14.0,
+            14.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 235,
+      "rank_X": 114,
+      "rank_Z": 120,
+      "k": 1
+    },
+    "final": {
+      "data": 235,
+      "rank_X": 111,
+      "rank_Z": 122,
+      "k": 2
+    },
+    "classically_removed_sites": 8
+  },
+  {
+    "key": "d5_D15_j0280",
+    "preferred_classical_contraction_basis": null,
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 13,
+        "exact": true,
+        "witness_xy": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            2.0,
+            -2.0
+          ],
+          [
+            3.0,
+            -3.0
+          ],
+          [
+            4.0,
+            -4.0
+          ],
+          [
+            5.0,
+            -5.0
+          ],
+          [
+            6.0,
+            -6.0
+          ],
+          [
+            9.0,
+            -7.0
+          ],
+          [
+            10.0,
+            -8.0
+          ],
+          [
+            13.0,
+            -13.0
+          ],
+          [
+            13.0,
+            -11.0
+          ],
+          [
+            13.0,
+            -9.0
+          ],
+          [
+            14.0,
+            -14.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 13,
+        "exact": true,
+        "witness_xy": [
+          [
+            5.0,
+            -5.0
+          ],
+          [
+            9.0,
+            -5.0
+          ],
+          [
+            12.0,
+            -4.0
+          ],
+          [
+            12.0,
+            -2.0
+          ],
+          [
+            12.0,
+            0.0
+          ],
+          [
+            12.0,
+            2.0
+          ],
+          [
+            12.0,
+            4.0
+          ],
+          [
+            12.0,
+            6.0
+          ],
+          [
+            12.0,
+            8.0
+          ],
+          [
+            12.0,
+            10.0
+          ],
+          [
+            12.0,
+            12.0
+          ],
+          [
+            13.0,
+            13.0
+          ],
+          [
+            14.0,
+            14.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 235,
+      "rank_X": 118,
+      "rank_Z": 116,
+      "k": 1
+    },
+    "final": {
+      "data": 235,
+      "rank_X": 115,
+      "rank_Z": 118,
+      "k": 2
+    },
+    "classically_removed_sites": 8
+  },
+  {
+    "key": "d5_D15_j0119",
+    "preferred_classical_contraction_basis": "X",
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 12,
+        "exact": true,
+        "witness_xy": [
+          [
+            2.0,
+            -2.0
+          ],
+          [
+            4.0,
+            -2.0
+          ],
+          [
+            6.0,
+            -2.0
+          ],
+          [
+            8.0,
+            -2.0
+          ],
+          [
+            10.0,
+            -2.0
+          ],
+          [
+            11.0,
+            1.0
+          ],
+          [
+            13.0,
+            5.0
+          ],
+          [
+            13.0,
+            7.0
+          ],
+          [
+            13.0,
+            9.0
+          ],
+          [
+            13.0,
+            11.0
+          ],
+          [
+            13.0,
+            13.0
+          ],
+          [
+            14.0,
+            14.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 15,
+        "exact": true,
+        "witness_xy": [
+          [
+            14.0,
+            14.0
+          ],
+          [
+            15.0,
+            13.0
+          ],
+          [
+            16.0,
+            12.0
+          ],
+          [
+            17.0,
+            11.0
+          ],
+          [
+            18.0,
+            10.0
+          ],
+          [
+            19.0,
+            9.0
+          ],
+          [
+            20.0,
+            8.0
+          ],
+          [
+            21.0,
+            7.0
+          ],
+          [
+            22.0,
+            6.0
+          ],
+          [
+            23.0,
+            5.0
+          ],
+          [
+            24.0,
+            4.0
+          ],
+          [
+            25.0,
+            3.0
+          ],
+          [
+            26.0,
+            2.0
+          ],
+          [
+            27.0,
+            1.0
+          ],
+          [
+            28.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 234,
+      "rank_X": 121,
+      "rank_Z": 112,
+      "k": 1
+    },
+    "final": {
+      "data": 234,
+      "rank_X": 118,
+      "rank_Z": 114,
+      "k": 2
+    },
+    "classically_removed_sites": 9
+  },
+  {
+    "key": "d5_D15_j0119",
+    "preferred_classical_contraction_basis": "Z",
+    "scientific_task_complete": false,
+    "distances": {
+      "X": {
+        "distance": 15,
+        "exact": true,
+        "witness_xy": [
+          [
+            14.0,
+            -14.0
+          ],
+          [
+            15.0,
+            -13.0
+          ],
+          [
+            16.0,
+            -12.0
+          ],
+          [
+            17.0,
+            -11.0
+          ],
+          [
+            18.0,
+            -10.0
+          ],
+          [
+            19.0,
+            -9.0
+          ],
+          [
+            20.0,
+            -8.0
+          ],
+          [
+            21.0,
+            -7.0
+          ],
+          [
+            22.0,
+            -6.0
+          ],
+          [
+            23.0,
+            -5.0
+          ],
+          [
+            24.0,
+            -4.0
+          ],
+          [
+            25.0,
+            -3.0
+          ],
+          [
+            26.0,
+            -2.0
+          ],
+          [
+            27.0,
+            -1.0
+          ],
+          [
+            28.0,
+            0.0
+          ]
+        ]
+      },
+      "Z": {
+        "distance": 11,
+        "exact": true,
+        "witness_xy": [
+          [
+            3.0,
+            3.0
+          ],
+          [
+            5.0,
+            3.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            9.0,
+            3.0
+          ],
+          [
+            11.0,
+            3.0
+          ],
+          [
+            15.0,
+            1.0
+          ],
+          [
+            18.0,
+            -10.0
+          ],
+          [
+            18.0,
+            -8.0
+          ],
+          [
+            18.0,
+            -6.0
+          ],
+          [
+            18.0,
+            -4.0
+          ],
+          [
+            18.0,
+            -2.0
+          ]
+        ]
+      }
+    },
+    "grown": {
+      "data": 234,
+      "rank_X": 112,
+      "rank_Z": 121,
+      "k": 1
+    },
+    "final": {
+      "data": 234,
+      "rank_X": 109,
+      "rank_Z": 123,
+      "k": 2
+    },
+    "classically_removed_sites": 9
+  },
+  {
+    "key": "d5_D15_j0119",
+    "preferred_classical_contraction_basis": null,
+    "scientific_task_complete": false,
+    "error": "AssertionError()",
+    "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_inplace_encoded_site_geometry_20261208.py\", line 16, in test_reused_pair_contraction_distances\n    row.update(distances={b:exact_graphlike_target_distance(g.final,b) for b in 'XZ'},\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_inplace_encoded_site.py\", line 302, in exact_graphlike_target_distance\n    assert len(qs)==length\n           ^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+]

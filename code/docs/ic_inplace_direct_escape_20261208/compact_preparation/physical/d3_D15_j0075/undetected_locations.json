@@ -1,0 +1,35 @@
+{
+  "count": 6,
+  "locations": [
+    {
+      "tick": 82,
+      "pauli": "X72[coords 7,3]*X71[coords 7,2]",
+      "detail": "\n        flipped_pauli_product: X72[coords 7,3]*X71[coords 7,2]\n        Circuit location stack trace:\n            (after 82 TICKs)\n            at instruction #817 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 72[coords 7,3] 71[coords 7,2]\n    }\n    "
+    },
+    {
+      "tick": 82,
+      "pauli": "X72[coords 7,3]*Y71[coords 7,2]",
+      "detail": "\n        flipped_pauli_product: X72[coords 7,3]*Y71[coords 7,2]\n        Circuit location stack trace:\n            (after 82 TICKs)\n            at instruction #817 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 72[coords 7,3] 71[coords 7,2]\n    }\n    "
+    },
+    {
+      "tick": 81,
+      "pauli": "X72[coords 7,3]",
+      "detail": "\n        flipped_pauli_product: X72[coords 7,3]\n        Circuit location stack trace:\n            (after 81 TICKs)\n            at instruction #813 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 73[coords 7,4] 72[coords 7,3]\n    }\n    "
+    },
+    {
+      "tick": 81,
+      "pauli": "Z73[coords 7,4]*X72[coords 7,3]",
+      "detail": "\n        flipped_pauli_product: Z73[coords 7,4]*X72[coords 7,3]\n        Circuit location stack trace:\n            (after 81 TICKs)\n            at instruction #813 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 73[coords 7,4] 72[coords 7,3]\n    }\n    "
+    },
+    {
+      "tick": 80,
+      "pauli": "X72[coords 7,3]",
+      "detail": "\n        flipped_pauli_product: X72[coords 7,3]\n        Circuit location stack trace:\n            (after 80 TICKs)\n            at instruction #809 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 72[coords 7,3] 71[coords 7,2]\n    }\n    "
+    },
+    {
+      "tick": 80,
+      "pauli": "Y72[coords 7,3]*Z71[coords 7,2]",
+      "detail": "\n        flipped_pauli_product: Y72[coords 7,3]*Z71[coords 7,2]\n        Circuit location stack trace:\n            (after 80 TICKs)\n            at instruction #809 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 72[coords 7,3] 71[coords 7,2]\n    }\n}"
+    }
+  ]
+}

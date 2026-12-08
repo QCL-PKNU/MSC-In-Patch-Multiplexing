@@ -1,0 +1,161 @@
+{
+  "status": "prefix_verified_not_production_adopted",
+  "scope": "Actual d3c0W D4 production input prefix only; merge/split program and production-window correspondence remain separate",
+  "physical_acceptance": false,
+  "backward_check": "20261118-125619-723043",
+  "snapshot_check": "20261118-130031-828577",
+  "backward": {
+    "scope": "actual production prefix, all declared signed relations; full snapshot checked separately",
+    "inputs": {
+      "actual_prefix.stim": "e97b80229d950550f03f5b978aed58d3c361bc7f0c14336b102cb6e5b21e57a8",
+      "actual_prefix_relations.json": "2ac218b0b1fa4ea810dcc6544603e9b80e73cef64377494ba07d4273d42db7c7"
+    },
+    "physical_acceptance": false,
+    "n_relations": 225,
+    "checked": 225,
+    "failed": [],
+    "batches": [
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      },
+      {
+        "ok": true,
+        "n_relations": 25,
+        "failed": [],
+        "n_failed": 0,
+        "snapshot": null,
+        "snapshot_mismatch": []
+      }
+    ]
+  },
+  "snapshot": {
+    "status": "complete",
+    "paths": {
+      "stim_flow_generators": true,
+      "symbolic": true
+    },
+    "comparison": {
+      "rank_a": 29823,
+      "rank_b": 29823,
+      "pauli_rank_a": 3204,
+      "pauli_rank_b": 3204,
+      "a_not_in_b": 0,
+      "b_not_in_a": 0,
+      "sign_disagreements": 0,
+      "record_only_dim_a": 26619,
+      "record_only_dim_b": 26619,
+      "equal": true,
+      "status": "agree"
+    },
+    "completeness": {
+      "choi_state": true,
+      "record_relations": true
+    },
+    "n": 2281,
+    "n_records": 27632,
+    "deterministic_measurements": 26619,
+    "reason": null,
+    "inputs": {
+      "actual_prefix.stim": "e97b80229d950550f03f5b978aed58d3c361bc7f0c14336b102cb6e5b21e57a8",
+      "actual_prefix_relations.json": "2ac218b0b1fa4ea810dcc6544603e9b80e73cef64377494ba07d4273d42db7c7"
+    },
+    "component_sizes": [
+      462,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      449,
+      449,
+      449,
+      449
+    ],
+    "source_sha256": "0bd40b4ae06a75807042fefdd5fa7077d61823f81111e696c6d4e136a3900847",
+    "physical_acceptance": false,
+    "scope": "actual production prefix complete global two-path flow space and relation membership",
+    "relation_membership": {
+      "checked": 225,
+      "failed": []
+    }
+  }
+}

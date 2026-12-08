@@ -110,6 +110,28 @@
         "code/src",
         "tests"
       ]
+    },
+    {
+      "id": "pytest-outer-diagnostic",
+      "argv": [
+        "{project}/code/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "{targets}"
+      ],
+      "cwd": "code",
+      "timeout": 7200,
+      "isolation": "worktree",
+      "fixed_targets": [
+        "code/src/gen/_chunk/_pauli_map_test.py",
+        "code/src/gen/_chunk/_flow_test.py",
+        "code/src/cultiv/_stats_util_test.py"
+      ],
+      "target_roots": [
+        "code/src",
+        "tests"
+      ]
     }
   ],
   "required_checks": [

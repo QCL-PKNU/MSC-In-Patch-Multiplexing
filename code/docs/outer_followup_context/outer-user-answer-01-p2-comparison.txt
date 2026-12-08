@@ -1,0 +1,16 @@
+Actual user decision, 2026-11-06 KST.
+
+VERBATIM USER:
+권장한 것 부터 작업 재개해보자.
+
+QUESTION AND RECOMMENDED OPTION SHOWN:
+Additional error locations in P2-T may change the meaning of the >=15 certificate. Recommended option: keep the previously approved P2 as the acceptance model; use P2-T as comparison diagnostics first, compare differences and distance impacts before any later adoption decision.
+
+DECISION:
+The user selected that recommended option and instructed resumption. Preserve original P2 acceptance for C_pre/C_full and outputs and its declared endpoint-syndrome assumption. P2-T is a separately labelled diagnostic comparison, not an automatically substituted acceptance model or an additional success gate. Compare fault-location sets, detector/observable maps and resulting distance evidence; retain exact/certified/upper-bound/unresolved distinctions. Adopting P2-T later requires an evidence-backed actual user decision. Do not claim the two models equivalent without proof or silently revert to an invalid production timing approximation under the P2 name.
+
+TECHNICAL CORRECTIONS:
+Address the remaining plan-review-02 findings: F1 exact signed algebraic certification with probabilistic signed has_flow and seed checks labelled as cross-checks (physical Pauli gates distinguished from ignored stochastic instructions); F3 physical fault origin and boundary propagation separately tracked, complete mechanism accounting; F4 full operational prefix instruction/layer equivalence and fault-history correspondence rather than measurement-signature-only B1. These are authorised technical corrections, not new user choices. Preserve all prior requirements and protections.
+
+EXECUTION:
+Continue existing Opus run/worktree with already confirmed claude-opus-5-5/high and gpt-6-astra/high, CLI identities and operating policy. Existing implementation-start authorisation persists for scope-conforming work. Complete independent plan review; once an agreed plan stays inside the existing approved scope plus this actual decision, proceed through the normal resume --implement gate without asking duplicate start approval. Substantive new research choices still require an actual decision. No extra postselection, unsupported-corner exclusion, weakened >=15, neighbour relocation/reset, or omitted decoder mechanisms. Keep all model calls and checks within the collab launcher workflow.

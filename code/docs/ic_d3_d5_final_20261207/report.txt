@@ -1,0 +1,195 @@
+d3·d5 규칙 배치의 IC 및 선택 후 Escape 검증 결과
+
+표시한 모든 자리의 IC와 Escape 연결 검증을 완료했다.
+d3: D15=4+12+5=21, D19=4+16+13=33, D23=4+20+25=49.
+d5: D15=4+4+1=9, D19=4+4+4=12, D23=4+8+5=17. 순서는 코너·변·내부.
+위치 분류는 d5의 확장된 footprint 중심이 아니라 초기 injection seed의 경계 접촉을 기준으로 했다. 원래 네 코너에서 시작하는 d5는 모두 코너로 센다.
+기준: 코너 네 곳 유지, 등간격 변 배치의 최대 개수, 그 안에서 균일 내부 격자의 최대 개수, 이후 여백·방향의 결정적 동률 처리.
+이 수치는 명시적으로 검색한 규칙 배치군의 결과다. 모든 비규칙 배치와 모든 Escape 설계를 포함한 전역 최대 증명은 아니다.
+내부 검색 범위: 여덟 회전·반사 방향, 수평 피치 footprint 폭..폭+4, 수직 피치 1..높이+3, 가능한 행 이동과 위상을 열거했다. d3는 이전 검증 배치를 유지했다.
+
+d5 새 Escape:
+- 기존 direct graft가 검증된 자리는 해당 회로를 유지했다.
+- 추가 자리는 실제로 배양된 d5 상태를 최근접 RZ-CX-MX 회로로 옮긴 후 원본 Gidney graft/ablation에 연결했다. 이동 측정 기록으로 Pauli frame을 추적한다.
+- 이 경로는 원래 IC 자리에서 직접 graft하는 경로와 다르다. 성공 상태를 다시 준비하지 않으며, 상태 이동 전후 signed X/Y/Z 채널을 검증했다.
+- 원본 Gidney Escape suffix의 물리 연산을 그대로 유지하는지 독립 비교했다. 최종 stabilizer 집합과 정적 k=2 구조도 원본 d5와 동일하다.
+- 추가 이동 시간과 잡음 비용이 포함되므로 원본 direct Escape와 동일한 비용이라고 주장하지 않는다. 완전한 회로 거리 5 보존의 증명은 별도 문제이며, 이번 검사는 모든 단일 오류에 대한 검사다.
+- 새 d5 상태 이동은 각 경로에서 31~83개의 병렬 이동 층을 추가한다. 한 층은 RZ, CX, MX의 세 tick이다. 원시 hop 수와 층 수는 experiment_counts에 기록했다.
+
+검증: IC full support 비중첩·chunk flow·실제 병렬 회로, 전체 signed X/Y/Z 채널, 최근접 CX·동시 충돌·하드웨어 포함, 무잡음 256회, 모든 단일 오류 DEM 항.
+전체 병렬 회로의 모든 승자 분기에서 패자 Reset, 실제 승자 상태 유지, 단독 회로와 투영 DEM 확률 일치(1e-12), 교차 IC 오류 항 부재를 확인했다.
+
+새 d5 실험은 각 배치 IC 100만 회와 선택 후 Escape 1만 회다. 두 단계의 샷 수를 혼동하면 안 된다.
+p=1e-4, gap>=20, Clifford/Y proxy, 독립 depolarizing 잡음, 이상적·추가 시간 없는 패자 Reset 조건이다.
+수락률은 gap 기준으로 남은 비율이며 무오류 출력의 확률과 동일하지 않다. 오류 0회 관측도 오류 확률 0의 증명은 아니다.
+
+[
+  {
+    "d": 3,
+    "D": 15,
+    "IC_shots": 1000000,
+    "IC_individual_acceptance": 0.9670992380952381,
+    "shots_with_any_IC_pass": 1000000,
+    "Escape_shots": 10000,
+    "final_accepted": 8671,
+    "final_acceptance": 0.8671,
+    "final_acceptance_wilson95": [
+      0.8603053947310362,
+      0.873612673665213
+    ],
+    "accepted_logical_errors": 1,
+    "accepted_logical_error_wilson95": [
+      2.0358328948608475e-05,
+      0.0006530209885205831
+    ],
+    "hardware_qubits": 513,
+    "IC_active_qubits": 315,
+    "pre_graft_state_transfer_sites": 0,
+    "transfer_hops_range": null,
+    "transfer_parallel_layers_range": null,
+    "rerun_this_turn": false
+  },
+  {
+    "d": 3,
+    "D": 19,
+    "IC_shots": 1000000,
+    "IC_individual_acceptance": 0.9671094242424242,
+    "shots_with_any_IC_pass": 1000000,
+    "Escape_shots": 10000,
+    "final_accepted": 8734,
+    "final_acceptance": 0.8734,
+    "final_acceptance_wilson95": [
+      0.8667389316732191,
+      0.8797742983435594
+    ],
+    "accepted_logical_errors": 0,
+    "accepted_logical_error_wilson95": [
+      2.710505431213761e-20,
+      0.00043963475862980334
+    ],
+    "hardware_qubits": 785,
+    "IC_active_qubits": 495,
+    "pre_graft_state_transfer_sites": 0,
+    "transfer_hops_range": null,
+    "transfer_parallel_layers_range": null,
+    "rerun_this_turn": false
+  },
+  {
+    "d": 3,
+    "D": 23,
+    "IC_shots": 1000000,
+    "IC_individual_acceptance": 0.9670567959183674,
+    "shots_with_any_IC_pass": 1000000,
+    "Escape_shots": 10000,
+    "final_accepted": 8455,
+    "final_acceptance": 0.8455,
+    "final_acceptance_wilson95": [
+      0.8382835998222111,
+      0.8524510573036514
+    ],
+    "accepted_logical_errors": 0,
+    "accepted_logical_error_wilson95": [
+      0.0,
+      0.00045413533749214983
+    ],
+    "hardware_qubits": 1121,
+    "IC_active_qubits": 735,
+    "pre_graft_state_transfer_sites": 0,
+    "transfer_hops_range": null,
+    "transfer_parallel_layers_range": null,
+    "rerun_this_turn": false
+  },
+  {
+    "d": 5,
+    "D": 15,
+    "IC_shots": 1000000,
+    "IC_individual_acceptance": 0.8419107777777778,
+    "shots_with_any_IC_pass": 1000000,
+    "Escape_shots": 10000,
+    "final_accepted": 6818,
+    "final_acceptance": 0.6818,
+    "final_acceptance_wilson95": [
+      0.6726026021246946,
+      0.6908577760677274
+    ],
+    "accepted_logical_errors": 1,
+    "accepted_logical_error_wilson95": [
+      2.5891427686934154e-05,
+      0.0008303962559180657
+    ],
+    "hardware_qubits": 513,
+    "IC_active_qubits": 378,
+    "pre_graft_state_transfer_sites": 5,
+    "transfer_hops_range": [
+      359,
+      419
+    ],
+    "transfer_parallel_layers_range": [
+      33,
+      56
+    ],
+    "rerun_this_turn": true
+  },
+  {
+    "d": 5,
+    "D": 19,
+    "IC_shots": 1000000,
+    "IC_individual_acceptance": 0.8419430833333333,
+    "shots_with_any_IC_pass": 1000000,
+    "Escape_shots": 10000,
+    "final_accepted": 6661,
+    "final_acceptance": 0.6661,
+    "final_acceptance_wilson95": [
+      0.6567944945929663,
+      0.6752779411482949
+    ],
+    "accepted_logical_errors": 0,
+    "accepted_logical_error_wilson95": [
+      0.0,
+      0.0005763766241746206
+    ],
+    "hardware_qubits": 785,
+    "IC_active_qubits": 504,
+    "pre_graft_state_transfer_sites": 7,
+    "transfer_hops_range": [
+      351,
+      559
+    ],
+    "transfer_parallel_layers_range": [
+      31,
+      68
+    ],
+    "rerun_this_turn": true
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "IC_shots": 1000000,
+    "IC_individual_acceptance": 0.8417914117647058,
+    "shots_with_any_IC_pass": 1000000,
+    "Escape_shots": 10000,
+    "final_accepted": 5921,
+    "final_acceptance": 0.5921,
+    "final_acceptance_wilson95": [
+      0.5824342852713517,
+      0.6016949822287697
+    ],
+    "accepted_logical_errors": 0,
+    "accepted_logical_error_wilson95": [
+      0.0,
+      0.0006483648292352359
+    ],
+    "hardware_qubits": 1121,
+    "IC_active_qubits": 714,
+    "pre_graft_state_transfer_sites": 13,
+    "transfer_hops_range": [
+      430,
+      648
+    ],
+    "transfer_parallel_layers_range": [
+      44,
+      83
+    ],
+    "rerun_this_turn": true
+  }
+]

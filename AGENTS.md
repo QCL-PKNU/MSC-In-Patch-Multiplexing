@@ -1,3 +1,19 @@
+## GitHub checkout 안내 (2026-12-08)
+
+- 현재 연구 상태는 README.md와 `code/docs/ic_direct_escape_existing_structure_20261208/STATUS.json`을 먼저 확인합니다. IC 141곳 중 직접 Escape 검증은 39곳이며 나머지 102곳은 미완료입니다.
+- 최신 사용자 제약은 “기존 측정 구조 안에서만 수정”입니다. 데이터 결합 후 cat 검증 측정을 추가하지 않습니다.
+- 아래 격리 worktree 경로는 원본 로컬 환경의 작업 위치입니다. GitHub에서 새로 clone한 환경에서는 해당 경로를 만들 필요 없이 현재 checkout에서 작업합니다.
+- 검증은 `./collab.sh check <id>`를 유지합니다. Claude 호출이나 모델 협업 run을 시작하지 않습니다.
+
+## 최신 운영 설정 (2026-11-17 사용자 지시: Codex 단독)
+
+- 사용자 지시: “codex만 쓰자. 너무 오래 걸린다.”
+- 이 설정은 아래의 과거 Claude·Codex 협업 운영 지침보다 우선합니다.
+- Claude 호출과 두 모델 간 반복 계획·검토를 중단합니다. 현재 대화의 Codex가 직접 분석·구현·검증합니다. 기존 협업 run을 재개하거나 새 협업 run을 시작하지 않습니다.
+- 외부 padding·packing 작업은 기존 격리 worktree `.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3`에서 이어갑니다(프로젝트 루트 기준).
+- 검증은 기존 `./collab.sh check <id>`를 사용합니다. 과학적 수용 기준·보호 데이터·기존 검증 증거는 유지하며, 중요한 연구 기준·물리 설계 변경은 구체적 근거를 준비한 뒤 사용자 판단을 받습니다.
+- 협업 중단은 외부 작업 완료를 뜻하지 않습니다. 외부 padding·packing은 미완료이며 기존 수정·검증 작업을 이어갑니다.
+
 <!-- BEGIN collab -->
 ## Claude Code · Codex 협업 모듈
 

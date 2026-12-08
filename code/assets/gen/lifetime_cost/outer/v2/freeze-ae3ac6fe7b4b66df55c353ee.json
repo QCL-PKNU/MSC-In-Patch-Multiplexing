@@ -1,0 +1,40 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "record_combined": "7919764e268b1d7553b984a6219b4d98dfeb1624cb7204c6f0f950d7725dee82"
+ },
+ "kind": "freeze",
+ "kind_fp": "b00901e9585d2b2c4064c1bbecf5437a53488ff71cb4e7b5191e4c9e6f28278b",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "combined": "7919764e268b1d7553b984a6219b4d98dfeb1624cb7204c6f0f950d7725dee82",
+  "counts": {
+   "existing_tests": 79,
+   "internal_artifacts": 1898,
+   "internal_sources": 12,
+   "outer_draft": 39,
+   "protected": 70,
+   "snapshots": 60,
+   "untracked_context": 10
+  },
+  "git_diff": {
+   "available": true,
+   "baseline": "c90e179a5914ffbda06c7f1193e75398cfcf35cd",
+   "changed": [],
+   "empty": true,
+   "n_paths": 2142
+  }
+ },
+ "payload_sha256": "abfd8fe193c3964a17c8f9583b0a272149cd603becdc84f14fc57687ee17b169",
+ "snapshot_id": "1f128e70469810377c1947cbcf7908560ba53595f96fe3c583456ad72961471e",
+ "workers": []
+}

@@ -1,0 +1,840 @@
+{
+ "records": {
+  "audit": {
+   "current": 0,
+   "superseded": 1
+  },
+  "connection": {
+   "current": 0,
+   "superseded": 56
+  },
+  "conversions": {
+   "current": 0,
+   "superseded": 8
+  },
+  "decoder": {
+   "current": 0,
+   "superseded": 6
+  },
+  "four_interface_eval": {
+   "current": 0,
+   "superseded": 3
+  },
+  "four_layout_candidate": {
+   "current": 0,
+   "superseded": 12
+  },
+  "four_patch": {
+   "current": 5,
+   "superseded": 32
+  },
+  "four_reservation": {
+   "current": 0,
+   "superseded": 3
+  },
+  "freeze": {
+   "current": 0,
+   "superseded": 1
+  },
+  "injection": {
+   "current": 0,
+   "superseded": 7
+  },
+  "internal_config": {
+   "current": 0,
+   "superseded": 2
+  },
+  "packing": {
+   "current": 0,
+   "superseded": 2
+  },
+  "phi": {
+   "current": 0,
+   "superseded": 10
+  },
+  "policy": {
+   "current": 0,
+   "superseded": 6
+  },
+  "resources": {
+   "current": 0,
+   "superseded": 2
+  },
+  "retry": {
+   "current": 0,
+   "superseded": 13
+  },
+  "status": {
+   "current": 0,
+   "superseded": 1
+  }
+ },
+ "ambiguous": [],
+ "kinds_with_changed_fingerprint": {
+  "audit": [
+   "cultiv/_outer/_artifacts.py",
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "connection": [
+   "cultiv/_outer/_artifacts.py",
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "conversions": [
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "decoder": [
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "four_interface_eval": [
+   "cultiv/_outer/_four_interface.py",
+   "cultiv/_outer/_four_seam.py"
+  ],
+  "four_layout_candidate": [
+   "cultiv/_outer/_four_interface.py",
+   "cultiv/_outer/_four_seam.py"
+  ],
+  "four_patch": [
+   "cultiv/_outer/_four_geometry.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "four_reservation": [
+   "cultiv/_outer/_four_interface.py",
+   "cultiv/_outer/_four_seam.py"
+  ],
+  "freeze": [
+   "cultiv/_outer/_artifacts.py",
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "injection": [
+   "cultiv/_outer/_artifacts.py",
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "internal_config": [
+   "cultiv/_outer/_artifacts.py",
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "packing": [
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "phi": [
+   "cultiv/_outer/_phi.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "policy": [
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "resources": [
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "retry": [
+   "cultiv/_outer/_artifacts.py",
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ],
+  "status": [
+   "cultiv/_outer/_artifacts.py",
+   "cultiv/_outer/_freeze.py",
+   "cultiv/_outer/_provenance.py",
+   "cultiv/_outer/_store.py"
+  ]
+ },
+ "parents": {
+  "problems": [],
+  "checked": 1
+ },
+ "required_identities": {
+  "current": 5,
+  "ambiguous": 0,
+  "stale": 6,
+  "missing": 67,
+  "lists": {
+   "current": [
+    [
+     "four_patch",
+     {
+      "d": 3,
+      "c": 0
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 3,
+      "c": 1
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 3,
+      "c": 2
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 3,
+      "c": 3
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 3,
+      "footprint": "common"
+     }
+    ]
+   ],
+   "ambiguous": [],
+   "stale": [
+    [
+     "four_reservation",
+     {
+      "d": 3
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 5,
+      "c": 0
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 5,
+      "c": 1
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 5,
+      "c": 2
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 5,
+      "c": 3
+     }
+    ],
+    [
+     "four_patch",
+     {
+      "d": 5,
+      "footprint": "common"
+     }
+    ]
+   ],
+   "missing": [
+    [
+     "four_layout",
+     {
+      "d": 3
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 0,
+      "side": "W"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 1,
+      "side": "W"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 2,
+      "side": "W"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 3,
+      "c": 3,
+      "side": "W"
+     }
+    ],
+    [
+     "four_reservation",
+     {
+      "d": 5
+     }
+    ],
+    [
+     "four_layout",
+     {
+      "d": 5
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 0,
+      "side": "W"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 1,
+      "side": "W"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 2,
+      "side": "W"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "N"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "S"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "E"
+     }
+    ],
+    [
+     "four_interface",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "W"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "N"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "S"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "E"
+     }
+    ],
+    [
+     "four_frame",
+     {
+      "d": 5,
+      "c": 3,
+      "side": "W"
+     }
+    ]
+   ]
+  }
+ },
+ "pre_audit_complete": true,
+ "final_r_dag_pass": false,
+ "status_note": "the pre-audit ran; R-DAG passes only with zero missing / stale / ambiguous required identities and zero parent problems (after the FINAL regeneration)",
+ "outside_v2": {
+  "realise_checkpoints": 0,
+  "gext_checkpoints": 82,
+  "gext_review_archive_problems": [],
+  "top_only_pin_present": true,
+  "notes": [
+   "realise checkpoints are keyed by source_fingerprint(four_patch): a closure change makes them unused, never wrong",
+   "G_ext checkpoints / reports are historical (gext_historical.md)",
+   "c90 internal IC tests and data are outside _outer and unchanged",
+   "prefix / escape / S_act come from _construction (external to these closures)"
+  ]
+ },
+ "regeneration_order_after_FINAL": [
+  "test_four_patch[d3-c0..c3, d5-c0..c3] (d5 c3 about two hours)",
+  "test_four_footprint[d3, d5] (linked parents)",
+  "pytest::_four_geometry_test.py::test_common_footprint",
+  "test_seam_witness",
+  "test_obstruction_review",
+  "test_four_reservation[d] -> test_four_layout_candidate[d-side-cand] (18) -> test_four_eval[d-c-side-cand] -> test_four_layout[d] -> test_four_case (32)",
+  "four_frame, then the G6 / G7 nodes",
+  "test_manifest, test_artifacts, final pytest / pytest-packing"
+ ],
+ "required_parents": {
+  "four_patch:footprint": [
+   "four_patch:corner x4 (same d)"
+  ],
+  "four_reservation": [
+   "four_patch:footprint (same d)",
+   "four_patch:corner x4 (same d)"
+  ],
+  "four_layout_candidate": [
+   "four_reservation (same d)"
+  ],
+  "four_interface_eval": [
+   "four_layout_candidate (d, side, cand)",
+   "four_patch:corner (d, c)",
+   "four_patch:footprint (same d)"
+  ],
+  "four_layout": [
+   "four_reservation (same d)",
+   "four_interface_eval consumed by the selection"
+  ],
+  "four_interface": [
+   "four_layout (same d)",
+   "four_interface_eval (d, c, side, selected cand)"
+  ],
+  "four_frame": [
+   "four_interface (d, c, side)"
+  ]
+ },
+ "acceptance": "missing / stale / ambiguous required current identities must be 0 after the FINAL regeneration; superseded records are kept (listed above), never deleted"
+}

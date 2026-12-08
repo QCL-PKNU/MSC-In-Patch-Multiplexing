@@ -1,0 +1,1979 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "c": 2,
+  "d": 5
+ },
+ "kind": "four_patch",
+ "kind_fp": "096e382549d3faa29fd4151db25bae30fbabde42732fd642e7afc5a7faf32709",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "beta": {
+   "E": "X",
+   "N": null,
+   "S": "Z",
+   "W": "X"
+  },
+  "c": 2,
+  "candidate_keys": [
+   "0/0",
+   "1/0",
+   "0/1",
+   "2/0",
+   "1/1",
+   "0/2",
+   "2/1",
+   "1/2",
+   "0/3",
+   "2/2",
+   "1/3",
+   "2/3"
+  ],
+  "candidates": {
+   "0/0": {
+    "accepted": true,
+    "c_pre": {
+     "15": {
+      "all_pass": true,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 2,
+        "U": 2,
+        "status": "exact",
+        "value": 2
+       },
+       "1": {
+        "L": 2,
+        "U": 2,
+        "status": "exact",
+        "value": 2
+       }
+      },
+      "n_detectors": 3632,
+      "n_records": 3864,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       }
+      },
+      "r": 15,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     },
+     "2": {
+      "all_pass": true,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 2,
+        "U": 2,
+        "status": "exact",
+        "value": 2
+       },
+       "1": {
+        "L": 2,
+        "U": 2,
+        "status": "exact",
+        "value": 2
+       }
+      },
+      "n_detectors": 681,
+      "n_records": 913,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "graphlike_exact",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       }
+      },
+      "r": 2,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     }
+    },
+    "footprint": {
+     "across_graft": 17.0,
+     "along_graft": 16.0,
+     "grafted_side": "N",
+     "n_data": 229,
+     "n_support": 461,
+     "support_rect": [
+      -0.5,
+      14.5,
+      -0.5,
+      15.5
+     ]
+    },
+    "footprint_problems": [],
+    "grafted_strip": null,
+    "identity": {
+     "15": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     },
+     "2": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     }
+    },
+    "k": 1,
+    "occupancy_centre_ancilla_diagnostic": {
+     "15": 930,
+     "2": 124
+    },
+    "order": null,
+    "problems": [],
+    "realisation": {
+     "15": {
+      "bad_edge_examples": [],
+      "closure_extensions": [],
+      "digest": "a02057248076c80b683d937d33294b349a3ef5ae26fd18c38c4e033a66b4128e",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 456,
+      "n_pair_ancillas_removed": 0,
+      "n_primitives": 0,
+      "n_removed_units": 0,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     },
+     "2": {
+      "bad_edge_examples": [],
+      "closure_extensions": [],
+      "digest": "a02057248076c80b683d937d33294b349a3ef5ae26fd18c38c4e033a66b4128e",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 456,
+      "n_pair_ancillas_removed": 0,
+      "n_primitives": 0,
+      "n_removed_units": 0,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     }
+    },
+    "reason": null,
+    "signed_digest": "15446dab64c6950e6118b3b9b87aaf45216c81edc2073fdf79c144c22f6421b4",
+    "static": {
+     "X": {
+      "lower_bound": 15,
+      "method": "hyper_split_exact_tjoin",
+      "n_hyper": 12,
+      "restricted_graphlike": 15,
+      "status": "exact",
+      "upper_bound": 15,
+      "value": 15,
+      "witness_verified": true
+     },
+     "Z": {
+      "method": "graphlike_bfs_shortest_odd_cycle",
+      "status": "exact",
+      "value": 15
+     }
+    },
+    "status": "constructed",
+    "theta": {
+     "E": 0,
+     "N": 0,
+     "S": 0,
+     "W": 0
+    },
+    "theta_g": 0
+   },
+   "0/1": {
+    "accepted": false,
+    "c_pre": {
+     "15": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 2,
+        "U": 2,
+        "status": "failed",
+        "value": 2
+       },
+       "1": {
+        "L": 2,
+        "U": 2,
+        "status": "failed",
+        "value": 2
+       }
+      },
+      "n_detectors": 3663,
+      "n_records": 3896,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "1": {
+        "L": 13,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       }
+      },
+      "r": 15,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     },
+     "2": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 2,
+        "U": 2,
+        "status": "failed",
+        "value": 2
+       },
+       "1": {
+        "L": 2,
+        "U": 2,
+        "status": "failed",
+        "value": 2
+       }
+      },
+      "n_detectors": 686,
+      "n_records": 919,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "1": {
+        "L": 13,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       }
+      },
+      "r": 2,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     }
+    },
+    "footprint": {
+     "across_graft": 18.0,
+     "along_graft": 16.0,
+     "grafted_side": "N",
+     "n_data": 231,
+     "n_support": 465,
+     "support_rect": [
+      -0.5,
+      14.5,
+      -0.5,
+      16.5
+     ]
+    },
+    "footprint_problems": [],
+    "grafted_strip": {
+     "holes": [
+      [
+       0,
+       16
+      ],
+      [
+       1,
+       16
+      ],
+      [
+       2,
+       16
+      ],
+      [
+       3,
+       16
+      ],
+      [
+       4,
+       16
+      ],
+      [
+       7,
+       16
+      ],
+      [
+       8,
+       16
+      ],
+      [
+       9,
+       16
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       11,
+       16
+      ],
+      [
+       12,
+       16
+      ],
+      [
+       13,
+       16
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "lateral": [
+      0,
+      14
+     ],
+     "rows": [
+      16
+     ],
+     "side": "N"
+    },
+    "identity": {
+     "15": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     },
+     "2": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     }
+    },
+    "k": 1,
+    "occupancy_centre_ancilla_diagnostic": {
+     "15": 945,
+     "2": 126
+    },
+    "order": "asc",
+    "problems": [],
+    "realisation": {
+     "15": {
+      "bad_edge_examples": [],
+      "closure_extensions": [
+       {
+        "ancilla": [
+         4.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         5,
+         16
+        ],
+        "tile": [
+         4.5,
+         15.5
+        ]
+       },
+       {
+        "ancilla": [
+         6.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         6,
+         16
+        ],
+        "tile": [
+         7,
+         15
+        ]
+       }
+      ],
+      "digest": "0f253c17b1d01409ff7f4cb0c542cf5f6cc4bc28a2c01f0278370d51e9782ff6",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 456,
+      "n_pair_ancillas_removed": 0,
+      "n_primitives": 2,
+      "n_removed_units": 0,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     },
+     "2": {
+      "bad_edge_examples": [],
+      "closure_extensions": [
+       {
+        "ancilla": [
+         4.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         5,
+         16
+        ],
+        "tile": [
+         4.5,
+         15.5
+        ]
+       },
+       {
+        "ancilla": [
+         6.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         6,
+         16
+        ],
+        "tile": [
+         7,
+         15
+        ]
+       }
+      ],
+      "digest": "0f253c17b1d01409ff7f4cb0c542cf5f6cc4bc28a2c01f0278370d51e9782ff6",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 456,
+      "n_pair_ancillas_removed": 0,
+      "n_primitives": 2,
+      "n_removed_units": 0,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     }
+    },
+    "reason": null,
+    "signed_digest": "7cf415eba833a920ab5d884f7303844e94ea145fc31d49ef5e7d07d0fccd1aa9",
+    "static": {
+     "X": {
+      "lower_bound": 15,
+      "method": "hyper_split_exact_tjoin",
+      "n_hyper": 12,
+      "restricted_graphlike": 15,
+      "status": "exact",
+      "upper_bound": 15,
+      "value": 15,
+      "witness_verified": true
+     },
+     "Z": {
+      "method": "graphlike_bfs_shortest_odd_cycle",
+      "status": "exact",
+      "value": 15
+     }
+    },
+    "status": "constructed",
+    "theta": {
+     "E": 0,
+     "N": 0,
+     "N_grafted": 1,
+     "S": 0,
+     "W": 0
+    },
+    "theta_g": 1
+   },
+   "0/2": {
+    "accepted": false,
+    "reason": "k 3, 0 non-commuting pairs",
+    "status": "grafted_construction_rejected",
+    "theta": {
+     "E": 0,
+     "N": 0,
+     "S": 0,
+     "W": 0
+    },
+    "theta_g": 2
+   },
+   "0/3": {
+    "accepted": false,
+    "reason": "k 3, 0 non-commuting pairs",
+    "status": "grafted_construction_rejected",
+    "theta": {
+     "E": 0,
+     "N": 0,
+     "S": 0,
+     "W": 0
+    },
+    "theta_g": 3
+   },
+   "1/0": {
+    "accepted": false,
+    "c_pre": {
+     "15": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 4358,
+      "n_records": 4616,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 5,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       }
+      },
+      "r": 15,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     },
+     "2": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 796,
+      "n_records": 1054,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 5,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       }
+      },
+      "r": 2,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     }
+    },
+    "footprint": {
+     "across_graft": 18.0,
+     "along_graft": 18.0,
+     "grafted_side": "N",
+     "n_data": 276,
+     "n_support": 555,
+     "support_rect": [
+      -1.5,
+      15.5,
+      -1.5,
+      15.5
+     ]
+    },
+    "footprint_problems": [],
+    "grafted_strip": null,
+    "identity": {
+     "15": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     },
+     "2": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     }
+    },
+    "k": 1,
+    "occupancy_centre_ancilla_diagnostic": {
+     "15": 930,
+     "2": 124
+    },
+    "order": null,
+    "problems": [],
+    "realisation": {
+     "15": {
+      "bad_edge_examples": [],
+      "closure_extensions": [],
+      "digest": "c22c3c1655afe36df432f5ae3029b8c43b16dc1551d6a882d9dca390e013f344",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 68,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     },
+     "2": {
+      "bad_edge_examples": [],
+      "closure_extensions": [],
+      "digest": "c22c3c1655afe36df432f5ae3029b8c43b16dc1551d6a882d9dca390e013f344",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 68,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     }
+    },
+    "reason": null,
+    "signed_digest": "780b70db406f31e2927e16f8e78f0b3693ca74bf45b303677c4069012d30b265",
+    "static": {
+     "X": {
+      "lower_bound": 17,
+      "method": "hyper_split_exact_tjoin",
+      "n_hyper": 12,
+      "restricted_graphlike": 17,
+      "status": "exact",
+      "upper_bound": 17,
+      "value": 17,
+      "witness_verified": true
+     },
+     "Z": {
+      "method": "graphlike_bfs_shortest_odd_cycle",
+      "status": "exact",
+      "value": 16
+     }
+    },
+    "status": "constructed",
+    "theta": {
+     "E": 1,
+     "N": 0,
+     "S": 1,
+     "W": 1
+    },
+    "theta_g": 0
+   },
+   "1/1": {
+    "accepted": false,
+    "c_pre": {
+     "15": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 4389,
+      "n_records": 4648,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 5,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 13,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       }
+      },
+      "r": 15,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     },
+     "2": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 801,
+      "n_records": 1060,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 5,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 13,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       }
+      },
+      "r": 2,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     }
+    },
+    "footprint": {
+     "across_graft": 19.0,
+     "along_graft": 18.0,
+     "grafted_side": "N",
+     "n_data": 278,
+     "n_support": 559,
+     "support_rect": [
+      -1.5,
+      15.5,
+      -1.5,
+      16.5
+     ]
+    },
+    "footprint_problems": [],
+    "grafted_strip": {
+     "holes": [
+      [
+       -1,
+       16
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       1,
+       16
+      ],
+      [
+       2,
+       16
+      ],
+      [
+       3,
+       16
+      ],
+      [
+       4,
+       16
+      ],
+      [
+       7,
+       16
+      ],
+      [
+       8,
+       16
+      ],
+      [
+       9,
+       16
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       11,
+       16
+      ],
+      [
+       12,
+       16
+      ],
+      [
+       13,
+       16
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "lateral": [
+      -1,
+      15
+     ],
+     "rows": [
+      16
+     ],
+     "side": "N"
+    },
+    "identity": {
+     "15": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     },
+     "2": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     }
+    },
+    "k": 1,
+    "occupancy_centre_ancilla_diagnostic": {
+     "15": 945,
+     "2": 126
+    },
+    "order": "asc",
+    "problems": [],
+    "realisation": {
+     "15": {
+      "bad_edge_examples": [],
+      "closure_extensions": [
+       {
+        "ancilla": [
+         4.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         5,
+         16
+        ],
+        "tile": [
+         4.5,
+         15.5
+        ]
+       },
+       {
+        "ancilla": [
+         6.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         6,
+         16
+        ],
+        "tile": [
+         7,
+         15
+        ]
+       }
+      ],
+      "digest": "3d29b02fde4f7746a89487a488753831cc6fb428e69ff5b5796bc01cb5b955ca",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 70,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     },
+     "2": {
+      "bad_edge_examples": [],
+      "closure_extensions": [
+       {
+        "ancilla": [
+         4.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         5,
+         16
+        ],
+        "tile": [
+         4.5,
+         15.5
+        ]
+       },
+       {
+        "ancilla": [
+         6.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         6,
+         16
+        ],
+        "tile": [
+         7,
+         15
+        ]
+       }
+      ],
+      "digest": "3d29b02fde4f7746a89487a488753831cc6fb428e69ff5b5796bc01cb5b955ca",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 70,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     }
+    },
+    "reason": null,
+    "signed_digest": "2d5af879ac0265a71133a62f1eca14f46b09358673d6da868b8013a17ef6d256",
+    "static": {
+     "X": {
+      "lower_bound": 17,
+      "method": "hyper_split_exact_tjoin",
+      "n_hyper": 12,
+      "restricted_graphlike": 17,
+      "status": "exact",
+      "upper_bound": 17,
+      "value": 17,
+      "witness_verified": true
+     },
+     "Z": {
+      "method": "graphlike_bfs_shortest_odd_cycle",
+      "status": "exact",
+      "value": 16
+     }
+    },
+    "status": "constructed",
+    "theta": {
+     "E": 1,
+     "N": 0,
+     "N_grafted": 1,
+     "S": 1,
+     "W": 1
+    },
+    "theta_g": 1
+   },
+   "1/2": {
+    "accepted": false,
+    "reason": "k 3, 0 non-commuting pairs",
+    "status": "grafted_construction_rejected",
+    "theta": {
+     "E": 1,
+     "N": 0,
+     "S": 1,
+     "W": 1
+    },
+    "theta_g": 2
+   },
+   "1/3": {
+    "accepted": false,
+    "reason": "k 3, 0 non-commuting pairs",
+    "status": "grafted_construction_rejected",
+    "theta": {
+     "E": 1,
+     "N": 0,
+     "S": 1,
+     "W": 1
+    },
+    "theta_g": 3
+   },
+   "2/0": {
+    "accepted": false,
+    "c_pre": {
+     "15": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 5146,
+      "n_records": 5432,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 3,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       }
+      },
+      "r": 15,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     },
+     "2": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": null,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 921,
+      "n_records": 1207,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 3,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       }
+      },
+      "r": 2,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     }
+    },
+    "footprint": {
+     "across_graft": 19.0,
+     "along_graft": 20.0,
+     "grafted_side": "N",
+     "n_data": 327,
+     "n_support": 657,
+     "support_rect": [
+      -2.5,
+      16.5,
+      -2.5,
+      15.5
+     ]
+    },
+    "footprint_problems": [],
+    "grafted_strip": null,
+    "identity": {
+     "15": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     },
+     "2": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     }
+    },
+    "k": 1,
+    "occupancy_centre_ancilla_diagnostic": {
+     "15": 930,
+     "2": 124
+    },
+    "order": null,
+    "problems": [],
+    "realisation": {
+     "15": {
+      "bad_edge_examples": [],
+      "closure_extensions": [],
+      "digest": "7a925d34c3f95fdb643f4972be144b5553c5585d76d9cdec7e3700eaafe879d9",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 119,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     },
+     "2": {
+      "bad_edge_examples": [],
+      "closure_extensions": [],
+      "digest": "7a925d34c3f95fdb643f4972be144b5553c5585d76d9cdec7e3700eaafe879d9",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 119,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     }
+    },
+    "reason": null,
+    "signed_digest": "679ae3510830a9a44394ccca70262624f6d8e784b8071476b320cbdefbd7a34b",
+    "static": {
+     "X": {
+      "lower_bound": 19,
+      "method": "hyper_split_exact_tjoin",
+      "n_hyper": 12,
+      "restricted_graphlike": 19,
+      "status": "exact",
+      "upper_bound": 19,
+      "value": 19,
+      "witness_verified": true
+     },
+     "Z": {
+      "method": "graphlike_bfs_shortest_odd_cycle",
+      "status": "exact",
+      "value": 17
+     }
+    },
+    "status": "constructed",
+    "theta": {
+     "E": 2,
+     "N": 0,
+     "S": 2,
+     "W": 2
+    },
+    "theta_g": 0
+   },
+   "2/1": {
+    "accepted": false,
+    "c_pre": {
+     "15": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 5177,
+      "n_records": 5464,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 3,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 13,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       }
+      },
+      "r": 15,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     },
+     "2": {
+      "all_pass": false,
+      "boundaries": [
+       "H_conv@B_prep",
+       "G_pad"
+      ],
+      "endpoint": "syndrome",
+      "logical_only": {
+       "0": {
+        "L": null,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       },
+       "1": {
+        "L": 3,
+        "U": 3,
+        "status": "failed",
+        "value": 3
+       }
+      },
+      "n_detectors": 926,
+      "n_records": 1213,
+      "noiseless_zero": true,
+      "observables": {
+       "0": {
+        "L": 3,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "1": {
+        "L": 13,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       }
+      },
+      "r": 2,
+      "reason": null,
+      "status": "ok",
+      "window_start": "H_conv@B_prep"
+     }
+    },
+    "footprint": {
+     "across_graft": 20.0,
+     "along_graft": 20.0,
+     "grafted_side": "N",
+     "n_data": 329,
+     "n_support": 661,
+     "support_rect": [
+      -2.5,
+      16.5,
+      -2.5,
+      16.5
+     ]
+    },
+    "footprint_problems": [],
+    "grafted_strip": {
+     "holes": [
+      [
+       -2,
+       16
+      ],
+      [
+       -1,
+       16
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       1,
+       16
+      ],
+      [
+       2,
+       16
+      ],
+      [
+       3,
+       16
+      ],
+      [
+       4,
+       16
+      ],
+      [
+       7,
+       16
+      ],
+      [
+       8,
+       16
+      ],
+      [
+       9,
+       16
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       11,
+       16
+      ],
+      [
+       12,
+       16
+      ],
+      [
+       13,
+       16
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       16
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "lateral": [
+      -2,
+      16
+     ],
+     "rows": [
+      16
+     ],
+     "side": "N"
+    },
+    "identity": {
+     "15": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     },
+     "2": {
+      "classification": "identity",
+      "identity": true,
+      "reason": null,
+      "status": "ok"
+     }
+    },
+    "k": 1,
+    "occupancy_centre_ancilla_diagnostic": {
+     "15": 945,
+     "2": 126
+    },
+    "order": "asc",
+    "problems": [],
+    "realisation": {
+     "15": {
+      "bad_edge_examples": [],
+      "closure_extensions": [
+       {
+        "ancilla": [
+         4.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         5,
+         16
+        ],
+        "tile": [
+         4.5,
+         15.5
+        ]
+       },
+       {
+        "ancilla": [
+         6.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         6,
+         16
+        ],
+        "tile": [
+         7,
+         15
+        ]
+       }
+      ],
+      "digest": "ef5ceb05b100f122358099339cfb919bcc19a3d77245a8b717304951af7ed974",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 121,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     },
+     "2": {
+      "bad_edge_examples": [],
+      "closure_extensions": [
+       {
+        "ancilla": [
+         4.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         5,
+         16
+        ],
+        "tile": [
+         4.5,
+         15.5
+        ]
+       },
+       {
+        "ancilla": [
+         6.5,
+         15.5
+        ],
+        "direction": "q->a",
+        "qubit": [
+         6,
+         16
+        ],
+        "tile": [
+         7,
+         15
+        ]
+       }
+      ],
+      "digest": "ef5ceb05b100f122358099339cfb919bcc19a3d77245a8b717304951af7ed974",
+      "extension_failures": [],
+      "greedy_extension_failures": [],
+      "layer_conflicts": 0,
+      "n_bad_edges": 0,
+      "n_kept_production_flows": 414,
+      "n_pair_ancillas_removed": 21,
+      "n_primitives": 121,
+      "n_removed_units": 84,
+      "ok": true,
+      "path": "greedy",
+      "problems": [],
+      "search": null,
+      "search_status": "accepted",
+      "unrealised_examples": []
+     }
+    },
+    "reason": null,
+    "signed_digest": "318baf073c91712c49dd0bcb5d429e46027babc5f3a10d27175f4cebb0e3e966",
+    "static": {
+     "X": {
+      "lower_bound": 19,
+      "method": "hyper_split_exact_tjoin",
+      "n_hyper": 12,
+      "restricted_graphlike": 19,
+      "status": "exact",
+      "upper_bound": 19,
+      "value": 19,
+      "witness_verified": true
+     },
+     "Z": {
+      "method": "graphlike_bfs_shortest_odd_cycle",
+      "status": "exact",
+      "value": 17
+     }
+    },
+    "status": "constructed",
+    "theta": {
+     "E": 2,
+     "N": 0,
+     "N_grafted": 1,
+     "S": 2,
+     "W": 2
+    },
+    "theta_g": 1
+   },
+   "2/2": {
+    "accepted": false,
+    "reason": "k 3, 0 non-commuting pairs",
+    "status": "grafted_construction_rejected",
+    "theta": {
+     "E": 2,
+     "N": 0,
+     "S": 2,
+     "W": 2
+    },
+    "theta_g": 2
+   },
+   "2/3": {
+    "accepted": false,
+    "reason": "k 3, 0 non-commuting pairs",
+    "status": "grafted_construction_rejected",
+    "theta": {
+     "E": 2,
+     "N": 0,
+     "S": 2,
+     "W": 2
+    },
+    "theta_g": 3
+   }
+  },
+  "classification": {
+   "E": {
+    "beta": "X",
+    "grafted": false,
+    "logical_along": [
+     "Z"
+    ],
+    "max_protrusion": 0,
+    "slot_bases": [
+     "X"
+    ]
+   },
+   "N": {
+    "beta": "Z",
+    "grafted": true,
+    "logical_along": [
+     "X"
+    ],
+    "max_protrusion": 1,
+    "slot_bases": [
+     "Z"
+    ]
+   },
+   "S": {
+    "beta": "Z",
+    "grafted": false,
+    "logical_along": [
+     "X"
+    ],
+    "max_protrusion": 0,
+    "slot_bases": [
+     "Z"
+    ]
+   },
+   "W": {
+    "beta": "X",
+    "grafted": false,
+    "logical_along": [
+     "Z"
+    ],
+    "max_protrusion": 0,
+    "slot_bases": [
+     "X"
+    ]
+   }
+  },
+  "d": 5,
+  "n_tracking_only": 1,
+  "negatives": {
+   "details": {
+    "double_init": {
+     "detail": {
+      "kind": "double_init",
+      "rule": "fixed target (unchanged)"
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "double initialisation: 1 qubit(s) reset twice, 0 S_act data qubit(s) reset"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    },
+    "drop_record": {
+     "detail": {
+      "kind": "drop_record",
+      "oracle": {
+       "agree": true,
+       "exact_holds": false,
+       "exact_opposite": false,
+       "has_flow": false,
+       "has_flow_opposite": false
+      },
+      "records_after": [],
+      "records_before": [
+       2330
+      ],
+      "row_index": 0,
+      "row_input": [
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "rule": "first changed W_c row (extension order) x record (sorted) whose removal leaves no flow of either sign"
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "measured generator: signed relation fails (records do not fix the input generator (no flow))"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    },
+    "flip_b_g_c": {
+     "detail": {
+      "b_claimed": 0,
+      "b_flipped": 1,
+      "flipped_sign_fails": true,
+      "kind": "flip_b_g_c",
+      "oracle": {
+       "agree": true,
+       "exact_holds": true,
+       "exact_opposite": false,
+       "has_flow": true,
+       "has_flow_opposite": false
+      },
+      "original_sign_holds": true,
+      "rule": "the g_c claim with its b flipped"
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "tracking generator: signed relation fails (claimed b 1 != exact 0)"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    },
+    "internal_change": {
+     "detail": {
+      "kind": "internal_change",
+      "rule": "fixed target (unchanged)"
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "internal change: kept measured generator altered (weight 4 -> 3)",
+      "k 1, 2 non-commuting pairs"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    },
+    "omit_g_c": {
+     "detail": {
+      "kind": "omit_g_c",
+      "rule": "fixed target (unchanged)"
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "1 S_act generator(s) without an extension row (e.g. weight 12; g_c omitted 1)",
+      "k 2, 0 non-commuting pairs"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    },
+    "padding_boundary": {
+     "detail": {
+      "kind": "padding_boundary",
+      "rule": "fixed target (unchanged)"
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "padding boundary: 1 new qubit(s) outside the theta strips; rect [-1, 15, -1, 15] vs [-1, 15, -1, 15]",
+      "strip basis: 1 new qubit(s) not reset in beta_s / GROW_E",
+      "k 2, 0 non-commuting pairs"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    },
+    "strip_basis": {
+     "detail": {
+      "kind": "strip_basis",
+      "rule": "fixed target (unchanged)"
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "strip basis: 1 new qubit(s) not reset in beta_s / GROW_E",
+      "measured generator: signed relation fails (R on 461 anticommutes)"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    },
+    "swap_records": {
+     "detail": {
+      "kind": "swap_records",
+      "oracle": {
+       "agree": true,
+       "exact_holds": false,
+       "exact_opposite": false,
+       "has_flow": false,
+       "has_flow_opposite": false
+      },
+      "records_after": [
+       2370
+      ],
+      "records_before": [
+       2330
+      ],
+      "row_index": 0,
+      "row_input": [
+       [
+        0,
+        1,
+        "X"
+       ],
+       [
+        0,
+        2,
+        "X"
+       ]
+      ],
+      "rule": "first ordered pair (i, j) of changed W_c rows with different records where row i with records_j has no flow of either sign",
+      "source_row_index": 1
+     },
+     "kind_evidence": true,
+     "not_noop": true,
+     "passes": true,
+     "problems": [
+      "measured generator: signed relation fails (records do not fix the input generator (no flow))"
+     ],
+     "reason_matches": true,
+     "rejected": true
+    }
+   },
+   "double_init": true,
+   "drop_record": true,
+   "flip_b_g_c": true,
+   "internal_change": true,
+   "omit_g_c": true,
+   "padding_boundary": true,
+   "positive_accepted": true,
+   "strip_basis": true,
+   "swap_records": true,
+   "theta": 1
+  },
+  "rounds": [
+   2,
+   15
+  ],
+  "window_start": "H_conv@B_prep"
+ },
+ "payload_sha256": "74bbaf547723e042c07888befa7260d3b361549a438b4fe16dcc11a396507de9",
+ "snapshot_id": "52e05d8b593d481ed1b32a70f18eda7b448cd51e52c11c262571870551b95822",
+ "workers": []
+}

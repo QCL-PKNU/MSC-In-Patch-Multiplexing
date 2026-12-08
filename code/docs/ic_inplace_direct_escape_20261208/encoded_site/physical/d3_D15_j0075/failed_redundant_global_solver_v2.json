@@ -1,0 +1,271 @@
+{
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 75,
+    "origin_xy": [
+      7.0,
+      5.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "edge"
+  },
+  "source_snapshot": "eb7af91182842b50a484306759ffa62fccb1c7256d86d50a8a1eebf493e7a572",
+  "passed": false,
+  "stage": "initialization",
+  "seconds": 4.880411992024165,
+  "distances": {
+    "X": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          -14.0
+        ],
+        [
+          15.0,
+          -13.0
+        ],
+        [
+          16.0,
+          -12.0
+        ],
+        [
+          17.0,
+          -11.0
+        ],
+        [
+          18.0,
+          -10.0
+        ],
+        [
+          19.0,
+          -9.0
+        ],
+        [
+          20.0,
+          -8.0
+        ],
+        [
+          21.0,
+          -7.0
+        ],
+        [
+          22.0,
+          -6.0
+        ],
+        [
+          23.0,
+          -5.0
+        ],
+        [
+          24.0,
+          -4.0
+        ],
+        [
+          25.0,
+          -3.0
+        ],
+        [
+          26.0,
+          -2.0
+        ],
+        [
+          27.0,
+          -1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    },
+    "Z": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          14.0
+        ],
+        [
+          15.0,
+          13.0
+        ],
+        [
+          16.0,
+          12.0
+        ],
+        [
+          17.0,
+          11.0
+        ],
+        [
+          18.0,
+          10.0
+        ],
+        [
+          19.0,
+          9.0
+        ],
+        [
+          20.0,
+          8.0
+        ],
+        [
+          21.0,
+          7.0
+        ],
+        [
+          22.0,
+          6.0
+        ],
+        [
+          23.0,
+          5.0
+        ],
+        [
+          24.0,
+          4.0
+        ],
+        [
+          25.0,
+          3.0
+        ],
+        [
+          26.0,
+          2.0
+        ],
+        [
+          27.0,
+          1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "padding": [
+    {
+      "parent_xy": [
+        9.0,
+        9.0
+      ],
+      "extra_xy": [
+        10.0,
+        9.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=49"
+    },
+    {
+      "parent_xy": [
+        10.0,
+        8.0
+      ],
+      "extra_xy": [
+        11.0,
+        8.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=68"
+    },
+    {
+      "parent_xy": [
+        11.0,
+        7.0
+      ],
+      "extra_xy": [
+        12.0,
+        7.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=68"
+    },
+    {
+      "parent_xy": [
+        6.0,
+        6.0
+      ],
+      "extra_xy": [
+        6.0,
+        5.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=20"
+    },
+    {
+      "parent_xy": [
+        6.0,
+        4.0
+      ],
+      "extra_xy": [
+        5.0,
+        4.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=19"
+    },
+    {
+      "parent_xy": [
+        8.0,
+        4.0
+      ],
+      "extra_xy": [
+        7.0,
+        4.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=33"
+    },
+    {
+      "parent_xy": [
+        12.0,
+        6.0
+      ],
+      "extra_xy": [
+        12.0,
+        5.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=68"
+    },
+    {
+      "parent_xy": [
+        9.0,
+        3.0
+      ],
+      "extra_xy": [
+        8.0,
+        3.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=48"
+    }
+  ],
+  "grown": {
+    "data": 233,
+    "rank_X": 115,
+    "rank_Z": 117,
+    "k": 1
+  },
+  "final": {
+    "data": 233,
+    "rank_X": 114,
+    "rank_Z": 118,
+    "k": 1
+  },
+  "growth_flagged_checks": 27,
+  "final_flagged_checks": 27,
+  "growth_round_ticks": 475,
+  "final_round_ticks": 458,
+  "initialization_search": {
+    "solver_status": 2,
+    "feasible": false
+  },
+  "error": "AssertionError(\"{'feasible': False, 'solver_status': 2}\\nassert None is not None\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_inplace_encoded_site_circuit_20261208.py\", line 65, in run_physical\n    assert init is not None,info\nAssertionError: {'feasible': False, 'solver_status': 2}\nassert None is not None\n"
+}

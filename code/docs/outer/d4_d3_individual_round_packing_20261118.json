@@ -1,0 +1,81 @@
+{
+  "scope": "actual individual D4 rounds with four-neighbour geometric reservation; not full production packing",
+  "physical_acceptance": false,
+  "common_layout_accepted": false,
+  "round_digests": {
+    "0": "2b8f8ee107e3541bf1e1e7e5518607c5701613541957f1a0bdf3a283c341f24e",
+    "1": "26ba24cdc0d105260253a7177c648e2201753564acc970eeb6860b5928a68dbc",
+    "2": "665c3e1ddfe798fda28f4d3a1ee5cb860e3c6889256fc1b0c05c98e8130f89e6",
+    "3": "040ad53bab644fa2de38aacc85352387848b61c2fb8d3d979e70ce726953ff33"
+  },
+  "lattice": {
+    "pitch": [
+      52,
+      52
+    ],
+    "area": 2704,
+    "candidates_checked": 2704,
+    "family": "positive integer rectangular lattices",
+    "coverage": "all nonzero lattice translations",
+    "minimality": "exhaustive_in_declared_family"
+  },
+  "placement": {
+    "0": {
+      "translation": [
+        0,
+        0
+      ],
+      "start_tick": 0
+    },
+    "1": {
+      "translation": [
+        52,
+        0
+      ],
+      "start_tick": 3
+    },
+    "2": {
+      "translation": [
+        0,
+        52
+      ],
+      "start_tick": 7
+    },
+    "3": {
+      "translation": [
+        52,
+        52
+      ],
+      "start_tick": 10
+    }
+  },
+  "independent_atom_projection": {
+    "0": {
+      "atoms": 2978,
+      "records": 517,
+      "detectors": 0
+    },
+    "1": {
+      "atoms": 3004,
+      "records": 522,
+      "detectors": 0
+    },
+    "2": {
+      "atoms": 3043,
+      "records": 531,
+      "detectors": 0
+    },
+    "3": {
+      "atoms": 3007,
+      "records": 523,
+      "detectors": 0
+    }
+  },
+  "packed_sha256": "033e7a537997bc0d67d5f765078ea86f73fd2571bd44bf5be1f1f8137084508a",
+  "n_qubits": 4001,
+  "n_records": 2093,
+  "activation_K": 2612123,
+  "collision_negative_rejected": true,
+  "unowned_operation_negative_rejected": true,
+  "check": "20261118-125052-144338"
+}

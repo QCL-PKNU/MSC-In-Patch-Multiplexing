@@ -1,0 +1,71 @@
+{
+  "job": 302,
+  "d": 5,
+  "D": 19,
+  "origin_xy": [
+    18.0,
+    -8.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "status": "no_witness_found",
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 47304,
+      "constraints": 90840,
+      "candidate_checks": 2804,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 359,
+        "checks": 342,
+        "encoded_qubits": 17,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 238,
+        "added_checks": 162,
+        "candidate_pool": 2808,
+        "pool_rank_upper_bound": 534,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 46622,
+      "constraints": 90240,
+      "candidate_checks": 2742,
+      "single_logical_required": true,
+      "dependency_cuts": 19,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "reused_no_witness": {
+    "source": "code/docs/ic_site_atlas_20261126/d5_D19/jobs/0292.json",
+    "sha256": "c140990dde09a6a6345fb9ffc3e75bc38b01fd0299e4954a01a3cbcd2a3315f7",
+    "certificate": {
+      "first_pool": 2808,
+      "third_pool": null,
+      "all_fixed_and_pool_qubits_in_old_allocation": true,
+      "previous_solver_status": 1,
+      "previous_refinement_seconds": 20,
+      "meaning": "Same constructor inputs; preserves previous unknown or constructor-specific infeasibility, not a global exclusion."
+    }
+  },
+  "seconds": 0.8939276207238436
+}

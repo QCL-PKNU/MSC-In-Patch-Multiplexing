@@ -1,0 +1,252 @@
+{
+  "key": "d3_D15_j0425",
+  "scientific_task_complete": false,
+  "distances": {
+    "X": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          14.0
+        ],
+        [
+          15.0,
+          13.0
+        ],
+        [
+          16.0,
+          12.0
+        ],
+        [
+          17.0,
+          11.0
+        ],
+        [
+          18.0,
+          10.0
+        ],
+        [
+          19.0,
+          9.0
+        ],
+        [
+          20.0,
+          8.0
+        ],
+        [
+          21.0,
+          7.0
+        ],
+        [
+          22.0,
+          6.0
+        ],
+        [
+          23.0,
+          5.0
+        ],
+        [
+          24.0,
+          4.0
+        ],
+        [
+          25.0,
+          3.0
+        ],
+        [
+          26.0,
+          2.0
+        ],
+        [
+          27.0,
+          1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    },
+    "Z": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          -14.0
+        ],
+        [
+          15.0,
+          -13.0
+        ],
+        [
+          16.0,
+          -12.0
+        ],
+        [
+          17.0,
+          -11.0
+        ],
+        [
+          18.0,
+          -10.0
+        ],
+        [
+          19.0,
+          -9.0
+        ],
+        [
+          20.0,
+          -8.0
+        ],
+        [
+          21.0,
+          -7.0
+        ],
+        [
+          22.0,
+          -6.0
+        ],
+        [
+          23.0,
+          -5.0
+        ],
+        [
+          24.0,
+          -4.0
+        ],
+        [
+          25.0,
+          -3.0
+        ],
+        [
+          26.0,
+          -2.0
+        ],
+        [
+          27.0,
+          -1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "padding": [
+    {
+      "parent_xy": [
+        6.0,
+        0.0
+      ],
+      "extra_xy": [
+        5.0,
+        0.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=18"
+    },
+    {
+      "parent_xy": [
+        7.0,
+        1.0
+      ],
+      "extra_xy": [
+        6.0,
+        1.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=32"
+    },
+    {
+      "parent_xy": [
+        6.0,
+        0.0
+      ],
+      "extra_xy": [
+        6.0,
+        -1.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=48"
+    },
+    {
+      "parent_xy": [
+        7.0,
+        1.0
+      ],
+      "extra_xy": [
+        7.0,
+        0.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=48"
+    },
+    {
+      "parent_xy": [
+        8.0,
+        2.0
+      ],
+      "extra_xy": [
+        7.0,
+        2.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=32"
+    },
+    {
+      "parent_xy": [
+        9.0,
+        1.0
+      ],
+      "extra_xy": [
+        8.0,
+        1.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=48"
+    },
+    {
+      "parent_xy": [
+        9.0,
+        3.0
+      ],
+      "extra_xy": [
+        8.0,
+        3.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=49"
+    },
+    {
+      "parent_xy": [
+        11.0,
+        1.0
+      ],
+      "extra_xy": [
+        11.0,
+        0.0
+      ],
+      "lengthened_error_basis": "X",
+      "changed_check": "inplace_outer_id=69"
+    }
+  ],
+  "grown": {
+    "data": 236,
+    "rank_X": 115,
+    "rank_Z": 120,
+    "k": 1
+  },
+  "final": {
+    "data": 236,
+    "rank_X": 114,
+    "rank_Z": 121,
+    "k": 1
+  },
+  "data_within_frozen_hardware": true,
+  "unchanged_IC_data": true,
+  "passed": true,
+  "seconds": 1.06717573502101
+}

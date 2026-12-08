@@ -1,0 +1,97 @@
+2026-11-25: 내부 IC의 세 접합면 Escape — 최종 구현 및 검증
+
+결론
+  지정된 내부 배치(d1=3, D=15/19/23, 각 네 방향)의 실제 세 접합면 회로를 구현하고
+  검증했다. IC를 이동시키지 않고, 처음부터 같은 공통 패치 안에서 처리한다.
+  기본 연구용 API는 내부에 three-sided 순차 접합을 사용한다.
+  코너·변의 기존 경로와 기존 논문 결과/생산용 샘플러는 변경하지 않았다.
+
+이전 결과의 정정
+  direct_graft_escape_20261125.txt의 기존 내부 halo는 실제 국소 접합면이 두 개였다.
+  해당 회로의 상태 전달·디코딩 검사는 유효하지만, 세 번째 변까지 접합했다는
+  근거로 사용할 수 없다. 이 보고서가 내부 세 접합면에 대한 해석을 대체한다.
+  초기의 6체 체크 후보 중 외부 Bell pair 또는 외부 stabilizer 곱으로 원래 4체
+  체크로 환원되는 후보도 제외했다. 겉모양과 실행 성공만으로 합격하지 않았다.
+
+채택한 물리 순서
+  1. 선택된 IC의 상태와 측정 기록을 유지한 채 공통 패치로 직접 graft한다.
+     기존 두 접합면의 보호된 회로를 사용해 3라운드 안정화한다.
+  2. 같은 위치에서 세 번째 변을 연다. 추가 데이터 (9,3)을 준비하고,
+     green-Z 4체 경계 체크를 세 번째 영역으로 확장한 6체 체크로 측정한다.
+     3라운드 안정화한다. 기존 IC 데이터는 reset/제거하지 않는다.
+  3. ablation으로 체크를 유지·제거·분할하고 matchable code로 2라운드 측정한다.
+     새 green-Z 6체 체크는 유지되는 2체와 새 4체 체크의 곱으로 이어진다.
+  원점은 (8,0)이며 회전은 처음 IC를 놓는 배치를 정한다. IC 종료 뒤 이동은 없다.
+  최종 MPP는 출력 검사용 경계일 뿐이고, IC–Escape 또는 단계 사이에는 없다.
+
+Gidney 원리와 추가 구현의 구분
+  국소 grafting, 안정화 뒤 ablation, red-X/green-Z postselection,
+  가상 doublet 기반 MWPM과 complementary gap은 기존 구현을 따른다.
+  세 번째 접합면의 체크 선택과 단계적 개방은 이번에 추가한 확장이다.
+  원본 코너 회로를 세 번 복사한 것 또는 원본과 비용이 같은 회로를 뜻하지 않는다.
+  doublet은 디코더의 가상 노드다. 물리 stabilizer 충돌을 doublet으로 해결하지 않는다.
+  새 접합부는 모든 체크의 교환성·논리 자유도·실제 측정 회로를 함께 검사했다.
+  코드 전환에서 측정할 수 있는 이전 stabilizer 곱을 모두 추적하고,
+  X/Y/Z 논리 전달 관계도 실제 Clifford 회로에서 확인했다.
+  채택한 단계적 회로는 추가 데이터 1개, 제거 데이터 0개이며, 공통 외곽은 유지한다.
+
+왜 세 변을 한 번에 열지 않았는가
+  정적 체크와 무잡음 실행이 정상이어도 초기 동시 접합에는 두 게이트 오류가
+  검출기 없이 논리 결과를 뒤집는 경우가 있었다. 실제 오류를 주입한 128샷에서
+  detector flip 0, logical flip 128로 재현했다. 단순한 MWPM 오판 문제가 아니다.
+  최종 단계적 접합에서는 전체 단일 오류 항을 검사했을 때 같은 syndrome으로
+  반대 논리 결과를 만드는 쌍이 없었다. 모든 고차 오류가 없다는 주장은 아니다.
+
+최종 검증
+  .collab/checks/20261125-151359-990796/pytest-outer-diagnostic: 24 passed, 163.71초.
+    내부 12배치: 공통 경계, IC 데이터 보존, 근접 CNOT, 중간 MPP 없음,
+    X/Y/Z 전달, 단일 논리 큐비트, 세 번째 접합의 비자명성,
+    최종 기저별 degree<=2, gauge detector 없음, 무잡음 각 128샷 오류 0.
+    D별 전체 단일 DEM 오류 항 / postselection 통과 항:
+      D15: 30,757 / 27,726
+      D19: 53,709 / 49,486
+      D23: 82,325 / 76,606
+    합계 166,791항 중 통과한 153,818항의 오디코딩 0.
+    미검출 단일 논리 오류 0, 반대 논리 결과의 동일 syndrome 충돌 0.
+    각 회로에서 가상 doublet 146개와 유한 complementary gap을 확인했다.
+    DEM 항은 여러 물리 위치가 합쳐진 항일 수 있으며 물리 오류 위치 수가 아니다.
+  .collab/checks/20261125-151437-012552/pytest: 관련 회귀 16 passed, 105.52초.
+  .collab/checks/20261125-151617-258558/pytest: 동시 접합 반례 재현 5 passed, 7.63초.
+  각 check에 공통 4개 검사가 포함되므로 검사 수를 고유 테스트 수로 합산하지 않는다.
+
+실제 multiplexing 실행
+  코너/변/내부 IC 3개를 실제 측정하고, 통과한 IC 중 균일하게 하나를 선택한다.
+  선택된 IC의 측정 기록을 재매핑해 같은 물리 상태에 승자별 Escape를 이어 실행한다.
+  D15, seed=20261125, 각 2048샷, 공통 할당 459큐비트:
+    무잡음: 선택 652/688/708, 최종 생존 2048, 오류 0.
+    p=1e-4: 선택 641/700/707, 최종 생존 1609, 오류 0.
+    gap>=20: 생존 1608, 오류 0.
+  이는 기능 검사이며 희귀 논리 오류율·수용률의 정밀 비교가 아니다.
+  패자 reset의 기존 이상적·0시간 모델, crosstalk 없음 조건은 그대로다.
+
+시간 및 적용 범위
+  내부 단계는 3+3+2라운드다. 새 접합부 체크에는 실제 추가 CNOT/TICK이 있다.
+  단독 IC부터 출력까지: D15 444큐비트, D19 716큐비트, D23 1052큐비트;
+  세 크기 모두 362 TICK. 한 라운드와 한 TICK은 다르다.
+  이 수치를 기존 논문의 qubit-round 비용으로 대체하거나 비용 우월성으로 해석하지 않는다.
+  아직 모든 임의 좌표, d1=5, 정확한 전체 회로 거리 D, 비-Clifford T 충실도,
+  광범위한 multiplexing 수·크기별 성능 최적화를 검증한 것은 아니다.
+  검증은 기존 Clifford/Y proxy 및 실제 회로의 Pauli 전달·오류 모델에 대한 것이다.
+  사용자 지정 라운드 수는 생성 가능하지만 이번 합격 범위는 3/3/2 기본 순서다.
+
+사용 및 재현
+  code/src/cultiv/direct_graft_escape.py
+    make_direct_graft_escape(kind='interior', dsurface=15, quarter_turns=0)
+    DirectGraftEscapeSampler(...).sample_batch(2048)
+  code/src/cultiv/_construction/_staged_three_boundary.py
+    같은 공통 패치에서 세 번째 접합을 여는 실제 전환 회로.
+  code/src/cultiv/_construction/_interior_three_boundary.py
+    세 번째 체크·보조 큐비트 충돌 방지·ablation 구성.
+  code/src/cultiv/_construction/_three_boundary_certificate.py
+    단순 외부 장식이나 stabilizer 곱으로 소거되는 가짜 접합을 배제.
+
+  ./collab.sh check pytest-outer-diagnostic --target tests/test_three_boundary_public_contract.py --target tests/test_three_boundary_certificate.py --target tests/test_direct_graft_multiplexing.py
+  ./collab.sh check pytest --target tests/test_three_boundary_staging_counterexample.py
+
+  three_interface_escape_20261125_manifest.json에 사례별 결과, 원시 증거 경로,
+  소스·회로 SHA-256을 기록했다. 모든 경로는 이 격리 worktree 기준이다.

@@ -1,0 +1,45 @@
+{
+  "implemented": false,
+  "scientific_accepted": false,
+  "user_decision_required": true,
+  "scope": "Cost of repeating one existing cat verification round after data coupling, with identical paths",
+  "caveat": "No circuit synthesized or audited; costs do not imply fault tolerance or acceptance rate",
+  "rows": [
+    {
+      "case": "d3_D15_j0075",
+      "circuit_sha256": "5a029836659fba7f3347c295ed3b99008e33ac346c89a0814477d33c8a080e1d",
+      "original_ticks": 69730,
+      "current_preverification_rounds": 2,
+      "proposed_postverification_rounds": 1,
+      "added_CX": 22543,
+      "added_resets": 501,
+      "added_measurements": 501,
+      "added_ticks": 23545,
+      "proposed_total_ticks": 93275
+    },
+    {
+      "case": "d5_D15_j0119",
+      "circuit_sha256": "bc8c77dea3dd17e05de97028b0cbe4eaed574b81c60cb99cc095a01f0d1c7a98",
+      "original_ticks": 295071,
+      "current_preverification_rounds": 2,
+      "proposed_postverification_rounds": 1,
+      "added_CX": 94410,
+      "added_resets": 2218,
+      "added_measurements": 2218,
+      "added_ticks": 98846,
+      "proposed_total_ticks": 393917
+    },
+    {
+      "case": "d5_D15_j0280",
+      "circuit_sha256": "c94c88c8660ce0076b9501261c3292c6f7e268909b4c3ef1fd7f2dbbc05a2bce",
+      "original_ticks": 328836,
+      "current_preverification_rounds": 2,
+      "proposed_postverification_rounds": 1,
+      "added_CX": 100178,
+      "added_resets": 2022,
+      "added_measurements": 2022,
+      "added_ticks": 104222,
+      "proposed_total_ticks": 433058
+    }
+  ]
+}

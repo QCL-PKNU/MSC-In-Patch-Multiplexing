@@ -1,0 +1,64 @@
+{
+  "job": 322,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    18.0,
+    -8.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 20,
+  "first_pass_sha256": "1144e449f01e56f4e3f50aa257f15ac23e429e587586045538ac4c6be1770e8b",
+  "same_constraints_preflight": {
+    "backend": "HiGHS",
+    "reason": "Repeat the failed initial 20-second solve with consistent threads"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 56455,
+      "constraints": 99395,
+      "candidate_checks": 2839,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 527,
+        "checks": 507,
+        "encoded_qubits": 20,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 245,
+        "added_checks": 156,
+        "candidate_pool": 2843,
+        "pool_rank_upper_bound": 699,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 1,
+      "solver_message": "time limit reached before an independent full-rank witness",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 55652,
+      "constraints": 98685,
+      "candidate_checks": 2766,
+      "single_logical_required": true,
+      "dependency_cuts": 19,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 46.322010857984424
+}

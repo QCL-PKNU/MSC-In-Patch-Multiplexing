@@ -1,0 +1,48 @@
+{
+  "status": "actual_prefix_verified_not_production_adopted",
+  "check": "20261118-145014-775137",
+  "contract": {
+    "ok": true,
+    "n_relations": 225,
+    "failed": [],
+    "n_failed": 0,
+    "snapshot": "agree",
+    "snapshot_mismatch": [],
+    "status": "certified",
+    "reason": null
+  },
+  "snapshot": {
+    "status": "complete",
+    "paths": {
+      "stim_flow_generators": true,
+      "symbolic": true
+    },
+    "comparison": {
+      "rank_a": 29823,
+      "rank_b": 29823,
+      "pauli_rank_a": 3204,
+      "pauli_rank_b": 3204,
+      "a_not_in_b": 0,
+      "b_not_in_a": 0,
+      "sign_disagreements": 0,
+      "record_only_dim_a": 26619,
+      "record_only_dim_b": 26619,
+      "equal": true,
+      "status": "agree"
+    },
+    "completeness": {
+      "choi_state": true,
+      "record_relations": true
+    },
+    "n": 2281,
+    "n_records": 27632,
+    "deterministic_measurements": 26619,
+    "reason": null,
+    "circuit_sha256": "d8282c84b68337b58c8208fcad0c3b766d2b8eb4d9a3ae04f8d6766ab2d242d5"
+  },
+  "inputs": {
+    "actual_prefix.stim": "d8282c84b68337b58c8208fcad0c3b766d2b8eb4d9a3ae04f8d6766ab2d242d5",
+    "actual_prefix_relations.json": "3893d96d1b94c917bf56b8aa41c78b71490ee0e2944e6efabde8a57f0dddff06"
+  },
+  "scope": "Fresh225 relations verified by exact backward and Stim signed checks, with complete independent two-path flow space in the completed actual program check. Reuse requires exact circuit and relation hashes."
+}

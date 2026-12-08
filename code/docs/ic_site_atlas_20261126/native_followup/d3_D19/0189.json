@@ -1,0 +1,31 @@
+{
+  "job": 189,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    13.0,
+    3.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "passed": false,
+  "construction": {
+    "first_search": {
+      "engine": "CryptoMiniSat native XOR; every original CNF clause rechecked",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 239499,
+      "clauses": 520552,
+      "candidate_checks": 1182,
+      "dependency_cuts": 0,
+      "solver_message": "SAT time limit; unknown, not UNSAT"
+    }
+  },
+  "seconds": 17.531529312953353,
+  "completed": true
+}

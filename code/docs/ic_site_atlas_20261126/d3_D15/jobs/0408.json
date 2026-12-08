@@ -1,0 +1,19 @@
+{
+  "job": 408,
+  "d": 3,
+  "D": 15,
+  "origin_xy": [
+    8.0,
+    0.0
+  ],
+  "reflected_allocation": true,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "status": "construction_or_audit_failed",
+  "error": "ValueError('known full circuit outside canonical allocation')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 356, in worker\n    e,initial,final,evidence=construct(job)\n                             ^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 193, in construct\n    if not e.required_qubits<=A:raise ValueError('known full circuit outside canonical allocation')\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: known full circuit outside canonical allocation\n",
+  "seconds": 15.213957535102963
+}

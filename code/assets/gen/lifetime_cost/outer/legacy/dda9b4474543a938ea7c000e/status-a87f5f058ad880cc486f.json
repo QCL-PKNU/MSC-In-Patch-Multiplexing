@@ -1,0 +1,166 @@
+{
+ "key": {
+  "kind": "derived_status"
+ },
+ "kind": "status",
+ "payload": {
+  "C_full": "unresolved_user_decision (approved P2 asynchronous mapping; comparison-first, plan-26 / 2026-11-06)",
+  "adopted_bundle": null,
+  "blockers": [
+   "R3_audit: incomplete",
+   "R2_connection_all8: incomplete",
+   "R6_retry_phi: incomplete",
+   "R7_policy: incomplete",
+   "R7_decoder: incomplete",
+   "R8_injection_p3: incomplete",
+   "R4_cells: incomplete",
+   "R4_selection: not_generated",
+   "R5_p2_comparison: not_generated",
+   "C_full: unresolved_user_decision (approved P2 asynchronous mapping; comparison-first, plan-26 / 2026-11-06)"
+  ],
+  "full_goal_complete": false,
+  "labels": {
+   "distance_15": "never claimed for an individual internal d3 / d5 IC",
+   "finite_failures": "a failure inside a finite family is not a global impossibility",
+   "resources": "IC-conditioned accounting; not an error-free output cost",
+   "statistics": "internal Clifford IC statistics are not outer performance"
+  },
+  "stage_status": {
+   "R0_freeze": {
+    "n_records": 1,
+    "reasons": [],
+    "status": "complete"
+   },
+   "R10_resources": {
+    "n_records": 2,
+    "reasons": [],
+    "status": "complete"
+   },
+   "R1_internal_configuration": {
+    "n_records": 2,
+    "reasons": [],
+    "status": "complete"
+   },
+   "R2_connection_all8": {
+    "n_records": 56,
+    "reasons": [
+     "d3 c0: certificates on the evaluation chain only (selected chain not adopted)",
+     "d3 c1: certificates on the evaluation chain only (selected chain not adopted)",
+     "d3 c2: certificate failed at retry k = [3, 1, 6, 0, 5, 4, 2]",
+     "d3 c2: retry boundaries k = [0, 1, 2, 3, 4, 5, 6] not certified",
+     "d3 c2: certificates on the evaluation chain only (selected chain not adopted)",
+     "d3 c3: certificate failed at retry k = [5, 4, 3, 6, 2, 1, 0]",
+     "d3 c3: retry boundaries k = [0, 1, 2, 3, 4, 5, 6] not certified",
+     "d3 c3: certificates on the evaluation chain only (selected chain not adopted)",
+     "d5 c0: certificates on the evaluation chain only (selected chain not adopted)",
+     "d5 c1: certificates on the evaluation chain only (selected chain not adopted)",
+     "d5 c2: certificate failed at retry k = [1, 2, 3, 0, 5, 6, 4]",
+     "d5 c2: retry boundaries k = [0, 1, 2, 3, 4, 5, 6] not certified",
+     "d5 c2: certificates on the evaluation chain only (selected chain not adopted)",
+     "d5 c3: certificate failed at retry k = [3, 4, 1, 6, 5, 0, 2]",
+     "d5 c3: retry boundaries k = [0, 1, 2, 3, 4, 5, 6] not certified",
+     "d5 c3: certificates on the evaluation chain only (selected chain not adopted)"
+    ],
+    "status": "incomplete"
+   },
+   "R3_audit": {
+    "n_records": 1,
+    "reasons": [
+     "A3: obligation not verified: production pending-record / N_T timeline check per actual cell (production_timeline_check not run per cell)",
+     "A4: obligation not verified: 768 candidates per objective on the actual search path",
+     "A4: obligation not verified: search cap reached -> unresolved on the actual search path",
+     "A5: obligation not verified: G_load == G_read on actual cells",
+     "A5: obligation not verified: B1-B4 and the fault-history correspondence on actual cells (toys only)"
+    ],
+    "status": "incomplete"
+   },
+   "R4_cells": {
+    "n_records": 2,
+    "reasons": [
+     "d3 c0: cell not adopted",
+     "d3 c1: no cell evidence",
+     "d3 c2: no cell evidence",
+     "d3 c3: no cell evidence",
+     "d5 c0: cell not adopted",
+     "d5 c1: no cell evidence",
+     "d5 c2: no cell evidence",
+     "d5 c3: no cell evidence"
+    ],
+    "status": "incomplete"
+   },
+   "R4_selection": {
+    "n_records": 0,
+    "reasons": [
+     "d3: no selection evidence",
+     "d5: no selection evidence"
+    ],
+    "status": "not_generated"
+   },
+   "R5_p2_comparison": {
+    "n_records": 0,
+    "reasons": [
+     "d3: no p2_comparison evidence",
+     "d5: no p2_comparison evidence"
+    ],
+    "status": "not_generated"
+   },
+   "R6_retry_phi": {
+    "n_records": 8,
+    "reasons": [
+     "retry streams / Phi premises incomplete (see retry records; N_T detector regeneration and the general Phi proof obligations are open)"
+    ],
+    "status": "incomplete"
+   },
+   "R7_decoder": {
+    "n_records": 6,
+    "reasons": [
+     "d3 c1: no decoder evidence",
+     "d3 c2: decoder not available",
+     "d3 c2: G_read not verified",
+     "d3 c3: decoder not available",
+     "d3 c3: G_read not verified",
+     "d5 c1: no decoder evidence",
+     "d5 c2: decoder not available",
+     "d5 c2: G_read not verified",
+     "d5 c3: decoder not available",
+     "d5 c3: G_read not verified"
+    ],
+    "status": "incomplete"
+   },
+   "R7_policy": {
+    "n_records": 6,
+    "reasons": [
+     "d3 c1: no policy evidence",
+     "d5 c1: no policy evidence",
+     "d5 c2: not adopted"
+    ],
+    "status": "incomplete"
+   },
+   "R8_injection_p3": {
+    "n_records": 6,
+    "reasons": [
+     "d3 c1: no injection evidence",
+     "d3 c2: ZZ injection rows missing",
+     "d3 c3: ZZ injection rows missing",
+     "d5 c1: no injection evidence",
+     "d5 c2: Y harness observable not deterministic",
+     "d5 c2: injection Y:O_logical_X_before_readout: detectors != expected observable_only",
+     "d5 c2: injection Y:O_logical_Z_before_readout: detectors != expected observable_only",
+     "d5 c2: injection Y:W_logical_X_at_B_prep: detectors != expected observable_only",
+     "d5 c2: injection Y:W_logical_Z_at_B_prep: detectors != expected observable_only",
+     "d5 c2: signed Y reconciliation 'unresolved' (only consistent passes)",
+     "d5 c2: ZZ injection rows missing",
+     "d5 c3: ZZ injection rows missing"
+    ],
+    "status": "incomplete"
+   },
+   "R9_packing": {
+    "n_records": 2,
+    "reasons": [],
+    "status": "complete"
+   }
+  }
+ },
+ "payload_sha256": "48d2229700653b7678ce6ba2c5666aea9520ecfaffd1b54459a873fb123eccee",
+ "source_fingerprint": "2caaa051cac8a9ada5f4338888fe5798f33e64024ad8a08fbfdae5f8811c7b66"
+}

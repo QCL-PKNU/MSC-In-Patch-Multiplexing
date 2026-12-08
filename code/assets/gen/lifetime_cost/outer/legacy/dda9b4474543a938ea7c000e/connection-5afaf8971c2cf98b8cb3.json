@@ -1,0 +1,442 @@
+{
+ "key": {
+  "attempts": 3,
+  "c": 3,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "d": 3,
+  "stage": "retry stream on the evaluation chain (not adopted)"
+ },
+ "kind": "connection",
+ "payload": {
+  "boundaries": {
+   "B_conv": 606,
+   "B_if": 606,
+   "B_open": 168,
+   "B_out": 618,
+   "B_prep": 296
+  },
+  "composition": {
+   "B_prep_connection": {
+    "compiler_frame_b": 1,
+    "equivalent": {
+     "delta_size": 237,
+     "equivalent": true,
+     "reason": null
+    },
+    "s_prep": 1
+   },
+   "R_if_direct": {
+    "b": 1,
+    "n_r": 49,
+    "status": "ok"
+   },
+   "R_if_pred_equiv_direct": {
+    "delta_size": 0,
+    "equivalent": true,
+    "reason": null
+   },
+   "R_open": {
+    "b": 1,
+    "n_r": 0,
+    "status": "ok"
+   },
+   "kappa": 1
+  },
+  "declared_table": {},
+  "interface": {
+   "built": false,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "seam_status": "no_seam"
+  },
+  "leakage": {
+   "determined_alone": [],
+   "tableau_seeds": [
+    0,
+    1
+   ]
+  },
+  "name": "d3_c3_k3",
+  "notes": [],
+  "ok": false,
+  "output_tiles": {
+   "k_out": 1,
+   "n": 224,
+   "not_deterministic": []
+  },
+  "padding_ledger": {
+   "n_padding_sites": 24,
+   "n_used": 18,
+   "rows": {
+    "1,-1": {
+     "first_layer": 169,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 176
+    },
+    "12,-14": {
+     "first_layer": 317,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 134
+    },
+    "12,12": {
+     "first_layer": 169,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 141
+    },
+    "13,-15": {
+     "first_layer": 317,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 102
+    },
+    "13,11": {
+     "first_layer": 169,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 189
+    },
+    "13,12": {
+     "first_layer": 170,
+     "first_op": "RX",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "13,13": {
+     "first_layer": 169,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 143
+    },
+    "15,-11": {
+     "first_layer": 169,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 201
+    },
+    "15,-12": {
+     "first_layer": 170,
+     "first_op": "RX",
+     "n_measurements": 48,
+     "n_ops": 279
+    },
+    "15,-13": {
+     "first_layer": 169,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 145
+    },
+    "16,-12": {
+     "first_layer": 169,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 142
+    },
+    "2,-1": {
+     "first_layer": 170,
+     "first_op": "R",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "2,-2": {
+     "first_layer": 169,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 176
+    },
+    "25,-1": {
+     "first_layer": 169,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 189
+    },
+    "26,-1": {
+     "first_layer": 170,
+     "first_op": "R",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "26,-2": {
+     "first_layer": 169,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 141
+    },
+    "27,-1": {
+     "first_layer": 169,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 143
+    },
+    "3,-1": {
+     "first_layer": 169,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 189
+    }
+   },
+   "rule": "padding is reserved space; an outer use must start with an initialisation after B_open",
+   "violations": []
+  },
+  "prefix_projection": {
+   "problems": [],
+   "rows": {
+    "0": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "1": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "2": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "3": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    }
+   }
+  },
+  "problems": [
+   "IF-3 interface not built for this chain ({'built': False, 'seam_status': 'no_seam', 'normalisation_status': 'constructed_rot', 'rid': 'Sb|BR:sync,CW,first|r2|keep'}); section 1 evaluated at B_conv only"
+  ],
+  "retry_stream": {
+   "attempt_layers": 42,
+   "declared_unmapped": [],
+   "detector_count_expected": 40804,
+   "detector_count_ok": true,
+   "determinism": {
+    "deterministic": true,
+    "n_detectors": 40804
+   },
+   "k": 3,
+   "layers": 618,
+   "merge_wait": 0,
+   "mixed_before_B_if": 0,
+   "n_annotations_new": 40804,
+   "n_annotations_old": 36100,
+   "n_steady_patterns_per_round": 224,
+   "nt_continuity_problems": [],
+   "nt_pattern_steady": true,
+   "nt_period_breaks": [],
+   "nt_periodic_before_B_if": true,
+   "ok": true,
+   "phase_at_B_prep": 2,
+   "premises": {
+    "P1_inserted_ops_local_to_N_T": true,
+    "P2_failed_records_not_referenced": true,
+    "P3_nt_periodic": true,
+    "P4_same_round_operations": true,
+    "P5_no_coupling_before_B_if": true
+   },
+   "record_map": {
+    "delta_nt_rounds": 21,
+    "n_failed_block_records": 168,
+    "nt_rounds_new": 101,
+    "nt_rounds_old": 80
+   },
+   "success_annotations_referencing_failed_records": 0,
+   "unmapped_annotations": 0,
+   "wait_layers_failed_attempts": 126
+  },
+  "section1": {
+   "X": {
+    "b": 0,
+    "c_L": [
+     "h_AX"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 31,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     13072,
+     13073,
+     38209,
+     40035,
+     40036,
+     40037,
+     40038,
+     40039,
+     40040,
+     40041,
+     40042,
+     40043,
+     40044,
+     40045,
+     40046,
+     40047,
+     40048,
+     40049,
+     40050,
+     40843,
+     40859,
+     40875,
+     40891,
+     40907,
+     40915,
+     40923,
+     40924,
+     40931,
+     40932,
+     40939,
+     40940
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y": {
+    "b": 1,
+    "c_L": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 49,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     13072,
+     13073,
+     13243,
+     14215,
+     14231,
+     14247,
+     38209,
+     39361,
+     39362,
+     39399,
+     39429,
+     39459,
+     40035,
+     40036,
+     40037,
+     40038,
+     40039,
+     40040,
+     40041,
+     40042,
+     40043,
+     40044,
+     40045,
+     40046,
+     40047,
+     40048,
+     40049,
+     40050,
+     40814,
+     40821,
+     40828,
+     40829,
+     40830,
+     40831,
+     40832,
+     40833,
+     40834,
+     40843,
+     40859,
+     40875,
+     40891,
+     40907,
+     40915,
+     40923,
+     40924,
+     40931,
+     40932,
+     40939,
+     40940
+    ],
+    "reason": null,
+    "status": "opposite_sign"
+   },
+   "Z": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 18,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     13243,
+     14215,
+     14231,
+     14247,
+     39361,
+     39362,
+     39399,
+     39429,
+     39459,
+     40814,
+     40821,
+     40828,
+     40829,
+     40830,
+     40831,
+     40832,
+     40833,
+     40834
+    ],
+    "reason": null,
+    "status": "holds"
+   }
+  },
+  "section1_meta": {
+   "h_coefficient_ambiguity_rank": 0,
+   "n_records": 41399,
+   "reduced": true,
+   "reduction_unavailable": null,
+   "spurious_solver_rows_touching_h": 0
+  },
+  "section2": {
+   "not_applicable": "IF-3 not built"
+  },
+  "stream_layers_sha256": "68def58bbd8e1083f112ab26abb6248adf8f8b86075ca93332cb6ad4921c8474",
+  "time_maps": {
+   "B_conv": {
+    "layers": 606,
+    "ok": true,
+    "phase": 0
+   },
+   "B_if": {
+    "layers": 606,
+    "ok": true,
+    "phase": 0
+   },
+   "B_prep": {
+    "layers": 296,
+    "ok": true,
+    "phase": 2
+   }
+  },
+  "y_from_xz": {
+   "delta_size": 0,
+   "equivalent": true,
+   "reason": null
+  }
+ },
+ "payload_sha256": "4dcb4836dd418ea85d3da0da666db63d12928ae3f094cf24c29b92c6004a2267",
+ "source_fingerprint": "c07219abc9922af1805e9138a5aa038d7ee84874117a0507838f3503d342bf40"
+}

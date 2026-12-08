@@ -1,0 +1,445 @@
+{
+ "sides": {
+  "d3c0W": {
+   "certificate": {
+    "d": 3,
+    "c": 0,
+    "side": "W",
+    "map": "BA",
+    "n_F_A_reach": 41,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g3o0kA",
+     "g3o0kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate",
+    "verified": {
+     "orthogonal_to_U": true,
+     "odd_on_T_P": true,
+     "zero_on_F_A_reach": true
+    },
+    "w": [
+     [
+      -0.5,
+      2.5
+     ],
+     [
+      0.5,
+      1.5
+     ],
+     [
+      1.5,
+      1.5
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      1
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      14,
+      1
+     ]
+    ],
+    "w_class_B_support": [
+     [
+      -0.5,
+      2.5
+     ],
+     [
+      0.5,
+      1.5
+     ],
+     [
+      1.5,
+      1.5
+     ]
+    ]
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 41,
+   "G_OB": "pending_independent_review"
+  },
+  "d3c1N": {
+   "certificate": {
+    "d": 3,
+    "c": 1,
+    "side": "N",
+    "map": "BA",
+    "n_F_A_reach": 41,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g3o0kA",
+     "g3o0kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate_absent"
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 41,
+   "G_OB": "(1)"
+  },
+  "d3c2N": {
+   "certificate": {
+    "d": 3,
+    "c": 2,
+    "side": "N",
+    "map": "BA",
+    "n_F_A_reach": 41,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g3o0kA",
+     "g3o0kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate_absent"
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 41,
+   "G_OB": "(1)"
+  },
+  "d3c3S": {
+   "certificate": {
+    "d": 3,
+    "c": 3,
+    "side": "S",
+    "map": "direct",
+    "n_F_A_reach": 41,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g3o0kA",
+     "g3o0kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate_absent"
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 41,
+   "G_OB": "(1)"
+  },
+  "d5c0W": {
+   "certificate": {
+    "d": 5,
+    "c": 0,
+    "side": "W",
+    "map": "BA",
+    "n_F_A_reach": 39,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g1om1kA",
+     "g1om1kB",
+     "g1op1kA",
+     "g1op1kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g2om1kA",
+     "g2om1kB",
+     "g2op1kA",
+     "g2op1kB",
+     "g3o0kA",
+     "g3o0kB",
+     "g3om1kA",
+     "g3om1kB",
+     "g3op1kA",
+     "g3op1kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate",
+    "verified": {
+     "orthogonal_to_U": true,
+     "odd_on_T_P": true,
+     "zero_on_F_A_reach": true
+    },
+    "w": [
+     [
+      -0.5,
+      2.5
+     ],
+     [
+      0.5,
+      1.5
+     ],
+     [
+      1.5,
+      1.5
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      1
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      14,
+      1
+     ]
+    ],
+    "w_class_B_support": [
+     [
+      -0.5,
+      2.5
+     ],
+     [
+      0.5,
+      1.5
+     ],
+     [
+      1.5,
+      1.5
+     ]
+    ]
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 39,
+   "G_OB": "pending_independent_review"
+  },
+  "d5c1N": {
+   "certificate": {
+    "d": 5,
+    "c": 1,
+    "side": "N",
+    "map": "BA",
+    "n_F_A_reach": 39,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g1om1kA",
+     "g1om1kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g2om1kA",
+     "g2om1kB",
+     "g3o0kA",
+     "g3o0kB",
+     "g3om1kA",
+     "g3om1kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate_absent"
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 39,
+   "G_OB": "(1)"
+  },
+  "d5c2N": {
+   "certificate": {
+    "d": 5,
+    "c": 2,
+    "side": "N",
+    "map": "BA",
+    "n_F_A_reach": 39,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g1om1kA",
+     "g1om1kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g2om1kA",
+     "g2om1kB",
+     "g3o0kA",
+     "g3o0kB",
+     "g3om1kA",
+     "g3om1kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate_absent"
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 39,
+   "G_OB": "(1)"
+  },
+  "d5c3S": {
+   "certificate": {
+    "d": 5,
+    "c": 3,
+    "side": "S",
+    "map": "direct",
+    "n_F_A_reach": 39,
+    "assumptions": {
+     "n_data_class_A_only": true,
+     "class_B_rows_without_N": true,
+     "p_class_B_reached_only_graft": true
+    },
+    "placements": [
+     "g1o0kA",
+     "g1o0kB",
+     "g1om1kA",
+     "g1om1kB",
+     "g2o0kA",
+     "g2o0kB",
+     "g2om1kA",
+     "g2om1kB",
+     "g3o0kA",
+     "g3o0kB",
+     "g3om1kA",
+     "g3om1kB"
+    ],
+    "claim": "T-cp (proposed; independent review required)",
+    "status": "certificate_absent"
+   },
+   "coverage_problems": 0,
+   "coverage_examples": [],
+   "domains_checked": 54,
+   "F_A_reach": 39,
+   "G_OB": "(1)"
+  }
+ },
+ "regular_controls": {
+  "d3c0N": "certificate_absent",
+  "d3c0S": "certificate_absent",
+  "d3c0E": "certificate_absent",
+  "d3c1S": "certificate_absent",
+  "d3c1E": "certificate_absent",
+  "d3c1W": "certificate_absent"
+ },
+ "negatives": {
+  "w_not_orthogonal_or_odd": true,
+  "w_on_F_A_reach": true,
+  "class_A_row_outside_reach": true,
+  "class_B_row_on_N": true
+ },
+ "t_ext_scope": "P Z-tile extensions u . Z(S') are covered only when S' lies in ONE class (the class block of y with the extension rows is again left-null and P-only); S' across both classes breaks the block split (not covered)",
+ "problems": [],
+ "source": "c2a3e0b81c55e428"
+}

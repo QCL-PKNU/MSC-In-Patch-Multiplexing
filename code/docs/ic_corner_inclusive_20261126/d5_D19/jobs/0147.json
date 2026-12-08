@@ -1,0 +1,80 @@
+{
+  "job": 147,
+  "d": 5,
+  "D": 19,
+  "origin_xy": [
+    12.0,
+    -14.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "edge",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "first_pass_sha256": "f7cc0910ccc8793b11b918fbe32971e251601a8bb3a14e0b53b3598cae98f0a2",
+  "refinement_seconds": 120,
+  "preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 7240 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 38351,
+        "constraints": 67924,
+        "candidate_checks": 1925,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 12,
+    "backend": "SCIP"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 38351,
+      "constraints": 67924,
+      "candidate_checks": 1925,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 362,
+        "checks": 357,
+        "encoded_qubits": 5,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 176,
+        "added_checks": 118,
+        "candidate_pool": 1929,
+        "pool_rank_upper_bound": 480,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 37757,
+      "constraints": 67519,
+      "candidate_checks": 1871,
+      "single_logical_required": true,
+      "dependency_cuts": 134,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 255.813066823408
+}

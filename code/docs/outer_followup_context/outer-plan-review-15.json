@@ -1,0 +1,79 @@
+{
+  "approved": true,
+  "scope_preserved": true,
+  "summary": "구현 전용 수정 계획을 승인합니다. 이전 F1·F2는 동결 참조와 전체 의미 비교, 모든 산출물 writer 잠금과 선행 검사로 해소됐습니다. 운영자 실행 인계도 구체화됐으며 46개 기준과 과학 범위를 유지합니다. 이는 Stage A 수정 승인이지 구현·과학 결과의 수용이 아닙니다. C_full 대응과 R12는 여전히 미완료입니다. 현재 파일을 독립적으로 읽었으며 수정·검증 실행은 하지 않았습니다. 검토 경과 약 1분 10초.",
+  "coverage": [
+    {
+      "id": "R0",
+      "satisfied": true,
+      "evidence": "S0–S1의 출처 보존, S4의 writer 내부 잠금·독립 프로세스 검사, S7의 readiness/공식 receipt 절차가 구체적입니다. 현재 _surface_finish_run_test.py:76–120의 JSON·SVG·manifest 경로를 모두 포함하며 기존 테스트 변경은 정확한 네 경로로 선언했습니다."
+    },
+    {
+      "id": "R1",
+      "satisfied": true,
+      "evidence": "정확한 signed 생성자와 반대 부호 거부, 비자명 기록 분기, H_conv/H_esc 구분을 유지합니다. _surface_finish.py:143–148의 exact_flow 경로와 부합하며 Y 프록시를 실제 T 준비 충실도 증거로 대체하지 않습니다."
+    },
+    {
+      "id": "R2",
+      "satisfied": true,
+      "evidence": "실제 목표별 768 후보, E0–E3 제거 근거, 대표 외삽 금지와 unresolved 최소성 규칙을 유지합니다. _surface_finish_bundle.py:17–26,83–127의 탐색 계약과 일치합니다."
+    },
+    {
+      "id": "R3",
+      "satisfied": true,
+      "evidence": "정확한 information_loss만 후속 복원 불가능성의 근거로 사용합니다. non_identity·output_mismatch는 같은 제거 근거로 취급하지 않으며 기존 인증·음성 대조를 보존합니다."
+    },
+    {
+      "id": "R4",
+      "satisfied": true,
+      "evidence": "승인 P2와 D-glob/D-code 진단을 분리하고 여섯 위상 및 시험 전용 종단 syndrome 가정을 유지합니다. _surface_finish_timeline.py:16–26,41처럼 C_full 대응을 미해결로 남겨 모델을 임의 대체하지 않습니다."
+    },
+    {
+      "id": "R5",
+      "satisfied": true,
+      "evidence": "주입 보존, exact Choi, signed Y, B1/B4와 PKeep 조건을 유지합니다. _surface_finish_circuit.py:679–689의 identity 대체를 명시적 unnormalised 상태로 바꾸고 별도 fixture로 검증하는 계획이 적절합니다."
+    },
+    {
+      "id": "R6",
+      "satisfied": true,
+      "evidence": "기존 회귀·위조 대조와 35개 지표를 유지하고 정규화 누락·no_seam 완료 위조를 추가합니다. _surface_finish_artifacts.py:86–89의 전체 inventory와 manifest를 최종 소스로 실제 재생성하도록 요구합니다."
+    },
+    {
+      "id": "R7",
+      "satisfied": true,
+      "evidence": "실제 안정자·부호, k=1, 논리 프레임, 기능하는 경계, 유지·판독 및 dcolor별 공통 치수를 유지합니다. _surface_finish_output.py:1–9의 계약과 일치하며 공통 물리 원점을 강제하지 않습니다."
+    },
+    {
+      "id": "R8",
+      "satisfied": true,
+      "evidence": "고정 이웃 ZZ 계측기와 전 8셀 검증, exact O1–O4 및 음성 대조를 유지합니다. _surface_finish_interface.py:341–370의 O3 기반 strip 보정과 독립 GF(2) 유도를 보존합니다."
+    },
+    {
+      "id": "R9",
+      "satisfied": true,
+      "evidence": "_surface_finish_normalise.py:300–325,455–496에서 first/last 실제 이동 의미와 768개 rid를 확인했습니다. 계획은 이 도메인·순서·실패 사유·D1/D2 및 기존 손계산 대조를 변경하지 않습니다."
+    },
+    {
+      "id": "R10",
+      "satisfied": true,
+      "evidence": "실제 층 일정과 TimeMap으로 부분 라운드·대기·재시도·자원을 계산하고 기존 이웃을 별도 계상합니다. _surface_finish_resources.py:3–26의 원장과 449/485/510 기준을 유지합니다."
+    },
+    {
+      "id": "R11",
+      "satisfied": true,
+      "evidence": "명시 적재, G_load/G_read 감사, 완전 기전 회계와 인증서 재검증을 유지합니다. _surface_finish_decode.py:21–46처럼 표현 가능성과 디코딩 성능을 구별하며 fixture만으로 실제 decoder_available을 선언하지 않습니다."
+    },
+    {
+      "id": "R12",
+      "satisfied": true,
+      "evidence": "채택된 공통 치수 묶음의 전 8셀, 승인 P2 ≥15, 정확한 논리 동작과 실제 디코더를 최종 조건으로 유지합니다. Stage A·대체 체인·진단 결과를 완료로 세지 않고 미완료 지표의 실패를 보존합니다."
+    },
+    {
+      "id": "R13",
+      "satisfied": true,
+      "evidence": "S1의 수정 전 바이트 동일 참조와 고정 SHA, ref/memo/nomemo 비교가 리팩터링 공통 오류를 검사합니다. 중간 Code의 논리·측정 위치·순서 있는 연산·전체 schedule을 비교해 _surface_finish_normalise.py:613–621의 stage_sha만으로 부족했던 증거를 보완합니다. 변경 격리·키 음성·실제 기하 검사도 명시됐습니다."
+    }
+  ],
+  "findings": [],
+  "open_questions": []
+}

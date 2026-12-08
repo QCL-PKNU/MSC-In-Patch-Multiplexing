@@ -1,0 +1,65 @@
+{
+  "d1": 5,
+  "D": 15,
+  "parallel_ICs": 9,
+  "shots": 100000,
+  "seed": 202611260615,
+  "p": 0.0001,
+  "prefix_ticks": 96,
+  "IC_detectors": 89,
+  "active_qubits": 378,
+  "allocation_qubits": 489,
+  "individual_passes": 757539,
+  "individual_attempts": 900000,
+  "individual_acceptance": 0.84171,
+  "individual_wilson95": [
+    0.8409544314812402,
+    0.8424626514981136
+  ],
+  "at_least_one_passed": 100000,
+  "any_pass_wilson95": [
+    0.999961586887417,
+    1.0
+  ],
+  "all_fail_probability_model": 6.238516267053558e-08,
+  "all_fail_probability_model_interval": [
+    5.976566890983203e-08,
+    6.511696580235824e-08
+  ],
+  "model_formula": "(1-a)^N, justified only by exact restricted circuits and independent noise factors",
+  "per_site_passes": [
+    84262,
+    84260,
+    84017,
+    84192,
+    84343,
+    84125,
+    84032,
+    84188,
+    84120
+  ],
+  "passed_count_histogram": [
+    0,
+    0,
+    12,
+    83,
+    630,
+    3388,
+    11690,
+    27196,
+    35715,
+    21286
+  ],
+  "noiseless_shots": 256,
+  "noisy_per_wire_trace_equal": true,
+  "projected_detector_DEM_equal": true,
+  "max_DEM_probability_delta": 0.0,
+  "unfinished_observable_fragments": "retained in saved circuits, excluded only from IC detector DEM analysis",
+  "no_cross_IC_noise_mechanisms": true,
+  "nearest_neighbor_CX": true,
+  "no_simultaneous_CX_collisions": true,
+  "ideal_sha256": "9c9e5b0b6b9278bcd8fc3ace61d779ea6180fa360385ffabf56cc1ded0638736",
+  "noisy_sha256": "aa04f1bf991624c16b012b5cb847c67113fdbb750b6f7056e90c361922ca9a4c",
+  "final_Escape_acceptance": null,
+  "scope": "IC postselection only; not escaped magic-state yield; Clifford/Y proxy"
+}

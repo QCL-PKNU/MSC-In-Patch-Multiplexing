@@ -1,0 +1,467 @@
+[
+  {
+    "D": 15,
+    "d1": 5,
+    "old_twelve_coordinates": [
+      {
+        "kind": "corner",
+        "turn": 0,
+        "missing_IC_qubits": [
+          [
+            2.0,
+            4.0
+          ],
+          [
+            4.0,
+            6.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 1,
+        "missing_IC_qubits": [
+          [
+            8.0,
+            -10.0
+          ],
+          [
+            10.0,
+            -12.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 2,
+        "missing_IC_qubits": [
+          [
+            24.0,
+            -6.0
+          ],
+          [
+            26.0,
+            -4.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 3,
+        "missing_IC_qubits": [
+          [
+            18.0,
+            12.0
+          ],
+          [
+            20.0,
+            10.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 0,
+        "missing_IC_qubits": [
+          [
+            8.0,
+            10.0
+          ],
+          [
+            10.0,
+            12.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 1,
+        "missing_IC_qubits": [
+          [
+            2.0,
+            -4.0
+          ],
+          [
+            4.0,
+            -6.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 2,
+        "missing_IC_qubits": [
+          [
+            18.0,
+            -12.0
+          ],
+          [
+            20.0,
+            -10.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 3,
+        "missing_IC_qubits": [
+          [
+            24.0,
+            6.0
+          ],
+          [
+            26.0,
+            4.0
+          ]
+        ]
+      },
+      {
+        "kind": "interior",
+        "turn": 0,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 1,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 2,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 3,
+        "missing_IC_qubits": []
+      }
+    ],
+    "original_twelve_IC_only_feasible_maximum": 1,
+    "original_twelve_IC_only_selected": [
+      {
+        "kind": "interior",
+        "turn": 0
+      }
+    ],
+    "full_reference_Escape_feasible_embeddings": [],
+    "interpretation": "no claim that redesigned grafts are impossible; this checks unchanged reference circuits only"
+  },
+  {
+    "D": 19,
+    "d1": 5,
+    "old_twelve_coordinates": [
+      {
+        "kind": "corner",
+        "turn": 0,
+        "missing_IC_qubits": [
+          [
+            2.0,
+            4.0
+          ],
+          [
+            4.0,
+            6.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 1,
+        "missing_IC_qubits": [
+          [
+            12.0,
+            -14.0
+          ],
+          [
+            14.0,
+            -16.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 2,
+        "missing_IC_qubits": [
+          [
+            32.0,
+            -6.0
+          ],
+          [
+            34.0,
+            -4.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 3,
+        "missing_IC_qubits": [
+          [
+            22.0,
+            16.0
+          ],
+          [
+            24.0,
+            14.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 0,
+        "missing_IC_qubits": [
+          [
+            8.0,
+            10.0
+          ],
+          [
+            10.0,
+            12.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 1,
+        "missing_IC_qubits": [
+          [
+            6.0,
+            -8.0
+          ],
+          [
+            8.0,
+            -10.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 2,
+        "missing_IC_qubits": [
+          [
+            26.0,
+            -12.0
+          ],
+          [
+            28.0,
+            -10.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 3,
+        "missing_IC_qubits": [
+          [
+            28.0,
+            10.0
+          ],
+          [
+            30.0,
+            8.0
+          ]
+        ]
+      },
+      {
+        "kind": "interior",
+        "turn": 0,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 1,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 2,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 3,
+        "missing_IC_qubits": []
+      }
+    ],
+    "original_twelve_IC_only_feasible_maximum": 4,
+    "original_twelve_IC_only_selected": [
+      {
+        "kind": "interior",
+        "turn": 0
+      },
+      {
+        "kind": "interior",
+        "turn": 1
+      },
+      {
+        "kind": "interior",
+        "turn": 2
+      },
+      {
+        "kind": "interior",
+        "turn": 3
+      }
+    ],
+    "full_reference_Escape_feasible_embeddings": [],
+    "interpretation": "no claim that redesigned grafts are impossible; this checks unchanged reference circuits only"
+  },
+  {
+    "D": 23,
+    "d1": 5,
+    "old_twelve_coordinates": [
+      {
+        "kind": "corner",
+        "turn": 0,
+        "missing_IC_qubits": [
+          [
+            2.0,
+            4.0
+          ],
+          [
+            4.0,
+            6.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 1,
+        "missing_IC_qubits": [
+          [
+            16.0,
+            -18.0
+          ],
+          [
+            18.0,
+            -20.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 2,
+        "missing_IC_qubits": [
+          [
+            40.0,
+            -6.0
+          ],
+          [
+            42.0,
+            -4.0
+          ]
+        ]
+      },
+      {
+        "kind": "corner",
+        "turn": 3,
+        "missing_IC_qubits": [
+          [
+            26.0,
+            20.0
+          ],
+          [
+            28.0,
+            18.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 0,
+        "missing_IC_qubits": [
+          [
+            8.0,
+            10.0
+          ],
+          [
+            10.0,
+            12.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 1,
+        "missing_IC_qubits": [
+          [
+            10.0,
+            -12.0
+          ],
+          [
+            12.0,
+            -14.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 2,
+        "missing_IC_qubits": [
+          [
+            34.0,
+            -12.0
+          ],
+          [
+            36.0,
+            -10.0
+          ]
+        ]
+      },
+      {
+        "kind": "edge",
+        "turn": 3,
+        "missing_IC_qubits": [
+          [
+            32.0,
+            14.0
+          ],
+          [
+            34.0,
+            12.0
+          ]
+        ]
+      },
+      {
+        "kind": "interior",
+        "turn": 0,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 1,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 2,
+        "missing_IC_qubits": []
+      },
+      {
+        "kind": "interior",
+        "turn": 3,
+        "missing_IC_qubits": []
+      }
+    ],
+    "original_twelve_IC_only_feasible_maximum": 4,
+    "original_twelve_IC_only_selected": [
+      {
+        "kind": "interior",
+        "turn": 0
+      },
+      {
+        "kind": "interior",
+        "turn": 1
+      },
+      {
+        "kind": "interior",
+        "turn": 2
+      },
+      {
+        "kind": "interior",
+        "turn": 3
+      }
+    ],
+    "full_reference_Escape_feasible_embeddings": [],
+    "interpretation": "no claim that redesigned grafts are impossible; this checks unchanged reference circuits only"
+  }
+]

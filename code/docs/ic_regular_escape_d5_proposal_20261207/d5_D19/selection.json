@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {
+      "job": 1,
+      "passed": true,
+      "protocol": "previous_direct_graft",
+      "source": "code/docs/ic_edge_first_validation_20261207/d5_D19/jobs/0001.json",
+      "sha256": "7ff6bfc66ec04536cc94c43ea2da1fa027eff5663df1efcd5f688e4e68bed234"
+    },
+    {
+      "job": 81,
+      "passed": true,
+      "protocol": "previous_direct_graft",
+      "source": "code/docs/ic_edge_first_validation_20261207/d5_D19/jobs/0081.json",
+      "sha256": "42aec71f7f694323ecf203e47ee22c21fa758cc42179816055ba09547e4f5c66"
+    },
+    {
+      "job": 113,
+      "passed": true,
+      "protocol": "ic_regular_escape_transport_20261207",
+      "source": "code/docs/ic_regular_escape_transport_20261207/d5_D19/jobs/0113.json",
+      "sha256": "f2bb8e0a86c17e30d9bd211087d8114ca75dc39f2f3a63d57902c16bd500afbc"
+    },
+    {
+      "job": 307,
+      "passed": false,
+      "protocol": "previous_direct_graft",
+      "source": "code/docs/ic_edge_first_validation_20261207/d5_D19/jobs/0307.json",
+      "sha256": "ebc5acd36bc38a4cf37318253b265b964f1b3a2aa222dec3e5f9cd448e662004"
+    }
+  ],
+  "layout_sha256": "596e0f85d36aaa70658115b395307c42f616b7b8f40fee2822416c4cd1956a32",
+  "source_wrapper_sha256": "c4107c16af139a7b96323b7b778a760be523d5c2c1c16644e0d50760de5a2dc8",
+  "new_layout_is_fixed": true,
+  "original_IC_prefix_unchanged": true,
+  "d5_endpoint_contract": "UNAPPROVED proposal: k=1 for newly added branches; original k=2 branches retained"
+}

@@ -1,0 +1,129 @@
+{
+  "shard": 19,
+  "seed": 20261129230019,
+  "contract_sha256": "03adf3938818b52bf9f4938c58da52e769f2e38afab91517282bf1d0e270c3a3",
+  "completed": true,
+  "d": 3,
+  "D": 23,
+  "planned_shots": 50000,
+  "shots": 50000,
+  "parallel_ICs": 12,
+  "at_least_one_IC_passed": 50000,
+  "IC_supply_probability": 1.0,
+  "IC_supply_wilson95": [
+    0.9999231767258548,
+    0.9999999999999999
+  ],
+  "individual_IC_passes": 580159,
+  "individual_IC_attempts": 600000,
+  "individual_IC_acceptance": 0.9669316666666666,
+  "all_IC_failed": 0,
+  "escape_postselection_failed": 4375,
+  "gap_below_20": 26,
+  "escape_postselection_accepted": 45625,
+  "final_accepted": 45599,
+  "final_errors": 0,
+  "final_acceptance": 0.91198,
+  "final_acceptance_wilson95": [
+    0.9094648454840009,
+    0.9144318552110346
+  ],
+  "escape_acceptance_given_IC_supply": 0.91198,
+  "conditional_escape_wilson95": [
+    0.9094648454840009,
+    0.9144318552110346
+  ],
+  "accepted_logical_error_rate": 0.0,
+  "accepted_logical_error_wilson95": [
+    0.0,
+    8.423726894656241e-05
+  ],
+  "by_site": [
+    {
+      "site": 0,
+      "IC_passed": 48272,
+      "chosen": 4208,
+      "accepted": 3998,
+      "accepted_errors": 0
+    },
+    {
+      "site": 1,
+      "IC_passed": 48337,
+      "chosen": 4175,
+      "accepted": 3988,
+      "accepted_errors": 0
+    },
+    {
+      "site": 2,
+      "IC_passed": 48290,
+      "chosen": 4147,
+      "accepted": 3980,
+      "accepted_errors": 0
+    },
+    {
+      "site": 3,
+      "IC_passed": 48322,
+      "chosen": 4032,
+      "accepted": 3871,
+      "accepted_errors": 0
+    },
+    {
+      "site": 4,
+      "IC_passed": 48402,
+      "chosen": 4244,
+      "accepted": 3954,
+      "accepted_errors": 0
+    },
+    {
+      "site": 5,
+      "IC_passed": 48324,
+      "chosen": 4133,
+      "accepted": 3853,
+      "accepted_errors": 0
+    },
+    {
+      "site": 6,
+      "IC_passed": 48385,
+      "chosen": 4262,
+      "accepted": 3982,
+      "accepted_errors": 0
+    },
+    {
+      "site": 7,
+      "IC_passed": 48401,
+      "chosen": 4143,
+      "accepted": 3866,
+      "accepted_errors": 0
+    },
+    {
+      "site": 8,
+      "IC_passed": 48364,
+      "chosen": 4117,
+      "accepted": 3466,
+      "accepted_errors": 0
+    },
+    {
+      "site": 9,
+      "IC_passed": 48403,
+      "chosen": 4250,
+      "accepted": 3618,
+      "accepted_errors": 0
+    },
+    {
+      "site": 10,
+      "IC_passed": 48328,
+      "chosen": 4141,
+      "accepted": 3515,
+      "accepted_errors": 0
+    },
+    {
+      "site": 11,
+      "IC_passed": 48331,
+      "chosen": 4148,
+      "accepted": 3508,
+      "accepted_errors": 0
+    }
+  ],
+  "seconds": 25.339685080572963,
+  "shots_sha256": "111e79ad44b05d1845ab7f72160ef6210ca4463b473b9d30de417bbee0034e5a"
+}

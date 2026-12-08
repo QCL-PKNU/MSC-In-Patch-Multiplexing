@@ -1,0 +1,96 @@
+{
+  "status": "reference_escape_plus_fixed_domain_deformation_verified",
+  "date": "2026-11-24",
+  "git_head": "c90e179a5914ffbda06c7f1193e75398cfcf35cd",
+  "geometry_cases": 60,
+  "audited_circuits": 9,
+  "single_fault_dem_terms": 680802,
+  "surviving_single_fault_terms": 640122,
+  "misdecoded_single_fault_terms": 0,
+  "undetected_single_fault_terms": 0,
+  "multiplexing": [
+    {
+      "noise": 0.0001,
+      "shots": 2048,
+      "passed": [
+        1978,
+        1990,
+        1991
+      ],
+      "selected": [
+        690,
+        670,
+        688
+      ],
+      "kept": 1893,
+      "errors": 0,
+      "no_success": 0,
+      "qubits": 459,
+      "common_final_data_qubits": 225,
+      "seed": 20261124
+    },
+    {
+      "noise": 0,
+      "shots": 2048,
+      "passed": [
+        2048,
+        2048,
+        2048
+      ],
+      "selected": [
+        698,
+        668,
+        682
+      ],
+      "kept": 2048,
+      "errors": 0,
+      "no_success": 0,
+      "qubits": 459,
+      "common_final_data_qubits": 225,
+      "seed": 20261124
+    }
+  ],
+  "source_sha256": {
+    "code/src/cultiv/_construction/_fixed_boundary_escape.py": "f78bf3d3fd1acb5eb74c8f40fc2f390393246ae3fd0bbc6175f6d549d2a86b42",
+    "code/src/cultiv/fixed_boundary_escape.py": "4d3abb672d8f7ab92390297a110b835100c522429e527584a84f8ca98d006896",
+    "code/src/cultiv/_decoding/_anchored_desaturation.py": "213027d6b3fad5730e38949a73c3ad82ec11a55bd0a7e3b5b15d96d46ea67805",
+    "code/src/cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+    "code/src/cultiv/_construction/_positioned_escape.py": "00283c69ed39685f906bd9e2e21e88e407b331435afcc435710c4771886b9309",
+    "code/src/cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+    "code/src/cultiv/positioned_escape.py": "72b7480825aa99ac28546c224f7f54198fc89af67ec4b00f088c53d1d4d8c3ec",
+    "tests/test_fixed_boundary_escape.py": "2339e19197a698e229d5960408d9e6aa4ddaa9262c8ad9036482f7311bea4dd4",
+    "tests/test_fixed_boundary_extended_audit.py": "d8b74b6f20377dffec0c4666d1140678d5c4ed55c00f08b59b8ecf9083554a9a",
+    "tests/test_fixed_boundary_fit_regression.py": "37297bdc2147095afb7fe8f0f7a505ef22295a5815676e8fbf4361d13ae0c744",
+    "tests/test_fixed_boundary_physical_contract.py": "b38c618b92461953d3d55f83c76a33fa90a4ba864e2c75d177be193e24309154",
+    "tests/test_fixed_boundary_multiplexing.py": "762bd41ff5ee64224f8b4834ce79dadb6f8b70ba7383be9a6428ca2ed2ca7f41",
+    "tests/test_anchored_decoder_contract.py": "2e3ed48eaa333fb080e4eceb052bd811fcb7735ef681a13723f3d7de9fdb42d4",
+    "code/docs/fixed_boundary_escape_20261124.txt": "cb4f090958104e98266a8043c86ca06981671264b58b980639e476e501c685be"
+  },
+  "final_checks": [
+    "20261124-165947-131877",
+    "20261124-171403-975404",
+    "20261124-170322-895840",
+    "20261124-171345-617150",
+    "20261124-170944-371097"
+  ],
+  "resolved_test_assertion_failures": {
+    "20261124-165947-131877": {
+      "count": 18,
+      "resolved_by": "20261124-171403-975404"
+    },
+    "20261124-170322-895840": {
+      "count": 2,
+      "resolved_by": "20261124-171345-617150"
+    }
+  },
+  "scope": {
+    "fixed_final_data_domain": true,
+    "in_place_original_graft": true,
+    "additional_boundary_deformation": true,
+    "final_code": "surface code",
+    "direct_interior_graft_only": false,
+    "arbitrary_T_fidelity_verified": false,
+    "full_circuit_distance_d2_verified": false,
+    "published_results_changed": false
+  }
+}

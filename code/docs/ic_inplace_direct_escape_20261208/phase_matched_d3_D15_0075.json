@@ -1,0 +1,44 @@
+{
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 75,
+    "origin_xy": [
+      7.0,
+      5.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "edge"
+  },
+  "scientific_task_complete": false,
+  "new_design": "fixed geometric D boundary; rough/smooth orientation exchanged",
+  "passed": false,
+  "base": {
+    "status": "candidate_only",
+    "data_qubits": 224,
+    "checks": 185,
+    "encoded_qubits": 39,
+    "anticommuting_pairs": 0,
+    "removed_surface_checks": 66,
+    "added_checks": 0,
+    "candidate_pool": 490,
+    "pool_rank_upper_bound": 259,
+    "target_distance": 15,
+    "initial_data_unchanged": true
+  },
+  "search": {
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "feasible": false,
+    "full_input_syndrome_required": true,
+    "variables": 7002,
+    "constraints": 12929,
+    "candidate_checks": 460,
+    "single_logical_required": true,
+    "dependency_cuts": 3,
+    "final_degree_two_required": true,
+    "input_channel_constraints": true
+  },
+  "completed": true,
+  "seconds": 90.40472201199736
+}

@@ -1,0 +1,18 @@
+{
+  "d": 3,
+  "D": 19,
+  "job": 364,
+  "origin_xy": [
+    19.0,
+    -13.0
+  ],
+  "reflected_allocation": false,
+  "location_class": "edge",
+  "passed": false,
+  "status": "construction_or_audit_failed",
+  "protocol": "in-place Gidney graft, then boundary deformation",
+  "error": "ValueError('no contained Gidney intermediate and surface-lattice alignment found')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_transport_20261207.py\", line 39, in worker\n    e=make_fixed_boundary_escape(dsurface=D,dcolor=d,origin=o,quarter_turns=0,\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_transported_boundary_escape.py\", line 76, in make_transported_boundary_escape\n    if selected is None:raise ValueError('no contained Gidney intermediate and surface-lattice alignment found')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: no contained Gidney intermediate and surface-lattice alignment found\n",
+  "completed": true,
+  "seconds": 7.387918408028781
+}

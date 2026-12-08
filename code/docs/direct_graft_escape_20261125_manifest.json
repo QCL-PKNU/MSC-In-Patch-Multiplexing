@@ -1,0 +1,543 @@
+{
+  "status": "direct_common_domain_graft_verified_for_listed_templates",
+  "date": "2026-11-25",
+  "git_head": "c90e179a5914ffbda06c7f1193e75398cfcf35cd",
+  "scope": {
+    "dcolor": 3,
+    "target_sizes": [
+      15,
+      19,
+      23
+    ],
+    "canonical_origins": {
+      "corner": [
+        0,
+        0
+      ],
+      "edge": [
+        6,
+        6
+      ],
+      "interior": [
+        8,
+        0
+      ]
+    },
+    "quarter_turns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "variant": "halo",
+    "direct_to_common_domain": true,
+    "seed_moved": false,
+    "local_corner_escape_before_common_graft": false,
+    "post_escape_contraction_or_growth": false,
+    "arbitrary_coordinate_coverage_verified": false,
+    "dcolor5_verified": false,
+    "full_circuit_distance_d2_verified": false,
+    "arbitrary_T_fidelity_verified": false,
+    "published_results_changed": false
+  },
+  "validation": {
+    "main_check": "20261125-124401-353891/pytest-outer-diagnostic",
+    "main_passed": 48,
+    "geometry_cases": 36,
+    "fault_audit_circuits": 6,
+    "single_dem_terms": 205995,
+    "surviving_single_dem_terms": 183598,
+    "misdecoded_single_terms": 0,
+    "undetected_single_logicals": 0,
+    "opposite_logical_single_syndrome_collisions": 0,
+    "regression_check": "20261125-124519-858140/pytest",
+    "regression_passed": 16,
+    "reference_pair_control": "20261125-124047-299055/pytest",
+    "reference_control_passed": 5,
+    "noise_strength_for_dem": 0.0001,
+    "historical_negative_controls": {
+      "check": "20261125-125031-320520/pytest-outer-diagnostic",
+      "passed": 6,
+      "expected_failures": 5,
+      "note": "Only superseded candidates are xfail; final halo acceptance tests are not marked xfail."
+    }
+  },
+  "geometry": [
+    {
+      "kind": "corner",
+      "target_size": 15,
+      "quarter_turns": 0,
+      "physical_qubits": 454,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 15,
+      "quarter_turns": 1,
+      "physical_qubits": 454,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 15,
+      "quarter_turns": 2,
+      "physical_qubits": 454,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 15,
+      "quarter_turns": 3,
+      "physical_qubits": 454,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 15,
+      "quarter_turns": 0,
+      "physical_qubits": 449,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 15,
+      "quarter_turns": 1,
+      "physical_qubits": 449,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 15,
+      "quarter_turns": 2,
+      "physical_qubits": 449,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 15,
+      "quarter_turns": 3,
+      "physical_qubits": 449,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 15,
+      "quarter_turns": 0,
+      "physical_qubits": 441,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 15,
+      "quarter_turns": 1,
+      "physical_qubits": 441,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 15,
+      "quarter_turns": 2,
+      "physical_qubits": 441,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 15,
+      "quarter_turns": 3,
+      "physical_qubits": 441,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 19,
+      "quarter_turns": 0,
+      "physical_qubits": 726,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 19,
+      "quarter_turns": 1,
+      "physical_qubits": 726,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 19,
+      "quarter_turns": 2,
+      "physical_qubits": 726,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 19,
+      "quarter_turns": 3,
+      "physical_qubits": 726,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 19,
+      "quarter_turns": 0,
+      "physical_qubits": 721,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 19,
+      "quarter_turns": 1,
+      "physical_qubits": 721,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 19,
+      "quarter_turns": 2,
+      "physical_qubits": 721,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 19,
+      "quarter_turns": 3,
+      "physical_qubits": 721,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 19,
+      "quarter_turns": 0,
+      "physical_qubits": 713,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 19,
+      "quarter_turns": 1,
+      "physical_qubits": 713,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 19,
+      "quarter_turns": 2,
+      "physical_qubits": 713,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 19,
+      "quarter_turns": 3,
+      "physical_qubits": 713,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 23,
+      "quarter_turns": 0,
+      "physical_qubits": 1062,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 23,
+      "quarter_turns": 1,
+      "physical_qubits": 1062,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 23,
+      "quarter_turns": 2,
+      "physical_qubits": 1062,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "corner",
+      "target_size": 23,
+      "quarter_turns": 3,
+      "physical_qubits": 1062,
+      "ticks": 126,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 23,
+      "quarter_turns": 0,
+      "physical_qubits": 1057,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 23,
+      "quarter_turns": 1,
+      "physical_qubits": 1057,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 23,
+      "quarter_turns": 2,
+      "physical_qubits": 1057,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "edge",
+      "target_size": 23,
+      "quarter_turns": 3,
+      "physical_qubits": 1057,
+      "ticks": 207,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 23,
+      "quarter_turns": 0,
+      "physical_qubits": 1049,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 23,
+      "quarter_turns": 1,
+      "physical_qubits": 1049,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 23,
+      "quarter_turns": 2,
+      "physical_qubits": 1049,
+      "ticks": 182,
+      "ideal_shots": 128
+    },
+    {
+      "kind": "interior",
+      "target_size": 23,
+      "quarter_turns": 3,
+      "physical_qubits": 1049,
+      "ticks": 182,
+      "ideal_shots": 128
+    }
+  ],
+  "single_fault_audits": [
+    {
+      "kind": "edge",
+      "target_size": 15,
+      "single_terms": 20512,
+      "surviving": 17947,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 56,
+      "accepted_escape": true
+    },
+    {
+      "kind": "interior",
+      "target_size": 15,
+      "single_terms": 17849,
+      "surviving": 15535,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 56,
+      "accepted_escape": true
+    },
+    {
+      "kind": "edge",
+      "target_size": 19,
+      "single_terms": 34512,
+      "surviving": 30755,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 56,
+      "accepted_escape": true
+    },
+    {
+      "kind": "interior",
+      "target_size": 19,
+      "single_terms": 31849,
+      "surviving": 28343,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 56,
+      "accepted_escape": true
+    },
+    {
+      "kind": "edge",
+      "target_size": 23,
+      "single_terms": 51968,
+      "surviving": 46715,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 56,
+      "accepted_escape": true
+    },
+    {
+      "kind": "interior",
+      "target_size": 23,
+      "single_terms": 49305,
+      "surviving": 44303,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 56,
+      "accepted_escape": true
+    }
+  ],
+  "adaptive_selection": [
+    {
+      "shots": 2048,
+      "seed": 20261125,
+      "noise": 0.0001,
+      "selected": [
+        641,
+        700,
+        707
+      ],
+      "ic_passed": [
+        1972,
+        1988,
+        1984
+      ],
+      "kept": 1644,
+      "errors": 0,
+      "gap20_kept": 1643,
+      "gap20_errors": 0,
+      "qubits": 459,
+      "all_ic_failed": 0,
+      "scope": "functional smoke; not a precision logical error-rate estimate"
+    },
+    {
+      "shots": 2048,
+      "seed": 20261125,
+      "noise": 0,
+      "selected": [
+        652,
+        688,
+        708
+      ],
+      "ic_passed": [
+        2048,
+        2048,
+        2048
+      ],
+      "kept": 2048,
+      "errors": 0,
+      "gap20_kept": 2048,
+      "gap20_errors": 0,
+      "qubits": 459,
+      "all_ic_failed": 0,
+      "scope": "functional smoke; not a precision logical error-rate estimate"
+    }
+  ],
+  "source_sha256": {
+    "code/src/cultiv/direct_graft_escape.py": "d810c3a8289558df8dd217a250f46b6461c1fa67351ae9c7f6378117e84f7aa8",
+    "code/src/cultiv/_construction/_direct_graft.py": "4ae6817abf49a64666de55a5a848de91c2968204ab0dfaefb132fe9d1ff82fad",
+    "code/src/cultiv/_construction/_direct_graft_halo_recipes.json": "c7a0e72b08f080048b8108e5095eac97fb4cb290ab34c831d13e9e030dcb9571",
+    "code/src/cultiv/_construction/_anchored_graft.py": "b051e5674ab78b74d19b7c8d09b913df59c2c0919283aae43104dfafe58a4eb7",
+    "code/src/cultiv/_construction/_anchored_matchable.py": "bc9356e5be1e13dfebf562551fab733540fb5923d30592e964387217c744c5fe",
+    "code/src/cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+    "code/src/cultiv/_construction/_positioned_escape.py": "00283c69ed39685f906bd9e2e21e88e407b331435afcc435710c4771886b9309",
+    "code/src/cultiv/_decoding/_anchored_desaturation.py": "213027d6b3fad5730e38949a73c3ad82ec11a55bd0a7e3b5b15d96d46ea67805",
+    "code/src/cultiv/_decoding/_desaturation_sampler.py": "6bcaf30da7afe1576e9b752a1d4ac76ddebe9f0587693d7c48b833fb57d79dd0",
+    "code/src/cultiv/fixed_boundary_escape.py": "4d3abb672d8f7ab92390297a110b835100c522429e527584a84f8ca98d006896",
+    "code/src/cultiv/positioned_escape.py": "72b7480825aa99ac28546c224f7f54198fc89af67ec4b00f088c53d1d4d8c3ec",
+    "tests/test_direct_graft_contract.py": "674c418764b8a7bb894a94208408818f292419e9ca6a8c1fe6311f997f45ce16",
+    "tests/test_direct_graft_final_audit.py": "c3472a20948a08232325ba0ca9b0a0e8e0653181edc798b215af4913e413db6c",
+    "tests/test_direct_graft_multiplexing.py": "2a112014a868df2afc758a60378bfb28605b798dfb355989168b05da8522b8ed"
+  },
+  "evidence_sha256": {
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/command.json": "cc201f2492b28ae6f70c973251e7364245f363cbb4c2d0f11c03dc0516992048",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_corner_r0.json": "16d7ce4a363b555d07caf1a431c71e92ab313a63f73e4d49e247dacb194ac1c4",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_corner_r1.json": "95f6f14857854c1e924afdcab5ac9229758838f0f037f14226b24b583e60045d",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_corner_r2.json": "4c461fa9a0a4c420f91495e69ad4ce55cd9b62d201d866bcd7c68e7486128c99",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_corner_r3.json": "9937a5ce72ade96f883134e35726e72f19b1e61e60693a689b8fd8b37aa90af1",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_edge_r0.json": "34b67222e037c7a0976a4b813e39c3fb92a0afa1c1b16242dc34195fdbd61124",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_edge_r1.json": "c54a6f8951413749a192d9dde363a0ed5ea98b268842c2d9474650c51e59b85a",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_edge_r2.json": "0d72af6ce09407aa151cd84b619927914534a0367dab7d6d38c90eed7d3d889c",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_edge_r3.json": "25ea9bcf1092472a41dc514ad389c273b33ab5cd8dfeb008d192b1c36007e288",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_interior_r0.json": "ace2f66c99609411620662266ce9bfa8d23c159808618721eb08b48dfc04c80a",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_interior_r1.json": "ceed6ac3008f2389131cccb9e80491956527dcd6b38407762effe08d792ac400",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_interior_r2.json": "9fd0bf42622adbbdec72193449ac6bd090d421014cbdd11bf33e94f3ec2f4169",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D15_interior_r3.json": "5c058d9d0801451352d6c795900602532d11a692649251693f8a71e7ffb099a6",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_corner_r0.json": "6fb582100464800d8c644b39e3c477deee6b87a963836b6b258f39377eb8038f",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_corner_r1.json": "5cb8dc4896d029045879800cab2b15eca62105831fd676d80fca7b972a7051e7",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_corner_r2.json": "49bfda6458fb170faf33e09b37a3303dfb35b00b7adec91ac4078beadb8e8b0f",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_corner_r3.json": "975aab3eebb705288c8fff2cc7e17b3e83931293d105f8b4830723b6a048681b",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_edge_r0.json": "638cf38ae9a08671b9d833873ec96bdd1a3f35470a19b44c2172851f6180d00a",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_edge_r1.json": "50f465097f903f359b4c862adaca57b63c5c64efd2efd837443272056ea5e4a0",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_edge_r2.json": "f0be22eb0f27c995134f5bb7f219204c7a5d86b626a60a70b8fc0d20ffe45b9f",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_edge_r3.json": "bd34b44c5c85dd7824ccf68d8e5a8faef02ebd7106bd878194059f952fd0aace",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_interior_r0.json": "244f68e0acf926d18d19f9e880c97e19ef201f390b60286bc18699f330ea4469",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_interior_r1.json": "4aedf3082294567c0bf94bd50ad852f15ef829af14ecb49a7af78a1ad4a80f17",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_interior_r2.json": "e3f9a8ce4368454c11a2298fda879457705e7a72b9ec2b77f5e4d7397529c64e",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D19_interior_r3.json": "effc163bf404d17dc101b50f2f4acc9021c9f817dbbca1c8427d697cc9eccd77",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_corner_r0.json": "b29afec93c9be4a343700a463e34092394768c0d503b1aa51666df2d0ecb70ba",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_corner_r1.json": "73bc9d507495c42f7779ae09bc6cbc88d2775837a13b18442cc160341247e680",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_corner_r2.json": "5aa99895ffce7f7a02e84b2b4e1f9269dd2badd9daed367855ec3fbc176f9837",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_corner_r3.json": "36b1c93b723d94eedd037bf607fd411e525ff51825da9489a60b2069368dde0d",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_edge_r0.json": "6f401d5806f9c6c73c6159f458630a5beba8c0499a4bdb0ddaa81333de2a4298",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_edge_r1.json": "8b15a002dd1a17762c3811221926ed9e59c0058833affd8972cbbfb4352577f0",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_edge_r2.json": "e5c2e09e5f6802053c167fd3da8d5d06ac0b2b7890c6f0ddd91d04ebc157564a",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_edge_r3.json": "4cf5738e9b526871219388438b1de9e0785379b0798f8fb44388465391768ff0",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_interior_r0.json": "5ac22060ae6b0d0ecb4be81ad3286cba9d1426f99f36adfc50661f85cd6a54f9",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_interior_r1.json": "cc2e710ae99d68f332d88a21f88fd3e8ce07507eb1249d6b35895665b26a2fa1",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_interior_r2.json": "3095cebc8a780ef47aca830f9c8165d5349fd26ac050eed0c5dcb3292f987494",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/contract_D23_interior_r3.json": "8f389c1036d4b3deed59b099a959e265dc197c7661558719a44d85d87039df53",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D15_edge.json": "bc0326064ef912a967c4deca65a1d2c1df94313d1e27757a8a0c77a035f80099",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D15_edge.stim": "e6a6a899ac6e451b51d843d57520e6abe67cee11e36e1bd5827499cce2f3c398",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D15_interior.json": "4bc9bcb20178cb3f2d801c192fc33f9060f3df7776d8212f78d877d695ac4ff5",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D15_interior.stim": "019261056ebbda3f93cf17952f0219276300589602a9a259662763786f89f915",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D19_edge.json": "ef1f427dbb188c6156faa2df01d0f5f21cc04f42f6423b9942c58b5facb29968",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D19_edge.stim": "f2579b98ccc1e3245d05a630d37b3e084fa8cf97578dfda618a2c13559f1a277",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D19_interior.json": "fd296339ea9ac4a3c638cd83a532ad76abd0361422207d01d77e4288a8a4d72b",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D19_interior.stim": "b6569b9cf8c29548920fee9001c516321335220c0521fee6d49cc9d7da2ca759",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D23_edge.json": "eb5746e70ef63b205d4aac1200b71ab4368b4a0f67f3951da92d61edbe5deb66",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D23_edge.stim": "581a3ab445476a501ca318c5f88811e68f1376189fb5dc8db5ff3bba89f87125",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D23_interior.json": "808ec340d47d69ad2fa0fcccadb38be0612736e1fdf72a0a1df88ec608affb26",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/halo_audit_D23_interior.stim": "ce83475edafa3541717bf4bb6a535d638ab9598c8d47a0b5b9bfb105f5badf32",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/multiplexing_p0.0001.json": "535dff6c460b4077e85a547570444cc766bc46626801fe4ebbddaf7aebd87f11",
+    ".collab/checks/20261125-124401-353891/pytest-outer-diagnostic/multiplexing_p0.json": "9f3809a3ce4249623a4194794390e7bdd3f26975e42254ef09c56277e1795302"
+  },
+  "historical_negative_control": {
+    "wide_two_fault_witness": "20261125-123814-078260/pytest-outer-diagnostic",
+    "narrow_growth_single_faults": "20261125-121254-785964/pytest-outer-diagnostic",
+    "note": "Historical failures are not acceptance evidence. Their stimuli and logs remain available."
+  }
+}

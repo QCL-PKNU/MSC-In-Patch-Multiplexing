@@ -1,0 +1,1057 @@
+{
+ "target": {
+  "d": 3,
+  "c": 0,
+  "side": "W",
+  "mode_index": 894,
+  "class_index": 0,
+  "e1_digest": "4e031c5684f650649854452cdc8c40593165043605efad9bf2d7a08f0e6c9a2e"
+ },
+ "n_modes": 1296,
+ "scope": "historical G_ext family diagnosis only",
+ "i_mode_hash": {
+  "modes_sha": "e46c4c45beb6f3d65a51c994a9c604343e3202c5ad20a1e2f875bf4e36d411e5",
+  "checkpoint_keys_same_patch": 6,
+  "equal": true
+ },
+ "ii_e1_manifest": {
+  "digest": "4e031c5684f650649854452cdc8c40593165043605efad9bf2d7a08f0e6c9a2e",
+  "equal_recorded": true,
+  "total": 1,
+  "stored_file_present": true,
+  "stored_file_agrees": true,
+  "verifier_problems": []
+ },
+ "iii_k": {
+  "rank": 2,
+  "code_check": 2,
+  "commutes": true
+ },
+ "iv_beta_variant": true,
+ "v_v4": {
+  "equal_stored": true,
+  "k": 2,
+  "dim_extra": 2,
+  "weights": [
+   16,
+   15
+  ],
+  "regions": {
+   "beyond_radius_2": 27,
+   "production_ancilla_hole": 3,
+   "strip_lateral_end": 1
+  }
+ },
+ "c_cap": {
+  "P": {
+   "X": {
+    "in_span": false,
+    "dual_witness": {
+     "weight": 15,
+     "verified": true
+    }
+   },
+   "Z": {
+    "in_span": false,
+    "dual_witness": {
+     "weight": 15,
+     "verified": true
+    }
+   }
+  },
+  "N": {
+   "X": {
+    "in_span": false,
+    "dual_witness": {
+     "weight": 15,
+     "verified": true
+    }
+   },
+   "Z": {
+    "in_span": true,
+    "dual_witness": null
+   }
+  },
+  "capturable_products": []
+ },
+ "rank_bound": {
+  "n": 466,
+  "rank_fixed": 456,
+  "b": 8,
+  "k_lower_bound": 2,
+  "k_observed": 2,
+  "sound": true,
+  "decides_d1": true
+ },
+ "crosstab": {
+  "joint": {
+   "k3_beta_ok": 408,
+   "k3_beta_zero": 40,
+   "k2_beta_ok": 40
+  },
+  "marginals": {
+   "classes_commuting": 488,
+   "k_gt1_beta_ok": 448,
+   "k_gt1_beta_zero": 40,
+   "k1_beta_zero": 0
+  },
+  "stored_V3": {
+   "classes_commuting": 488,
+   "k_gt1_beta_ok": 448,
+   "k_gt1_beta_zero": 40,
+   "k1_beta_zero": 0
+  },
+  "k_hist": {
+   "2": 40,
+   "3": 448
+  },
+  "stored_k_hist": {
+   "3": 448,
+   "2": 40
+  },
+  "modes_with_classes": 96,
+  "marginals_equal": true,
+  "first_beta_k3": {
+   "mode_index": 440,
+   "class_index": 0,
+   "dim_extra": 4,
+   "regions": {
+    "beyond_radius_2": 29,
+    "near_boundary": 1,
+    "strip_lateral_end": 2
+   },
+   "weights": [
+    15,
+    1,
+    15,
+    1
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_capture_obstruction": "supported_for_witness_mode",
+  "H2_band_colouring": "see stored fixed_noncommuting.by_groups",
+  "H2_by_groups": {
+   "band-p_keep": 2648,
+   "band-n_keep": 8352,
+   "band-band": 9124
+  },
+  "H4_k3_extra": {
+   "mode_index": 440,
+   "class_index": 0,
+   "dim_extra": 4,
+   "regions": {
+    "beyond_radius_2": 29,
+    "near_boundary": 1,
+    "strip_lateral_end": 2
+   },
+   "weights": [
+    15,
+    1,
+    15,
+    1
+   ]
+  },
+  "scope": "labels of the historical family only (no impossibility, no minimum-weight claim)"
+ },
+ "problems": [],
+ "source": "30cc8d56adb5eb41",
+ "class_capture_certificates": {
+  "d3c0W": {
+   "d": 3,
+   "c": 0,
+   "side": "W",
+   "beta_P": "Z",
+   "beta_N": "X",
+   "map": "BA",
+   "n_face_a": 13,
+   "n_face_b": 2,
+   "face_b": [
+    [
+     -0.5,
+     2.5
+    ],
+    [
+     -0.5,
+     3.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     -0.5,
+     2.5
+    ],
+    [
+     0.5,
+     1.5
+    ],
+    [
+     1.5,
+     1.5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "w_face_support": [
+    [
+     -0.5,
+     2.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d3c1N": {
+   "d": 3,
+   "c": 1,
+   "side": "N",
+   "beta_P": "Z",
+   "beta_N": "X",
+   "map": "BA",
+   "n_face_a": 13,
+   "n_face_b": 2,
+   "face_b": [
+    [
+     10.5,
+     14.5
+    ],
+    [
+     11.5,
+     14.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     10,
+     13
+    ],
+    [
+     10.5,
+     14.5
+    ]
+   ],
+   "w_face_support": [
+    [
+     10.5,
+     14.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d3c2N": {
+   "d": 3,
+   "c": 2,
+   "side": "N",
+   "beta_P": "Z",
+   "beta_N": "X",
+   "map": "BA",
+   "n_face_a": 13,
+   "n_face_b": 2,
+   "face_b": [
+    [
+     2.5,
+     14.5
+    ],
+    [
+     3.5,
+     14.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     1.5,
+     12.5
+    ],
+    [
+     1.5,
+     13.5
+    ],
+    [
+     2.5,
+     14.5
+    ]
+   ],
+   "w_face_support": [
+    [
+     2.5,
+     14.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d3c3S": {
+   "d": 3,
+   "c": 3,
+   "side": "S",
+   "beta_P": "Z",
+   "beta_N": "Z",
+   "map": "direct",
+   "n_face_a": 13,
+   "n_face_b": 2,
+   "face_b": [
+    [
+     10.5,
+     -0.5
+    ],
+    [
+     11.5,
+     -0.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     10.5,
+     -0.5
+    ]
+   ],
+   "w_face_support": [
+    [
+     10.5,
+     -0.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d5c0W": {
+   "d": 5,
+   "c": 0,
+   "side": "W",
+   "beta_P": "Z",
+   "beta_N": "X",
+   "map": "BA",
+   "n_face_a": 13,
+   "n_face_b": 4,
+   "face_b": [
+    [
+     -0.5,
+     2.5
+    ],
+    [
+     -0.5,
+     3.5
+    ],
+    [
+     -0.5,
+     6.5
+    ],
+    [
+     -0.5,
+     7.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     -0.5,
+     2.5
+    ],
+    [
+     0.5,
+     1.5
+    ],
+    [
+     1.5,
+     1.5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "w_face_support": [
+    [
+     -0.5,
+     2.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d5c1N": {
+   "d": 5,
+   "c": 1,
+   "side": "N",
+   "beta_P": "Z",
+   "beta_N": "X",
+   "map": "BA",
+   "n_face_a": 13,
+   "n_face_b": 4,
+   "face_b": [
+    [
+     6.5,
+     14.5
+    ],
+    [
+     7.5,
+     14.5
+    ],
+    [
+     10.5,
+     14.5
+    ],
+    [
+     11.5,
+     14.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     6.5,
+     14.5
+    ]
+   ],
+   "w_face_support": [
+    [
+     6.5,
+     14.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d5c2N": {
+   "d": 5,
+   "c": 2,
+   "side": "N",
+   "beta_P": "Z",
+   "beta_N": "X",
+   "map": "BA",
+   "n_face_a": 13,
+   "n_face_b": 4,
+   "face_b": [
+    [
+     2.5,
+     14.5
+    ],
+    [
+     3.5,
+     14.5
+    ],
+    [
+     6.5,
+     14.5
+    ],
+    [
+     7.5,
+     14.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     1.5,
+     12.5
+    ],
+    [
+     1.5,
+     13.5
+    ],
+    [
+     2.5,
+     14.5
+    ]
+   ],
+   "w_face_support": [
+    [
+     2.5,
+     14.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d5c3S": {
+   "d": 5,
+   "c": 3,
+   "side": "S",
+   "beta_P": "Z",
+   "beta_N": "Z",
+   "map": "direct",
+   "n_face_a": 13,
+   "n_face_b": 4,
+   "face_b": [
+    [
+     6.5,
+     -0.5
+    ],
+    [
+     7.5,
+     -0.5
+    ],
+    [
+     10.5,
+     -0.5
+    ],
+    [
+     11.5,
+     -0.5
+    ]
+   ],
+   "status": "certificate",
+   "verified": {
+    "orthogonal_to_U": true,
+    "odd_on_T_P": true,
+    "zero_on_face_A": true
+   },
+   "w": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6.5,
+     -0.5
+    ]
+   ],
+   "w_face_support": [
+    [
+     6.5,
+     -0.5
+    ]
+   ],
+   "scope": "class-pure single-centre checks (D1-D3) only; never a statement about multi-ancilla native circuits"
+  },
+  "d3c0N_regular_control": {
+   "map": "direct",
+   "status": "no_certificate"
+  },
+  "d3c0S_regular_control": {
+   "map": "BA",
+   "status": "no_certificate"
+  },
+  "d3c0E_regular_control": {
+   "map": "BA",
+   "status": "no_certificate"
+  },
+  "d3c1S_regular_control": {
+   "map": "direct",
+   "status": "no_certificate"
+  },
+  "d3c1E_regular_control": {
+   "map": "direct",
+   "status": "no_certificate"
+  },
+  "d3c1W_regular_control": {
+   "map": "direct",
+   "status": "no_certificate"
+  }
+ }
+}

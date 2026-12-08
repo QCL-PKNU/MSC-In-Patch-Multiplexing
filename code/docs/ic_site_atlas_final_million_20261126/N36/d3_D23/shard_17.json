@@ -1,0 +1,294 @@
+{
+  "shots": 50000,
+  "parallel_ICs": 36,
+  "at_least_one_IC_passed": 50000,
+  "IC_supply_probability": 1.0,
+  "IC_supply_wilson95": [
+    0.9999231767258548,
+    0.9999999999999999
+  ],
+  "individual_IC_passes": 1740533,
+  "individual_IC_attempts": 1800000,
+  "individual_IC_acceptance": 0.9669627777777777,
+  "all_IC_failed": 0,
+  "escape_postselection_failed": 5413,
+  "gap_below_20": 34,
+  "escape_postselection_accepted": 44587,
+  "final_accepted": 44553,
+  "final_errors": 1,
+  "final_acceptance": 0.89106,
+  "final_acceptance_wilson95": [
+    0.8882989691547578,
+    0.8937609458260678
+  ],
+  "escape_acceptance_given_IC_supply": 0.89106,
+  "conditional_escape_wilson95": [
+    0.8882989691547578,
+    0.8937609458260678
+  ],
+  "accepted_logical_error_rate": 2.244517765358113e-05,
+  "accepted_logical_error_wilson95": [
+    3.962135983480756e-06,
+    0.00012713914115917272
+  ],
+  "by_site": [
+    {
+      "site": 0,
+      "IC_passed": 48292,
+      "chosen": 1362,
+      "accepted": 1302,
+      "accepted_errors": 0
+    },
+    {
+      "site": 1,
+      "IC_passed": 48441,
+      "chosen": 1383,
+      "accepted": 1198,
+      "accepted_errors": 0
+    },
+    {
+      "site": 2,
+      "IC_passed": 48304,
+      "chosen": 1365,
+      "accepted": 1267,
+      "accepted_errors": 0
+    },
+    {
+      "site": 3,
+      "IC_passed": 48347,
+      "chosen": 1417,
+      "accepted": 1318,
+      "accepted_errors": 0
+    },
+    {
+      "site": 4,
+      "IC_passed": 48324,
+      "chosen": 1422,
+      "accepted": 1310,
+      "accepted_errors": 0
+    },
+    {
+      "site": 5,
+      "IC_passed": 48389,
+      "chosen": 1457,
+      "accepted": 1229,
+      "accepted_errors": 0
+    },
+    {
+      "site": 6,
+      "IC_passed": 48385,
+      "chosen": 1380,
+      "accepted": 1140,
+      "accepted_errors": 1
+    },
+    {
+      "site": 7,
+      "IC_passed": 48341,
+      "chosen": 1341,
+      "accepted": 1094,
+      "accepted_errors": 0
+    },
+    {
+      "site": 8,
+      "IC_passed": 48296,
+      "chosen": 1350,
+      "accepted": 1241,
+      "accepted_errors": 0
+    },
+    {
+      "site": 9,
+      "IC_passed": 48323,
+      "chosen": 1395,
+      "accepted": 1282,
+      "accepted_errors": 0
+    },
+    {
+      "site": 10,
+      "IC_passed": 48331,
+      "chosen": 1330,
+      "accepted": 1243,
+      "accepted_errors": 0
+    },
+    {
+      "site": 11,
+      "IC_passed": 48367,
+      "chosen": 1455,
+      "accepted": 1172,
+      "accepted_errors": 0
+    },
+    {
+      "site": 12,
+      "IC_passed": 48399,
+      "chosen": 1397,
+      "accepted": 1300,
+      "accepted_errors": 0
+    },
+    {
+      "site": 13,
+      "IC_passed": 48328,
+      "chosen": 1438,
+      "accepted": 1376,
+      "accepted_errors": 0
+    },
+    {
+      "site": 14,
+      "IC_passed": 48400,
+      "chosen": 1366,
+      "accepted": 1156,
+      "accepted_errors": 0
+    },
+    {
+      "site": 15,
+      "IC_passed": 48397,
+      "chosen": 1410,
+      "accepted": 1231,
+      "accepted_errors": 0
+    },
+    {
+      "site": 16,
+      "IC_passed": 48297,
+      "chosen": 1377,
+      "accepted": 1138,
+      "accepted_errors": 0
+    },
+    {
+      "site": 17,
+      "IC_passed": 48360,
+      "chosen": 1426,
+      "accepted": 1321,
+      "accepted_errors": 0
+    },
+    {
+      "site": 18,
+      "IC_passed": 48349,
+      "chosen": 1355,
+      "accepted": 1273,
+      "accepted_errors": 0
+    },
+    {
+      "site": 19,
+      "IC_passed": 48353,
+      "chosen": 1359,
+      "accepted": 1102,
+      "accepted_errors": 0
+    },
+    {
+      "site": 20,
+      "IC_passed": 48274,
+      "chosen": 1349,
+      "accepted": 1124,
+      "accepted_errors": 0
+    },
+    {
+      "site": 21,
+      "IC_passed": 48376,
+      "chosen": 1404,
+      "accepted": 1168,
+      "accepted_errors": 0
+    },
+    {
+      "site": 22,
+      "IC_passed": 48340,
+      "chosen": 1415,
+      "accepted": 1319,
+      "accepted_errors": 0
+    },
+    {
+      "site": 23,
+      "IC_passed": 48372,
+      "chosen": 1410,
+      "accepted": 1319,
+      "accepted_errors": 0
+    },
+    {
+      "site": 24,
+      "IC_passed": 48366,
+      "chosen": 1373,
+      "accepted": 1266,
+      "accepted_errors": 0
+    },
+    {
+      "site": 25,
+      "IC_passed": 48304,
+      "chosen": 1328,
+      "accepted": 1161,
+      "accepted_errors": 0
+    },
+    {
+      "site": 26,
+      "IC_passed": 48324,
+      "chosen": 1465,
+      "accepted": 1402,
+      "accepted_errors": 0
+    },
+    {
+      "site": 27,
+      "IC_passed": 48314,
+      "chosen": 1363,
+      "accepted": 1249,
+      "accepted_errors": 0
+    },
+    {
+      "site": 28,
+      "IC_passed": 48333,
+      "chosen": 1366,
+      "accepted": 1151,
+      "accepted_errors": 0
+    },
+    {
+      "site": 29,
+      "IC_passed": 48378,
+      "chosen": 1368,
+      "accepted": 1179,
+      "accepted_errors": 0
+    },
+    {
+      "site": 30,
+      "IC_passed": 48325,
+      "chosen": 1347,
+      "accepted": 1104,
+      "accepted_errors": 0
+    },
+    {
+      "site": 31,
+      "IC_passed": 48346,
+      "chosen": 1422,
+      "accepted": 1353,
+      "accepted_errors": 0
+    },
+    {
+      "site": 32,
+      "IC_passed": 48398,
+      "chosen": 1409,
+      "accepted": 1312,
+      "accepted_errors": 0
+    },
+    {
+      "site": 33,
+      "IC_passed": 48364,
+      "chosen": 1319,
+      "accepted": 1083,
+      "accepted_errors": 0
+    },
+    {
+      "site": 34,
+      "IC_passed": 48312,
+      "chosen": 1420,
+      "accepted": 1311,
+      "accepted_errors": 0
+    },
+    {
+      "site": 35,
+      "IC_passed": 48384,
+      "chosen": 1457,
+      "accepted": 1359,
+      "accepted_errors": 0
+    }
+  ],
+  "seed": 20261130230017,
+  "index": 17,
+  "completed": true,
+  "contract_sha256": "14ff82596988875487ef035d144b3c8aab4090c3b7d32e86162c7009913429c9",
+  "seconds": 38.491874450817704,
+  "data_sha256": "8e2cea83d140b36d4216e16aa20b9ae56300b296b799930e19ddff68342ea755"
+}

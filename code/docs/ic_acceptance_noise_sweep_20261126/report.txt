@@ -1,0 +1,23 @@
+Single-IC acceptance vs physical circuit noise, 2026-11-26
+
+Unchanged unitary IC; full IC postselection; existing uniform depolarizing noise.
+Clifford/Y proxy. No Escape, final gap, packing, or logical-error estimate.
+1,000,000 independent trials per distance at each nonzero p; noiseless 1,024 per distance.
+All 14 d3 detector parities occur in d5. Shared physical/noise traces and marginal DEMs agree.
+Therefore A5(p) = A3(p) * P(extra tests pass | d3 pass) <= A3(p).
+The usual QEC threshold concerns decoded logical error, not zero-detector acceptance.
+
+p | d3 pass (%) | d5 pass (%) | d5 extra-test pass given d3 pass (%)
+0 | 100.000000 | 100.000000 | 100.000000
+1e-06 | 99.966000 | 99.829400 | 99.864452
+1e-05 | 99.666400 | 98.290600 | 98.617220
+0.0001 | 96.696400 | 84.158100 | 87.033333
+0.0005 | 84.606900 | 42.251300 | 49.968837
+0.001 | 71.695100 | 17.965900 | 25.057952
+0.003 | 37.071100 | 0.595100 | 1.601914
+0.01 | 4.251400 | 0.000000 | 0.000000
+
+Source definitions: _cultivation_stage.py lines 428-457.
+References: https://arxiv.org/html/2409.17595v1#S2.SS5
+https://www.nature.com/articles/s41586-024-08449-y
+See report.json for seeds, counts, confidence intervals, source/circuit hashes and audits.

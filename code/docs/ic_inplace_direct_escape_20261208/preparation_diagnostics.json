@@ -1,0 +1,764 @@
+[
+  {
+    "key": "d3_D15_j0075",
+    "preparations": {
+      "relative_horizontal": {
+        "X": {
+          "quotient_dimension": 106,
+          "column_rank": 45,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 39,
+          "column_rank": 28,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "global_horizontal": {
+        "X": {
+          "quotient_dimension": 62,
+          "column_rank": 17,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 88,
+          "column_rank": 56,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "bent_to_right_corner": {
+        "X": {
+          "quotient_dimension": 100,
+          "column_rank": 45,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 48,
+          "column_rank": 28,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "relative_vertical": {
+        "X": {
+          "quotient_dimension": 51,
+          "column_rank": 45,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 95,
+          "column_rank": 27,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  11.0,
+                  -11.0
+                ],
+                [
+                  12.0,
+                  -12.0
+                ],
+                [
+                  13.0,
+                  -13.0
+                ],
+                [
+                  14.0,
+                  -14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "diagonal_up": {
+        "X": {
+          "quotient_dimension": 96,
+          "column_rank": 25,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 54,
+          "column_rank": 48,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "diagonal_down": {
+        "X": {
+          "quotient_dimension": 81,
+          "column_rank": 46,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 66,
+          "column_rank": 27,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      }
+    }
+  },
+  {
+    "key": "d3_D15_j0425",
+    "preparations": {
+      "relative_horizontal": {
+        "X": {
+          "quotient_dimension": 58,
+          "column_rank": 28,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 85,
+          "column_rank": 46,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "global_horizontal": {
+        "X": {
+          "quotient_dimension": 68,
+          "column_rank": 31,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 81,
+          "column_rank": 43,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "bent_to_right_corner": {
+        "X": {
+          "quotient_dimension": 65,
+          "column_rank": 29,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 83,
+          "column_rank": 45,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "relative_vertical": {
+        "X": {
+          "quotient_dimension": 55,
+          "column_rank": 47,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 95,
+          "column_rank": 27,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "diagonal_up": {
+        "X": {
+          "quotient_dimension": 73,
+          "column_rank": 20,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  7.0,
+                  -7.0
+                ],
+                [
+                  8.0,
+                  -8.0
+                ],
+                [
+                  9.0,
+                  -9.0
+                ],
+                [
+                  10.0,
+                  -10.0
+                ],
+                [
+                  11.0,
+                  -11.0
+                ],
+                [
+                  12.0,
+                  -12.0
+                ],
+                [
+                  13.0,
+                  -13.0
+                ],
+                [
+                  14.0,
+                  -14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "Z": {
+          "quotient_dimension": 78,
+          "column_rank": 54,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": false
+      },
+      "diagonal_down": {
+        "X": {
+          "quotient_dimension": 57,
+          "column_rank": 36,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 95,
+          "column_rank": 38,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      }
+    }
+  },
+  {
+    "key": "d5_D15_j0280",
+    "preparations": {
+      "relative_horizontal": {
+        "X": {
+          "quotient_dimension": 35,
+          "column_rank": 29,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 154,
+          "column_rank": 96,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "global_horizontal": {
+        "X": {
+          "quotient_dimension": 91,
+          "column_rank": 77,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 92,
+          "column_rank": 48,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "bent_to_right_corner": {
+        "X": {
+          "quotient_dimension": 46,
+          "column_rank": 37,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 137,
+          "column_rank": 88,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "relative_vertical": {
+        "X": {
+          "quotient_dimension": 79,
+          "column_rank": 72,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 104,
+          "column_rank": 53,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      },
+      "diagonal_up": {
+        "X": {
+          "quotient_dimension": 54,
+          "column_rank": 35,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  13.0,
+                  -13.0
+                ],
+                [
+                  14.0,
+                  -14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "Z": {
+          "quotient_dimension": 130,
+          "column_rank": 90,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": false
+      },
+      "diagonal_down": {
+        "X": {
+          "quotient_dimension": 47,
+          "column_rank": 42,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 142,
+          "column_rank": 83,
+          "failures": [
+            {
+              "kind": "logical",
+              "residue_xy": [
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  9.0,
+                  9.0
+                ],
+                [
+                  10.0,
+                  10.0
+                ],
+                [
+                  11.0,
+                  11.0
+                ],
+                [
+                  12.0,
+                  12.0
+                ],
+                [
+                  13.0,
+                  13.0
+                ],
+                [
+                  14.0,
+                  14.0
+                ]
+              ]
+            }
+          ],
+          "reachable": false
+        },
+        "all_reachable": false
+      }
+    }
+  },
+  {
+    "key": "d5_D15_j0119",
+    "preparations": {
+      "relative_horizontal": {
+        "X": {
+          "quotient_dimension": 91,
+          "column_rank": 72,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 117,
+          "column_rank": 103,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "global_horizontal": {
+        "X": {
+          "quotient_dimension": 100,
+          "column_rank": 77,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 111,
+          "column_rank": 98,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "bent_to_right_corner": {
+        "X": {
+          "quotient_dimension": 96,
+          "column_rank": 74,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 115,
+          "column_rank": 101,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "relative_vertical": {
+        "X": {
+          "quotient_dimension": 141,
+          "column_rank": 121,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 70,
+          "column_rank": 54,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "diagonal_up": {
+        "X": {
+          "quotient_dimension": 73,
+          "column_rank": 49,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 142,
+          "column_rank": 126,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      },
+      "diagonal_down": {
+        "X": {
+          "quotient_dimension": 122,
+          "column_rank": 98,
+          "failures": [],
+          "reachable": true
+        },
+        "Z": {
+          "quotient_dimension": 92,
+          "column_rank": 77,
+          "failures": [],
+          "reachable": true
+        },
+        "all_reachable": true
+      }
+    }
+  }
+]

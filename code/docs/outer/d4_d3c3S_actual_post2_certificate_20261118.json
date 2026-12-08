@@ -1,0 +1,467 @@
+{
+  "status": "approved_post_actual_program_body_declared_P2_input_output_verified_individual_layout",
+  "check": "20261118-204206-416004",
+  "case": {
+    "d": 3,
+    "c": 3,
+    "side": "S",
+    "candidate": "g3o0kA"
+  },
+  "program_digest": "3c437c881459b94b38ae90209d57b2bc27d4515e656c77acf78c9c6c300cb662",
+  "n_qubits": 2368,
+  "n_records": 2931621,
+  "marks": {
+    "B_open": 47,
+    "B_prep": 175,
+    "B_P": 188,
+    "B_merge_start": 201,
+    "B_merge_end": 25988,
+    "B_split_end": 26012
+  },
+  "boundary_state_problems": [],
+  "logical_instrument": {
+    "ok": true,
+    "measured": [
+      "X_PX_N"
+    ],
+    "complement_lost": [],
+    "mapped_wrong": [],
+    "target": "X_PX_N"
+  },
+  "post_ledger": {
+    "segments": [
+      {
+        "label": "post_round",
+        "layers": [
+          25988,
+          26000
+        ],
+        "records": [
+          2928031,
+          2929826
+        ],
+        "kind": "new"
+      },
+      {
+        "label": "post_round",
+        "layers": [
+          26000,
+          26012
+        ],
+        "records": [
+          2929826,
+          2931621
+        ],
+        "kind": "new"
+      }
+    ],
+    "p_post_rounds": 2,
+    "p_post_round_layers": [
+      12,
+      12
+    ],
+    "post_records": [
+      2928031,
+      2931621
+    ],
+    "interval": [
+      25988,
+      26012
+    ],
+    "n_resume_layer": 25988,
+    "n_completions": [
+      25994,
+      26006
+    ],
+    "n_rounds_completed_in_post": 2,
+    "n_phase_at_split_end": 0,
+    "n_layers_per_round": 6,
+    "window_post_stages": 2,
+    "window_post_records": 898,
+    "p_tiles": 225,
+    "n_tiles": 224,
+    "selected_active_layers_in_post": 12,
+    "selected_idle_intervals": [
+      [
+        25994,
+        26000
+      ],
+      [
+        26006,
+        26012
+      ]
+    ],
+    "elapsed_alignment_wait_omitted": 0,
+    "cadence_policy": "P12; N6 then idle6; repeat twice"
+  },
+  "post_gap": {
+    "label": "diagnostic only (S4b); not a certificate",
+    "differences": [],
+    "classes": []
+  },
+  "prefix_contract": {
+    "status": "certified",
+    "n_relations": 225,
+    "snapshot": "agree"
+  },
+  "inputs": {
+    "actual_snapshot_0.json": "c0be9f1237768d0c0e9cf7f67f9152b48b56accda083c3d9487c4b98e3c08ab6",
+    "actual_prefix_relations.json": "3893d96d1b94c917bf56b8aa41c78b71490ee0e2944e6efabde8a57f0dddff06",
+    "actual_snapshot_1.stim": "4ed2708b9f67ca9062c0f757123a868eb7a25f67a8d92b5bcf54af2a0dbeba51",
+    "actual_snapshot_1.json": "5a890d16a78788e5c7b639538b7876b8e15f26d01a583dbdce4d52859becb582",
+    "actual_prefix.stim": "d8282c84b68337b58c8208fcad0c3b766d2b8eb4d9a3ae04f8d6766ab2d242d5",
+    "actual_prefix_contract.json": "448023119134b186e6dedc59c10c791bce091d8342f55e82734e895fee070ade",
+    "actual_snapshot_0.stim": "d8282c84b68337b58c8208fcad0c3b766d2b8eb4d9a3ae04f8d6766ab2d242d5",
+    "d4_actual_body_records.json": "9f8fb69fae3a1cbb491a6198c37e3fe3003262d4b10ab87fdc19f23012b39338",
+    "d4_post_physical_projection.json": "4be27c18374e08a0f31aab05b8bc72721e691bf1a381f8bf6d84425b097aab4f"
+  },
+  "driver_source_sha256": "1788313eab90dac9045d21efa9621925272d9ec67fd9e61d5a5eceefa42b00a9",
+  "post_cadence_source_sha256": "42a94d23de54c4e1bad2df860ce6ae1dbd138a79338401c57fd8c2343a3ae46d",
+  "computational_adapter_sources": {
+    "_four_d4_memory.py": "c687b54fdec58a4a384425757fe05f86d8a9dd8e5f90b294d672bd69d9e254fd",
+    "_four_d4_prefix.py": "98fcf62c55dd7520d20fba3763519bb5283be13e8614b7aed95cb5ae4c3a3f00",
+    "_four_d4_flow.py": "aff678c93f4b61762dc0da5a2d05a6de97a275a6a018c39758323aca45f50046",
+    "_four_d4_factor.py": "0bd40b4ae06a75807042fefdd5fa7077d61823f81111e696c6d4e136a3900847",
+    "_four_d4_prefix_cache.py": "38d47969f31905b0b118a9227e25c50a43230a3b010ecefb4d591d61ef2d9547"
+  },
+  "production_acceptance": false,
+  "common_layout_accepted": false,
+  "actual_frame_transport_verified": true,
+  "full_goal_complete": false,
+  "prior_actual_program_checks": [
+    {
+      "check": "20261118-145014-775137",
+      "program_digest": "3c437c881459b94b38ae90209d57b2bc27d4515e656c77acf78c9c6c300cb662",
+      "inputs": {
+        "actual_snapshot_0.json": "c0be9f1237768d0c0e9cf7f67f9152b48b56accda083c3d9487c4b98e3c08ab6",
+        "actual_prefix_relations.json": "3893d96d1b94c917bf56b8aa41c78b71490ee0e2944e6efabde8a57f0dddff06",
+        "actual_snapshot_1.stim": "4ed2708b9f67ca9062c0f757123a868eb7a25f67a8d92b5bcf54af2a0dbeba51",
+        "actual_snapshot_1.json": "5a890d16a78788e5c7b639538b7876b8e15f26d01a583dbdce4d52859becb582",
+        "actual_prefix.stim": "d8282c84b68337b58c8208fcad0c3b766d2b8eb4d9a3ae04f8d6766ab2d242d5",
+        "actual_prefix_contract.json": "448023119134b186e6dedc59c10c791bce091d8342f55e82734e895fee070ade",
+        "actual_snapshot_0.stim": "d8282c84b68337b58c8208fcad0c3b766d2b8eb4d9a3ae04f8d6766ab2d242d5"
+      }
+    }
+  ],
+  "frame": {
+    "ba": false,
+    "relabel": true,
+    "h_eff": true,
+    "work_digest": "040ad53bab644fa2de38aacc85352387848b61c2fb8d3d979e70ce726953ff33",
+    "phys_digest": "20e99631b09da537ca818bbcc7b017f14b556fa7852bd19e359c3d9c1b53e3c8",
+    "h_layers": []
+  },
+  "cost": {
+    "label": "uncertified_configuration",
+    "K": 37568009,
+    "n_layers": 26012,
+    "post_K": 34776,
+    "active_post": 1449,
+    "additional_12_layers_K": 17388,
+    "post_layers": 24,
+    "excess_over_24_layer_reference_K": 0,
+    "full_independent_scan_equal": true,
+    "post_library_equal": true
+  },
+  "prefix_certificate": "d4_d3c3S_actual_prefix_certificate_20261118.json",
+  "actual_body_transport": {
+    "check": "20261118-210002-241163",
+    "scope": "Actual captured body under shared-code-input and terminal harness; actual upstream input/global-frame bridge separately checked.",
+    "records": {
+      "atoms": 50375,
+      "raw_records": 8783,
+      "exact_event_graph": true
+    },
+    "complete_signed_instrument_preterminal": true,
+    "complete_signed_instrument_terminal": true,
+    "responses": {
+      "scope": "unchanged phenomenological window mechanisms on actual physical body schedule",
+      "program_digest": "3c437c881459b94b38ae90209d57b2bc27d4515e656c77acf78c9c6c300cb662",
+      "comparison_circuit_sha256": "3940f069945d3c914cd3ba5f31da1ce7a28645dcd87823bf09cc9134f9c7e85a",
+      "data_mechanisms": 17838,
+      "measurement_mechanisms": 8224,
+      "relations": 8626,
+      "data_mismatches": [],
+      "measurement_mismatches": [],
+      "slice_tick_map": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "1723": 1722,
+        "3443": 3441,
+        "5163": 5160,
+        "6883": 6879,
+        "8603": 8598,
+        "10323": 10317,
+        "12043": 12036,
+        "13763": 13755,
+        "15483": 15474,
+        "17203": 17193,
+        "18923": 18912,
+        "20643": 20631,
+        "22363": 22350,
+        "24083": 24069,
+        "25803": 25788,
+        "25821": 25801
+      },
+      "physical_body_atoms": 50375,
+      "negative_controls_rejected": {
+        "wrong_qubit": true,
+        "wrong_record": true
+      },
+      "unchanged_P2_exact_distances": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "production_acceptance": false,
+      "gate_level_noise_certificate": false
+    },
+    "artifacts_sha256": {
+      ".collab/checks/20261118-210002-241163/pytest-outer-diagnostic/d3c3S/d4_actual_body_instrument_True.json": "38cb07c043b32a59e6b59057e6ae013d0504951875ff730d640e79c956b9c5bd",
+      ".collab/checks/20261118-210002-241163/pytest-outer-diagnostic/d3c3S/d4_actual_body_instrument_False.json": "4b1d4c041701b7fd68d5d945995d13e4fd0e7a7c129e2c5e5bc83cfe1b96f5ce",
+      ".collab/checks/20261118-210002-241163/pytest-outer-diagnostic/d4_d3c3S_actual_body_responses.json": "6710fa91e8ea06d8e5e6a37d131fa146e6f537c026d644b42d85b1ed1eea84a9"
+    }
+  },
+  "actual_input_body_composition": {
+    "check": "20261118-210629-979776",
+    "scope": "complete signed actual pre-merge channel plus body, with four shared logical references; terminal readout only when requested",
+    "preterminal_rank": 10689,
+    "terminal_rank": 11142,
+    "complete_signed_composition_equal": true,
+    "wrong_input_sign_rejected": true,
+    "real_input_sign_rows": 449,
+    "virtual_reference_rows": [
+      224,
+      225,
+      451,
+      452
+    ],
+    "virtual_code_preparations_on_actual_side": 0,
+    "actual_prefix_records": 1574,
+    "actual_prefix_ticks": 201,
+    "global_record_count": 2931621,
+    "direct_body_records_checked": 8783,
+    "global_record_negative_controls": [
+      "wrong prefix anchor",
+      "wrong captured record",
+      "wrong post cadence"
+    ],
+    "logical_input_witnesses": {
+      "X_P": {
+        "global_records": [],
+        "sign": 0
+      },
+      "Z_P": {
+        "global_records": [],
+        "sign": 0
+      },
+      "X_N": {
+        "global_records": [],
+        "sign": 0
+      },
+      "Z_N": {
+        "global_records": [],
+        "sign": 0
+      }
+    },
+    "physical_output_frame": {
+      "program_digest": "3c437c881459b94b38ae90209d57b2bc27d4515e656c77acf78c9c6c300cb662",
+      "output_frame": [
+        {
+          "row": 8696,
+          "pauli": [
+            [
+              124,
+              "Z"
+            ],
+            [
+              175,
+              "Z"
+            ],
+            [
+              232,
+              "Z"
+            ]
+          ],
+          "records": [
+            33280,
+            226219,
+            419382,
+            612321,
+            805484,
+            998423,
+            1191586,
+            1384525,
+            1577688,
+            1770627,
+            1963790,
+            2156729,
+            2349892,
+            2542831,
+            2735994,
+            2929419,
+            2931214
+          ],
+          "sign": 0
+        },
+        {
+          "row": 8698,
+          "pauli": [
+            [
+              124,
+              "Z"
+            ],
+            [
+              175,
+              "Z"
+            ]
+          ],
+          "records": [
+            33268,
+            33280,
+            226207,
+            226219,
+            419370,
+            419382,
+            612309,
+            612321,
+            805472,
+            805484,
+            998411,
+            998423,
+            1191574,
+            1191586,
+            1384513,
+            1384525,
+            1577676,
+            1577688,
+            1770615,
+            1770627,
+            1963778,
+            1963790,
+            2156717,
+            2156729,
+            2349880,
+            2349892,
+            2542819,
+            2542831,
+            2735982,
+            2735994,
+            2929406,
+            2929419,
+            2931201,
+            2931214
+          ],
+          "sign": 0
+        },
+        {
+          "row": 8711,
+          "pauli": [
+            [
+              124,
+              "Z"
+            ]
+          ],
+          "records": [
+            33268,
+            226207,
+            419370,
+            612309,
+            805472,
+            998411,
+            1191574,
+            1384513,
+            1577676,
+            1770615,
+            1963778,
+            2156717,
+            2349880,
+            2542819,
+            2735982,
+            2929406,
+            2931201
+          ],
+          "sign": 0
+        }
+      ],
+      "terminal_rows_checked_per_correction": 453,
+      "actual_h2_and_reset_support_checked": true,
+      "missing_record_rejected": true,
+      "output_suffix": {
+        "suffix_layers": 0,
+        "h2_qubits": 0,
+        "reset_qubits": 0
+      },
+      "production_acceptance": false,
+      "scope": "three corrections bound to captured global records and original physical output frame"
+    },
+    "output_suffix_regression_check": "20261118-210629-513645",
+    "declared_mechanism_correspondence": {
+      "program_digest": "3c437c881459b94b38ae90209d57b2bc27d4515e656c77acf78c9c6c300cb662",
+      "actual_prefix_records": 1574,
+      "actual_prefix_ticks": 201,
+      "actual_prefix_sha256": "bbe0a49ec558949c238a35d07f3c78b7ee28400c839f9049ca6139f57c8da120",
+      "real_input_sign_rows": 449,
+      "virtual_reference_rows": [
+        224,
+        225,
+        451,
+        452
+      ],
+      "virtual_code_preparations_on_actual_side": 0,
+      "preterminal": false,
+      "scope": "complete signed actual pre-merge channel plus body, with four shared logical references; terminal readout only when requested",
+      "production_acceptance": false,
+      "upstream_noise_policy_verified": false,
+      "data_mechanisms": 17838,
+      "measurement_mechanisms": 8224,
+      "relations": 8626,
+      "data_count_by_window_slice": {
+        "0": 450,
+        "1": 902,
+        "2": 974,
+        "3": 974,
+        "4": 974,
+        "5": 974,
+        "6": 974,
+        "7": 974,
+        "8": 974,
+        "9": 974,
+        "10": 974,
+        "11": 974,
+        "12": 974,
+        "13": 974,
+        "14": 974,
+        "15": 974,
+        "16": 974,
+        "17": 974,
+        "18": 902
+      },
+      "data_mismatches": [],
+      "measurement_mismatches": [],
+      "initial_harness_slice_mechanisms": 1352,
+      "physical_body_slice_mechanisms": 16486,
+      "noise_scope": "Declared window slices only. Initial slices retain the logical-reference comparison harness; this does not add or certify noise throughout the actual upstream premerge interval."
+    },
+    "artifacts_sha256": {
+      ".collab/checks/20261118-210629-979776/pytest-outer-diagnostic/d4_actual_input_logical_isometry.json": "f15c2a26cd23ba1efca13c6ace6d08653836f7fb7ee2f15f491bc26533654981",
+      ".collab/checks/20261118-210629-979776/pytest-outer-diagnostic/d4_actual_physical_output_frame.json": "e732e842d616e3a42df53af600ec527d2fd60472cb52b61eb70fcdca3845fad9",
+      ".collab/checks/20261118-210629-979776/pytest-outer-diagnostic/d4_actual_input_body_True.json": "dfa6f354f59ba6ba60f90f9512e59b238303c3edb80e38b690d01359cae36fe2",
+      ".collab/checks/20261118-210629-979776/pytest-outer-diagnostic/d4_actual_global_record_map.json": "b8df2a64e44a24a65a478884b2802c05111fca631c74436a05aee7e8042889ca",
+      ".collab/checks/20261118-210629-979776/pytest-outer-diagnostic/d4_actual_input_body_False.json": "56317040a9b4eff5fc1ec22c5a0483737cc86677b58d0e9f21ace3375d67e151",
+      ".collab/checks/20261118-210629-979776/pytest-outer-diagnostic/d4_actual_input_stabilizer_signs.json": "0b0fccc223dad71001c360432f2f35e7c33f2d656a19c6f84f3fcda991de31ac",
+      ".collab/checks/20261118-210629-979776/pytest-outer-diagnostic/d4_actual_input_body_mechanisms.json": "1a218f9303532b379e1c3c7481e5967635ce70fd5278e57a7b474871e729820d",
+      ".collab/checks/20261118-210629-513645/pytest-outer-diagnostic/d3c3S/d4_actual_physical_output_frame.json": "e732e842d616e3a42df53af600ec527d2fd60472cb52b61eb70fcdca3845fad9"
+    }
+  },
+  "actual_input_frame_bridge_verified": true,
+  "actual_frame_transport_scope": "Actual input stabilizers and four logical input witnesses, complete signed body before/after terminal, global record map and three physical output corrections. Declared P2 window only; upstream noise-policy and production adoption remain separate.",
+  "final_preservation_check": "20261118-210629-513645",
+  "remaining": [
+    "Common d3 geometry and an accepted d5 candidate",
+    "Upstream noise-policy correspondence and adopted pipeline integration",
+    "All32 required production cases, full packing, decoder/injection/comparison/resource acceptance"
+  ]
+}

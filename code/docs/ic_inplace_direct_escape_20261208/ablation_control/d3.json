@@ -1,0 +1,32 @@
+{
+  "pool_size": 87,
+  "grown": {
+    "status": "candidate_only",
+    "data_qubits": 226,
+    "checks": 225,
+    "encoded_qubits": 1,
+    "anticommuting_pairs": 0,
+    "removed_surface_checks": 0,
+    "added_checks": 0,
+    "candidate_pool": 0,
+    "pool_rank_upper_bound": 225,
+    "target_distance": 15,
+    "initial_data_unchanged": true
+  },
+  "final": {
+    "status": "candidate_only",
+    "data_qubits": 226,
+    "checks": 225,
+    "encoded_qubits": 1,
+    "anticommuting_pairs": 0,
+    "removed_surface_checks": 0,
+    "added_checks": 11,
+    "candidate_pool": 87,
+    "pool_rank_upper_bound": 236,
+    "target_distance": 15,
+    "initial_data_unchanged": true
+  },
+  "signed_round_flows_verified": true,
+  "passed": true,
+  "note": "Reference support coverage only. Routed schedule fault audit is separate."
+}

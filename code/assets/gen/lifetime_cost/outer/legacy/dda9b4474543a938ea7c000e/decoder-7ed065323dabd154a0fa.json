@@ -1,0 +1,34 @@
+{
+ "key": {
+  "c": 3,
+  "d": 3
+ },
+ "kind": "decoder",
+ "payload": {
+  "audit": {
+   "decode_available": false,
+   "reason": "DEM: An error case in a composite error exceeded the max supported number of symptoms (<=15).\nThe 4 basis error cases (e.g. X, Z) used to form the combined error cases (e.g. Y = X*Z) are:\n0: D9947\n1: D9716"
+  },
+  "decoder_available": false,
+  "decoder_available_rederived": false,
+  "dem_keys_sha256": null,
+  "frozen_mask_sha256": "e4c0929e76db82eede1abef1187708e1935a92181dec55bef469f3877904c14b",
+  "g_read_verified": false,
+  "ledger": {
+   "original_dem": {
+    "ok": false,
+    "reason": "DEM: An error case in a composite error exceeded the max supported number of symptoms (<=15).\nThe 4 basis error cases (e.g. X, Z) used to form the combined error cases (e.g. Y = X*Z) are:\n0: D9947\n1: D9716"
+   }
+  },
+  "ledger_recomputed": null,
+  "oracle_mismatch": null,
+  "pkeep_dem_keys_sha256": null,
+  "pkeep_ledger": null,
+  "single_mechanism": {
+   "decoded": false
+  },
+  "tool_errors": {}
+ },
+ "payload_sha256": "8c7934a636a7383cfa1dc18827f332cf5f79d43e06117b23f5a4dac06629bc9b",
+ "source_fingerprint": "03ed5fb08aa55feff40973228f5e7a1fe2c5e1631775c4e472df8c2cf95b213f"
+}

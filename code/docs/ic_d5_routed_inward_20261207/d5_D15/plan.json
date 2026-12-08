@@ -1,0 +1,5588 @@
+{
+  "jobs": [
+    {
+      "job": 1,
+      "d": 5,
+      "D": 15,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "corner"
+    },
+    {
+      "job": 258,
+      "d": 5,
+      "D": 15,
+      "origin_xy": [
+        4.0,
+        2.0
+      ],
+      "reflected_allocation": true,
+      "local_missing_xy": [],
+      "location_class": "edge"
+    }
+  ],
+  "screening": [
+    {
+      "job": 0,
+      "origin_xy": [
+        0.0,
+        -1.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 1,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "maximum_directional_width": 15,
+      "contained_reference_sizes": [
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 2,
+      "origin_xy": [
+        1.0,
+        -1.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 3,
+      "origin_xy": [
+        1.0,
+        0.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 4,
+      "origin_xy": [
+        1.0,
+        1.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 5,
+      "origin_xy": [
+        2.0,
+        -3.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 6,
+      "origin_xy": [
+        2.0,
+        -2.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 7,
+      "origin_xy": [
+        2.0,
+        -1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 8,
+      "origin_xy": [
+        2.0,
+        0.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 9,
+      "origin_xy": [
+        2.0,
+        1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 10,
+      "origin_xy": [
+        2.0,
+        2.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 11,
+      "origin_xy": [
+        3.0,
+        -5.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 12,
+      "origin_xy": [
+        3.0,
+        -4.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 13,
+      "origin_xy": [
+        3.0,
+        -3.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 14,
+      "origin_xy": [
+        3.0,
+        -2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 15,
+      "origin_xy": [
+        3.0,
+        -1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 16,
+      "origin_xy": [
+        3.0,
+        0.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 17,
+      "origin_xy": [
+        3.0,
+        1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 18,
+      "origin_xy": [
+        3.0,
+        2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 19,
+      "origin_xy": [
+        3.0,
+        3.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 20,
+      "origin_xy": [
+        4.0,
+        -5.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 21,
+      "origin_xy": [
+        4.0,
+        -4.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 22,
+      "origin_xy": [
+        4.0,
+        -3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 23,
+      "origin_xy": [
+        4.0,
+        -2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 24,
+      "origin_xy": [
+        4.0,
+        -1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 25,
+      "origin_xy": [
+        4.0,
+        0.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 26,
+      "origin_xy": [
+        4.0,
+        1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 27,
+      "origin_xy": [
+        4.0,
+        2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 28,
+      "origin_xy": [
+        4.0,
+        3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 29,
+      "origin_xy": [
+        5.0,
+        -7.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 30,
+      "origin_xy": [
+        5.0,
+        -6.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 31,
+      "origin_xy": [
+        5.0,
+        -5.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 32,
+      "origin_xy": [
+        5.0,
+        -4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 33,
+      "origin_xy": [
+        5.0,
+        -3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 34,
+      "origin_xy": [
+        5.0,
+        -2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 35,
+      "origin_xy": [
+        5.0,
+        -1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 36,
+      "origin_xy": [
+        5.0,
+        0.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 37,
+      "origin_xy": [
+        5.0,
+        1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 38,
+      "origin_xy": [
+        5.0,
+        2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 39,
+      "origin_xy": [
+        5.0,
+        3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 40,
+      "origin_xy": [
+        5.0,
+        4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 41,
+      "origin_xy": [
+        6.0,
+        -9.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 42,
+      "origin_xy": [
+        6.0,
+        -8.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 43,
+      "origin_xy": [
+        6.0,
+        -7.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 44,
+      "origin_xy": [
+        6.0,
+        -6.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 45,
+      "origin_xy": [
+        6.0,
+        -5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 46,
+      "origin_xy": [
+        6.0,
+        -4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 47,
+      "origin_xy": [
+        6.0,
+        -3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 48,
+      "origin_xy": [
+        6.0,
+        -2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 49,
+      "origin_xy": [
+        6.0,
+        -1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 50,
+      "origin_xy": [
+        6.0,
+        0.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 51,
+      "origin_xy": [
+        6.0,
+        1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 52,
+      "origin_xy": [
+        6.0,
+        2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 53,
+      "origin_xy": [
+        6.0,
+        3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 54,
+      "origin_xy": [
+        6.0,
+        4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 55,
+      "origin_xy": [
+        6.0,
+        5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 56,
+      "origin_xy": [
+        7.0,
+        -9.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 57,
+      "origin_xy": [
+        7.0,
+        -8.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 58,
+      "origin_xy": [
+        7.0,
+        -7.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 59,
+      "origin_xy": [
+        7.0,
+        -6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 60,
+      "origin_xy": [
+        7.0,
+        -5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 61,
+      "origin_xy": [
+        7.0,
+        -4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 62,
+      "origin_xy": [
+        7.0,
+        -3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 63,
+      "origin_xy": [
+        7.0,
+        -2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 64,
+      "origin_xy": [
+        7.0,
+        -1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 65,
+      "origin_xy": [
+        7.0,
+        0.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 66,
+      "origin_xy": [
+        7.0,
+        1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 67,
+      "origin_xy": [
+        7.0,
+        2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 68,
+      "origin_xy": [
+        7.0,
+        3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 69,
+      "origin_xy": [
+        7.0,
+        4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 70,
+      "origin_xy": [
+        7.0,
+        5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 71,
+      "origin_xy": [
+        7.0,
+        6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 72,
+      "origin_xy": [
+        8.0,
+        -11.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 73,
+      "origin_xy": [
+        8.0,
+        -10.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 74,
+      "origin_xy": [
+        8.0,
+        -9.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 75,
+      "origin_xy": [
+        8.0,
+        -8.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 76,
+      "origin_xy": [
+        8.0,
+        -7.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 77,
+      "origin_xy": [
+        8.0,
+        -6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 78,
+      "origin_xy": [
+        8.0,
+        -5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 79,
+      "origin_xy": [
+        8.0,
+        -4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 80,
+      "origin_xy": [
+        8.0,
+        -3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 81,
+      "origin_xy": [
+        8.0,
+        -2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 82,
+      "origin_xy": [
+        8.0,
+        -1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 83,
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 84,
+      "origin_xy": [
+        8.0,
+        1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 85,
+      "origin_xy": [
+        8.0,
+        2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 86,
+      "origin_xy": [
+        8.0,
+        3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 87,
+      "origin_xy": [
+        8.0,
+        4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 88,
+      "origin_xy": [
+        8.0,
+        5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 89,
+      "origin_xy": [
+        8.0,
+        6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 90,
+      "origin_xy": [
+        9.0,
+        -11.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 91,
+      "origin_xy": [
+        9.0,
+        -10.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 92,
+      "origin_xy": [
+        9.0,
+        -9.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 93,
+      "origin_xy": [
+        9.0,
+        -8.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 94,
+      "origin_xy": [
+        9.0,
+        -7.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 95,
+      "origin_xy": [
+        9.0,
+        -6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 96,
+      "origin_xy": [
+        9.0,
+        -5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 97,
+      "origin_xy": [
+        9.0,
+        -4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 98,
+      "origin_xy": [
+        9.0,
+        -3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 99,
+      "origin_xy": [
+        9.0,
+        -2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 100,
+      "origin_xy": [
+        9.0,
+        -1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 101,
+      "origin_xy": [
+        9.0,
+        0.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 102,
+      "origin_xy": [
+        9.0,
+        1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 103,
+      "origin_xy": [
+        9.0,
+        2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 104,
+      "origin_xy": [
+        9.0,
+        3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 105,
+      "origin_xy": [
+        9.0,
+        4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 106,
+      "origin_xy": [
+        9.0,
+        5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 107,
+      "origin_xy": [
+        9.0,
+        6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 108,
+      "origin_xy": [
+        9.0,
+        7.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 109,
+      "origin_xy": [
+        10.0,
+        -11.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 110,
+      "origin_xy": [
+        10.0,
+        -10.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 111,
+      "origin_xy": [
+        10.0,
+        -9.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 112,
+      "origin_xy": [
+        10.0,
+        -8.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 113,
+      "origin_xy": [
+        10.0,
+        -7.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 114,
+      "origin_xy": [
+        10.0,
+        -6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 115,
+      "origin_xy": [
+        10.0,
+        -5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 116,
+      "origin_xy": [
+        10.0,
+        -4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 117,
+      "origin_xy": [
+        10.0,
+        -3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 118,
+      "origin_xy": [
+        10.0,
+        -2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 119,
+      "origin_xy": [
+        10.0,
+        -1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 120,
+      "origin_xy": [
+        10.0,
+        0.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 121,
+      "origin_xy": [
+        10.0,
+        1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 122,
+      "origin_xy": [
+        10.0,
+        2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 123,
+      "origin_xy": [
+        10.0,
+        3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 124,
+      "origin_xy": [
+        10.0,
+        4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 125,
+      "origin_xy": [
+        10.0,
+        5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 126,
+      "origin_xy": [
+        10.0,
+        6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 127,
+      "origin_xy": [
+        10.0,
+        7.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 128,
+      "origin_xy": [
+        10.0,
+        8.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 129,
+      "origin_xy": [
+        11.0,
+        -11.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 130,
+      "origin_xy": [
+        11.0,
+        -10.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 131,
+      "origin_xy": [
+        11.0,
+        -9.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 132,
+      "origin_xy": [
+        11.0,
+        -8.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 133,
+      "origin_xy": [
+        11.0,
+        -7.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 134,
+      "origin_xy": [
+        11.0,
+        -6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 135,
+      "origin_xy": [
+        11.0,
+        -5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 136,
+      "origin_xy": [
+        11.0,
+        -4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 137,
+      "origin_xy": [
+        11.0,
+        -3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 138,
+      "origin_xy": [
+        11.0,
+        -2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 139,
+      "origin_xy": [
+        11.0,
+        -1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 140,
+      "origin_xy": [
+        11.0,
+        0.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 141,
+      "origin_xy": [
+        11.0,
+        1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 142,
+      "origin_xy": [
+        11.0,
+        2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 143,
+      "origin_xy": [
+        11.0,
+        3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 144,
+      "origin_xy": [
+        11.0,
+        4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 145,
+      "origin_xy": [
+        11.0,
+        5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 146,
+      "origin_xy": [
+        11.0,
+        6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 147,
+      "origin_xy": [
+        11.0,
+        7.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 148,
+      "origin_xy": [
+        12.0,
+        -9.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 149,
+      "origin_xy": [
+        12.0,
+        -8.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 150,
+      "origin_xy": [
+        12.0,
+        -7.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 151,
+      "origin_xy": [
+        12.0,
+        -6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 152,
+      "origin_xy": [
+        12.0,
+        -5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 153,
+      "origin_xy": [
+        12.0,
+        -4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 154,
+      "origin_xy": [
+        12.0,
+        -3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 155,
+      "origin_xy": [
+        12.0,
+        -2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 156,
+      "origin_xy": [
+        12.0,
+        -1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 157,
+      "origin_xy": [
+        12.0,
+        0.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 158,
+      "origin_xy": [
+        12.0,
+        1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 159,
+      "origin_xy": [
+        12.0,
+        2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 160,
+      "origin_xy": [
+        12.0,
+        3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 161,
+      "origin_xy": [
+        12.0,
+        4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 162,
+      "origin_xy": [
+        12.0,
+        5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 163,
+      "origin_xy": [
+        12.0,
+        6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 164,
+      "origin_xy": [
+        12.0,
+        7.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 165,
+      "origin_xy": [
+        13.0,
+        -9.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 166,
+      "origin_xy": [
+        13.0,
+        -8.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 167,
+      "origin_xy": [
+        13.0,
+        -7.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 168,
+      "origin_xy": [
+        13.0,
+        -6.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 169,
+      "origin_xy": [
+        13.0,
+        -5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 170,
+      "origin_xy": [
+        13.0,
+        -4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 171,
+      "origin_xy": [
+        13.0,
+        -3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 172,
+      "origin_xy": [
+        13.0,
+        -2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 173,
+      "origin_xy": [
+        13.0,
+        -1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 174,
+      "origin_xy": [
+        13.0,
+        0.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 175,
+      "origin_xy": [
+        13.0,
+        1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 176,
+      "origin_xy": [
+        13.0,
+        2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 177,
+      "origin_xy": [
+        13.0,
+        3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 178,
+      "origin_xy": [
+        13.0,
+        4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 179,
+      "origin_xy": [
+        13.0,
+        5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 180,
+      "origin_xy": [
+        13.0,
+        6.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 181,
+      "origin_xy": [
+        14.0,
+        -8.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 182,
+      "origin_xy": [
+        14.0,
+        -7.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 183,
+      "origin_xy": [
+        14.0,
+        -6.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 184,
+      "origin_xy": [
+        14.0,
+        -5.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 185,
+      "origin_xy": [
+        14.0,
+        -4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": true,
+      "eligible": true
+    },
+    {
+      "job": 186,
+      "origin_xy": [
+        14.0,
+        -3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 187,
+      "origin_xy": [
+        14.0,
+        -2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 188,
+      "origin_xy": [
+        14.0,
+        -1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 189,
+      "origin_xy": [
+        14.0,
+        0.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 190,
+      "origin_xy": [
+        14.0,
+        1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 191,
+      "origin_xy": [
+        14.0,
+        2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 192,
+      "origin_xy": [
+        14.0,
+        3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 193,
+      "origin_xy": [
+        14.0,
+        4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 194,
+      "origin_xy": [
+        14.0,
+        5.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 195,
+      "origin_xy": [
+        15.0,
+        -8.0
+      ],
+      "maximum_directional_width": 3,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 196,
+      "origin_xy": [
+        15.0,
+        -7.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 197,
+      "origin_xy": [
+        15.0,
+        -6.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 198,
+      "origin_xy": [
+        15.0,
+        -5.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 199,
+      "origin_xy": [
+        15.0,
+        -4.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 200,
+      "origin_xy": [
+        15.0,
+        -3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 201,
+      "origin_xy": [
+        15.0,
+        -2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 202,
+      "origin_xy": [
+        15.0,
+        -1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 203,
+      "origin_xy": [
+        15.0,
+        0.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 204,
+      "origin_xy": [
+        15.0,
+        1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 205,
+      "origin_xy": [
+        15.0,
+        2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 206,
+      "origin_xy": [
+        15.0,
+        3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 207,
+      "origin_xy": [
+        15.0,
+        4.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 208,
+      "origin_xy": [
+        15.0,
+        5.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 209,
+      "origin_xy": [
+        16.0,
+        -6.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 210,
+      "origin_xy": [
+        16.0,
+        -5.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 211,
+      "origin_xy": [
+        16.0,
+        -4.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 212,
+      "origin_xy": [
+        16.0,
+        -3.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 213,
+      "origin_xy": [
+        16.0,
+        -2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 214,
+      "origin_xy": [
+        16.0,
+        -1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 215,
+      "origin_xy": [
+        16.0,
+        0.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 216,
+      "origin_xy": [
+        16.0,
+        1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 217,
+      "origin_xy": [
+        16.0,
+        2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 218,
+      "origin_xy": [
+        16.0,
+        3.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 219,
+      "origin_xy": [
+        17.0,
+        -6.0
+      ],
+      "maximum_directional_width": 3,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 220,
+      "origin_xy": [
+        17.0,
+        -5.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 221,
+      "origin_xy": [
+        17.0,
+        -4.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 222,
+      "origin_xy": [
+        17.0,
+        -3.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 223,
+      "origin_xy": [
+        17.0,
+        -2.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 224,
+      "origin_xy": [
+        17.0,
+        -1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 225,
+      "origin_xy": [
+        17.0,
+        0.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 226,
+      "origin_xy": [
+        17.0,
+        1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 227,
+      "origin_xy": [
+        17.0,
+        2.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 228,
+      "origin_xy": [
+        18.0,
+        -4.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 229,
+      "origin_xy": [
+        18.0,
+        -3.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 230,
+      "origin_xy": [
+        18.0,
+        -2.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 231,
+      "origin_xy": [
+        18.0,
+        -1.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 232,
+      "origin_xy": [
+        18.0,
+        0.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 233,
+      "origin_xy": [
+        18.0,
+        1.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 234,
+      "origin_xy": [
+        19.0,
+        -3.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 235,
+      "origin_xy": [
+        19.0,
+        -2.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 236,
+      "origin_xy": [
+        19.0,
+        -1.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 237,
+      "origin_xy": [
+        1.0,
+        0.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 238,
+      "origin_xy": [
+        1.0,
+        -1.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 239,
+      "origin_xy": [
+        1.0,
+        -2.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 240,
+      "origin_xy": [
+        1.0,
+        -3.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 241,
+      "origin_xy": [
+        2.0,
+        1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 242,
+      "origin_xy": [
+        2.0,
+        0.0
+      ],
+      "maximum_directional_width": 14,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 243,
+      "origin_xy": [
+        2.0,
+        -1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 244,
+      "origin_xy": [
+        2.0,
+        -2.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 245,
+      "origin_xy": [
+        2.0,
+        -3.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 246,
+      "origin_xy": [
+        2.0,
+        -4.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 247,
+      "origin_xy": [
+        3.0,
+        2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 248,
+      "origin_xy": [
+        3.0,
+        1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 249,
+      "origin_xy": [
+        3.0,
+        0.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 250,
+      "origin_xy": [
+        3.0,
+        -1.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        13,
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 251,
+      "origin_xy": [
+        3.0,
+        -2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 252,
+      "origin_xy": [
+        3.0,
+        -3.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 253,
+      "origin_xy": [
+        3.0,
+        -4.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 254,
+      "origin_xy": [
+        3.0,
+        -5.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 255,
+      "origin_xy": [
+        3.0,
+        -6.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 256,
+      "origin_xy": [
+        4.0,
+        4.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 257,
+      "origin_xy": [
+        4.0,
+        3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 258,
+      "origin_xy": [
+        4.0,
+        2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 259,
+      "origin_xy": [
+        4.0,
+        1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 260,
+      "origin_xy": [
+        4.0,
+        0.0
+      ],
+      "maximum_directional_width": 13,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 261,
+      "origin_xy": [
+        4.0,
+        -1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 262,
+      "origin_xy": [
+        4.0,
+        -2.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 263,
+      "origin_xy": [
+        4.0,
+        -3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 264,
+      "origin_xy": [
+        4.0,
+        -4.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 265,
+      "origin_xy": [
+        4.0,
+        -5.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 266,
+      "origin_xy": [
+        4.0,
+        -6.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 267,
+      "origin_xy": [
+        5.0,
+        5.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 268,
+      "origin_xy": [
+        5.0,
+        4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 269,
+      "origin_xy": [
+        5.0,
+        3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 270,
+      "origin_xy": [
+        5.0,
+        2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 271,
+      "origin_xy": [
+        5.0,
+        1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 272,
+      "origin_xy": [
+        5.0,
+        0.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 273,
+      "origin_xy": [
+        5.0,
+        -1.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        12,
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 274,
+      "origin_xy": [
+        5.0,
+        -2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 275,
+      "origin_xy": [
+        5.0,
+        -3.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 276,
+      "origin_xy": [
+        5.0,
+        -4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 277,
+      "origin_xy": [
+        5.0,
+        -5.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 278,
+      "origin_xy": [
+        5.0,
+        -6.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 279,
+      "origin_xy": [
+        5.0,
+        -7.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 280,
+      "origin_xy": [
+        5.0,
+        -8.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 281,
+      "origin_xy": [
+        6.0,
+        6.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 282,
+      "origin_xy": [
+        6.0,
+        5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 283,
+      "origin_xy": [
+        6.0,
+        4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 284,
+      "origin_xy": [
+        6.0,
+        3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 285,
+      "origin_xy": [
+        6.0,
+        2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 286,
+      "origin_xy": [
+        6.0,
+        1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 287,
+      "origin_xy": [
+        6.0,
+        0.0
+      ],
+      "maximum_directional_width": 12,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 288,
+      "origin_xy": [
+        6.0,
+        -1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 289,
+      "origin_xy": [
+        6.0,
+        -2.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 290,
+      "origin_xy": [
+        6.0,
+        -3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 291,
+      "origin_xy": [
+        6.0,
+        -4.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 292,
+      "origin_xy": [
+        6.0,
+        -5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 293,
+      "origin_xy": [
+        6.0,
+        -6.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 294,
+      "origin_xy": [
+        6.0,
+        -7.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 295,
+      "origin_xy": [
+        6.0,
+        -8.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 296,
+      "origin_xy": [
+        7.0,
+        7.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 297,
+      "origin_xy": [
+        7.0,
+        6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 298,
+      "origin_xy": [
+        7.0,
+        5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 299,
+      "origin_xy": [
+        7.0,
+        4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 300,
+      "origin_xy": [
+        7.0,
+        3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 301,
+      "origin_xy": [
+        7.0,
+        2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 302,
+      "origin_xy": [
+        7.0,
+        1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 303,
+      "origin_xy": [
+        7.0,
+        0.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 304,
+      "origin_xy": [
+        7.0,
+        -1.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        11,
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 305,
+      "origin_xy": [
+        7.0,
+        -2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 306,
+      "origin_xy": [
+        7.0,
+        -3.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 307,
+      "origin_xy": [
+        7.0,
+        -4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 308,
+      "origin_xy": [
+        7.0,
+        -5.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 309,
+      "origin_xy": [
+        7.0,
+        -6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 310,
+      "origin_xy": [
+        7.0,
+        -7.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 311,
+      "origin_xy": [
+        7.0,
+        -8.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 312,
+      "origin_xy": [
+        7.0,
+        -9.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 313,
+      "origin_xy": [
+        8.0,
+        7.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 314,
+      "origin_xy": [
+        8.0,
+        6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 315,
+      "origin_xy": [
+        8.0,
+        5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 316,
+      "origin_xy": [
+        8.0,
+        4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 317,
+      "origin_xy": [
+        8.0,
+        3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 318,
+      "origin_xy": [
+        8.0,
+        2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 319,
+      "origin_xy": [
+        8.0,
+        1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 320,
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "maximum_directional_width": 11,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 321,
+      "origin_xy": [
+        8.0,
+        -1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 322,
+      "origin_xy": [
+        8.0,
+        -2.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 323,
+      "origin_xy": [
+        8.0,
+        -3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 324,
+      "origin_xy": [
+        8.0,
+        -4.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 325,
+      "origin_xy": [
+        8.0,
+        -5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 326,
+      "origin_xy": [
+        8.0,
+        -6.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 327,
+      "origin_xy": [
+        8.0,
+        -7.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 328,
+      "origin_xy": [
+        8.0,
+        -8.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 329,
+      "origin_xy": [
+        8.0,
+        -9.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 330,
+      "origin_xy": [
+        9.0,
+        8.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 331,
+      "origin_xy": [
+        9.0,
+        7.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 332,
+      "origin_xy": [
+        9.0,
+        6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 333,
+      "origin_xy": [
+        9.0,
+        5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 334,
+      "origin_xy": [
+        9.0,
+        4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 335,
+      "origin_xy": [
+        9.0,
+        3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 336,
+      "origin_xy": [
+        9.0,
+        2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 337,
+      "origin_xy": [
+        9.0,
+        1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 338,
+      "origin_xy": [
+        9.0,
+        0.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 339,
+      "origin_xy": [
+        9.0,
+        -1.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [
+        10
+      ],
+      "prior_direct_escape_passed": false,
+      "eligible": true
+    },
+    {
+      "job": 340,
+      "origin_xy": [
+        9.0,
+        -2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 341,
+      "origin_xy": [
+        9.0,
+        -3.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 342,
+      "origin_xy": [
+        9.0,
+        -4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 343,
+      "origin_xy": [
+        9.0,
+        -5.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 344,
+      "origin_xy": [
+        9.0,
+        -6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 345,
+      "origin_xy": [
+        9.0,
+        -7.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 346,
+      "origin_xy": [
+        9.0,
+        -8.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 347,
+      "origin_xy": [
+        9.0,
+        -9.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 348,
+      "origin_xy": [
+        9.0,
+        -10.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 349,
+      "origin_xy": [
+        9.0,
+        -11.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 350,
+      "origin_xy": [
+        10.0,
+        8.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 351,
+      "origin_xy": [
+        10.0,
+        7.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 352,
+      "origin_xy": [
+        10.0,
+        6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 353,
+      "origin_xy": [
+        10.0,
+        5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 354,
+      "origin_xy": [
+        10.0,
+        4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 355,
+      "origin_xy": [
+        10.0,
+        3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 356,
+      "origin_xy": [
+        10.0,
+        2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 357,
+      "origin_xy": [
+        10.0,
+        1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 358,
+      "origin_xy": [
+        10.0,
+        0.0
+      ],
+      "maximum_directional_width": 10,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 359,
+      "origin_xy": [
+        10.0,
+        -1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 360,
+      "origin_xy": [
+        10.0,
+        -2.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 361,
+      "origin_xy": [
+        10.0,
+        -3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 362,
+      "origin_xy": [
+        10.0,
+        -4.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 363,
+      "origin_xy": [
+        10.0,
+        -5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 364,
+      "origin_xy": [
+        10.0,
+        -6.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 365,
+      "origin_xy": [
+        10.0,
+        -7.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 366,
+      "origin_xy": [
+        10.0,
+        -8.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 367,
+      "origin_xy": [
+        10.0,
+        -9.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 368,
+      "origin_xy": [
+        10.0,
+        -10.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 369,
+      "origin_xy": [
+        10.0,
+        -11.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 370,
+      "origin_xy": [
+        11.0,
+        6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 371,
+      "origin_xy": [
+        11.0,
+        5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 372,
+      "origin_xy": [
+        11.0,
+        4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 373,
+      "origin_xy": [
+        11.0,
+        3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 374,
+      "origin_xy": [
+        11.0,
+        2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 375,
+      "origin_xy": [
+        11.0,
+        1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 376,
+      "origin_xy": [
+        11.0,
+        0.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 377,
+      "origin_xy": [
+        11.0,
+        -1.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 378,
+      "origin_xy": [
+        11.0,
+        -2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 379,
+      "origin_xy": [
+        11.0,
+        -3.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 380,
+      "origin_xy": [
+        11.0,
+        -4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 381,
+      "origin_xy": [
+        11.0,
+        -5.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 382,
+      "origin_xy": [
+        11.0,
+        -6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 383,
+      "origin_xy": [
+        11.0,
+        -7.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 384,
+      "origin_xy": [
+        11.0,
+        -8.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 385,
+      "origin_xy": [
+        11.0,
+        -9.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 386,
+      "origin_xy": [
+        11.0,
+        -10.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 387,
+      "origin_xy": [
+        11.0,
+        -11.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 388,
+      "origin_xy": [
+        12.0,
+        6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 389,
+      "origin_xy": [
+        12.0,
+        5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 390,
+      "origin_xy": [
+        12.0,
+        4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 391,
+      "origin_xy": [
+        12.0,
+        3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 392,
+      "origin_xy": [
+        12.0,
+        2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 393,
+      "origin_xy": [
+        12.0,
+        1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 394,
+      "origin_xy": [
+        12.0,
+        0.0
+      ],
+      "maximum_directional_width": 9,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 395,
+      "origin_xy": [
+        12.0,
+        -1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 396,
+      "origin_xy": [
+        12.0,
+        -2.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 397,
+      "origin_xy": [
+        12.0,
+        -3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 398,
+      "origin_xy": [
+        12.0,
+        -4.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 399,
+      "origin_xy": [
+        12.0,
+        -5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 400,
+      "origin_xy": [
+        12.0,
+        -6.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 401,
+      "origin_xy": [
+        12.0,
+        -7.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 402,
+      "origin_xy": [
+        12.0,
+        -8.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 403,
+      "origin_xy": [
+        12.0,
+        -9.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 404,
+      "origin_xy": [
+        12.0,
+        -10.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 405,
+      "origin_xy": [
+        12.0,
+        -11.0
+      ],
+      "maximum_directional_width": 3,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 406,
+      "origin_xy": [
+        13.0,
+        5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 407,
+      "origin_xy": [
+        13.0,
+        4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 408,
+      "origin_xy": [
+        13.0,
+        3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 409,
+      "origin_xy": [
+        13.0,
+        2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 410,
+      "origin_xy": [
+        13.0,
+        1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 411,
+      "origin_xy": [
+        13.0,
+        0.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 412,
+      "origin_xy": [
+        13.0,
+        -1.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 413,
+      "origin_xy": [
+        13.0,
+        -2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 414,
+      "origin_xy": [
+        13.0,
+        -3.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 415,
+      "origin_xy": [
+        13.0,
+        -4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 416,
+      "origin_xy": [
+        13.0,
+        -5.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 417,
+      "origin_xy": [
+        13.0,
+        -6.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 418,
+      "origin_xy": [
+        13.0,
+        -7.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 419,
+      "origin_xy": [
+        13.0,
+        -8.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 420,
+      "origin_xy": [
+        13.0,
+        -9.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 421,
+      "origin_xy": [
+        14.0,
+        5.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 422,
+      "origin_xy": [
+        14.0,
+        4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 423,
+      "origin_xy": [
+        14.0,
+        3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 424,
+      "origin_xy": [
+        14.0,
+        2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 425,
+      "origin_xy": [
+        14.0,
+        1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 426,
+      "origin_xy": [
+        14.0,
+        0.0
+      ],
+      "maximum_directional_width": 8,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 427,
+      "origin_xy": [
+        14.0,
+        -1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 428,
+      "origin_xy": [
+        14.0,
+        -2.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 429,
+      "origin_xy": [
+        14.0,
+        -3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 430,
+      "origin_xy": [
+        14.0,
+        -4.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 431,
+      "origin_xy": [
+        14.0,
+        -5.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 432,
+      "origin_xy": [
+        14.0,
+        -6.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 433,
+      "origin_xy": [
+        14.0,
+        -7.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 434,
+      "origin_xy": [
+        14.0,
+        -8.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 435,
+      "origin_xy": [
+        14.0,
+        -9.0
+      ],
+      "maximum_directional_width": 3,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 436,
+      "origin_xy": [
+        15.0,
+        3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 437,
+      "origin_xy": [
+        15.0,
+        2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 438,
+      "origin_xy": [
+        15.0,
+        1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 439,
+      "origin_xy": [
+        15.0,
+        0.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 440,
+      "origin_xy": [
+        15.0,
+        -1.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 441,
+      "origin_xy": [
+        15.0,
+        -2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 442,
+      "origin_xy": [
+        15.0,
+        -3.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 443,
+      "origin_xy": [
+        15.0,
+        -4.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 444,
+      "origin_xy": [
+        15.0,
+        -5.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 445,
+      "origin_xy": [
+        15.0,
+        -6.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 446,
+      "origin_xy": [
+        15.0,
+        -7.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 447,
+      "origin_xy": [
+        16.0,
+        3.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 448,
+      "origin_xy": [
+        16.0,
+        2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 449,
+      "origin_xy": [
+        16.0,
+        1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 450,
+      "origin_xy": [
+        16.0,
+        0.0
+      ],
+      "maximum_directional_width": 7,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 451,
+      "origin_xy": [
+        16.0,
+        -1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 452,
+      "origin_xy": [
+        16.0,
+        -2.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 453,
+      "origin_xy": [
+        16.0,
+        -3.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 454,
+      "origin_xy": [
+        16.0,
+        -4.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 455,
+      "origin_xy": [
+        16.0,
+        -5.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 456,
+      "origin_xy": [
+        17.0,
+        2.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 457,
+      "origin_xy": [
+        17.0,
+        1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 458,
+      "origin_xy": [
+        17.0,
+        0.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 459,
+      "origin_xy": [
+        17.0,
+        -1.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 460,
+      "origin_xy": [
+        17.0,
+        -2.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 461,
+      "origin_xy": [
+        17.0,
+        -3.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 462,
+      "origin_xy": [
+        17.0,
+        -4.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 463,
+      "origin_xy": [
+        17.0,
+        -5.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 464,
+      "origin_xy": [
+        18.0,
+        2.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 465,
+      "origin_xy": [
+        18.0,
+        1.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 466,
+      "origin_xy": [
+        18.0,
+        0.0
+      ],
+      "maximum_directional_width": 6,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 467,
+      "origin_xy": [
+        18.0,
+        -1.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 468,
+      "origin_xy": [
+        18.0,
+        -2.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 469,
+      "origin_xy": [
+        18.0,
+        -3.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 470,
+      "origin_xy": [
+        19.0,
+        0.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 471,
+      "origin_xy": [
+        19.0,
+        -1.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 472,
+      "origin_xy": [
+        20.0,
+        0.0
+      ],
+      "maximum_directional_width": 5,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    },
+    {
+      "job": 473,
+      "origin_xy": [
+        20.0,
+        -1.0
+      ],
+      "maximum_directional_width": 4,
+      "contained_reference_sizes": [],
+      "prior_direct_escape_passed": false,
+      "eligible": false
+    }
+  ],
+  "layout_sha256": "3e19dab4c81e69b1a3fadf713e5b2a5a5889f268feb135b097f4f4350b86e5d0",
+  "source_sha256": {
+    "code/docs/ic_corner_inclusive_20261126/d5_D15/inventory.json": "ca41817e6e654bbb27b3505894db3f79bf756cb4f4ee82c188e6135fb5ba7083",
+    "code/docs/ic_corner_inclusive_20261126/d5_D15/packing.json": "8cf96eea7e02a503698cae1c2eb63d2e9770d96fc54833d68cf2b112cdb82eda",
+    "code/docs/ic_corner_inclusive_20261126/d3_D15/inventory.json": "f7546d576ec0f297a664749ecca266342e3234d32f5a8b2e4db4810a2f8e6015",
+    "code/docs/ic_edge_first_layout_20261207/d5_D15.json": "f12a57a810ed37ca9ac9bf4b3961b507396cf2cd6d1ca037e5fb26ff5b8797d1"
+  },
+  "counts": {
+    "N": 8,
+    "corner": 4,
+    "edge": 4,
+    "interior": 0
+  },
+  "previous_counts": {
+    "N": 9,
+    "corner": 4,
+    "edge": 4,
+    "interior": 1
+  }
+}

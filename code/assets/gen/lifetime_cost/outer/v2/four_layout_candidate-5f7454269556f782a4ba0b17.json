@@ -1,0 +1,37 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {
+  "four_reservation:{\"d\": 3}": "98428e34db61debb1a32b2f7108079d599e11cd764048556ea4d777763f3e3ab"
+ },
+ "key": {
+  "cand": "g1o0kA",
+  "d": 3,
+  "side": "S"
+ },
+ "kind": "four_layout_candidate",
+ "kind_fp": "1de535822fabeae5b5aee5534c407af1ec7df71224bc34d3e50410d13df0d9b6",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "beta_N": "Z",
+  "facing": -2,
+  "lateral": [
+   0,
+   14
+  ],
+  "n_digest": "ed466162e8d50795dde5a14d3479ec22f8ba4ae8140404c6bbb929ea7b88becd",
+  "outside_res": 0,
+  "reason": null,
+  "status": "valid"
+ },
+ "payload_sha256": "7312f39fec00f6724fbda77bd9fd7eb6b724f594afef50b0a5b6524391ba0b00",
+ "snapshot_id": "aedf91a2a0f488cba1da9804eecb15a5a86ace53f3cbd899683a55f37c9644f1",
+ "workers": []
+}

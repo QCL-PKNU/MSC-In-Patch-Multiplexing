@@ -1,0 +1,48 @@
+{
+  "status": "actual_prefix_verified_not_production_adopted",
+  "check": "20261118-182702-448379",
+  "contract": {
+    "ok": true,
+    "n_relations": 225,
+    "failed": [],
+    "n_failed": 0,
+    "snapshot": "agree",
+    "snapshot_mismatch": [],
+    "status": "certified",
+    "reason": null
+  },
+  "snapshot": {
+    "status": "complete",
+    "paths": {
+      "stim_flow_generators": true,
+      "symbolic": true
+    },
+    "comparison": {
+      "rank_a": 29825,
+      "rank_b": 29825,
+      "pauli_rank_a": 3206,
+      "pauli_rank_b": 3206,
+      "a_not_in_b": 0,
+      "b_not_in_a": 0,
+      "sign_disagreements": 0,
+      "record_only_dim_a": 26619,
+      "record_only_dim_b": 26619,
+      "equal": true,
+      "status": "agree"
+    },
+    "completeness": {
+      "choi_state": true,
+      "record_relations": true
+    },
+    "n": 2281,
+    "n_records": 27632,
+    "deterministic_measurements": 26619,
+    "reason": null,
+    "circuit_sha256": "246e11bab83aae1ee5d1d53e228b960d1772bbe608ee1bae7d7efec534e51631"
+  },
+  "inputs": {
+    "actual_prefix.stim": "246e11bab83aae1ee5d1d53e228b960d1772bbe608ee1bae7d7efec534e51631",
+    "actual_prefix_relations.json": "5c6e0fa4430c1b7eda93afa716034c41e47f7e5c28341b67631fce7a525ca39a"
+  },
+  "scope": "Fresh225 relations verified by exact backward and Stim signed checks, with complete independent two-path flow space in the actual program check."
+}

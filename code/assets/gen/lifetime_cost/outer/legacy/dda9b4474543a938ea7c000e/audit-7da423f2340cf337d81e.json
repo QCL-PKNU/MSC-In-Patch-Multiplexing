@@ -1,0 +1,149 @@
+{
+ "key": {
+  "items": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5"
+  ]
+ },
+ "kind": "audit",
+ "payload": {
+  "ok": false,
+  "rows": {
+   "A1": {
+    "fixtures": {
+     "injection_strip_regression": {
+      "keys": [
+       "inject_tag_fires",
+       "ok",
+       "old_fixed_tag_response",
+       "unknown_tag_rejected"
+      ],
+      "ok": true
+     },
+     "outer_layered_refuses_injection": {
+      "keys": [
+       "ok"
+      ],
+      "ok": true
+     }
+    },
+    "unverified_obligations": [],
+    "verdict": "fixed_in_current_source"
+   },
+   "A2": {
+    "fixtures": {
+     "only_consistent_passes": {
+      "inconsistent_not_passed": true,
+      "ok": true,
+      "unresolved_not_passed": true
+     },
+     "y_reconciliation_fixtures": {
+      "keys": [
+       "hand",
+       "ok",
+       "rows"
+      ],
+      "ok": true
+     }
+    },
+    "unverified_obligations": [],
+    "verdict": "fixed_in_current_source"
+   },
+   "A3": {
+    "fixtures": {
+     "timemap_fixtures": {
+      "keys": [
+       "continuity",
+       "ok",
+       "restart",
+       "retry"
+      ],
+      "ok": true
+     }
+    },
+    "unverified_obligations": [
+     "production pending-record / N_T timeline check per actual cell (production_timeline_check not run per cell)"
+    ],
+    "verdict": "incomplete_unverified_obligations"
+   },
+   "A4": {
+    "draft_occurrences": {
+     "chain_for_cell": [
+      "_surface_finish_circuit.py:2534",
+      "_surface_finish_circuit.py:2631"
+     ],
+     "representative_report_only": [
+      "_surface_finish_bundle.py:523"
+     ]
+    },
+    "fixtures": {
+     "outer_no_chain_for_cell_fallback": {
+      "ok": true
+     },
+     "outer_no_representative_report_only": {
+      "ok": true
+     }
+    },
+    "note": "the outer package never uses the draft fallback; draft occurrences are listed, not executed",
+    "unverified_obligations": [
+     "768 candidates per objective on the actual search path",
+     "search cap reached -> unresolved on the actual search path"
+    ],
+    "verdict": "incomplete_unverified_obligations"
+   },
+   "A5": {
+    "fixtures": {
+     "B1_B4_toy": {
+      "keys": [
+       "B1",
+       "B4",
+       "ok"
+      ],
+      "ok": true
+     },
+     "conditional_history_fixture": {
+      "keys": [
+       "diagnostic_difference",
+       "ok",
+       "production",
+       "production_U",
+       "t0"
+      ],
+      "ok": true
+     },
+     "judgement_A_B1_B2_B3_toy": {
+      "keys": [
+       "judgement_A",
+       "judgement_B",
+       "ok",
+       "r_not_adopted"
+      ],
+      "ok": true
+     },
+     "ledger_fixtures": {
+      "keys": [
+       "changed_probability_rejected",
+       "component_clean",
+       "component_tamper_rejected",
+       "dropped_mechanism_rejected",
+       "ok",
+       "positive",
+       "undecomposable_rejected"
+      ],
+      "ok": true
+     }
+    },
+    "unverified_obligations": [
+     "G_load == G_read on actual cells",
+     "B1-B4 and the fault-history correspondence on actual cells (toys only)"
+    ],
+    "verdict": "incomplete_unverified_obligations"
+   }
+  }
+ },
+ "payload_sha256": "482db31c2e874058a4d21a3e1887ebd9d401f4ab6f80e97e31b36a01b4773bdc",
+ "source_fingerprint": "f33682dcfb1fe288df8bdf41e3b177baf8e43256e4636f531680a1084586b891"
+}

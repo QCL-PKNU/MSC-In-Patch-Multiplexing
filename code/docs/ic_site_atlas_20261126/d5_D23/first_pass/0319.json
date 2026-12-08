@@ -1,0 +1,32 @@
+{
+  "job": 319,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    18.0,
+    -11.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "construction": {
+    "first_search": {
+      "solver_status": 4,
+      "solver_message": "(HiGHS Status 0: Not Set)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 62206,
+      "constraints": 113124,
+      "candidate_checks": 3360,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 3.6921926587820053
+}

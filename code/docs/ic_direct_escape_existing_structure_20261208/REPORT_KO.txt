@@ -1,0 +1,27 @@
+기존 측정 구조 내 직접 Escape 수정 결과 (2026-12-08)
+
+미완료: IC 141/141, 직접 Escape 39/141, 미검증 102곳, 새 채택 0개.
+사용자 결정: 기존 측정 구조 안에서만 수정. 데이터 결합 후 cat 검증 측정은 추가하지 않았다.
+이 결정은 ic_direct_escape_completion_20261208의 과거 추가 측정 제안을 대체한다.
+
+대표 3개 위치에서 경로 시작점, CX 순서, 준비 보호 위치만 변경해 시험했다.
+실제 회로 단일 오류 감사 9개 모두 탈락했고, 회피 경로 1개와 nearby-cat 배치 3개는 생성에 실패했다.
+미검출·반대 논리 충돌·오보정이 모두 0이어야 한다. 기준 및 디코더는 변경하지 않았다.
+
+후보 | 위치 | 미검출 | 충돌 | 오보정
+avoid_counterexample | d5_D15_j0119 | 배치 실패
+logical_pairs_syndrome_root | d5_D15_j0119 | 0 | 13 | 347
+reverse_bridges_syndrome_root | d3_D15_j0075 | 0 | 33 | 30
+reverse_bridges_syndrome_root | d5_D15_j0119 | 0 | 1 | 198
+reverse_bridges_syndrome_root | d5_D15_j0280 | 0 | 60 | 2221
+swap_d292_syndrome_root | d5_D15_j0119 | 0 | 20 | 292
+syndrome_root | d3_D15_j0075 | 0 | 35 | 31
+syndrome_root | d5_D15_j0119 | 0 | 1 | 208
+syndrome_root | d5_D15_j0280 | 0 | 59 | 2235
+syndrome_root_reverse | d5_D15_j0119 | 0 | 1 | 249
+
+d5 내부의 syndrome-root 후보도 충돌 1쌍(D292 / D292 L0), 오보정 208건이 남았다.
+CX bridge 순서를 뒤집은 후보도 충돌 1쌍, 오보정 198건으로 탈락했다.
+이상적 준비 오류 진단 또는 bridge 연산 일치의 통과는 실제 회로의 수용을 뜻하지 않는다.
+정적 거리 D는 전체 회로 거리 D의 증명이 아니다.
+모든 위치와 승자 분기의 직접 Escape 검증은 여전히 미완료다.

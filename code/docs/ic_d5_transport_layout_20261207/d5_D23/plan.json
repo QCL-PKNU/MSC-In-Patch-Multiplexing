@@ -1,0 +1,398 @@
+{
+  "jobs": [
+    {
+      "job": 1,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "corner"
+    },
+    {
+      "job": 99,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        10.0,
+        -9.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 206,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        14.0,
+        -2.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 344,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        18.0,
+        5.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 365,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        19.0,
+        -9.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 493,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        23.0,
+        -2.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior"
+    },
+    {
+      "job": 690,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        4.0,
+        2.0
+      ],
+      "reflected_allocation": true,
+      "local_missing_xy": [
+        [
+          7.0,
+          8.0
+        ],
+        [
+          9.0,
+          10.0
+        ]
+      ],
+      "location_class": "edge"
+    },
+    {
+      "job": 821,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        12.0,
+        10.0
+      ],
+      "reflected_allocation": true,
+      "local_missing_xy": [],
+      "location_class": "edge"
+    }
+  ],
+  "counts": {
+    "N": 17,
+    "corner": 4,
+    "edge": 8,
+    "interior": 5
+  },
+  "layout_sha256": "6bf9d1eb4b007e82c1e8a3ffaa69dba09f9c2b4641c30fbe7ee847f654e5c581",
+  "edge_candidates_compared": [
+    {
+      "edge_indices": [
+        37,
+        140,
+        1172,
+        1296,
+        1881,
+        1984,
+        2073,
+        2197
+      ],
+      "interior_count": 4,
+      "imbalance": 1.5
+    },
+    {
+      "edge_indices": [
+        38,
+        141,
+        1144,
+        1281,
+        1880,
+        1983,
+        2088,
+        2225
+      ],
+      "interior_count": 3,
+      "imbalance": 0.5
+    },
+    {
+      "edge_indices": [
+        38,
+        166,
+        1144,
+        1297,
+        1855,
+        1983,
+        2072,
+        2225
+      ],
+      "interior_count": 3,
+      "imbalance": 1.5
+    },
+    {
+      "edge_indices": [
+        50,
+        166,
+        1173,
+        1297,
+        1855,
+        1971,
+        2072,
+        2196
+      ],
+      "interior_count": 3,
+      "imbalance": 2.5
+    },
+    {
+      "edge_indices": [
+        79,
+        220,
+        694,
+        783,
+        1801,
+        1942,
+        2586,
+        2675
+      ],
+      "interior_count": 5,
+      "imbalance": 2.0
+    },
+    {
+      "edge_indices": [
+        62,
+        220,
+        694,
+        805,
+        1801,
+        1959,
+        2564,
+        2675
+      ],
+      "interior_count": 4,
+      "imbalance": 1.0
+    },
+    {
+      "edge_indices": [
+        62,
+        190,
+        704,
+        805,
+        1831,
+        1959,
+        2564,
+        2665
+      ],
+      "interior_count": 4,
+      "imbalance": 0.0
+    },
+    {
+      "edge_indices": [
+        2704,
+        2778,
+        3773,
+        3934,
+        4632,
+        4706,
+        4822,
+        4983
+      ],
+      "interior_count": 4,
+      "imbalance": 5.0
+    },
+    {
+      "edge_indices": [
+        2704,
+        2798,
+        3773,
+        3953,
+        4612,
+        4706,
+        4803,
+        4983
+      ],
+      "interior_count": 4,
+      "imbalance": 4.0
+    },
+    {
+      "edge_indices": [
+        2704,
+        2819,
+        3773,
+        3971,
+        4591,
+        4706,
+        4785,
+        4983
+      ],
+      "interior_count": 5,
+      "imbalance": 3.0
+    },
+    {
+      "edge_indices": [
+        2704,
+        2843,
+        3773,
+        3986,
+        4567,
+        4706,
+        4770,
+        4983
+      ],
+      "interior_count": 5,
+      "imbalance": 2.0
+    },
+    {
+      "edge_indices": [
+        2712,
+        2798,
+        3805,
+        3953,
+        4612,
+        4698,
+        4803,
+        4951
+      ],
+      "interior_count": 4,
+      "imbalance": 3.0
+    },
+    {
+      "edge_indices": [
+        2712,
+        2819,
+        3805,
+        3971,
+        4591,
+        4698,
+        4785,
+        4951
+      ],
+      "interior_count": 4,
+      "imbalance": 2.0
+    },
+    {
+      "edge_indices": [
+        2712,
+        2843,
+        3805,
+        3986,
+        4567,
+        4698,
+        4770,
+        4951
+      ],
+      "interior_count": 5,
+      "imbalance": 1.0
+    },
+    {
+      "edge_indices": [
+        2721,
+        2819,
+        3836,
+        3971,
+        4591,
+        4689,
+        4785,
+        4920
+      ],
+      "interior_count": 4,
+      "imbalance": 1.0
+    },
+    {
+      "edge_indices": [
+        2721,
+        2843,
+        3836,
+        3986,
+        4567,
+        4689,
+        4770,
+        4920
+      ],
+      "interior_count": 4,
+      "imbalance": 0.0
+    },
+    {
+      "edge_indices": [
+        2733,
+        2843,
+        3864,
+        3986,
+        4567,
+        4677,
+        4770,
+        4892
+      ],
+      "interior_count": 4,
+      "imbalance": 1.0
+    },
+    {
+      "edge_indices": [
+        2759,
+        2893,
+        3398,
+        3497,
+        4517,
+        4651,
+        5259,
+        5358
+      ],
+      "interior_count": 4,
+      "imbalance": 0.5
+    },
+    {
+      "edge_indices": [
+        2744,
+        2893,
+        3398,
+        3520,
+        4517,
+        4666,
+        5236,
+        5358
+      ],
+      "interior_count": 4,
+      "imbalance": 0.5
+    },
+    {
+      "edge_indices": [
+        2758,
+        2892,
+        3409,
+        3521,
+        4518,
+        4652,
+        5235,
+        5347
+      ],
+      "interior_count": 3,
+      "imbalance": 0.5
+    }
+  ]
+}

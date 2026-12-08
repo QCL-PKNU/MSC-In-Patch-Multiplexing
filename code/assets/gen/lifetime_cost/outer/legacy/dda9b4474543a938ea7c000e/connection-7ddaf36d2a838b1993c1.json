@@ -1,0 +1,1117 @@
+{
+ "key": {
+  "attempts": 0,
+  "c": 2,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "d": 5,
+  "stage": "retry stream on the evaluation chain (not adopted)"
+ },
+ "kind": "connection",
+ "payload": {
+  "boundaries": {
+   "B_conv": 563,
+   "B_if": 563,
+   "B_open": 97,
+   "B_out": 575,
+   "B_prep": 253
+  },
+  "composition": {
+   "B_prep_connection": {},
+   "R_if_direct": {
+    "b": 1,
+    "n_r": 147,
+    "status": "ok"
+   },
+   "R_if_pred_equiv_direct": {
+    "delta_size": 0,
+    "equivalent": true,
+    "reason": null
+   },
+   "R_open": {
+    "b": 1,
+    "n_r": 0,
+    "status": "ok"
+   },
+   "kappa": 1
+  },
+  "declared_table": {},
+  "interface": {
+   "built": false,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "seam_status": "no_seam"
+  },
+  "interface_false_crosscheck": {
+   "draft_y_readout": {
+    "ok": false,
+    "reason": "draft relation b=None, independent solve ok"
+   },
+   "ok": false,
+   "reason": "draft Y readout: draft relation b=None, independent solve ok; X/Z contract: Z: harness frame at B_prep or B_out not found",
+   "xz_contract": {
+    "negatives": {
+     "logical_Z_inserted_at_B_conv": true
+    },
+    "ok": false,
+    "problems": [
+     "Z: harness frame at B_prep or B_out not found"
+    ],
+    "rows": {
+     "X": {
+      "equivalent": {
+       "delta_size": 121,
+       "equivalent": true,
+       "reason": null
+      },
+      "n_tracker_records": 38
+     }
+    },
+    "scope": "interface=False production path (shared with the IF-3 path up to B_conv); tracker state at B_if is not exposed"
+   }
+  },
+  "leakage": {
+   "determined_alone": [],
+   "tableau_seeds": [
+    0,
+    1
+   ]
+  },
+  "name": "d5_c2_k0",
+  "negatives": {
+   "misses": [],
+   "rows": {
+    "H_leak": true,
+    "contract_logical_Z_inserted_at_B_conv": true,
+    "mid_logical_insertion": true,
+    "pending_deletion": true,
+    "record_drop": true,
+    "rounding": true,
+    "sigma_shift": true,
+    "wrong_correction_table": true,
+    "y_sign_forgery": true
+   }
+  },
+  "noisy_prefix_projection": {
+   "compared": "noise channels, measurement flip arguments, detectors and records",
+   "equal": false,
+   "padding_ops_before_b_open": 0,
+   "problems": [
+    "d5 IC0: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 2.0, 0.0, False]]] != ['DETECTOR', [2.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0]] []",
+    "d5 IC1: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 26.0, 0.0, False]]] != ['DETECTOR', [26.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0]] []",
+    "d5 IC2: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 14.0, 12.0, False]]] != ['DETECTOR', [14.0, 12.0, 0.0, 0.0, 0.0, 2.0], [0]] []",
+    "d5 IC3: projection differs: block 26 atom 7: ['DEPOLARIZE1', [0.001], [['q', 14.0, -12.0, False]]] != ['DETECTOR', [14.0, -12.0, 0.0, 0.0, 0.0, 3.0], [0]] []"
+   ]
+  },
+  "notes": [
+   "N_T (or ref_B) is coupled to the block before B_if: mixed operation CX on reduced and kept qubits in layer 102 (record sets solved on the full circuit; retry premise P5 fails)"
+  ],
+  "ok": false,
+  "output_tiles": {
+   "k_out": 1,
+   "n": 224,
+   "not_deterministic": []
+  },
+  "padding_ledger": {
+   "n_padding_sites": 96,
+   "n_used": 90,
+   "rows": {
+    "1,-1": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "10,-7": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "10,10": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "11,-6": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "11,10": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "11,11": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "11,9": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "12,-14": {
+     "first_layer": 274,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 134
+    },
+    "12,-5": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "12,-6": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "12,10": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 198
+    },
+    "12,11": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "12,12": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 148
+    },
+    "12,8": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 198
+    },
+    "12,9": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "13,-15": {
+     "first_layer": 274,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 102
+    },
+    "13,-5": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "13,10": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 50,
+     "n_ops": 300
+    },
+    "13,11": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 211
+    },
+    "13,12": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 50,
+     "n_ops": 289
+    },
+    "13,13": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 151
+    },
+    "13,7": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 211
+    },
+    "13,8": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 50,
+     "n_ops": 289
+    },
+    "13,9": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 200
+    },
+    "15,-10": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "15,-11": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "15,-12": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "15,-13": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "15,-7": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "15,-8": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "15,-9": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "15,5": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 198
+    },
+    "16,-10": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "16,-11": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "16,-12": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "16,-8": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "16,-9": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "16,5": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "16,6": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 200
+    },
+    "17,-10": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "17,-11": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "17,-9": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "17,6": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 50,
+     "n_ops": 322
+    },
+    "18,-10": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "18,7": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 40,
+     "n_ops": 280
+    },
+    "19,1": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "19,2": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "19,8": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 40,
+     "n_ops": 280
+    },
+    "2,-1": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "2,-2": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "20,2": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "20,3": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "21,-1": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "21,4": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "22,-1": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "22,-2": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "22,5": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "23,-1": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "23,-2": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "23,-3": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "24,-1": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "24,-2": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "24,-3": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "24,-4": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "25,-1": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "25,-2": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "25,-3": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "26,-1": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "26,-2": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "27,-1": {
+     "first_layer": 98,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "3,-1": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "3,-2": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "3,-3": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "4,-1": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "4,-2": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "4,-3": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "4,-4": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "5,-1": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "5,-2": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "5,-3": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "6,-1": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "6,-2": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "6,5": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "7,-1": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "7,4": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "8,2": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "8,3": {
+     "first_layer": 99,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "9,-8": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "9,1": {
+     "first_layer": 98,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "9,2": {
+     "first_layer": 99,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    }
+   },
+   "rule": "padding is reserved space; an outer use must start with an initialisation after B_open",
+   "violations": []
+  },
+  "prefix_projection": {
+   "problems": [],
+   "rows": {
+    "0": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    }
+   }
+  },
+  "problems": [
+   "B_prep: Y_A Y_prep not fixed",
+   "IF-3 interface not built for this chain ({'built': False, 'seam_status': 'no_seam', 'normalisation_status': 'constructed_rot', 'rid': 'Sb|BR:sync,CW,first|r2|keep'}); section 1 evaluated at B_conv only",
+   "interface=False draft Y readout cross-check: draft Y readout: draft relation b=None, independent solve ok; X/Z contract: Z: harness frame at B_prep or B_out not found"
+  ],
+  "retry_stream": {
+   "attempt_layers": 97,
+   "declared_unmapped": [],
+   "detector_count_expected": 39832,
+   "detector_count_ok": false,
+   "determinism": {
+    "deterministic": false,
+    "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(241, 251), filter_coords=['D11913', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+    "n_detectors": 39798
+   },
+   "k": 0,
+   "k0_annotations_equal_production": false,
+   "k0_equals_production": false,
+   "k0_layers_equal_production": false,
+   "layers": 575,
+   "merge_wait": 0,
+   "mixed_before_B_if": 51,
+   "n_annotations_new": 39798,
+   "n_annotations_old": 39832,
+   "n_steady_patterns_per_round": 224,
+   "nt_continuity_problems": [],
+   "nt_pattern_steady": false,
+   "nt_period_breaks": [
+    99,
+    105,
+    112,
+    113,
+    118
+   ],
+   "nt_periodic_before_B_if": false,
+   "ok": false,
+   "phase_at_B_prep": 1,
+   "premises": {
+    "P1_inserted_ops_local_to_N_T": false,
+    "P2_failed_records_not_referenced": true,
+    "P3_nt_periodic": false,
+    "P4_same_round_operations": false,
+    "P5_no_coupling_before_B_if": false
+   },
+   "record_map": {
+    "delta_nt_rounds": 0,
+    "n_failed_block_records": 0,
+    "nt_rounds_new": 93,
+    "nt_rounds_old": 93
+   },
+   "success_annotations_referencing_failed_records": 0,
+   "unmapped_annotations": 34,
+   "wait_layers_failed_attempts": 0
+  },
+  "section1": {
+   "X": {
+    "b": 0,
+    "c_L": [
+     "h_AX"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 81,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     5398,
+     6076,
+     6753,
+     7643,
+     7654,
+     8320,
+     12305,
+     12309,
+     37303,
+     39129,
+     39130,
+     39131,
+     39132,
+     39133,
+     39134,
+     39135,
+     39136,
+     39137,
+     39138,
+     39139,
+     39140,
+     39141,
+     39142,
+     39143,
+     39144,
+     39929,
+     39930,
+     39931,
+     39932,
+     39933,
+     39934,
+     39935,
+     39937,
+     39938,
+     39939,
+     39940,
+     39941,
+     39942,
+     39943,
+     39945,
+     39946,
+     39947,
+     39948,
+     39949,
+     39950,
+     39953,
+     39954,
+     39955,
+     39956,
+     39957,
+     39958,
+     39961,
+     39962,
+     39963,
+     39964,
+     39965,
+     39969,
+     39970,
+     39971,
+     39972,
+     39973,
+     39977,
+     39978,
+     39979,
+     39980,
+     39985,
+     39986,
+     39987,
+     39988,
+     39993,
+     39994,
+     39995,
+     40001,
+     40002,
+     40003,
+     40009,
+     40010,
+     40017,
+     40018,
+     40025,
+     40033
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y": {
+    "b": 1,
+    "c_L": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 147,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     5398,
+     6076,
+     6753,
+     7643,
+     7654,
+     8320,
+     12305,
+     12309,
+     12313,
+     12314,
+     18162,
+     19798,
+     21432,
+     23066,
+     24700,
+     37303,
+     38455,
+     39129,
+     39130,
+     39131,
+     39132,
+     39133,
+     39134,
+     39135,
+     39136,
+     39137,
+     39138,
+     39139,
+     39140,
+     39141,
+     39142,
+     39143,
+     39144,
+     39843,
+     39850,
+     39856,
+     39857,
+     39863,
+     39864,
+     39865,
+     39869,
+     39870,
+     39871,
+     39872,
+     39876,
+     39877,
+     39878,
+     39879,
+     39882,
+     39883,
+     39884,
+     39885,
+     39886,
+     39889,
+     39890,
+     39891,
+     39892,
+     39893,
+     39895,
+     39896,
+     39897,
+     39898,
+     39899,
+     39900,
+     39902,
+     39903,
+     39904,
+     39905,
+     39906,
+     39907,
+     39908,
+     39909,
+     39910,
+     39911,
+     39912,
+     39913,
+     39914,
+     39915,
+     39916,
+     39917,
+     39918,
+     39919,
+     39920,
+     39921,
+     39922,
+     39923,
+     39924,
+     39925,
+     39926,
+     39927,
+     39928,
+     39929,
+     39930,
+     39931,
+     39932,
+     39933,
+     39934,
+     39935,
+     39937,
+     39938,
+     39939,
+     39940,
+     39941,
+     39942,
+     39943,
+     39945,
+     39946,
+     39947,
+     39948,
+     39949,
+     39950,
+     39953,
+     39954,
+     39955,
+     39956,
+     39957,
+     39958,
+     39961,
+     39962,
+     39963,
+     39964,
+     39965,
+     39969,
+     39970,
+     39971,
+     39972,
+     39973,
+     39977,
+     39978,
+     39979,
+     39980,
+     39985,
+     39986,
+     39987,
+     39988,
+     39993,
+     39994,
+     39995,
+     40001,
+     40002,
+     40003,
+     40009,
+     40010,
+     40017,
+     40018,
+     40025,
+     40033
+    ],
+    "reason": null,
+    "status": "opposite_sign"
+   },
+   "Z": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 66,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     12313,
+     12314,
+     18162,
+     19798,
+     21432,
+     23066,
+     24700,
+     38455,
+     39843,
+     39850,
+     39856,
+     39857,
+     39863,
+     39864,
+     39865,
+     39869,
+     39870,
+     39871,
+     39872,
+     39876,
+     39877,
+     39878,
+     39879,
+     39882,
+     39883,
+     39884,
+     39885,
+     39886,
+     39889,
+     39890,
+     39891,
+     39892,
+     39893,
+     39895,
+     39896,
+     39897,
+     39898,
+     39899,
+     39900,
+     39902,
+     39903,
+     39904,
+     39905,
+     39906,
+     39907,
+     39908,
+     39909,
+     39910,
+     39911,
+     39912,
+     39913,
+     39914,
+     39915,
+     39916,
+     39917,
+     39918,
+     39919,
+     39920,
+     39921,
+     39922,
+     39923,
+     39924,
+     39925,
+     39926,
+     39927,
+     39928
+    ],
+    "reason": null,
+    "status": "holds"
+   }
+  },
+  "section1_meta": {
+   "h_coefficient_ambiguity_rank": 0,
+   "n_records": 40269,
+   "reduced": false,
+   "reduction_unavailable": "mixed operation CX on reduced and kept qubits in layer 102",
+   "spurious_solver_rows_touching_h": 0
+  },
+  "section2": {
+   "not_applicable": "IF-3 not built"
+  },
+  "stream_layers_sha256": "8f2e6628103284a0ee539dc433ee4b3a27528cc61cc0363fc805a1f2f97471b5",
+  "time_maps": {
+   "B_conv": {
+    "layers": 563,
+    "ok": true,
+    "phase": 5
+   },
+   "B_if": {
+    "layers": 563,
+    "ok": true,
+    "phase": 5
+   },
+   "B_prep": {
+    "layers": 253,
+    "ok": true,
+    "phase": 1
+   }
+  },
+  "y_from_xz": {
+   "delta_size": 0,
+   "equivalent": true,
+   "reason": null
+  }
+ },
+ "payload_sha256": "a8c9a7775ecdcb7792d34080fd55f72ab5f3ca1e05deb89aba406aa3bcc568e7",
+ "source_fingerprint": "c07219abc9922af1805e9138a5aa038d7ee84874117a0507838f3503d342bf40"
+}

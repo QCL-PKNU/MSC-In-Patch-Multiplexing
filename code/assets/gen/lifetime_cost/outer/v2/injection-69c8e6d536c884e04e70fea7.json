@@ -1,0 +1,2055 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {
+  "connection:{\"attempts\": 0, \"c\": 0, \"d\": 3}": "cb98f29882fd5b4fbab2a10a60458bc12039c2ea7c98fd68c16aac874a4400c8",
+  "connection:{\"attempts\": 0, \"c\": 0, \"d\": 5}": "cfe2651901ef88e42fb742f2f3efd0ad54877019b7f83cb2ad5186c5eb355b72",
+  "connection:{\"attempts\": 0, \"c\": 1, \"d\": 3}": "f72e812064c9bf7582ed93aac74e6de589de3a5b985774cbad0b49dd76c47324",
+  "connection:{\"attempts\": 0, \"c\": 1, \"d\": 5}": "f182d8ed6b2b4b40420d208433866057ef99cb6ab398867cc9b66c14cbf59680",
+  "connection:{\"attempts\": 0, \"c\": 2, \"d\": 5}": "83aa60c66c0e7442ee5999f6859c3538edb0e6cec96f71c28852558ed1f92b5e",
+  "connection:{\"attempts\": 1, \"c\": 0, \"d\": 3}": "b6c64b18c1082a70d251210a05bb27cfe9f995d85fde9c1a19c2059e708188b0",
+  "connection:{\"attempts\": 1, \"c\": 0, \"d\": 5}": "34ca0227a41d100822e1db7b1f71785596029f9526b2701e0cf00122b87ad4ce",
+  "connection:{\"attempts\": 1, \"c\": 1, \"d\": 3}": "8e01e479e2e5ae42d125f0b7408770ee8e292a5e748f31e5cce4c91273e1bb81",
+  "connection:{\"attempts\": 1, \"c\": 1, \"d\": 5}": "920d47db5cbe2a46a55a5f7808b325654c503d251519b33f105dee14bfb4194c",
+  "connection:{\"attempts\": 1, \"c\": 2, \"d\": 5}": "f35fa1929dfdb2767f873bd5cbfb54e6998cc2d8f04e8cfc7eda778f7f660fbe",
+  "connection:{\"attempts\": 2, \"c\": 0, \"d\": 3}": "61cc29f4b4faf3497fdb46a653241995a6196c3716caefa354a52c6ee96c7283",
+  "connection:{\"attempts\": 2, \"c\": 0, \"d\": 5}": "2859755a969712eb4a0bdc73498cf1f4fa30f82b89ea9df23baa3805ea2247e2",
+  "connection:{\"attempts\": 2, \"c\": 1, \"d\": 3}": "873700050f9538a1f385dcef9a54c4c6d9e48ee8df5ebc86fe6fd2ba86449de1",
+  "connection:{\"attempts\": 2, \"c\": 1, \"d\": 5}": "451253c2ce5a6cd0663ab0129926d09c2c7a0b3f7a4f2a08cfabde30bf7531a9",
+  "connection:{\"attempts\": 2, \"c\": 2, \"d\": 5}": "b34623f17de2b257833ba80f04402ae6cecf4489a3a9326a9e78f21cc42cb7d7",
+  "connection:{\"attempts\": 3, \"c\": 0, \"d\": 3}": "294c09c2a4594b44e890a3709ee6fa394efcf8fdec520d04562e31fcd144c442",
+  "connection:{\"attempts\": 3, \"c\": 0, \"d\": 5}": "092188fe298b5cdfbc016e3875897050e2d6d90e16c5e34f7d38b3abab640e4e",
+  "connection:{\"attempts\": 3, \"c\": 1, \"d\": 3}": "20e32ad4f6d1154b6c6ca24f51958afe8266ef8f87c27b87c0e2588cb1928446",
+  "connection:{\"attempts\": 3, \"c\": 1, \"d\": 5}": "e396d87a22ca719fe612ed36c118a686b9facdd3332e395e5edbadd7860b98cd",
+  "connection:{\"attempts\": 3, \"c\": 2, \"d\": 5}": "732b9c93fb03d1b949cc2c81bc4beb8b9a54abdb4545d89e7993a54f24296883",
+  "connection:{\"attempts\": 4, \"c\": 0, \"d\": 3}": "37d649436bfb201c90425cc16c41c260e8c2907b6e127159481a84dbd4fbc06c",
+  "connection:{\"attempts\": 4, \"c\": 0, \"d\": 5}": "1170ecab95dfc5264f2d5bb637e1a6f455f409e93efc6d6c6c95e417f1ca4cfc",
+  "connection:{\"attempts\": 4, \"c\": 1, \"d\": 3}": "c5284dde5bf10c283a92ffb6cd219ec33cc52c267513b7fd9b6783efbc9755ec",
+  "connection:{\"attempts\": 4, \"c\": 1, \"d\": 5}": "0efa5963bf79f1742bacc41cab1279db6f797b7ef23c69a0121383b3be4381d7",
+  "connection:{\"attempts\": 4, \"c\": 2, \"d\": 5}": "5d634e39cad010f1b5bf49ecbed9991e8a63ef6dc0fa19ebddaee0e527b42bba",
+  "connection:{\"attempts\": 5, \"c\": 0, \"d\": 3}": "ef0f5d30d495f4b2dc742bf3263052b9335c9b2a9641ef89e64ba647737143f3",
+  "connection:{\"attempts\": 5, \"c\": 0, \"d\": 5}": "37c81f2a3cd75d14c879747f84bbbf22b0e9f68d974d17962e735e4487bf732f",
+  "connection:{\"attempts\": 5, \"c\": 1, \"d\": 3}": "8f46df437059cfb17392761129b364a7e4d9a052e72d5b1ccfdfd89db06d8cca",
+  "connection:{\"attempts\": 6, \"c\": 0, \"d\": 3}": "644a807b209884d1bf5443c7817bcaa00bbb76b48246f7c7469a04ed175a85cf",
+  "connection:{\"attempts\": 6, \"c\": 0, \"d\": 5}": "531b75c28521f455874205b085f5b337051683eaa341ea27e27d25137eb18237",
+  "connection:{\"attempts\": 6, \"c\": 1, \"d\": 3}": "c5fd0774322773c6050d2175695f1680482562fda5675d820572abbc1aea921c"
+ },
+ "key": {
+  "c": 0,
+  "d": 5,
+  "kind": "table"
+ },
+ "kind": "injection",
+ "kind_fp": "28a59d79402beb1f3a4ffc9af22eea1f29c3aa941ebeb9cf768afe9b89f6329a",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "c_full_diagnostics": {
+   "acceptance_status": "approved_p2_async_mapping_unresolved",
+   "actual_phase": 1,
+   "chain": {
+    "band": null,
+    "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+    "e_v_star": 0,
+    "normalisation_status": "standard_identity",
+    "rid": "identity",
+    "source": "default_evaluation_chain"
+   },
+   "label": "diagnostic comparison D-glob vs D-code; not acceptance; evaluation chain unless adopted",
+   "rows": {
+    "0": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": null,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 20060,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 21410,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "50": 225,
+       "51": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 43,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 0,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 6,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 12,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 18,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 24,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 24,
+      "merge_wait": 3,
+      "n_simultaneous": 0,
+      "n_t_rounds": 4,
+      "phase": 0
+     }
+    },
+    "1": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": null,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 19835,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 21185,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "45": 225,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "50": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 1,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 5,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 11,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 17,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 23,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 23,
+      "merge_wait": 2,
+      "n_simultaneous": 0,
+      "n_t_rounds": 4,
+      "phase": 1
+     }
+    },
+    "2": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": null,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 19835,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 21185,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "45": 225,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "50": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 2,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 4,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 10,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 16,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 22,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 22,
+      "merge_wait": 1,
+      "n_simultaneous": 0,
+      "n_t_rounds": 4,
+      "phase": 2
+     }
+    },
+    "3": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": null,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 19835,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 20285,
+      "only_in_D-glob": 450,
+      "only_in_D-glob_by_slice": {
+       "45": 225,
+       "46": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 3,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 3,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 9,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 15,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 21,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 21,
+      "merge_wait": 0,
+      "n_simultaneous": 4,
+      "n_t_rounds": 4,
+      "phase": 3
+     }
+    },
+    "4": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": null,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 20060,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 21651,
+      "only_in_D-glob": 1591,
+      "only_in_D-glob_by_slice": {
+       "45": 241,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "50": 225,
+       "51": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 4,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 2,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 8,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 14,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 20,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 26,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 26,
+      "merge_wait": 5,
+      "n_simultaneous": 0,
+      "n_t_rounds": 5,
+      "phase": 4
+     }
+    },
+    "5": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": null,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       },
+       "1": {
+        "L": null,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "unresolved",
+        "value": null
+       },
+       "2": {
+        "L": null,
+        "U": 10,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 10
+       },
+       "3": {
+        "L": null,
+        "U": 14,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 14
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 19835,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 21185,
+      "only_in_D-glob": 1350,
+      "only_in_D-glob_by_slice": {
+       "45": 225,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "50": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 5,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 21,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 1,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 7,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 13,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 19,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 25,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 25,
+      "merge_wait": 4,
+      "n_simultaneous": 1,
+      "n_t_rounds": 5,
+      "phase": 5
+     }
+    }
+   }
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "source": "default_evaluation_chain"
+  },
+  "interface_built": true,
+  "table": {
+   "N0": {
+    "count": 1,
+    "probability": 0.03661407617434746,
+    "used_as_verdict": false
+   },
+   "as_expected": true,
+   "harness_deterministic": {
+    "Y": true,
+    "ZZ": true
+   },
+   "harnesses": {
+    "Y": {
+     "declared_observable": "Y readout of the output (compiler frame; test-only destructive harness)",
+     "deterministic": true,
+     "harness": [
+      {
+       "kind": "Y",
+       "observable": "compiler Y frame xor conversion frames xor MPP(Y_out)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Y"
+        ],
+        [
+         0,
+         1,
+         "X"
+        ],
+        [
+         0,
+         2,
+         "X"
+        ],
+        [
+         0,
+         3,
+         "X"
+        ],
+        [
+         0,
+         4,
+         "X"
+        ],
+        [
+         0,
+         5,
+         "X"
+        ],
+        [
+         0,
+         6,
+         "X"
+        ],
+        [
+         0,
+         7,
+         "X"
+        ],
+        [
+         0,
+         8,
+         "X"
+        ],
+        [
+         0,
+         9,
+         "X"
+        ],
+        [
+         0,
+         10,
+         "X"
+        ],
+        [
+         0,
+         11,
+         "X"
+        ],
+        [
+         0,
+         12,
+         "X"
+        ],
+        [
+         0,
+         13,
+         "X"
+        ],
+        [
+         0,
+         14,
+         "X"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ]
+       ]
+      }
+     ],
+     "y_audit": {
+      "harness_deterministic": true,
+      "harness_noiseless_zero": true,
+      "role": "determinism diagnostic only; the signed Y decision is y_sign_reconciliation",
+      "xz_overlap": 1,
+      "y_in_frame_deterministic": true,
+      "y_in_frame_noiseless_zero": true
+     }
+    },
+    "ZZ": {
+     "declared_observable": "ZZ merge outcome m (corrected by the tracked record relation); test MPP(Z_P Z_N) closes it",
+     "deterministic": true,
+     "harness": [
+      {
+       "kind": "ZZ",
+       "observable": "m_corrected xor MPP(Z_P Z_N)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Z"
+        ],
+        [
+         0,
+         16,
+         "Z"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         1,
+         16,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         16,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         16,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         16,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         16,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         16,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         16,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         16,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         16,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         16,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         16,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         16,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         16,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         16,
+         "Z"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "injection_rows": {
+    "Y:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:O_logical_X_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:O_logical_Z_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:W_logical_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_logical_Z_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "ZZ:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:O_data_X_after_split": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:O_logical_X_after_split": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "ZZ:O_logical_Z_after_split": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:W_logical_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:W_logical_Z_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:strip_Z_after_RX": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    }
+   },
+   "label_p3": "P3 evidence (re-injected upper bounds); never P2",
+   "p3_bounds": {
+    "graphlike": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 24502,
+       "paulis": [
+        [
+         1,
+         "X"
+        ]
+       ],
+       "tick": 389
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    },
+    "heuristic": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 24502,
+       "paulis": [
+        [
+         1,
+         "X"
+        ]
+       ],
+       "tick": 389
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    }
+   },
+   "p3_p2_consistency": {
+    "check": "evaluated",
+    "counterexamples": [],
+    "models": "diagnostic D-glob / D-code at the actual N_T phase (C_full acceptance mapping unresolved)",
+    "rows": [
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-glob",
+      "p3_weight": 1,
+      "source": "graphlike",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 389 outside the window (B_prep 253, last event 381)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-code",
+      "p3_weight": 1,
+      "source": "graphlike",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 389 outside the window (B_prep 253, last event 381)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-glob",
+      "p3_weight": 1,
+      "source": "heuristic",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 389 outside the window (B_prep 253, last event 381)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-code",
+      "p3_weight": 1,
+      "source": "heuristic",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 389 outside the window (B_prep 253, last event 381)"
+      ]
+     }
+    ],
+    "rule": "counterexample iff (1) every fault mapped to concrete P2 mechanisms (Y = 2, pairs per qubit, XOR cancellation), (2) re-injected into the P2 window: no detector, observable flipped, (3) P2 count < sound L"
+   },
+   "p3_p2_counterexamples": 0,
+   "p3_sources_evaluated": [
+    "graphlike",
+    "heuristic"
+   ],
+   "p3_unverified": {},
+   "p3_upper_bound": 1,
+   "parallel_obs_conflict": {
+    "count": 98,
+    "used_as_verdict": false
+   },
+   "tool_errors": {},
+   "y_sign_reconciliation": {
+    "B1_alignment_ok": true,
+    "B1_mapping": {
+     "n_mapped": 131,
+     "n_unmapped": 0,
+     "unmapped": []
+    },
+    "B1_record_map": "g_of: reference / compiler record j -> production record (the map verified by the B1 alignment)",
+    "P_cand": "+X242Z270X272Z298X301Z325X328Z350X354Z374X378Z396X400Z416X421Z435X439Z451X456Z466X471Z479X483Z489X494Z498X502Z504Y508",
+    "P_ref": "+X242Z270X272Z298X301Z325X328Z350X354Z374X378Z396X400Z416X421Z435X439Z451X456Z466X471Z479X483Z489X494Z498X502Z504Y508",
+    "R_c": {
+     "P": "+X223Z251X253Z279X280Z304X307Z329X330Z350X353Z371X372Z388X391Z405X406Z418X421Z431X432Z440X443Z449X450Z454X457Z459Y460",
+     "b": 1,
+     "compiler_circuit_sha256": "3835d804976a2606ef9f7fb7a417cfdc8e1bc34e3d55ea0346abbccfb1985544",
+     "r_n": 131
+    },
+    "R_p": {
+     "b": 1,
+     "n_records": 114,
+     "r": [
+      5316,
+      8255,
+      12090,
+      12093,
+      12094,
+      12098,
+      12099,
+      12102,
+      12106,
+      12107,
+      12108,
+      12109,
+      12115,
+      12116,
+      12117,
+      12118,
+      12119,
+      12120,
+      12121,
+      12122,
+      12123,
+      12124,
+      12125,
+      12131,
+      12132,
+      12133,
+      12134,
+      12135,
+      12136,
+      12137,
+      12144,
+      12145,
+      12146,
+      12147,
+      12148,
+      12149,
+      12150,
+      12158,
+      12159,
+      12160,
+      12161,
+      12162,
+      12163,
+      12171,
+      12172,
+      12173,
+      12174,
+      12175,
+      12182,
+      12183,
+      12184,
+      12185,
+      12191,
+      12192,
+      12193,
+      12198,
+      12199,
+      12203,
+      12217,
+      12220,
+      12221,
+      12226,
+      12227,
+      12228,
+      12229,
+      12234,
+      12235,
+      12236,
+      12237,
+      12238,
+      12239,
+      12245,
+      12246,
+      12247,
+      12248,
+      12249,
+      12250,
+      12251,
+      12258,
+      12259,
+      12260,
+      12261,
+      12262,
+      12263,
+      12264,
+      12265,
+      12273,
+      12274,
+      12275,
+      12276,
+      12277,
+      12278,
+      12279,
+      12286,
+      12287,
+      12288,
+      12289,
+      12290,
+      12291,
+      12297,
+      12298,
+      12299,
+      12300,
+      12301,
+      12306,
+      12307,
+      12308,
+      12309,
+      12313,
+      12314,
+      12315,
+      12318,
+      12319,
+      12321
+     ]
+    },
+    "R_ref": {
+     "b": 1,
+     "n_records": 131,
+     "r": [
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      66,
+      68,
+      71,
+      73,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      96,
+      97,
+      101,
+      102,
+      103,
+      109,
+      110,
+      111,
+      112,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      174,
+      175,
+      176,
+      177,
+      178,
+      185,
+      186,
+      187,
+      188,
+      194,
+      195,
+      196,
+      201,
+      202,
+      206,
+      221,
+      222,
+      227,
+      228,
+      229,
+      230,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      298,
+      299,
+      300,
+      301,
+      302,
+      307,
+      308,
+      309,
+      310,
+      314,
+      315,
+      316,
+      319,
+      320,
+      322
+     ]
+    },
+    "chain": {
+     "band": null,
+     "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+     "e_v_star": 0,
+     "normalisation_status": "standard_identity",
+     "rid": "identity",
+     "source": "default_evaluation_chain"
+    },
+    "corner": 0,
+    "dcolor": 5,
+    "diagnostic": {
+     "compiler_frame_vs_unsigned_letters": "opposite_sign",
+     "holds_or_opposite": true,
+     "n_compiler_frame_records": 131,
+     "n_solved_production_records": 114,
+     "role": "diagnostic only; not used by the verdict",
+     "signed_Y_vs_letters_sign": 1
+    },
+    "equivalence": {
+     "compiler": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 245,
+      "equivalent": true,
+      "reason": null
+     },
+     "reference": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 245,
+      "equivalent": true,
+      "reason": null
+     }
+    },
+    "label": "Y proxy (stabilizer inject_Y) sign convention at B_prep; not an actual-T preparation claim",
+    "n_body_records": 2635,
+    "reasons": [],
+    "reference": {
+     "b_prep_records": 2635,
+     "harness_letters_equal_production_Y_in": true,
+     "n_harness_records_in_observable": 1,
+     "source": "production_sampler(d).e2e_remapped_circuits[c] (main baseline, inject_Y proxy, unitary style)"
+    },
+    "reference_circuit_sha256": "5e8bd3803e073c272e05c3e0d66d655fd1f84193512610cf671598224b44c52d",
+    "status": "consistent",
+    "xz_overlap": 1
+   },
+   "y_status": "consistent"
+  }
+ },
+ "payload_sha256": "31f448746ceaf4f4a83c8bbd13ac442df651d715c3a1385eacbdbcbc8840d511",
+ "snapshot_id": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+ "workers": []
+}

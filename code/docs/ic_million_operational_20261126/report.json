@@ -1,0 +1,8419 @@
+{
+  "total_complete_trials": 6000000,
+  "shots_per_condition": 1000000,
+  "p": 0.0001,
+  "gap_threshold": 20,
+  "hardware_qubits": {
+    "15": 489,
+    "19": 761,
+    "23": 1097
+  },
+  "protocol": "disjoint parallel IC -> uniform actual passing winner -> same-state Escape -> postselection and gap >= 20",
+  "final_acceptance_denominator": "all attempts, including all-IC-failed attempts",
+  "conditional_escape_denominator": "attempts with at least one passing IC",
+  "no_retry_after_escape_failure": true,
+  "fresh_trials_exclude_prior_10000": true,
+  "statistical_intervals": "pointwise 95% Wilson; logical-error intervals refer only to observed Clifford/Y proxy observable errors",
+  "capacity_scope": "maximal cardinality within frozen audited candidate families; arbitrary new Escape designs not optimized",
+  "location_classification": "Actual IC footprint touching two adjacent nominal final data-patch boundaries: corner; one: edge; none: interior. Geometry only, not an Escape interface certificate.",
+  "why_d3_count_is_constant": "The d3 search used only fixed corner/edge/interior prototypes, four allocation-contained rotations each. Additional translations in larger patches were not given new Escape constructions.",
+  "limits": [
+    "Clifford/Y proxy; not direct non-Clifford T-state fidelity.",
+    "Output D is the intended patch size; these Monte Carlo yield results do not certify its circuit fault distance.",
+    "d3 interior uses existing three-interface 3/3/2 schedule; d5 uses direct graft growth 5 and final 2 rounds.",
+    "d5 retains the approved reference final code with two logical degrees of freedom; target X/Y/Z channel audited.",
+    "Ideal zero-duration loser reset, independent depolarizing noise, no crosstalk.",
+    "Changing D also changes the selected d5 layouts. Differences are for complete implementations, not D alone.",
+    "An observed zero logical-error count is not proof of zero true logical error."
+  ],
+  "rows": [
+    {
+      "shots": 1000000,
+      "parallel_ICs": 12,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "IC_supply_wilson95": [
+        0.9999961585559362,
+        1.0
+      ],
+      "individual_IC_passes": 11603851,
+      "individual_IC_attempts": 12000000,
+      "individual_IC_acceptance": 0.9669875833333333,
+      "all_IC_failed": 0,
+      "escape_postselection_failed": 88089,
+      "gap_below_20": 418,
+      "escape_postselection_accepted": 911911,
+      "final_accepted": 911493,
+      "final_errors": 11,
+      "final_acceptance": 0.911493,
+      "final_acceptance_wilson95": [
+        0.9109347279053284,
+        0.9120481106399874
+      ],
+      "escape_acceptance_given_IC_supply": 0.911493,
+      "conditional_escape_wilson95": [
+        0.9109347279053284,
+        0.9120481106399874
+      ],
+      "accepted_logical_error_rate": 1.2068112426535365e-05,
+      "accepted_logical_error_wilson95": [
+        6.738887399984593e-06,
+        2.1611686782297513e-05
+      ],
+      "by_site": [
+        {
+          "site": 0,
+          "IC_passed": 966747,
+          "chosen": 82790,
+          "accepted": 79132,
+          "accepted_errors": 0
+        },
+        {
+          "site": 1,
+          "IC_passed": 967293,
+          "chosen": 83433,
+          "accepted": 79798,
+          "accepted_errors": 0
+        },
+        {
+          "site": 2,
+          "IC_passed": 966892,
+          "chosen": 83709,
+          "accepted": 80064,
+          "accepted_errors": 0
+        },
+        {
+          "site": 3,
+          "IC_passed": 966983,
+          "chosen": 83176,
+          "accepted": 79593,
+          "accepted_errors": 1
+        },
+        {
+          "site": 4,
+          "IC_passed": 967057,
+          "chosen": 83738,
+          "accepted": 78115,
+          "accepted_errors": 3
+        },
+        {
+          "site": 5,
+          "IC_passed": 967077,
+          "chosen": 83347,
+          "accepted": 77724,
+          "accepted_errors": 1
+        },
+        {
+          "site": 6,
+          "IC_passed": 967428,
+          "chosen": 83229,
+          "accepted": 77491,
+          "accepted_errors": 2
+        },
+        {
+          "site": 7,
+          "IC_passed": 967147,
+          "chosen": 83405,
+          "accepted": 77777,
+          "accepted_errors": 0
+        },
+        {
+          "site": 8,
+          "IC_passed": 967021,
+          "chosen": 83553,
+          "accepted": 70513,
+          "accepted_errors": 1
+        },
+        {
+          "site": 9,
+          "IC_passed": 966694,
+          "chosen": 83599,
+          "accepted": 70811,
+          "accepted_errors": 1
+        },
+        {
+          "site": 10,
+          "IC_passed": 966706,
+          "chosen": 83108,
+          "accepted": 70216,
+          "accepted_errors": 1
+        },
+        {
+          "site": 11,
+          "IC_passed": 966806,
+          "chosen": 82913,
+          "accepted": 70259,
+          "accepted_errors": 1
+        }
+      ],
+      "d": 3,
+      "D": 15,
+      "p": 0.0001,
+      "gap_threshold": 20,
+      "completed": true,
+      "allocation_qubits": 489,
+      "layout": [
+        {
+          "site": 0,
+          "kind": "corner",
+          "turn": 0,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0
+            ],
+            [
+              1.0,
+              3.0
+            ],
+            [
+              2.0,
+              0.0
+            ],
+            [
+              2.0,
+              1.0
+            ],
+            [
+              2.0,
+              2.0
+            ],
+            [
+              2.0,
+              3.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              3.0,
+              1.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              4.0,
+              0.0
+            ],
+            [
+              4.0,
+              1.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=0",
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            -1.0,
+            2.0,
+            0.0,
+            2.5
+          ],
+          "figure_label": "C1"
+        },
+        {
+          "site": 1,
+          "kind": "corner",
+          "turn": 1,
+          "origin_xy": [
+            14.0,
+            -14.0
+          ],
+          "support_xy": [
+            [
+              11.0,
+              -13.0
+            ],
+            [
+              11.0,
+              -12.0
+            ],
+            [
+              12.0,
+              -13.0
+            ],
+            [
+              12.0,
+              -12.0
+            ],
+            [
+              12.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -14.0
+            ],
+            [
+              13.0,
+              -13.0
+            ],
+            [
+              13.0,
+              -12.0
+            ],
+            [
+              13.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -10.0
+            ],
+            [
+              14.0,
+              -14.0
+            ],
+            [
+              14.0,
+              -13.0
+            ],
+            [
+              14.0,
+              -12.0
+            ],
+            [
+              14.0,
+              -11.0
+            ],
+            [
+              14.0,
+              -10.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=L",
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            11.5,
+            14.0,
+            -1.0,
+            2.0
+          ],
+          "figure_label": "C2"
+        },
+        {
+          "site": 2,
+          "kind": "corner",
+          "turn": 2,
+          "origin_xy": [
+            28.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              24.0,
+              -1.0
+            ],
+            [
+              24.0,
+              0.0
+            ],
+            [
+              25.0,
+              -2.0
+            ],
+            [
+              25.0,
+              -1.0
+            ],
+            [
+              25.0,
+              0.0
+            ],
+            [
+              26.0,
+              -3.0
+            ],
+            [
+              26.0,
+              -2.0
+            ],
+            [
+              26.0,
+              -1.0
+            ],
+            [
+              26.0,
+              0.0
+            ],
+            [
+              27.0,
+              -3.0
+            ],
+            [
+              27.0,
+              -2.0
+            ],
+            [
+              27.0,
+              -1.0
+            ],
+            [
+              27.0,
+              0.0
+            ],
+            [
+              28.0,
+              -1.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=L",
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            12.0,
+            15.0,
+            11.5,
+            14.0
+          ],
+          "figure_label": "C3"
+        },
+        {
+          "site": 3,
+          "kind": "corner",
+          "turn": 3,
+          "origin_xy": [
+            14.0,
+            14.0
+          ],
+          "support_xy": [
+            [
+              14.0,
+              10.0
+            ],
+            [
+              14.0,
+              11.0
+            ],
+            [
+              14.0,
+              12.0
+            ],
+            [
+              14.0,
+              13.0
+            ],
+            [
+              14.0,
+              14.0
+            ],
+            [
+              15.0,
+              10.0
+            ],
+            [
+              15.0,
+              11.0
+            ],
+            [
+              15.0,
+              12.0
+            ],
+            [
+              15.0,
+              13.0
+            ],
+            [
+              15.0,
+              14.0
+            ],
+            [
+              16.0,
+              11.0
+            ],
+            [
+              16.0,
+              12.0
+            ],
+            [
+              16.0,
+              13.0
+            ],
+            [
+              17.0,
+              12.0
+            ],
+            [
+              17.0,
+              13.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=0",
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            0.0,
+            2.5,
+            12.0,
+            15.0
+          ],
+          "figure_label": "C4"
+        },
+        {
+          "site": 4,
+          "kind": "edge",
+          "turn": 0,
+          "origin_xy": [
+            6.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              6.0,
+              6.0
+            ],
+            [
+              6.0,
+              7.0
+            ],
+            [
+              7.0,
+              6.0
+            ],
+            [
+              7.0,
+              7.0
+            ],
+            [
+              7.0,
+              8.0
+            ],
+            [
+              7.0,
+              9.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              8.0,
+              7.0
+            ],
+            [
+              8.0,
+              8.0
+            ],
+            [
+              8.0,
+              9.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              9.0,
+              7.0
+            ],
+            [
+              9.0,
+              8.0
+            ],
+            [
+              10.0,
+              6.0
+            ],
+            [
+              10.0,
+              7.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=0"
+          ],
+          "support_bounds_uv": [
+            -1.0,
+            2.0,
+            6.0,
+            8.5
+          ],
+          "figure_label": "E5"
+        },
+        {
+          "site": 5,
+          "kind": "edge",
+          "turn": 1,
+          "origin_xy": [
+            8.0,
+            -8.0
+          ],
+          "support_xy": [
+            [
+              5.0,
+              -7.0
+            ],
+            [
+              5.0,
+              -6.0
+            ],
+            [
+              6.0,
+              -7.0
+            ],
+            [
+              6.0,
+              -6.0
+            ],
+            [
+              6.0,
+              -5.0
+            ],
+            [
+              7.0,
+              -8.0
+            ],
+            [
+              7.0,
+              -7.0
+            ],
+            [
+              7.0,
+              -6.0
+            ],
+            [
+              7.0,
+              -5.0
+            ],
+            [
+              7.0,
+              -4.0
+            ],
+            [
+              8.0,
+              -8.0
+            ],
+            [
+              8.0,
+              -7.0
+            ],
+            [
+              8.0,
+              -6.0
+            ],
+            [
+              8.0,
+              -5.0
+            ],
+            [
+              8.0,
+              -4.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            5.5,
+            8.0,
+            -1.0,
+            2.0
+          ],
+          "figure_label": "E6"
+        },
+        {
+          "site": 6,
+          "kind": "edge",
+          "turn": 2,
+          "origin_xy": [
+            22.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              18.0,
+              -7.0
+            ],
+            [
+              18.0,
+              -6.0
+            ],
+            [
+              19.0,
+              -8.0
+            ],
+            [
+              19.0,
+              -7.0
+            ],
+            [
+              19.0,
+              -6.0
+            ],
+            [
+              20.0,
+              -9.0
+            ],
+            [
+              20.0,
+              -8.0
+            ],
+            [
+              20.0,
+              -7.0
+            ],
+            [
+              20.0,
+              -6.0
+            ],
+            [
+              21.0,
+              -9.0
+            ],
+            [
+              21.0,
+              -8.0
+            ],
+            [
+              21.0,
+              -7.0
+            ],
+            [
+              21.0,
+              -6.0
+            ],
+            [
+              22.0,
+              -7.0
+            ],
+            [
+              22.0,
+              -6.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=L"
+          ],
+          "support_bounds_uv": [
+            12.0,
+            15.0,
+            5.5,
+            8.0
+          ],
+          "figure_label": "E7"
+        },
+        {
+          "site": 7,
+          "kind": "edge",
+          "turn": 3,
+          "origin_xy": [
+            20.0,
+            8.0
+          ],
+          "support_xy": [
+            [
+              20.0,
+              4.0
+            ],
+            [
+              20.0,
+              5.0
+            ],
+            [
+              20.0,
+              6.0
+            ],
+            [
+              20.0,
+              7.0
+            ],
+            [
+              20.0,
+              8.0
+            ],
+            [
+              21.0,
+              4.0
+            ],
+            [
+              21.0,
+              5.0
+            ],
+            [
+              21.0,
+              6.0
+            ],
+            [
+              21.0,
+              7.0
+            ],
+            [
+              21.0,
+              8.0
+            ],
+            [
+              22.0,
+              5.0
+            ],
+            [
+              22.0,
+              6.0
+            ],
+            [
+              22.0,
+              7.0
+            ],
+            [
+              23.0,
+              6.0
+            ],
+            [
+              23.0,
+              7.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            6.0,
+            8.5,
+            12.0,
+            15.0
+          ],
+          "figure_label": "E8"
+        },
+        {
+          "site": 8,
+          "kind": "interior",
+          "turn": 0,
+          "origin_xy": [
+            8.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              1.0
+            ],
+            [
+              9.0,
+              0.0
+            ],
+            [
+              9.0,
+              1.0
+            ],
+            [
+              9.0,
+              2.0
+            ],
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              11.0,
+              1.0
+            ],
+            [
+              11.0,
+              2.0
+            ],
+            [
+              12.0,
+              0.0
+            ],
+            [
+              12.0,
+              1.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            3.0,
+            6.0,
+            4.0,
+            6.5
+          ],
+          "figure_label": "I9"
+        },
+        {
+          "site": 9,
+          "kind": "interior",
+          "turn": 1,
+          "origin_xy": [
+            14.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              11.0,
+              -5.0
+            ],
+            [
+              11.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -5.0
+            ],
+            [
+              12.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -3.0
+            ],
+            [
+              13.0,
+              -6.0
+            ],
+            [
+              13.0,
+              -5.0
+            ],
+            [
+              13.0,
+              -4.0
+            ],
+            [
+              13.0,
+              -3.0
+            ],
+            [
+              13.0,
+              -2.0
+            ],
+            [
+              14.0,
+              -6.0
+            ],
+            [
+              14.0,
+              -5.0
+            ],
+            [
+              14.0,
+              -4.0
+            ],
+            [
+              14.0,
+              -3.0
+            ],
+            [
+              14.0,
+              -2.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            7.5,
+            10.0,
+            3.0,
+            6.0
+          ],
+          "figure_label": "I10"
+        },
+        {
+          "site": 10,
+          "kind": "interior",
+          "turn": 2,
+          "origin_xy": [
+            20.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              -1.0
+            ],
+            [
+              16.0,
+              0.0
+            ],
+            [
+              17.0,
+              -2.0
+            ],
+            [
+              17.0,
+              -1.0
+            ],
+            [
+              17.0,
+              0.0
+            ],
+            [
+              18.0,
+              -3.0
+            ],
+            [
+              18.0,
+              -2.0
+            ],
+            [
+              18.0,
+              -1.0
+            ],
+            [
+              18.0,
+              0.0
+            ],
+            [
+              19.0,
+              -3.0
+            ],
+            [
+              19.0,
+              -2.0
+            ],
+            [
+              19.0,
+              -1.0
+            ],
+            [
+              19.0,
+              0.0
+            ],
+            [
+              20.0,
+              -1.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            8.0,
+            11.0,
+            7.5,
+            10.0
+          ],
+          "figure_label": "I11"
+        },
+        {
+          "site": 11,
+          "kind": "interior",
+          "turn": 3,
+          "origin_xy": [
+            14.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              14.0,
+              2.0
+            ],
+            [
+              14.0,
+              3.0
+            ],
+            [
+              14.0,
+              4.0
+            ],
+            [
+              14.0,
+              5.0
+            ],
+            [
+              14.0,
+              6.0
+            ],
+            [
+              15.0,
+              2.0
+            ],
+            [
+              15.0,
+              3.0
+            ],
+            [
+              15.0,
+              4.0
+            ],
+            [
+              15.0,
+              5.0
+            ],
+            [
+              15.0,
+              6.0
+            ],
+            [
+              16.0,
+              3.0
+            ],
+            [
+              16.0,
+              4.0
+            ],
+            [
+              16.0,
+              5.0
+            ],
+            [
+              17.0,
+              4.0
+            ],
+            [
+              17.0,
+              5.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            4.0,
+            6.5,
+            8.0,
+            11.0
+          ],
+          "figure_label": "I12"
+        }
+      ],
+      "capacity_scope": "exact maximum in the frozen audited candidate family; not a global maximum over arbitrary Escape designs",
+      "manifest_sha256": "b67d70a6e25581a475a70c8260d3dde50ac800a312046de000086baf930b1b6f",
+      "shards": [
+        {
+          "index": 0,
+          "seed": 20261129150000,
+          "json_sha256": "376ef5fd296351939ecf8b95aa5895fe31fa1db4c5b870bc8a76dce72671d5cf",
+          "shots_sha256": "3d5d7e7704b9d44eae7130f21b5f42101c52ae6fb29ced639caaa6cdf7445bf4"
+        },
+        {
+          "index": 1,
+          "seed": 20261129150001,
+          "json_sha256": "53e84cef58423f35d363c8b3e7f8d28538aae57c6b80adef1ef7486dc465205c",
+          "shots_sha256": "624bcdcb8bb2e0c9b6c5d1a6178615c7252d3cb984a21986347fb808bd4c08ec"
+        },
+        {
+          "index": 2,
+          "seed": 20261129150002,
+          "json_sha256": "963d349e5aefb5fb31d04671e54b2c76fcf69d374475d7a7ce0828c695eec52a",
+          "shots_sha256": "a4d78c30131053779d7e3052fc087dcfa2401107bbb4584e8659c537090e0e7c"
+        },
+        {
+          "index": 3,
+          "seed": 20261129150003,
+          "json_sha256": "f6551b60885134fc3d0c58acf2c124ab482ae2d5bdf9ebe7e91557e32f80923f",
+          "shots_sha256": "a58911ab49c4b341afb1f63d9ed5e9098c6daf6633f99863dcbfe6794bdf090e"
+        },
+        {
+          "index": 4,
+          "seed": 20261129150004,
+          "json_sha256": "121c8b42d4d2122022c72610499172ef94ab730f86614f958ff94b40d8241f97",
+          "shots_sha256": "0dcbecb0488a32f30bdc202f806cd16bd6fe610426bef5704620aeb8f689d68e"
+        },
+        {
+          "index": 5,
+          "seed": 20261129150005,
+          "json_sha256": "dcd1f48930a05825c04747e0d9f2f0ba3d84bacbd2581f0c9dffc04282d63cee",
+          "shots_sha256": "5354f2a13df972ef68cdf835172cda37722c69a99ab41c4970dbf8eac1106fc8"
+        },
+        {
+          "index": 6,
+          "seed": 20261129150006,
+          "json_sha256": "fb4071115bdff6608463c15f1a8b805ee0185498d59acdb68505262435456cf3",
+          "shots_sha256": "cc1420c5b8a53b46a6410b458ae64dc94ed8e5d0c7e103d4d247ea0d7e3cad55"
+        },
+        {
+          "index": 7,
+          "seed": 20261129150007,
+          "json_sha256": "1e40101a2727516de9c845f0e5b48caf2c62f07da1538b9a5c567e31a7018f30",
+          "shots_sha256": "1251afca75e8dda56553df6bf4673a442b3b8543b35f0c7b70bbdae662108e15"
+        },
+        {
+          "index": 8,
+          "seed": 20261129150008,
+          "json_sha256": "b6a3e29aa2d0c91b72aec9432de38543e07cb4b6717d6f7cac8ff88ee6cc3cfd",
+          "shots_sha256": "08a80a1ce1ec0c38912e2d227fc0621564812d0f7a804c7f35b12b3d14120f65"
+        },
+        {
+          "index": 9,
+          "seed": 20261129150009,
+          "json_sha256": "01aca5dc6be15fec5c8a76b0fede32ecfb88a4b36dbf8fe65ca6339ae1019002",
+          "shots_sha256": "c327482666f0da8db04609734f512e2c3498a87a8637412fa93fe1c9eec8e451"
+        },
+        {
+          "index": 10,
+          "seed": 20261129150010,
+          "json_sha256": "fdc0ace94a1af48c5390320a73c4e27bd025388b84c43af9c2b3af04dca17e8f",
+          "shots_sha256": "539b7f836260c496c155901bbeec350d1a635d29ffa3bc84b7323bd9ddf94f98"
+        },
+        {
+          "index": 11,
+          "seed": 20261129150011,
+          "json_sha256": "01e05b2358f6a83174f0b54a3cc2ac5ee4b2222a6173d622a1c3492bf3a66e0a",
+          "shots_sha256": "566915240b2812bc07051999e3a067e15cfe21ea0f308ad5450a539d23288f1a"
+        },
+        {
+          "index": 12,
+          "seed": 20261129150012,
+          "json_sha256": "9db8e664a32450c4e0074dfaf7b6649baaafecc8ae37b52483bf830787ddee06",
+          "shots_sha256": "3a36f9fd9ba92d6dabe3cbd8e5d00db6b858ebfdc488c1947eb3772a4d4dd989"
+        },
+        {
+          "index": 13,
+          "seed": 20261129150013,
+          "json_sha256": "8dcef4681134a79535a8724b36730d36a6ff80c536a4316bfbd3c7a14eb53611",
+          "shots_sha256": "df171568e84f7bba568b79e8de937a06182e7acc05ed3ed3bb686e293fd8d8c2"
+        },
+        {
+          "index": 14,
+          "seed": 20261129150014,
+          "json_sha256": "5254e74af09c55c18cdd3954b5cbe52f42d0554282e6abafd0d8367eb8bbb448",
+          "shots_sha256": "e819639c9b25f04c0219c4a74c6601f923eda2e8d77d87b86d372693bc570c66"
+        },
+        {
+          "index": 15,
+          "seed": 20261129150015,
+          "json_sha256": "92a3cd9074643c1f10af422f9b681225ee6ee8d876ed224ef793d0434bd0f4e7",
+          "shots_sha256": "162fe3631508be1048dcd676f3186de056b62f1be6440b0929c7c59b7dd66a5e"
+        },
+        {
+          "index": 16,
+          "seed": 20261129150016,
+          "json_sha256": "637e08aeae8b84e8c68d6475b658811112d9169cb01728e7e745754428b2d725",
+          "shots_sha256": "7b4e3aa3c27d363bb8c196639fc79487716999854d70fcf97874e4c1fda3fc48"
+        },
+        {
+          "index": 17,
+          "seed": 20261129150017,
+          "json_sha256": "283eb512c2b37a37d565eb942111875e36b6546cf530d25c0efeb4bb677b7f2c",
+          "shots_sha256": "cf752581b2d997bc4ec59e0dcc528c94f5f63d3443151a03991360cb903c928c"
+        },
+        {
+          "index": 18,
+          "seed": 20261129150018,
+          "json_sha256": "9de0e501c107900e64194429aaad70cfcbdd6fcd152ca82fb5f916550d44f190",
+          "shots_sha256": "5a8a72a9a5fa2b1f46cc851ae67aca90ee32f093ecd57390273a923c2b9e049d"
+        },
+        {
+          "index": 19,
+          "seed": 20261129150019,
+          "json_sha256": "fdbd09659e37176dd5dc27131f35393d413716b4032234c81d87cbd3dd67c638",
+          "shots_sha256": "c42a622e5a1b51a4a35deb50063b82e31d5d5dda6fa41717881db483a209f306"
+        }
+      ],
+      "workers": 4,
+      "seconds": 95.42575161345303,
+      "location_counts": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 4
+      }
+    },
+    {
+      "shots": 1000000,
+      "parallel_ICs": 12,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "IC_supply_wilson95": [
+        0.9999961585559362,
+        1.0
+      ],
+      "individual_IC_passes": 11604110,
+      "individual_IC_attempts": 12000000,
+      "individual_IC_acceptance": 0.9670091666666667,
+      "all_IC_failed": 0,
+      "escape_postselection_failed": 88281,
+      "gap_below_20": 426,
+      "escape_postselection_accepted": 911719,
+      "final_accepted": 911293,
+      "final_errors": 17,
+      "final_acceptance": 0.911293,
+      "final_acceptance_wilson95": [
+        0.9107341612022459,
+        0.9118486788796474
+      ],
+      "escape_acceptance_given_IC_supply": 0.911293,
+      "conditional_escape_wilson95": [
+        0.9107341612022459,
+        0.9118486788796474
+      ],
+      "accepted_logical_error_rate": 1.8654812447807677e-05,
+      "accepted_logical_error_wilson95": [
+        1.1647730440794273e-05,
+        2.9877113165726768e-05
+      ],
+      "by_site": [
+        {
+          "site": 0,
+          "IC_passed": 966845,
+          "chosen": 83502,
+          "accepted": 79861,
+          "accepted_errors": 1
+        },
+        {
+          "site": 1,
+          "IC_passed": 967382,
+          "chosen": 83574,
+          "accepted": 79940,
+          "accepted_errors": 2
+        },
+        {
+          "site": 2,
+          "IC_passed": 967075,
+          "chosen": 82863,
+          "accepted": 79135,
+          "accepted_errors": 0
+        },
+        {
+          "site": 3,
+          "IC_passed": 967151,
+          "chosen": 83264,
+          "accepted": 79626,
+          "accepted_errors": 0
+        },
+        {
+          "site": 4,
+          "IC_passed": 967327,
+          "chosen": 83616,
+          "accepted": 77991,
+          "accepted_errors": 1
+        },
+        {
+          "site": 5,
+          "IC_passed": 966735,
+          "chosen": 82895,
+          "accepted": 77234,
+          "accepted_errors": 1
+        },
+        {
+          "site": 6,
+          "IC_passed": 967134,
+          "chosen": 83928,
+          "accepted": 78234,
+          "accepted_errors": 2
+        },
+        {
+          "site": 7,
+          "IC_passed": 966917,
+          "chosen": 83405,
+          "accepted": 77776,
+          "accepted_errors": 1
+        },
+        {
+          "site": 8,
+          "IC_passed": 966968,
+          "chosen": 83027,
+          "accepted": 70174,
+          "accepted_errors": 2
+        },
+        {
+          "site": 9,
+          "IC_passed": 966790,
+          "chosen": 83488,
+          "accepted": 70499,
+          "accepted_errors": 3
+        },
+        {
+          "site": 10,
+          "IC_passed": 966770,
+          "chosen": 83080,
+          "accepted": 70277,
+          "accepted_errors": 2
+        },
+        {
+          "site": 11,
+          "IC_passed": 967016,
+          "chosen": 83358,
+          "accepted": 70546,
+          "accepted_errors": 2
+        }
+      ],
+      "d": 3,
+      "D": 19,
+      "p": 0.0001,
+      "gap_threshold": 20,
+      "completed": true,
+      "allocation_qubits": 761,
+      "layout": [
+        {
+          "site": 0,
+          "kind": "corner",
+          "turn": 0,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0
+            ],
+            [
+              1.0,
+              3.0
+            ],
+            [
+              2.0,
+              0.0
+            ],
+            [
+              2.0,
+              1.0
+            ],
+            [
+              2.0,
+              2.0
+            ],
+            [
+              2.0,
+              3.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              3.0,
+              1.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              4.0,
+              0.0
+            ],
+            [
+              4.0,
+              1.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=0",
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            -1.0,
+            2.0,
+            0.0,
+            2.5
+          ],
+          "figure_label": "C1"
+        },
+        {
+          "site": 1,
+          "kind": "corner",
+          "turn": 1,
+          "origin_xy": [
+            18.0,
+            -18.0
+          ],
+          "support_xy": [
+            [
+              15.0,
+              -17.0
+            ],
+            [
+              15.0,
+              -16.0
+            ],
+            [
+              16.0,
+              -17.0
+            ],
+            [
+              16.0,
+              -16.0
+            ],
+            [
+              16.0,
+              -15.0
+            ],
+            [
+              17.0,
+              -18.0
+            ],
+            [
+              17.0,
+              -17.0
+            ],
+            [
+              17.0,
+              -16.0
+            ],
+            [
+              17.0,
+              -15.0
+            ],
+            [
+              17.0,
+              -14.0
+            ],
+            [
+              18.0,
+              -18.0
+            ],
+            [
+              18.0,
+              -17.0
+            ],
+            [
+              18.0,
+              -16.0
+            ],
+            [
+              18.0,
+              -15.0
+            ],
+            [
+              18.0,
+              -14.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=L",
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            15.5,
+            18.0,
+            -1.0,
+            2.0
+          ],
+          "figure_label": "C2"
+        },
+        {
+          "site": 2,
+          "kind": "corner",
+          "turn": 2,
+          "origin_xy": [
+            36.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              32.0,
+              -1.0
+            ],
+            [
+              32.0,
+              0.0
+            ],
+            [
+              33.0,
+              -2.0
+            ],
+            [
+              33.0,
+              -1.0
+            ],
+            [
+              33.0,
+              0.0
+            ],
+            [
+              34.0,
+              -3.0
+            ],
+            [
+              34.0,
+              -2.0
+            ],
+            [
+              34.0,
+              -1.0
+            ],
+            [
+              34.0,
+              0.0
+            ],
+            [
+              35.0,
+              -3.0
+            ],
+            [
+              35.0,
+              -2.0
+            ],
+            [
+              35.0,
+              -1.0
+            ],
+            [
+              35.0,
+              0.0
+            ],
+            [
+              36.0,
+              -1.0
+            ],
+            [
+              36.0,
+              0.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=L",
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            16.0,
+            19.0,
+            15.5,
+            18.0
+          ],
+          "figure_label": "C3"
+        },
+        {
+          "site": 3,
+          "kind": "corner",
+          "turn": 3,
+          "origin_xy": [
+            18.0,
+            18.0
+          ],
+          "support_xy": [
+            [
+              18.0,
+              14.0
+            ],
+            [
+              18.0,
+              15.0
+            ],
+            [
+              18.0,
+              16.0
+            ],
+            [
+              18.0,
+              17.0
+            ],
+            [
+              18.0,
+              18.0
+            ],
+            [
+              19.0,
+              14.0
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              19.0,
+              16.0
+            ],
+            [
+              19.0,
+              17.0
+            ],
+            [
+              19.0,
+              18.0
+            ],
+            [
+              20.0,
+              15.0
+            ],
+            [
+              20.0,
+              16.0
+            ],
+            [
+              20.0,
+              17.0
+            ],
+            [
+              21.0,
+              16.0
+            ],
+            [
+              21.0,
+              17.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=0",
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            0.0,
+            2.5,
+            16.0,
+            19.0
+          ],
+          "figure_label": "C4"
+        },
+        {
+          "site": 4,
+          "kind": "edge",
+          "turn": 0,
+          "origin_xy": [
+            6.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              6.0,
+              6.0
+            ],
+            [
+              6.0,
+              7.0
+            ],
+            [
+              7.0,
+              6.0
+            ],
+            [
+              7.0,
+              7.0
+            ],
+            [
+              7.0,
+              8.0
+            ],
+            [
+              7.0,
+              9.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              8.0,
+              7.0
+            ],
+            [
+              8.0,
+              8.0
+            ],
+            [
+              8.0,
+              9.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              9.0,
+              7.0
+            ],
+            [
+              9.0,
+              8.0
+            ],
+            [
+              10.0,
+              6.0
+            ],
+            [
+              10.0,
+              7.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=0"
+          ],
+          "support_bounds_uv": [
+            -1.0,
+            2.0,
+            6.0,
+            8.5
+          ],
+          "figure_label": "E5"
+        },
+        {
+          "site": 5,
+          "kind": "edge",
+          "turn": 1,
+          "origin_xy": [
+            12.0,
+            -12.0
+          ],
+          "support_xy": [
+            [
+              9.0,
+              -11.0
+            ],
+            [
+              9.0,
+              -10.0
+            ],
+            [
+              10.0,
+              -11.0
+            ],
+            [
+              10.0,
+              -10.0
+            ],
+            [
+              10.0,
+              -9.0
+            ],
+            [
+              11.0,
+              -12.0
+            ],
+            [
+              11.0,
+              -11.0
+            ],
+            [
+              11.0,
+              -10.0
+            ],
+            [
+              11.0,
+              -9.0
+            ],
+            [
+              11.0,
+              -8.0
+            ],
+            [
+              12.0,
+              -12.0
+            ],
+            [
+              12.0,
+              -11.0
+            ],
+            [
+              12.0,
+              -10.0
+            ],
+            [
+              12.0,
+              -9.0
+            ],
+            [
+              12.0,
+              -8.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            9.5,
+            12.0,
+            -1.0,
+            2.0
+          ],
+          "figure_label": "E6"
+        },
+        {
+          "site": 6,
+          "kind": "edge",
+          "turn": 2,
+          "origin_xy": [
+            30.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              26.0,
+              -7.0
+            ],
+            [
+              26.0,
+              -6.0
+            ],
+            [
+              27.0,
+              -8.0
+            ],
+            [
+              27.0,
+              -7.0
+            ],
+            [
+              27.0,
+              -6.0
+            ],
+            [
+              28.0,
+              -9.0
+            ],
+            [
+              28.0,
+              -8.0
+            ],
+            [
+              28.0,
+              -7.0
+            ],
+            [
+              28.0,
+              -6.0
+            ],
+            [
+              29.0,
+              -9.0
+            ],
+            [
+              29.0,
+              -8.0
+            ],
+            [
+              29.0,
+              -7.0
+            ],
+            [
+              29.0,
+              -6.0
+            ],
+            [
+              30.0,
+              -7.0
+            ],
+            [
+              30.0,
+              -6.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=L"
+          ],
+          "support_bounds_uv": [
+            16.0,
+            19.0,
+            9.5,
+            12.0
+          ],
+          "figure_label": "E7"
+        },
+        {
+          "site": 7,
+          "kind": "edge",
+          "turn": 3,
+          "origin_xy": [
+            24.0,
+            12.0
+          ],
+          "support_xy": [
+            [
+              24.0,
+              8.0
+            ],
+            [
+              24.0,
+              9.0
+            ],
+            [
+              24.0,
+              10.0
+            ],
+            [
+              24.0,
+              11.0
+            ],
+            [
+              24.0,
+              12.0
+            ],
+            [
+              25.0,
+              8.0
+            ],
+            [
+              25.0,
+              9.0
+            ],
+            [
+              25.0,
+              10.0
+            ],
+            [
+              25.0,
+              11.0
+            ],
+            [
+              25.0,
+              12.0
+            ],
+            [
+              26.0,
+              9.0
+            ],
+            [
+              26.0,
+              10.0
+            ],
+            [
+              26.0,
+              11.0
+            ],
+            [
+              27.0,
+              10.0
+            ],
+            [
+              27.0,
+              11.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            6.0,
+            8.5,
+            16.0,
+            19.0
+          ],
+          "figure_label": "E8"
+        },
+        {
+          "site": 8,
+          "kind": "interior",
+          "turn": 0,
+          "origin_xy": [
+            8.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              1.0
+            ],
+            [
+              9.0,
+              0.0
+            ],
+            [
+              9.0,
+              1.0
+            ],
+            [
+              9.0,
+              2.0
+            ],
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              11.0,
+              1.0
+            ],
+            [
+              11.0,
+              2.0
+            ],
+            [
+              12.0,
+              0.0
+            ],
+            [
+              12.0,
+              1.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            3.0,
+            6.0,
+            4.0,
+            6.5
+          ],
+          "figure_label": "I9"
+        },
+        {
+          "site": 9,
+          "kind": "interior",
+          "turn": 1,
+          "origin_xy": [
+            18.0,
+            -10.0
+          ],
+          "support_xy": [
+            [
+              15.0,
+              -9.0
+            ],
+            [
+              15.0,
+              -8.0
+            ],
+            [
+              16.0,
+              -9.0
+            ],
+            [
+              16.0,
+              -8.0
+            ],
+            [
+              16.0,
+              -7.0
+            ],
+            [
+              17.0,
+              -10.0
+            ],
+            [
+              17.0,
+              -9.0
+            ],
+            [
+              17.0,
+              -8.0
+            ],
+            [
+              17.0,
+              -7.0
+            ],
+            [
+              17.0,
+              -6.0
+            ],
+            [
+              18.0,
+              -10.0
+            ],
+            [
+              18.0,
+              -9.0
+            ],
+            [
+              18.0,
+              -8.0
+            ],
+            [
+              18.0,
+              -7.0
+            ],
+            [
+              18.0,
+              -6.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            11.5,
+            14.0,
+            3.0,
+            6.0
+          ],
+          "figure_label": "I10"
+        },
+        {
+          "site": 10,
+          "kind": "interior",
+          "turn": 2,
+          "origin_xy": [
+            28.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              24.0,
+              -1.0
+            ],
+            [
+              24.0,
+              0.0
+            ],
+            [
+              25.0,
+              -2.0
+            ],
+            [
+              25.0,
+              -1.0
+            ],
+            [
+              25.0,
+              0.0
+            ],
+            [
+              26.0,
+              -3.0
+            ],
+            [
+              26.0,
+              -2.0
+            ],
+            [
+              26.0,
+              -1.0
+            ],
+            [
+              26.0,
+              0.0
+            ],
+            [
+              27.0,
+              -3.0
+            ],
+            [
+              27.0,
+              -2.0
+            ],
+            [
+              27.0,
+              -1.0
+            ],
+            [
+              27.0,
+              0.0
+            ],
+            [
+              28.0,
+              -1.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            12.0,
+            15.0,
+            11.5,
+            14.0
+          ],
+          "figure_label": "I11"
+        },
+        {
+          "site": 11,
+          "kind": "interior",
+          "turn": 3,
+          "origin_xy": [
+            18.0,
+            10.0
+          ],
+          "support_xy": [
+            [
+              18.0,
+              6.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              18.0,
+              8.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              18.0,
+              10.0
+            ],
+            [
+              19.0,
+              6.0
+            ],
+            [
+              19.0,
+              7.0
+            ],
+            [
+              19.0,
+              8.0
+            ],
+            [
+              19.0,
+              9.0
+            ],
+            [
+              19.0,
+              10.0
+            ],
+            [
+              20.0,
+              7.0
+            ],
+            [
+              20.0,
+              8.0
+            ],
+            [
+              20.0,
+              9.0
+            ],
+            [
+              21.0,
+              8.0
+            ],
+            [
+              21.0,
+              9.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            4.0,
+            6.5,
+            12.0,
+            15.0
+          ],
+          "figure_label": "I12"
+        }
+      ],
+      "capacity_scope": "exact maximum in the frozen audited candidate family; not a global maximum over arbitrary Escape designs",
+      "manifest_sha256": "9630253188ba0a09c562974d9f6e1266b27e2cf86817cad5787dddf1e1881c55",
+      "shards": [
+        {
+          "index": 0,
+          "seed": 20261129190000,
+          "json_sha256": "f5525a30745d9cc3ea5e715569d7526292126e272ccee3d6edf87615e6430066",
+          "shots_sha256": "276b370908a18f1a75fbf1ce8f45e990c43ae4508fb17383b104ce2f146dc1d1"
+        },
+        {
+          "index": 1,
+          "seed": 20261129190001,
+          "json_sha256": "faa12cc7ab5b3ad3597455958466928552ac2e78de6163687036b5009249c7a8",
+          "shots_sha256": "e9e4008275df04dcbf1edd70e69792f802311f0530a962e969da4f9b46662bc5"
+        },
+        {
+          "index": 2,
+          "seed": 20261129190002,
+          "json_sha256": "131ddb60ea1207216394f4cbf151d8559d32a859a63d6cbd68d7ef0ddc514a2c",
+          "shots_sha256": "0ee17a303f75718ad565db58e4656b1f32fcd958e142b04e89a50014c8ac459a"
+        },
+        {
+          "index": 3,
+          "seed": 20261129190003,
+          "json_sha256": "1ba0ffe6729d75ec0ce3192bc78048543cbb923ded07bf356683c1b8ee0de08a",
+          "shots_sha256": "6fec54da588b3f5907f982c85c4103eeb1157ad23ad841d59e75d6301fd17027"
+        },
+        {
+          "index": 4,
+          "seed": 20261129190004,
+          "json_sha256": "6ccb891304b63f2263a74e48ee2eb501ab2542b619c47862b8f0c78b03d78513",
+          "shots_sha256": "2a5fe175cafbda1c6ae46fd390580470d78ac2539d9508f98281d1cfea285264"
+        },
+        {
+          "index": 5,
+          "seed": 20261129190005,
+          "json_sha256": "fea9fc3dad99237edc0f1329cab9b1486ab2350f3377cdc1ef6917d113c88aed",
+          "shots_sha256": "1d76944ec7412f5f585762ff68f47d7fd727060c15a730df1a4b36bc4b68315c"
+        },
+        {
+          "index": 6,
+          "seed": 20261129190006,
+          "json_sha256": "a2cab67abe87e26487fe6a704d5f1fd3da4b6dd7174a6d16e2a97deeca0d276e",
+          "shots_sha256": "ae77cec60a99ee1c1e521b75a2391db415ac6a9d3b10a4f6c09c9c989958dc77"
+        },
+        {
+          "index": 7,
+          "seed": 20261129190007,
+          "json_sha256": "dfcc0977445e0308e111ca4d31f4229042031429b3821ed029a5d77b4bfb33d5",
+          "shots_sha256": "c3a258bda151cac8ad35be551bd3244e1dfad4bb7671b74a66afc1661af49e6e"
+        },
+        {
+          "index": 8,
+          "seed": 20261129190008,
+          "json_sha256": "dede176e3d93d3c02930185112cd65cdcc076d41cc8f2db54ff8aaae4ca60dc4",
+          "shots_sha256": "128c2c5d60f4c958fb66fc40da2407b8af073be853dfcdc0bcd60cb8a9634d2f"
+        },
+        {
+          "index": 9,
+          "seed": 20261129190009,
+          "json_sha256": "a6896bd5b0a60d72e3ad891babcabae8bbe8c8545f9224147c51ca97078d5525",
+          "shots_sha256": "a422cde683250e00285c46b092279e39c3c28325624ffa342faeee835fe79b47"
+        },
+        {
+          "index": 10,
+          "seed": 20261129190010,
+          "json_sha256": "f3b8cd9b11cda796821a15aea5057bcf997121fb1b3e0e80df631384971fa5e8",
+          "shots_sha256": "572ee94071381b046266016e313a2c7f15ec3b936c8f6d96134e37d261c06124"
+        },
+        {
+          "index": 11,
+          "seed": 20261129190011,
+          "json_sha256": "e049d385b67fe0a840794c0f7aaed11e7da09bbcb1373f114ae625a535da0efd",
+          "shots_sha256": "7af4d5d462b98a44735828932c6ee04dc0ed189485259b439f3f5ef3e79a1132"
+        },
+        {
+          "index": 12,
+          "seed": 20261129190012,
+          "json_sha256": "22061ab721f6c753cf75aa041b60f4e956ff0cca7281b40bf5e52db62ec6a7ac",
+          "shots_sha256": "32fa29570fd929977183d5fc579b0db76c17ffc3b13b8a2734f28b845d92dfda"
+        },
+        {
+          "index": 13,
+          "seed": 20261129190013,
+          "json_sha256": "977b961feaa40c4f9014f346ee4b730c7bb5b77c735af420521eb8d2a178c1f4",
+          "shots_sha256": "8550ebf27d6b57c980aa5660e33306d7b89b646863b677701367fab8ea41cd78"
+        },
+        {
+          "index": 14,
+          "seed": 20261129190014,
+          "json_sha256": "6365da6c3047ed6f2ac5e38289d184c1c3ab9e2ed55b5d6f0d96d2ca97f7b117",
+          "shots_sha256": "55af2b5972aa645b8395289c07b376d9466be9992bf7c898f9cafee2583c12ef"
+        },
+        {
+          "index": 15,
+          "seed": 20261129190015,
+          "json_sha256": "5c72f886208b84cb5e51098181b6a66ea6908fa6ff986ece6c8598ad576760aa",
+          "shots_sha256": "75d9f52c41895258157dd3bcc290c9ae30993193384906fc3ebd412b1caae301"
+        },
+        {
+          "index": 16,
+          "seed": 20261129190016,
+          "json_sha256": "4c49b7e0ae759cd12b2641954d5b24b7b1039151ba0d182793590a71a33335cf",
+          "shots_sha256": "fd3b5a36485dd94f3cad7c820004b5f2b502e1f3f38210028f3ab47e2480bc66"
+        },
+        {
+          "index": 17,
+          "seed": 20261129190017,
+          "json_sha256": "cd634f9966f59a8c8f838f4dbc39f69a5911c0a7bc119db11fe60652a6ffdb68",
+          "shots_sha256": "515c9978a88855b40304a4dfa3c361fbcb2b562ea6feda67a22386e997432a0e"
+        },
+        {
+          "index": 18,
+          "seed": 20261129190018,
+          "json_sha256": "520a3355faee67784b2be8a6288b3bdd69274824d34ce8d188537d83b415aedd",
+          "shots_sha256": "788242da0e667c3a2551cbc54875f7c49d653242a78e56cd2b623997dee67162"
+        },
+        {
+          "index": 19,
+          "seed": 20261129190019,
+          "json_sha256": "07aae3073e4d7dee4684c047f2ceaffc308d46c8790c01bdf37be71ca05b9ebf",
+          "shots_sha256": "443399a40e90aa5cdb30e58f03bfc6605d7b78e9aba1ab78a2dd9db5832d8749"
+        }
+      ],
+      "workers": 4,
+      "seconds": 172.467094020918,
+      "location_counts": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 4
+      }
+    },
+    {
+      "shots": 1000000,
+      "parallel_ICs": 12,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "IC_supply_wilson95": [
+        0.9999961585559362,
+        1.0
+      ],
+      "individual_IC_passes": 11604521,
+      "individual_IC_attempts": 12000000,
+      "individual_IC_acceptance": 0.9670434166666667,
+      "all_IC_failed": 0,
+      "escape_postselection_failed": 87488,
+      "gap_below_20": 445,
+      "escape_postselection_accepted": 912512,
+      "final_accepted": 912067,
+      "final_errors": 5,
+      "final_acceptance": 0.912067,
+      "final_acceptance_wilson95": [
+        0.9115103591024233,
+        0.9126204750329144
+      ],
+      "escape_acceptance_given_IC_supply": 0.912067,
+      "conditional_escape_wilson95": [
+        0.9115103591024233,
+        0.9126204750329144
+      ],
+      "accepted_logical_error_rate": 5.482053401778597e-06,
+      "accepted_logical_error_wilson95": [
+        2.3416077382327956e-06,
+        1.2834251626545568e-05
+      ],
+      "by_site": [
+        {
+          "site": 0,
+          "IC_passed": 966542,
+          "chosen": 83333,
+          "accepted": 79732,
+          "accepted_errors": 0
+        },
+        {
+          "site": 1,
+          "IC_passed": 966905,
+          "chosen": 83792,
+          "accepted": 80200,
+          "accepted_errors": 1
+        },
+        {
+          "site": 2,
+          "IC_passed": 967106,
+          "chosen": 83140,
+          "accepted": 79559,
+          "accepted_errors": 1
+        },
+        {
+          "site": 3,
+          "IC_passed": 966828,
+          "chosen": 83653,
+          "accepted": 80019,
+          "accepted_errors": 0
+        },
+        {
+          "site": 4,
+          "IC_passed": 967444,
+          "chosen": 83391,
+          "accepted": 77789,
+          "accepted_errors": 0
+        },
+        {
+          "site": 5,
+          "IC_passed": 966898,
+          "chosen": 83342,
+          "accepted": 77705,
+          "accepted_errors": 1
+        },
+        {
+          "site": 6,
+          "IC_passed": 967221,
+          "chosen": 82850,
+          "accepted": 77241,
+          "accepted_errors": 0
+        },
+        {
+          "site": 7,
+          "IC_passed": 967047,
+          "chosen": 83208,
+          "accepted": 77677,
+          "accepted_errors": 1
+        },
+        {
+          "site": 8,
+          "IC_passed": 967045,
+          "chosen": 83450,
+          "accepted": 70678,
+          "accepted_errors": 0
+        },
+        {
+          "site": 9,
+          "IC_passed": 967325,
+          "chosen": 83284,
+          "accepted": 70494,
+          "accepted_errors": 0
+        },
+        {
+          "site": 10,
+          "IC_passed": 967000,
+          "chosen": 83112,
+          "accepted": 70488,
+          "accepted_errors": 1
+        },
+        {
+          "site": 11,
+          "IC_passed": 967160,
+          "chosen": 83445,
+          "accepted": 70485,
+          "accepted_errors": 0
+        }
+      ],
+      "d": 3,
+      "D": 23,
+      "p": 0.0001,
+      "gap_threshold": 20,
+      "completed": true,
+      "allocation_qubits": 1097,
+      "layout": [
+        {
+          "site": 0,
+          "kind": "corner",
+          "turn": 0,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0
+            ],
+            [
+              1.0,
+              3.0
+            ],
+            [
+              2.0,
+              0.0
+            ],
+            [
+              2.0,
+              1.0
+            ],
+            [
+              2.0,
+              2.0
+            ],
+            [
+              2.0,
+              3.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              3.0,
+              1.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              4.0,
+              0.0
+            ],
+            [
+              4.0,
+              1.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=0",
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            -1.0,
+            2.0,
+            0.0,
+            2.5
+          ],
+          "figure_label": "C1"
+        },
+        {
+          "site": 1,
+          "kind": "corner",
+          "turn": 1,
+          "origin_xy": [
+            22.0,
+            -22.0
+          ],
+          "support_xy": [
+            [
+              19.0,
+              -21.0
+            ],
+            [
+              19.0,
+              -20.0
+            ],
+            [
+              20.0,
+              -21.0
+            ],
+            [
+              20.0,
+              -20.0
+            ],
+            [
+              20.0,
+              -19.0
+            ],
+            [
+              21.0,
+              -22.0
+            ],
+            [
+              21.0,
+              -21.0
+            ],
+            [
+              21.0,
+              -20.0
+            ],
+            [
+              21.0,
+              -19.0
+            ],
+            [
+              21.0,
+              -18.0
+            ],
+            [
+              22.0,
+              -22.0
+            ],
+            [
+              22.0,
+              -21.0
+            ],
+            [
+              22.0,
+              -20.0
+            ],
+            [
+              22.0,
+              -19.0
+            ],
+            [
+              22.0,
+              -18.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=L",
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            19.5,
+            22.0,
+            -1.0,
+            2.0
+          ],
+          "figure_label": "C2"
+        },
+        {
+          "site": 2,
+          "kind": "corner",
+          "turn": 2,
+          "origin_xy": [
+            44.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              40.0,
+              -1.0
+            ],
+            [
+              40.0,
+              0.0
+            ],
+            [
+              41.0,
+              -2.0
+            ],
+            [
+              41.0,
+              -1.0
+            ],
+            [
+              41.0,
+              0.0
+            ],
+            [
+              42.0,
+              -3.0
+            ],
+            [
+              42.0,
+              -2.0
+            ],
+            [
+              42.0,
+              -1.0
+            ],
+            [
+              42.0,
+              0.0
+            ],
+            [
+              43.0,
+              -3.0
+            ],
+            [
+              43.0,
+              -2.0
+            ],
+            [
+              43.0,
+              -1.0
+            ],
+            [
+              43.0,
+              0.0
+            ],
+            [
+              44.0,
+              -1.0
+            ],
+            [
+              44.0,
+              0.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=L",
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            20.0,
+            23.0,
+            19.5,
+            22.0
+          ],
+          "figure_label": "C3"
+        },
+        {
+          "site": 3,
+          "kind": "corner",
+          "turn": 3,
+          "origin_xy": [
+            22.0,
+            22.0
+          ],
+          "support_xy": [
+            [
+              22.0,
+              18.0
+            ],
+            [
+              22.0,
+              19.0
+            ],
+            [
+              22.0,
+              20.0
+            ],
+            [
+              22.0,
+              21.0
+            ],
+            [
+              22.0,
+              22.0
+            ],
+            [
+              23.0,
+              18.0
+            ],
+            [
+              23.0,
+              19.0
+            ],
+            [
+              23.0,
+              20.0
+            ],
+            [
+              23.0,
+              21.0
+            ],
+            [
+              23.0,
+              22.0
+            ],
+            [
+              24.0,
+              19.0
+            ],
+            [
+              24.0,
+              20.0
+            ],
+            [
+              24.0,
+              21.0
+            ],
+            [
+              25.0,
+              20.0
+            ],
+            [
+              25.0,
+              21.0
+            ]
+          ],
+          "location_class": "corner",
+          "nominal_boundary_segments_touched": [
+            "u=0",
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            0.0,
+            2.5,
+            20.0,
+            23.0
+          ],
+          "figure_label": "C4"
+        },
+        {
+          "site": 4,
+          "kind": "edge",
+          "turn": 0,
+          "origin_xy": [
+            6.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              6.0,
+              6.0
+            ],
+            [
+              6.0,
+              7.0
+            ],
+            [
+              7.0,
+              6.0
+            ],
+            [
+              7.0,
+              7.0
+            ],
+            [
+              7.0,
+              8.0
+            ],
+            [
+              7.0,
+              9.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              8.0,
+              7.0
+            ],
+            [
+              8.0,
+              8.0
+            ],
+            [
+              8.0,
+              9.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              9.0,
+              7.0
+            ],
+            [
+              9.0,
+              8.0
+            ],
+            [
+              10.0,
+              6.0
+            ],
+            [
+              10.0,
+              7.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=0"
+          ],
+          "support_bounds_uv": [
+            -1.0,
+            2.0,
+            6.0,
+            8.5
+          ],
+          "figure_label": "E5"
+        },
+        {
+          "site": 5,
+          "kind": "edge",
+          "turn": 1,
+          "origin_xy": [
+            16.0,
+            -16.0
+          ],
+          "support_xy": [
+            [
+              13.0,
+              -15.0
+            ],
+            [
+              13.0,
+              -14.0
+            ],
+            [
+              14.0,
+              -15.0
+            ],
+            [
+              14.0,
+              -14.0
+            ],
+            [
+              14.0,
+              -13.0
+            ],
+            [
+              15.0,
+              -16.0
+            ],
+            [
+              15.0,
+              -15.0
+            ],
+            [
+              15.0,
+              -14.0
+            ],
+            [
+              15.0,
+              -13.0
+            ],
+            [
+              15.0,
+              -12.0
+            ],
+            [
+              16.0,
+              -16.0
+            ],
+            [
+              16.0,
+              -15.0
+            ],
+            [
+              16.0,
+              -14.0
+            ],
+            [
+              16.0,
+              -13.0
+            ],
+            [
+              16.0,
+              -12.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            13.5,
+            16.0,
+            -1.0,
+            2.0
+          ],
+          "figure_label": "E6"
+        },
+        {
+          "site": 6,
+          "kind": "edge",
+          "turn": 2,
+          "origin_xy": [
+            38.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              34.0,
+              -7.0
+            ],
+            [
+              34.0,
+              -6.0
+            ],
+            [
+              35.0,
+              -8.0
+            ],
+            [
+              35.0,
+              -7.0
+            ],
+            [
+              35.0,
+              -6.0
+            ],
+            [
+              36.0,
+              -9.0
+            ],
+            [
+              36.0,
+              -8.0
+            ],
+            [
+              36.0,
+              -7.0
+            ],
+            [
+              36.0,
+              -6.0
+            ],
+            [
+              37.0,
+              -9.0
+            ],
+            [
+              37.0,
+              -8.0
+            ],
+            [
+              37.0,
+              -7.0
+            ],
+            [
+              37.0,
+              -6.0
+            ],
+            [
+              38.0,
+              -7.0
+            ],
+            [
+              38.0,
+              -6.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=L"
+          ],
+          "support_bounds_uv": [
+            20.0,
+            23.0,
+            13.5,
+            16.0
+          ],
+          "figure_label": "E7"
+        },
+        {
+          "site": 7,
+          "kind": "edge",
+          "turn": 3,
+          "origin_xy": [
+            28.0,
+            16.0
+          ],
+          "support_xy": [
+            [
+              28.0,
+              12.0
+            ],
+            [
+              28.0,
+              13.0
+            ],
+            [
+              28.0,
+              14.0
+            ],
+            [
+              28.0,
+              15.0
+            ],
+            [
+              28.0,
+              16.0
+            ],
+            [
+              29.0,
+              12.0
+            ],
+            [
+              29.0,
+              13.0
+            ],
+            [
+              29.0,
+              14.0
+            ],
+            [
+              29.0,
+              15.0
+            ],
+            [
+              29.0,
+              16.0
+            ],
+            [
+              30.0,
+              13.0
+            ],
+            [
+              30.0,
+              14.0
+            ],
+            [
+              30.0,
+              15.0
+            ],
+            [
+              31.0,
+              14.0
+            ],
+            [
+              31.0,
+              15.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            6.0,
+            8.5,
+            20.0,
+            23.0
+          ],
+          "figure_label": "E8"
+        },
+        {
+          "site": 8,
+          "kind": "interior",
+          "turn": 0,
+          "origin_xy": [
+            8.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              1.0
+            ],
+            [
+              9.0,
+              0.0
+            ],
+            [
+              9.0,
+              1.0
+            ],
+            [
+              9.0,
+              2.0
+            ],
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              11.0,
+              1.0
+            ],
+            [
+              11.0,
+              2.0
+            ],
+            [
+              12.0,
+              0.0
+            ],
+            [
+              12.0,
+              1.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            3.0,
+            6.0,
+            4.0,
+            6.5
+          ],
+          "figure_label": "I9"
+        },
+        {
+          "site": 9,
+          "kind": "interior",
+          "turn": 1,
+          "origin_xy": [
+            22.0,
+            -14.0
+          ],
+          "support_xy": [
+            [
+              19.0,
+              -13.0
+            ],
+            [
+              19.0,
+              -12.0
+            ],
+            [
+              20.0,
+              -13.0
+            ],
+            [
+              20.0,
+              -12.0
+            ],
+            [
+              20.0,
+              -11.0
+            ],
+            [
+              21.0,
+              -14.0
+            ],
+            [
+              21.0,
+              -13.0
+            ],
+            [
+              21.0,
+              -12.0
+            ],
+            [
+              21.0,
+              -11.0
+            ],
+            [
+              21.0,
+              -10.0
+            ],
+            [
+              22.0,
+              -14.0
+            ],
+            [
+              22.0,
+              -13.0
+            ],
+            [
+              22.0,
+              -12.0
+            ],
+            [
+              22.0,
+              -11.0
+            ],
+            [
+              22.0,
+              -10.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            15.5,
+            18.0,
+            3.0,
+            6.0
+          ],
+          "figure_label": "I10"
+        },
+        {
+          "site": 10,
+          "kind": "interior",
+          "turn": 2,
+          "origin_xy": [
+            36.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              32.0,
+              -1.0
+            ],
+            [
+              32.0,
+              0.0
+            ],
+            [
+              33.0,
+              -2.0
+            ],
+            [
+              33.0,
+              -1.0
+            ],
+            [
+              33.0,
+              0.0
+            ],
+            [
+              34.0,
+              -3.0
+            ],
+            [
+              34.0,
+              -2.0
+            ],
+            [
+              34.0,
+              -1.0
+            ],
+            [
+              34.0,
+              0.0
+            ],
+            [
+              35.0,
+              -3.0
+            ],
+            [
+              35.0,
+              -2.0
+            ],
+            [
+              35.0,
+              -1.0
+            ],
+            [
+              35.0,
+              0.0
+            ],
+            [
+              36.0,
+              -1.0
+            ],
+            [
+              36.0,
+              0.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            16.0,
+            19.0,
+            15.5,
+            18.0
+          ],
+          "figure_label": "I11"
+        },
+        {
+          "site": 11,
+          "kind": "interior",
+          "turn": 3,
+          "origin_xy": [
+            22.0,
+            14.0
+          ],
+          "support_xy": [
+            [
+              22.0,
+              10.0
+            ],
+            [
+              22.0,
+              11.0
+            ],
+            [
+              22.0,
+              12.0
+            ],
+            [
+              22.0,
+              13.0
+            ],
+            [
+              22.0,
+              14.0
+            ],
+            [
+              23.0,
+              10.0
+            ],
+            [
+              23.0,
+              11.0
+            ],
+            [
+              23.0,
+              12.0
+            ],
+            [
+              23.0,
+              13.0
+            ],
+            [
+              23.0,
+              14.0
+            ],
+            [
+              24.0,
+              11.0
+            ],
+            [
+              24.0,
+              12.0
+            ],
+            [
+              24.0,
+              13.0
+            ],
+            [
+              25.0,
+              12.0
+            ],
+            [
+              25.0,
+              13.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            4.0,
+            6.5,
+            16.0,
+            19.0
+          ],
+          "figure_label": "I12"
+        }
+      ],
+      "capacity_scope": "exact maximum in the frozen audited candidate family; not a global maximum over arbitrary Escape designs",
+      "manifest_sha256": "2ed6115000510f93704c9e9056bf147e34b9af36ee535c07bfa22f4db06da935",
+      "shards": [
+        {
+          "index": 0,
+          "seed": 20261129230000,
+          "json_sha256": "0bc6a0aee4daab63b081160d18b70d76d5d7121e9bbce992c2c3b7134236b671",
+          "shots_sha256": "db5a3341e3b431186eae66e85c486b4cf4807f5d9684fec5864f116a9adab11b"
+        },
+        {
+          "index": 1,
+          "seed": 20261129230001,
+          "json_sha256": "2b26054b633d075044c0675638df904d02af45ed209532e4c3a5efcafe55c3f3",
+          "shots_sha256": "9cce62418cb4aaebc568461c5a3691bd8dbfeda3d4bd08f64a22eb65908465f8"
+        },
+        {
+          "index": 2,
+          "seed": 20261129230002,
+          "json_sha256": "d125ecd35f6ff44e46fcaa535855f8a3569e58fbde28aae067d994ee038d3438",
+          "shots_sha256": "ca233c4ccf367a6a140be70282e620646d37ed8ae0d92a67159dc28a223ffc5f"
+        },
+        {
+          "index": 3,
+          "seed": 20261129230003,
+          "json_sha256": "a4fba3955994a0deae90fc99672b613ca235d73614d73610de6a3eece600be87",
+          "shots_sha256": "e88ebdf2a1441259d5ba03eaa2b77e5868e158cbe08da7fc01ad03765d9b7a7c"
+        },
+        {
+          "index": 4,
+          "seed": 20261129230004,
+          "json_sha256": "726a788d1d8c21c9a12b73260bd55ecd15f65002372e61e751419a7a4676bf00",
+          "shots_sha256": "c9da6b1f616cb34ab189d274e1a318a3b4e9f5956a0fc25bfe0edb050ff5ce1c"
+        },
+        {
+          "index": 5,
+          "seed": 20261129230005,
+          "json_sha256": "e73070592b566d94c5c1853ccd22d09c761c15ace9deb90027c34e2696664d11",
+          "shots_sha256": "74cfbd126f967283425bfeef0da345175cb61c728f3c5a9f7160f17f00d0c3dc"
+        },
+        {
+          "index": 6,
+          "seed": 20261129230006,
+          "json_sha256": "9c257fd109c2078c83bb44f42c5e6f906ee9351f6d24c91517eecaa2c0ca499b",
+          "shots_sha256": "fd2879f7999a01163d2ff44d4ff0a0fb73fbcde78fadcec6b7b934310e85920d"
+        },
+        {
+          "index": 7,
+          "seed": 20261129230007,
+          "json_sha256": "59fd6a1765e9555c2bd5bf3b6d26ff1b5550bf0e700022aa57ea80e9c53e0e03",
+          "shots_sha256": "4be18e601354cbaf3a08feb4a37968ed6343febb8d00b14d1e82be0c8a8c7379"
+        },
+        {
+          "index": 8,
+          "seed": 20261129230008,
+          "json_sha256": "5b60025bdcacb868c11b582b673e1ad3ac72c4d789c7e6b68809c3fe8625e6a0",
+          "shots_sha256": "e19ff52be1e0131aa789f069d51ebc9efc2651a4105e2b92027b65c53edf40ad"
+        },
+        {
+          "index": 9,
+          "seed": 20261129230009,
+          "json_sha256": "f49fec4119c73af40a7dcd77d1ac3d3b389ef7158f38cae354b7aee88d555bc5",
+          "shots_sha256": "c35f00ce51aafc0ac25c6ae7430c6273e29cd150ce117a534d180b0b240c2fab"
+        },
+        {
+          "index": 10,
+          "seed": 20261129230010,
+          "json_sha256": "786df423faf1f7e52580bb845d6b6479c7b4365e41a3cc3c47f73fcb25703c9e",
+          "shots_sha256": "1324cdf6a1a1c34125000e4d2d5ef008f7c06835ea90e68476bb519d0cf01313"
+        },
+        {
+          "index": 11,
+          "seed": 20261129230011,
+          "json_sha256": "6e9e498022796debc0129e312d7f2eaaf9c3c5fbd0570b5a746db74f0336140e",
+          "shots_sha256": "905f05a6be79d706047232ec8955d39e10ebbf7e0043fdae0534dba08e31b314"
+        },
+        {
+          "index": 12,
+          "seed": 20261129230012,
+          "json_sha256": "b5295b66d2ace2c2a37d071a7e8c8a9d7ae59de1b0d206357f895235853ce4bf",
+          "shots_sha256": "c1c8369cb3baa0885b892fe31873f6e1ac5c9f114f71f6ed1a5acc20cdbc51c2"
+        },
+        {
+          "index": 13,
+          "seed": 20261129230013,
+          "json_sha256": "ae6d3c449826bab79c2a97d85f61297f4ed631142d639a8794a0819de5989ec3",
+          "shots_sha256": "333ba95274f44c1f4b612bb3bdd6bd4e11c75ebba06219d4ba9192265b1028c9"
+        },
+        {
+          "index": 14,
+          "seed": 20261129230014,
+          "json_sha256": "0c4a752cd3678f8f064f94374693f8bffbeb515db35cb952f9fbe5872b89fb5c",
+          "shots_sha256": "29edb700cf67d0f2c0918b48423b13c8d79d0dcaa91b93b650594acdf618e412"
+        },
+        {
+          "index": 15,
+          "seed": 20261129230015,
+          "json_sha256": "f8d8100f62fa4e21409ff5d44ae313df2572b210a829820d363daa1dba043ddd",
+          "shots_sha256": "07c551d6834212b950687781e4b5ae46ed3f5bb2241352ea4deb1c105cb78f18"
+        },
+        {
+          "index": 16,
+          "seed": 20261129230016,
+          "json_sha256": "1b0d1b4ecd762a67c08a505a9f185d00f2cc7fc4a4c203c19e24801a3bc32f96",
+          "shots_sha256": "a49edfa8ceb2f3c85f946fd23db6fbdc8a5a19386e8370aaace8831601f71ff6"
+        },
+        {
+          "index": 17,
+          "seed": 20261129230017,
+          "json_sha256": "ce0cd899d9732a97ddc654ce9d2e4a7abc6b5b30920ceac7564b05745ee334ea",
+          "shots_sha256": "88829756430f6350691cb9b43b57857ada1e5bfd838a0528092073ce2af4302c"
+        },
+        {
+          "index": 18,
+          "seed": 20261129230018,
+          "json_sha256": "e808cf4bcf87ec5ece5976753cb37064f482a4c53af3a625c1a9dde64d896144",
+          "shots_sha256": "480180257952fe721c5e5166e0bf5498e518a46c9299e297bd4b5c16f7d04508"
+        },
+        {
+          "index": 19,
+          "seed": 20261129230019,
+          "json_sha256": "7c7a28468da9d474e8385afb96164fcefdb91256c76ccfe92861c2a0b0e127b4",
+          "shots_sha256": "111e79ad44b05d1845ab7f72160ef6210ca4463b473b9d30de417bbee0034e5a"
+        }
+      ],
+      "workers": 4,
+      "seconds": 308.72224531136453,
+      "location_counts": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 4
+      }
+    },
+    {
+      "shots": 1000000,
+      "parallel_ICs": 4,
+      "at_least_one_IC_passed": 999389,
+      "IC_supply_probability": 0.999389,
+      "IC_supply_wilson95": [
+        0.9993386113414764,
+        0.9994355519087044
+      ],
+      "individual_IC_passes": 3366847,
+      "individual_IC_attempts": 4000000,
+      "individual_IC_acceptance": 0.84171175,
+      "all_IC_failed": 611,
+      "escape_postselection_failed": 271505,
+      "gap_below_20": 24,
+      "escape_postselection_accepted": 727884,
+      "final_accepted": 727860,
+      "final_errors": 0,
+      "final_acceptance": 0.72786,
+      "final_acceptance_wilson95": [
+        0.7269868212342273,
+        0.7287314281428837
+      ],
+      "escape_acceptance_given_IC_supply": 0.7283049943515488,
+      "conditional_escape_wilson95": [
+        0.727431993944394,
+        0.7291762396446025
+      ],
+      "accepted_logical_error_rate": 0.0,
+      "accepted_logical_error_wilson95": [
+        0.0,
+        5.277716245657819e-06
+      ],
+      "by_site": [
+        {
+          "site": 0,
+          "IC_passed": 841407,
+          "chosen": 250049,
+          "accepted": 177104,
+          "accepted_errors": 0
+        },
+        {
+          "site": 1,
+          "IC_passed": 841520,
+          "chosen": 249167,
+          "accepted": 184965,
+          "accepted_errors": 0
+        },
+        {
+          "site": 2,
+          "IC_passed": 842018,
+          "chosen": 250229,
+          "accepted": 185567,
+          "accepted_errors": 0
+        },
+        {
+          "site": 3,
+          "IC_passed": 841902,
+          "chosen": 249944,
+          "accepted": 180224,
+          "accepted_errors": 0
+        }
+      ],
+      "d": 5,
+      "D": 15,
+      "p": 0.0001,
+      "gap_threshold": 20,
+      "completed": true,
+      "allocation_qubits": 489,
+      "layout": [
+        {
+          "site": 0,
+          "name": "d5_first_graft",
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            24.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              -1.0
+            ],
+            [
+              16.0,
+              0.0
+            ],
+            [
+              17.0,
+              -3.0
+            ],
+            [
+              17.0,
+              -2.0
+            ],
+            [
+              17.0,
+              -1.0
+            ],
+            [
+              17.0,
+              0.0
+            ],
+            [
+              18.0,
+              -4.0
+            ],
+            [
+              18.0,
+              -3.0
+            ],
+            [
+              18.0,
+              -2.0
+            ],
+            [
+              18.0,
+              -1.0
+            ],
+            [
+              18.0,
+              0.0
+            ],
+            [
+              19.0,
+              -6.0
+            ],
+            [
+              19.0,
+              -5.0
+            ],
+            [
+              19.0,
+              -4.0
+            ],
+            [
+              19.0,
+              -3.0
+            ],
+            [
+              19.0,
+              -2.0
+            ],
+            [
+              19.0,
+              -1.0
+            ],
+            [
+              19.0,
+              0.0
+            ],
+            [
+              20.0,
+              -6.0
+            ],
+            [
+              20.0,
+              -5.0
+            ],
+            [
+              20.0,
+              -4.0
+            ],
+            [
+              20.0,
+              -3.0
+            ],
+            [
+              20.0,
+              -2.0
+            ],
+            [
+              20.0,
+              -1.0
+            ],
+            [
+              20.0,
+              0.0
+            ],
+            [
+              21.0,
+              -5.0
+            ],
+            [
+              21.0,
+              -4.0
+            ],
+            [
+              21.0,
+              -3.0
+            ],
+            [
+              21.0,
+              -2.0
+            ],
+            [
+              21.0,
+              -1.0
+            ],
+            [
+              21.0,
+              0.0
+            ],
+            [
+              22.0,
+              -4.0
+            ],
+            [
+              22.0,
+              -3.0
+            ],
+            [
+              22.0,
+              -2.0
+            ],
+            [
+              22.0,
+              -1.0
+            ],
+            [
+              22.0,
+              0.0
+            ],
+            [
+              23.0,
+              -3.0
+            ],
+            [
+              23.0,
+              -2.0
+            ],
+            [
+              23.0,
+              -1.0
+            ],
+            [
+              23.0,
+              0.0
+            ],
+            [
+              24.0,
+              -1.0
+            ],
+            [
+              24.0,
+              0.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            8.0,
+            13.0,
+            6.5,
+            12.0
+          ],
+          "figure_label": "I1"
+        },
+        {
+          "site": 1,
+          "name": "d5_extended_0",
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            -12.0
+          ],
+          "support_xy": [
+            [
+              10.0,
+              -8.0
+            ],
+            [
+              10.0,
+              -7.0
+            ],
+            [
+              11.0,
+              -9.0
+            ],
+            [
+              11.0,
+              -8.0
+            ],
+            [
+              11.0,
+              -7.0
+            ],
+            [
+              12.0,
+              -10.0
+            ],
+            [
+              12.0,
+              -9.0
+            ],
+            [
+              12.0,
+              -8.0
+            ],
+            [
+              12.0,
+              -7.0
+            ],
+            [
+              12.0,
+              -6.0
+            ],
+            [
+              13.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -10.0
+            ],
+            [
+              13.0,
+              -9.0
+            ],
+            [
+              13.0,
+              -8.0
+            ],
+            [
+              13.0,
+              -7.0
+            ],
+            [
+              13.0,
+              -6.0
+            ],
+            [
+              13.0,
+              -5.0
+            ],
+            [
+              14.0,
+              -11.0
+            ],
+            [
+              14.0,
+              -10.0
+            ],
+            [
+              14.0,
+              -9.0
+            ],
+            [
+              14.0,
+              -8.0
+            ],
+            [
+              14.0,
+              -7.0
+            ],
+            [
+              14.0,
+              -6.0
+            ],
+            [
+              14.0,
+              -5.0
+            ],
+            [
+              15.0,
+              -12.0
+            ],
+            [
+              15.0,
+              -11.0
+            ],
+            [
+              15.0,
+              -10.0
+            ],
+            [
+              15.0,
+              -9.0
+            ],
+            [
+              15.0,
+              -8.0
+            ],
+            [
+              15.0,
+              -7.0
+            ],
+            [
+              15.0,
+              -6.0
+            ],
+            [
+              15.0,
+              -5.0
+            ],
+            [
+              15.0,
+              -4.0
+            ],
+            [
+              16.0,
+              -12.0
+            ],
+            [
+              16.0,
+              -11.0
+            ],
+            [
+              16.0,
+              -10.0
+            ],
+            [
+              16.0,
+              -9.0
+            ],
+            [
+              16.0,
+              -8.0
+            ],
+            [
+              16.0,
+              -7.0
+            ],
+            [
+              16.0,
+              -6.0
+            ],
+            [
+              16.0,
+              -5.0
+            ],
+            [
+              16.0,
+              -4.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=L"
+          ],
+          "support_bounds_uv": [
+            8.5,
+            14.0,
+            1.0,
+            6.0
+          ],
+          "figure_label": "E2"
+        },
+        {
+          "site": 2,
+          "name": "d5_extended_0",
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            12.0,
+            12.0
+          ],
+          "support_xy": [
+            [
+              12.0,
+              4.0
+            ],
+            [
+              12.0,
+              5.0
+            ],
+            [
+              12.0,
+              6.0
+            ],
+            [
+              12.0,
+              7.0
+            ],
+            [
+              12.0,
+              8.0
+            ],
+            [
+              12.0,
+              9.0
+            ],
+            [
+              12.0,
+              10.0
+            ],
+            [
+              12.0,
+              11.0
+            ],
+            [
+              12.0,
+              12.0
+            ],
+            [
+              13.0,
+              4.0
+            ],
+            [
+              13.0,
+              5.0
+            ],
+            [
+              13.0,
+              6.0
+            ],
+            [
+              13.0,
+              7.0
+            ],
+            [
+              13.0,
+              8.0
+            ],
+            [
+              13.0,
+              9.0
+            ],
+            [
+              13.0,
+              10.0
+            ],
+            [
+              13.0,
+              11.0
+            ],
+            [
+              13.0,
+              12.0
+            ],
+            [
+              14.0,
+              5.0
+            ],
+            [
+              14.0,
+              6.0
+            ],
+            [
+              14.0,
+              7.0
+            ],
+            [
+              14.0,
+              8.0
+            ],
+            [
+              14.0,
+              9.0
+            ],
+            [
+              14.0,
+              10.0
+            ],
+            [
+              14.0,
+              11.0
+            ],
+            [
+              15.0,
+              5.0
+            ],
+            [
+              15.0,
+              6.0
+            ],
+            [
+              15.0,
+              7.0
+            ],
+            [
+              15.0,
+              8.0
+            ],
+            [
+              15.0,
+              9.0
+            ],
+            [
+              15.0,
+              10.0
+            ],
+            [
+              15.0,
+              11.0
+            ],
+            [
+              16.0,
+              6.0
+            ],
+            [
+              16.0,
+              7.0
+            ],
+            [
+              16.0,
+              8.0
+            ],
+            [
+              16.0,
+              9.0
+            ],
+            [
+              16.0,
+              10.0
+            ],
+            [
+              17.0,
+              7.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              17.0,
+              9.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              18.0,
+              8.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=0"
+          ],
+          "support_bounds_uv": [
+            0.0,
+            5.5,
+            8.0,
+            13.0
+          ],
+          "figure_label": "E3"
+        },
+        {
+          "site": 3,
+          "name": "d5_extended_1",
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            6.0,
+            -2.0
+          ],
+          "support_xy": [
+            [
+              6.0,
+              -2.0
+            ],
+            [
+              6.0,
+              -1.0
+            ],
+            [
+              7.0,
+              -2.0
+            ],
+            [
+              7.0,
+              -1.0
+            ],
+            [
+              7.0,
+              0.0
+            ],
+            [
+              7.0,
+              1.0
+            ],
+            [
+              8.0,
+              -2.0
+            ],
+            [
+              8.0,
+              -1.0
+            ],
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              1.0
+            ],
+            [
+              8.0,
+              2.0
+            ],
+            [
+              9.0,
+              -2.0
+            ],
+            [
+              9.0,
+              -1.0
+            ],
+            [
+              9.0,
+              0.0
+            ],
+            [
+              9.0,
+              1.0
+            ],
+            [
+              9.0,
+              2.0
+            ],
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              -2.0
+            ],
+            [
+              10.0,
+              -1.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              3.0
+            ],
+            [
+              10.0,
+              4.0
+            ],
+            [
+              11.0,
+              -2.0
+            ],
+            [
+              11.0,
+              -1.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              11.0,
+              1.0
+            ],
+            [
+              11.0,
+              2.0
+            ],
+            [
+              11.0,
+              3.0
+            ],
+            [
+              11.0,
+              4.0
+            ],
+            [
+              12.0,
+              -2.0
+            ],
+            [
+              12.0,
+              -1.0
+            ],
+            [
+              12.0,
+              0.0
+            ],
+            [
+              12.0,
+              1.0
+            ],
+            [
+              12.0,
+              2.0
+            ],
+            [
+              13.0,
+              -2.0
+            ],
+            [
+              13.0,
+              -1.0
+            ],
+            [
+              13.0,
+              0.0
+            ],
+            [
+              13.0,
+              1.0
+            ],
+            [
+              14.0,
+              -2.0
+            ],
+            [
+              14.0,
+              -1.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            3.0,
+            8.0,
+            2.0,
+            7.5
+          ],
+          "figure_label": "I4"
+        }
+      ],
+      "capacity_scope": "exact maximum in the frozen audited candidate family; not a global maximum over arbitrary Escape designs",
+      "manifest_sha256": "9cb1920a555ae349985abef30e093f15897b682be1ec21f27bce2fb34bc98dd6",
+      "shards": [
+        {
+          "index": 0,
+          "seed": 20261131150000,
+          "json_sha256": "474103991d960b636816db01643c1e4b2befe184f1010704f8dda50876558896",
+          "shots_sha256": "dc8f0a2b95c73141067a6411f672d06aa248e9d2eb2363fde52c7cf9045c4421"
+        },
+        {
+          "index": 1,
+          "seed": 20261131150001,
+          "json_sha256": "7422f2e4c40077c8f2eb9a1d80b213f5a5f59fa9b4b59971624e2055a852f486",
+          "shots_sha256": "fc5dad03afa7b6a56bb0361a1debc009cf8d449392404382cad991996c177064"
+        },
+        {
+          "index": 2,
+          "seed": 20261131150002,
+          "json_sha256": "423977008eab8ecb202af287450e14c5e555974fcd60c04549fa559b6ef38843",
+          "shots_sha256": "83ec27dbe998977c1f720145e43ebdf8e1bd3b268b44ad01e83e338bb93880c2"
+        },
+        {
+          "index": 3,
+          "seed": 20261131150003,
+          "json_sha256": "27aa0b2b3ea523c00f388fb9bcd4a258e6068bde9b89be71eae0c7362b56c008",
+          "shots_sha256": "bd52f66c2de32567d034272c4eb2f92c20693dc20de3cedc2fe15b8070bdd990"
+        },
+        {
+          "index": 4,
+          "seed": 20261131150004,
+          "json_sha256": "cfb11a1e9848d5deb452fe4bf64ed6f662bc8f7908dfac31b3ec80ae175a3369",
+          "shots_sha256": "dd8905c6d72daf93fb2894eb0c2852b121f0a2aabaf9c6fd8baf32e7400bd263"
+        },
+        {
+          "index": 5,
+          "seed": 20261131150005,
+          "json_sha256": "f32440bc28e994a22386e310fb0f2bbaa95be817e505c1d9c955302238090605",
+          "shots_sha256": "b5da6a183a333e763ba7ee9795d7a84e773b02b8bc3573c5a94ffe8456a903e6"
+        },
+        {
+          "index": 6,
+          "seed": 20261131150006,
+          "json_sha256": "dc6bd58babe5a713db80c687e51cadc2b9a0a55063917312fc33d08cce60ab1f",
+          "shots_sha256": "29d704ca400e08e606655fd8c64a1290342d70ada7c31611b6ff3c8c98f7224a"
+        },
+        {
+          "index": 7,
+          "seed": 20261131150007,
+          "json_sha256": "38b3ac99c41a02d25a24d7831cc3eea78e8a1077f019e96ba22d13ad23bb6567",
+          "shots_sha256": "d9f62356ae6cf9d94d7d7ce67fb4c3a855c1a8077f3d3a8d9e0fb588b87fedf9"
+        },
+        {
+          "index": 8,
+          "seed": 20261131150008,
+          "json_sha256": "97f5813017b113373a2ff26f9b15aab7471415d20f7c8d150f52575e69d2d740",
+          "shots_sha256": "6d2ca33185f42ed1a44b31662b2c45636318e48584ec2a41bb5a078727b0290d"
+        },
+        {
+          "index": 9,
+          "seed": 20261131150009,
+          "json_sha256": "984c655ec4eb370cf03fdc25c684c94da7c52440fbacbe5786253a3ee3ff7ed5",
+          "shots_sha256": "f21c3cc5129d3e49e30540acb315753c8767ac41b9e7e7b4fe5a99e3e331472e"
+        },
+        {
+          "index": 10,
+          "seed": 20261131150010,
+          "json_sha256": "f466c506eeddea47ef19ac2acde1a1c21f78557169d509914de0e984a7f1d5cc",
+          "shots_sha256": "c8647f8043fbe624c9913cf72f815f5c98bd6c11600324d977c4b80dbdd5cc0e"
+        },
+        {
+          "index": 11,
+          "seed": 20261131150011,
+          "json_sha256": "3a7c839d78df8252c7c025b71394b0ca204b82228c3d9ce9fdb65f8b8d8086d7",
+          "shots_sha256": "410de1e5efd13ff9e7062aef59379e1cad0c56977404ee4f9f85f1dd597a33d3"
+        },
+        {
+          "index": 12,
+          "seed": 20261131150012,
+          "json_sha256": "27a6a72fef88f4ca7c211c4170d1979235814fb4711ccc04252188b77cf6bd18",
+          "shots_sha256": "58191d43308b2d6dd18d7cb3b6a097a70b94e98e9542621205d1a1e3c7d7ddba"
+        },
+        {
+          "index": 13,
+          "seed": 20261131150013,
+          "json_sha256": "08e1f2b843a21f2775a12700da530b7b43e063812cfa39957ac5199e6fa1f488",
+          "shots_sha256": "b125f1cfc1310cf2fa25445a85737c38887b73066c3473fc04b16a6cf86b2068"
+        },
+        {
+          "index": 14,
+          "seed": 20261131150014,
+          "json_sha256": "f7fb830b967354f4eb7617bcee5e194e67a48641d790184e366e771993416cd4",
+          "shots_sha256": "3f569e31f73b9636fa11df6364d0bfb6beac489922026473799a3115332705e2"
+        },
+        {
+          "index": 15,
+          "seed": 20261131150015,
+          "json_sha256": "ddb6c754314f340be40fafa85dd17ec2c8afa93c46f59d6808ae8a01ff297400",
+          "shots_sha256": "6cc17fd64efe53111e28d34eeb238c7b21293584171658b59783536bea1cf313"
+        },
+        {
+          "index": 16,
+          "seed": 20261131150016,
+          "json_sha256": "490cca1952c5dd5fd8c4653060014c146f257d2a46d2c1e8477005069c627c89",
+          "shots_sha256": "9c1c299e48ce5dfab7860e2d73425bf02bff676b3cc9fbea8abde7890ec988fe"
+        },
+        {
+          "index": 17,
+          "seed": 20261131150017,
+          "json_sha256": "e10219e7599303376598b883250ebe8ea0249c071ac9986e2f6867898bc8ea1c",
+          "shots_sha256": "34457647c53efc943252e13d893ebee11ef9c49ac0fb033f71f441eafbddff69"
+        },
+        {
+          "index": 18,
+          "seed": 20261131150018,
+          "json_sha256": "684bc8708963491557573ee18d9081ab4872b530b8024a5631dd806e8f53d60a",
+          "shots_sha256": "607af9faf01660b3c45e46325009d689784d25f0e18c1d463672c14238d710c8"
+        },
+        {
+          "index": 19,
+          "seed": 20261131150019,
+          "json_sha256": "06f22c8e401f4b19ef478ac004f227f987b35e69efa50f96312261903ba5854e",
+          "shots_sha256": "7fcd0e0dd1bf9b9775645d36771df4d2f16cdc7eb0b568bec383c530da1023d4"
+        }
+      ],
+      "workers": 4,
+      "seconds": 88.39519284665585,
+      "location_counts": {
+        "corner": 0,
+        "edge": 2,
+        "interior": 2
+      }
+    },
+    {
+      "shots": 1000000,
+      "parallel_ICs": 8,
+      "at_least_one_IC_passed": 999999,
+      "IC_supply_probability": 0.999999,
+      "IC_supply_wilson95": [
+        0.9999943350881957,
+        0.9999998234754233
+      ],
+      "individual_IC_passes": 6735840,
+      "individual_IC_attempts": 8000000,
+      "individual_IC_acceptance": 0.84198,
+      "all_IC_failed": 1,
+      "escape_postselection_failed": 275671,
+      "gap_below_20": 29,
+      "escape_postselection_accepted": 724328,
+      "final_accepted": 724299,
+      "final_errors": 1,
+      "final_acceptance": 0.724299,
+      "final_acceptance_wilson95": [
+        0.7234222967449836,
+        0.7251739799908924
+      ],
+      "escape_acceptance_given_IC_supply": 0.7242997242997243,
+      "conditional_escape_wilson95": [
+        0.7234230213156918,
+        0.7251747040123446
+      ],
+      "accepted_logical_error_rate": 1.3806452859937679e-06,
+      "accepted_logical_error_wilson95": [
+        2.4371783620760375e-07,
+        7.821221973953604e-06
+      ],
+      "by_site": [
+        {
+          "site": 0,
+          "IC_passed": 841884,
+          "chosen": 125116,
+          "accepted": 93054,
+          "accepted_errors": 0
+        },
+        {
+          "site": 1,
+          "IC_passed": 842343,
+          "chosen": 125452,
+          "accepted": 93354,
+          "accepted_errors": 0
+        },
+        {
+          "site": 2,
+          "IC_passed": 841571,
+          "chosen": 124537,
+          "accepted": 92615,
+          "accepted_errors": 0
+        },
+        {
+          "site": 3,
+          "IC_passed": 841648,
+          "chosen": 125083,
+          "accepted": 92852,
+          "accepted_errors": 0
+        },
+        {
+          "site": 4,
+          "IC_passed": 841951,
+          "chosen": 125106,
+          "accepted": 88283,
+          "accepted_errors": 0
+        },
+        {
+          "site": 5,
+          "IC_passed": 841825,
+          "chosen": 125086,
+          "accepted": 88379,
+          "accepted_errors": 0
+        },
+        {
+          "site": 6,
+          "IC_passed": 842750,
+          "chosen": 125078,
+          "accepted": 88028,
+          "accepted_errors": 0
+        },
+        {
+          "site": 7,
+          "IC_passed": 841868,
+          "chosen": 124541,
+          "accepted": 87734,
+          "accepted_errors": 1
+        }
+      ],
+      "d": 5,
+      "D": 19,
+      "p": 0.0001,
+      "gap_threshold": 20,
+      "completed": true,
+      "allocation_qubits": 761,
+      "layout": [
+        {
+          "site": 0,
+          "name": "d5_extended_0",
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            2.0,
+            -2.0
+          ],
+          "support_xy": [
+            [
+              2.0,
+              -2.0
+            ],
+            [
+              2.0,
+              -1.0
+            ],
+            [
+              3.0,
+              -2.0
+            ],
+            [
+              3.0,
+              -1.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              3.0,
+              1.0
+            ],
+            [
+              4.0,
+              -2.0
+            ],
+            [
+              4.0,
+              -1.0
+            ],
+            [
+              4.0,
+              0.0
+            ],
+            [
+              4.0,
+              1.0
+            ],
+            [
+              4.0,
+              2.0
+            ],
+            [
+              5.0,
+              -2.0
+            ],
+            [
+              5.0,
+              -1.0
+            ],
+            [
+              5.0,
+              0.0
+            ],
+            [
+              5.0,
+              1.0
+            ],
+            [
+              5.0,
+              2.0
+            ],
+            [
+              5.0,
+              3.0
+            ],
+            [
+              6.0,
+              -2.0
+            ],
+            [
+              6.0,
+              -1.0
+            ],
+            [
+              6.0,
+              0.0
+            ],
+            [
+              6.0,
+              1.0
+            ],
+            [
+              6.0,
+              2.0
+            ],
+            [
+              6.0,
+              3.0
+            ],
+            [
+              6.0,
+              4.0
+            ],
+            [
+              7.0,
+              -2.0
+            ],
+            [
+              7.0,
+              -1.0
+            ],
+            [
+              7.0,
+              0.0
+            ],
+            [
+              7.0,
+              1.0
+            ],
+            [
+              7.0,
+              2.0
+            ],
+            [
+              7.0,
+              3.0
+            ],
+            [
+              7.0,
+              4.0
+            ],
+            [
+              8.0,
+              -2.0
+            ],
+            [
+              8.0,
+              -1.0
+            ],
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              1.0
+            ],
+            [
+              8.0,
+              2.0
+            ],
+            [
+              9.0,
+              -2.0
+            ],
+            [
+              9.0,
+              -1.0
+            ],
+            [
+              9.0,
+              0.0
+            ],
+            [
+              9.0,
+              1.0
+            ],
+            [
+              10.0,
+              -2.0
+            ],
+            [
+              10.0,
+              -1.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            1.0,
+            6.0,
+            0.0,
+            5.5
+          ],
+          "figure_label": "E1"
+        },
+        {
+          "site": 1,
+          "name": "d5_extended_0",
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            20.0,
+            -16.0
+          ],
+          "support_xy": [
+            [
+              14.0,
+              -12.0
+            ],
+            [
+              14.0,
+              -11.0
+            ],
+            [
+              15.0,
+              -13.0
+            ],
+            [
+              15.0,
+              -12.0
+            ],
+            [
+              15.0,
+              -11.0
+            ],
+            [
+              16.0,
+              -14.0
+            ],
+            [
+              16.0,
+              -13.0
+            ],
+            [
+              16.0,
+              -12.0
+            ],
+            [
+              16.0,
+              -11.0
+            ],
+            [
+              16.0,
+              -10.0
+            ],
+            [
+              17.0,
+              -15.0
+            ],
+            [
+              17.0,
+              -14.0
+            ],
+            [
+              17.0,
+              -13.0
+            ],
+            [
+              17.0,
+              -12.0
+            ],
+            [
+              17.0,
+              -11.0
+            ],
+            [
+              17.0,
+              -10.0
+            ],
+            [
+              17.0,
+              -9.0
+            ],
+            [
+              18.0,
+              -15.0
+            ],
+            [
+              18.0,
+              -14.0
+            ],
+            [
+              18.0,
+              -13.0
+            ],
+            [
+              18.0,
+              -12.0
+            ],
+            [
+              18.0,
+              -11.0
+            ],
+            [
+              18.0,
+              -10.0
+            ],
+            [
+              18.0,
+              -9.0
+            ],
+            [
+              19.0,
+              -16.0
+            ],
+            [
+              19.0,
+              -15.0
+            ],
+            [
+              19.0,
+              -14.0
+            ],
+            [
+              19.0,
+              -13.0
+            ],
+            [
+              19.0,
+              -12.0
+            ],
+            [
+              19.0,
+              -11.0
+            ],
+            [
+              19.0,
+              -10.0
+            ],
+            [
+              19.0,
+              -9.0
+            ],
+            [
+              19.0,
+              -8.0
+            ],
+            [
+              20.0,
+              -16.0
+            ],
+            [
+              20.0,
+              -15.0
+            ],
+            [
+              20.0,
+              -14.0
+            ],
+            [
+              20.0,
+              -13.0
+            ],
+            [
+              20.0,
+              -12.0
+            ],
+            [
+              20.0,
+              -11.0
+            ],
+            [
+              20.0,
+              -10.0
+            ],
+            [
+              20.0,
+              -9.0
+            ],
+            [
+              20.0,
+              -8.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=L"
+          ],
+          "support_bounds_uv": [
+            12.5,
+            18.0,
+            1.0,
+            6.0
+          ],
+          "figure_label": "E2"
+        },
+        {
+          "site": 2,
+          "name": "d5_extended_0",
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            34.0,
+            2.0
+          ],
+          "support_xy": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              26.0,
+              2.0
+            ],
+            [
+              27.0,
+              -1.0
+            ],
+            [
+              27.0,
+              0.0
+            ],
+            [
+              27.0,
+              1.0
+            ],
+            [
+              27.0,
+              2.0
+            ],
+            [
+              28.0,
+              -2.0
+            ],
+            [
+              28.0,
+              -1.0
+            ],
+            [
+              28.0,
+              0.0
+            ],
+            [
+              28.0,
+              1.0
+            ],
+            [
+              28.0,
+              2.0
+            ],
+            [
+              29.0,
+              -4.0
+            ],
+            [
+              29.0,
+              -3.0
+            ],
+            [
+              29.0,
+              -2.0
+            ],
+            [
+              29.0,
+              -1.0
+            ],
+            [
+              29.0,
+              0.0
+            ],
+            [
+              29.0,
+              1.0
+            ],
+            [
+              29.0,
+              2.0
+            ],
+            [
+              30.0,
+              -4.0
+            ],
+            [
+              30.0,
+              -3.0
+            ],
+            [
+              30.0,
+              -2.0
+            ],
+            [
+              30.0,
+              -1.0
+            ],
+            [
+              30.0,
+              0.0
+            ],
+            [
+              30.0,
+              1.0
+            ],
+            [
+              30.0,
+              2.0
+            ],
+            [
+              31.0,
+              -3.0
+            ],
+            [
+              31.0,
+              -2.0
+            ],
+            [
+              31.0,
+              -1.0
+            ],
+            [
+              31.0,
+              0.0
+            ],
+            [
+              31.0,
+              1.0
+            ],
+            [
+              31.0,
+              2.0
+            ],
+            [
+              32.0,
+              -2.0
+            ],
+            [
+              32.0,
+              -1.0
+            ],
+            [
+              32.0,
+              0.0
+            ],
+            [
+              32.0,
+              1.0
+            ],
+            [
+              32.0,
+              2.0
+            ],
+            [
+              33.0,
+              -1.0
+            ],
+            [
+              33.0,
+              0.0
+            ],
+            [
+              33.0,
+              1.0
+            ],
+            [
+              33.0,
+              2.0
+            ],
+            [
+              34.0,
+              1.0
+            ],
+            [
+              34.0,
+              2.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            12.0,
+            17.0,
+            12.5,
+            18.0
+          ],
+          "figure_label": "E3"
+        },
+        {
+          "site": 3,
+          "name": "d5_extended_0",
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            16.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              8.0
+            ],
+            [
+              16.0,
+              9.0
+            ],
+            [
+              16.0,
+              10.0
+            ],
+            [
+              16.0,
+              11.0
+            ],
+            [
+              16.0,
+              12.0
+            ],
+            [
+              16.0,
+              13.0
+            ],
+            [
+              16.0,
+              14.0
+            ],
+            [
+              16.0,
+              15.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              17.0,
+              9.0
+            ],
+            [
+              17.0,
+              10.0
+            ],
+            [
+              17.0,
+              11.0
+            ],
+            [
+              17.0,
+              12.0
+            ],
+            [
+              17.0,
+              13.0
+            ],
+            [
+              17.0,
+              14.0
+            ],
+            [
+              17.0,
+              15.0
+            ],
+            [
+              17.0,
+              16.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              18.0,
+              10.0
+            ],
+            [
+              18.0,
+              11.0
+            ],
+            [
+              18.0,
+              12.0
+            ],
+            [
+              18.0,
+              13.0
+            ],
+            [
+              18.0,
+              14.0
+            ],
+            [
+              18.0,
+              15.0
+            ],
+            [
+              19.0,
+              9.0
+            ],
+            [
+              19.0,
+              10.0
+            ],
+            [
+              19.0,
+              11.0
+            ],
+            [
+              19.0,
+              12.0
+            ],
+            [
+              19.0,
+              13.0
+            ],
+            [
+              19.0,
+              14.0
+            ],
+            [
+              19.0,
+              15.0
+            ],
+            [
+              20.0,
+              10.0
+            ],
+            [
+              20.0,
+              11.0
+            ],
+            [
+              20.0,
+              12.0
+            ],
+            [
+              20.0,
+              13.0
+            ],
+            [
+              20.0,
+              14.0
+            ],
+            [
+              21.0,
+              11.0
+            ],
+            [
+              21.0,
+              12.0
+            ],
+            [
+              21.0,
+              13.0
+            ],
+            [
+              22.0,
+              11.0
+            ],
+            [
+              22.0,
+              12.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "u=0"
+          ],
+          "support_bounds_uv": [
+            0.0,
+            5.5,
+            12.0,
+            17.0
+          ],
+          "figure_label": "E4"
+        },
+        {
+          "site": 4,
+          "name": "d5_large_2",
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            10.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              10.0,
+              -6.0
+            ],
+            [
+              10.0,
+              -5.0
+            ],
+            [
+              11.0,
+              -6.0
+            ],
+            [
+              11.0,
+              -5.0
+            ],
+            [
+              11.0,
+              -4.0
+            ],
+            [
+              11.0,
+              -3.0
+            ],
+            [
+              12.0,
+              -6.0
+            ],
+            [
+              12.0,
+              -5.0
+            ],
+            [
+              12.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -3.0
+            ],
+            [
+              12.0,
+              -2.0
+            ],
+            [
+              13.0,
+              -6.0
+            ],
+            [
+              13.0,
+              -5.0
+            ],
+            [
+              13.0,
+              -4.0
+            ],
+            [
+              13.0,
+              -3.0
+            ],
+            [
+              13.0,
+              -2.0
+            ],
+            [
+              13.0,
+              -1.0
+            ],
+            [
+              14.0,
+              -6.0
+            ],
+            [
+              14.0,
+              -5.0
+            ],
+            [
+              14.0,
+              -4.0
+            ],
+            [
+              14.0,
+              -3.0
+            ],
+            [
+              14.0,
+              -2.0
+            ],
+            [
+              14.0,
+              -1.0
+            ],
+            [
+              14.0,
+              0.0
+            ],
+            [
+              15.0,
+              -6.0
+            ],
+            [
+              15.0,
+              -5.0
+            ],
+            [
+              15.0,
+              -4.0
+            ],
+            [
+              15.0,
+              -3.0
+            ],
+            [
+              15.0,
+              -2.0
+            ],
+            [
+              15.0,
+              -1.0
+            ],
+            [
+              15.0,
+              0.0
+            ],
+            [
+              16.0,
+              -6.0
+            ],
+            [
+              16.0,
+              -5.0
+            ],
+            [
+              16.0,
+              -4.0
+            ],
+            [
+              16.0,
+              -3.0
+            ],
+            [
+              16.0,
+              -2.0
+            ],
+            [
+              17.0,
+              -6.0
+            ],
+            [
+              17.0,
+              -5.0
+            ],
+            [
+              17.0,
+              -4.0
+            ],
+            [
+              17.0,
+              -3.0
+            ],
+            [
+              18.0,
+              -6.0
+            ],
+            [
+              18.0,
+              -5.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            7.0,
+            12.0,
+            2.0,
+            7.5
+          ],
+          "figure_label": "I5"
+        },
+        {
+          "site": 5,
+          "name": "d5_large_2",
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            24.0,
+            -8.0
+          ],
+          "support_xy": [
+            [
+              18.0,
+              -4.0
+            ],
+            [
+              18.0,
+              -3.0
+            ],
+            [
+              19.0,
+              -5.0
+            ],
+            [
+              19.0,
+              -4.0
+            ],
+            [
+              19.0,
+              -3.0
+            ],
+            [
+              20.0,
+              -6.0
+            ],
+            [
+              20.0,
+              -5.0
+            ],
+            [
+              20.0,
+              -4.0
+            ],
+            [
+              20.0,
+              -3.0
+            ],
+            [
+              20.0,
+              -2.0
+            ],
+            [
+              21.0,
+              -7.0
+            ],
+            [
+              21.0,
+              -6.0
+            ],
+            [
+              21.0,
+              -5.0
+            ],
+            [
+              21.0,
+              -4.0
+            ],
+            [
+              21.0,
+              -3.0
+            ],
+            [
+              21.0,
+              -2.0
+            ],
+            [
+              21.0,
+              -1.0
+            ],
+            [
+              22.0,
+              -7.0
+            ],
+            [
+              22.0,
+              -6.0
+            ],
+            [
+              22.0,
+              -5.0
+            ],
+            [
+              22.0,
+              -4.0
+            ],
+            [
+              22.0,
+              -3.0
+            ],
+            [
+              22.0,
+              -2.0
+            ],
+            [
+              22.0,
+              -1.0
+            ],
+            [
+              23.0,
+              -8.0
+            ],
+            [
+              23.0,
+              -7.0
+            ],
+            [
+              23.0,
+              -6.0
+            ],
+            [
+              23.0,
+              -5.0
+            ],
+            [
+              23.0,
+              -4.0
+            ],
+            [
+              23.0,
+              -3.0
+            ],
+            [
+              23.0,
+              -2.0
+            ],
+            [
+              23.0,
+              -1.0
+            ],
+            [
+              23.0,
+              0.0
+            ],
+            [
+              24.0,
+              -8.0
+            ],
+            [
+              24.0,
+              -7.0
+            ],
+            [
+              24.0,
+              -6.0
+            ],
+            [
+              24.0,
+              -5.0
+            ],
+            [
+              24.0,
+              -4.0
+            ],
+            [
+              24.0,
+              -3.0
+            ],
+            [
+              24.0,
+              -2.0
+            ],
+            [
+              24.0,
+              -1.0
+            ],
+            [
+              24.0,
+              0.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            10.5,
+            16.0,
+            7.0,
+            12.0
+          ],
+          "figure_label": "I6"
+        },
+        {
+          "site": 6,
+          "name": "d5_large_2",
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            26.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              18.0,
+              5.0
+            ],
+            [
+              18.0,
+              6.0
+            ],
+            [
+              19.0,
+              3.0
+            ],
+            [
+              19.0,
+              4.0
+            ],
+            [
+              19.0,
+              5.0
+            ],
+            [
+              19.0,
+              6.0
+            ],
+            [
+              20.0,
+              2.0
+            ],
+            [
+              20.0,
+              3.0
+            ],
+            [
+              20.0,
+              4.0
+            ],
+            [
+              20.0,
+              5.0
+            ],
+            [
+              20.0,
+              6.0
+            ],
+            [
+              21.0,
+              0.0
+            ],
+            [
+              21.0,
+              1.0
+            ],
+            [
+              21.0,
+              2.0
+            ],
+            [
+              21.0,
+              3.0
+            ],
+            [
+              21.0,
+              4.0
+            ],
+            [
+              21.0,
+              5.0
+            ],
+            [
+              21.0,
+              6.0
+            ],
+            [
+              22.0,
+              0.0
+            ],
+            [
+              22.0,
+              1.0
+            ],
+            [
+              22.0,
+              2.0
+            ],
+            [
+              22.0,
+              3.0
+            ],
+            [
+              22.0,
+              4.0
+            ],
+            [
+              22.0,
+              5.0
+            ],
+            [
+              22.0,
+              6.0
+            ],
+            [
+              23.0,
+              1.0
+            ],
+            [
+              23.0,
+              2.0
+            ],
+            [
+              23.0,
+              3.0
+            ],
+            [
+              23.0,
+              4.0
+            ],
+            [
+              23.0,
+              5.0
+            ],
+            [
+              23.0,
+              6.0
+            ],
+            [
+              24.0,
+              2.0
+            ],
+            [
+              24.0,
+              3.0
+            ],
+            [
+              24.0,
+              4.0
+            ],
+            [
+              24.0,
+              5.0
+            ],
+            [
+              24.0,
+              6.0
+            ],
+            [
+              25.0,
+              3.0
+            ],
+            [
+              25.0,
+              4.0
+            ],
+            [
+              25.0,
+              5.0
+            ],
+            [
+              25.0,
+              6.0
+            ],
+            [
+              26.0,
+              5.0
+            ],
+            [
+              26.0,
+              6.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            6.0,
+            11.0,
+            10.5,
+            16.0
+          ],
+          "figure_label": "I7"
+        },
+        {
+          "site": 7,
+          "name": "d5_large_2",
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            12.0,
+            8.0
+          ],
+          "support_xy": [
+            [
+              12.0,
+              0.0
+            ],
+            [
+              12.0,
+              1.0
+            ],
+            [
+              12.0,
+              2.0
+            ],
+            [
+              12.0,
+              3.0
+            ],
+            [
+              12.0,
+              4.0
+            ],
+            [
+              12.0,
+              5.0
+            ],
+            [
+              12.0,
+              6.0
+            ],
+            [
+              12.0,
+              7.0
+            ],
+            [
+              12.0,
+              8.0
+            ],
+            [
+              13.0,
+              0.0
+            ],
+            [
+              13.0,
+              1.0
+            ],
+            [
+              13.0,
+              2.0
+            ],
+            [
+              13.0,
+              3.0
+            ],
+            [
+              13.0,
+              4.0
+            ],
+            [
+              13.0,
+              5.0
+            ],
+            [
+              13.0,
+              6.0
+            ],
+            [
+              13.0,
+              7.0
+            ],
+            [
+              13.0,
+              8.0
+            ],
+            [
+              14.0,
+              1.0
+            ],
+            [
+              14.0,
+              2.0
+            ],
+            [
+              14.0,
+              3.0
+            ],
+            [
+              14.0,
+              4.0
+            ],
+            [
+              14.0,
+              5.0
+            ],
+            [
+              14.0,
+              6.0
+            ],
+            [
+              14.0,
+              7.0
+            ],
+            [
+              15.0,
+              1.0
+            ],
+            [
+              15.0,
+              2.0
+            ],
+            [
+              15.0,
+              3.0
+            ],
+            [
+              15.0,
+              4.0
+            ],
+            [
+              15.0,
+              5.0
+            ],
+            [
+              15.0,
+              6.0
+            ],
+            [
+              15.0,
+              7.0
+            ],
+            [
+              16.0,
+              2.0
+            ],
+            [
+              16.0,
+              3.0
+            ],
+            [
+              16.0,
+              4.0
+            ],
+            [
+              16.0,
+              5.0
+            ],
+            [
+              16.0,
+              6.0
+            ],
+            [
+              17.0,
+              3.0
+            ],
+            [
+              17.0,
+              4.0
+            ],
+            [
+              17.0,
+              5.0
+            ],
+            [
+              18.0,
+              3.0
+            ],
+            [
+              18.0,
+              4.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            2.0,
+            7.5,
+            6.0,
+            11.0
+          ],
+          "figure_label": "I8"
+        }
+      ],
+      "capacity_scope": "exact maximum in the frozen audited candidate family; not a global maximum over arbitrary Escape designs",
+      "manifest_sha256": "147a576009900b92d10f36b61170618a05b7c13595b42e3d96be04c5a515cd50",
+      "shards": [
+        {
+          "index": 0,
+          "seed": 20261131190000,
+          "json_sha256": "7b6d3252e2228809202707ff8751860c9b5b01cc553288273da09d536a1360ba",
+          "shots_sha256": "bb04617a30e8071f8a8a2c524834a5a7d3700e26ef719d475ac4bf0fe43d561d"
+        },
+        {
+          "index": 1,
+          "seed": 20261131190001,
+          "json_sha256": "288a6c53676832a3e191d60db30248edaf2512a75295e58910f26f2b0487b7d6",
+          "shots_sha256": "81d64dd9817f569a1adcc832d344a5d9481f8f7427cce98affa66d413adc15ee"
+        },
+        {
+          "index": 2,
+          "seed": 20261131190002,
+          "json_sha256": "cabc8215a16c415b83c10de729ae70bee3c7f92e324ba3100188707f6345cdda",
+          "shots_sha256": "930d55ef6a77942428ec4069672807db1d50530f22e9bf60d2533d2289e9ca7d"
+        },
+        {
+          "index": 3,
+          "seed": 20261131190003,
+          "json_sha256": "3987d9e54317102448865c98b916dcd83c6b6460b9f5386765a322246f541af6",
+          "shots_sha256": "04fcef424dfe00973aa4098030d01d79a76d8272c219f817d51f7b2b9dbc31ef"
+        },
+        {
+          "index": 4,
+          "seed": 20261131190004,
+          "json_sha256": "f30583e2bde4d228b59afab9dd628e662a2af6e384e4fad4bda3074af7f8bc90",
+          "shots_sha256": "9a8844fb3dd75023f958e708c0dc57acda7f0149ca80fc95bd1ff6d3406a9e0d"
+        },
+        {
+          "index": 5,
+          "seed": 20261131190005,
+          "json_sha256": "7191e22c7fe3a46a7eb2bd3b3cd85cd6d8a88bdac8e1a05832fc476bec32488a",
+          "shots_sha256": "55d2c419b1c877387d5d8e17a24ec6e4a41078ddeb10cf6888e50d83f50478c1"
+        },
+        {
+          "index": 6,
+          "seed": 20261131190006,
+          "json_sha256": "802db9129c121fdca3f9f32a445480b9537ce581f9c28b34ce3c1d252f5b542c",
+          "shots_sha256": "7ffd70822d2551b3afe0be5ece9a0a1513fea562b7df847a9a9ace36c125fc18"
+        },
+        {
+          "index": 7,
+          "seed": 20261131190007,
+          "json_sha256": "6f950293acdfd5b9ac665e65541fdc04d36cf51fdd94a644cf8dde0d1bd4d4d7",
+          "shots_sha256": "8f42c4f86c91bea06f27d8d2f99eee7ae401c45894d6536a2f7146bfe0f8e416"
+        },
+        {
+          "index": 8,
+          "seed": 20261131190008,
+          "json_sha256": "5bcf154e692e542770bc2f531547df21385e3b4006379679ad91955eb0430be8",
+          "shots_sha256": "de6d8f6e8215be91c1df2433e898f1777fbc7a32928b2e7cd364c7d3395b6e3d"
+        },
+        {
+          "index": 9,
+          "seed": 20261131190009,
+          "json_sha256": "aaaf708c90575e6aad1e3ba49be57da9fbbc411af764ab45d990f68aa70e7ccf",
+          "shots_sha256": "dbb17c9bcd2870ebabca463606f48afe6bb0383a7b9b668b41c346528dee37ff"
+        },
+        {
+          "index": 10,
+          "seed": 20261131190010,
+          "json_sha256": "50701a8ac4376e846a1153d63f6058c245134b66c0c1dc2e50eb03c06c327c9e",
+          "shots_sha256": "3f1d44e005e5a8d81fea24ba9d68bb93642cfcb840019767c97bb6f5514d4a97"
+        },
+        {
+          "index": 11,
+          "seed": 20261131190011,
+          "json_sha256": "42f18e45be2b697aa1a25e30b4dcb1e4f7f43e4134520f0704766ba6709684d3",
+          "shots_sha256": "b6d752e3028ddb1eb0d810a8411bdf793e49b239808e781c92583323ee2ace02"
+        },
+        {
+          "index": 12,
+          "seed": 20261131190012,
+          "json_sha256": "c264c01795b847557a1370c71083bc1f374d5a6a02a4af97833b16405a69a76c",
+          "shots_sha256": "a8c7d0ac5aca0dd90f266c656ae0060aa27c431387676cae3ab824b4fc74f5c7"
+        },
+        {
+          "index": 13,
+          "seed": 20261131190013,
+          "json_sha256": "ef7debb0b91e94e62a51182373eb27a2ac2c43cdf3aa2f26adbeb317d956d639",
+          "shots_sha256": "6c46fb9c42ddd7c321e7dd6d9a1f2007a37b506ec60e71d0fbdb424e0ff6946b"
+        },
+        {
+          "index": 14,
+          "seed": 20261131190014,
+          "json_sha256": "0bdb96666884b6e4b9f1efb5df2f9f47f6bb1b52b8a3de1068bee60279be4513",
+          "shots_sha256": "3b0813dcc42777bd8e515505f99b0adbb0f0a08f5ff9a7052ec9f84982e269ee"
+        },
+        {
+          "index": 15,
+          "seed": 20261131190015,
+          "json_sha256": "44c8d65d83ccf89efc2e25ce45946b786fb30556a0c206a6953b24f152619381",
+          "shots_sha256": "f176b041f0c4a3fbba77c04c111082a5033b7cf44114c0856c20dc0499032221"
+        },
+        {
+          "index": 16,
+          "seed": 20261131190016,
+          "json_sha256": "05db36b623b07ead0d2b18bd8f02b4609e6673a473d591fd1d761df5eb419634",
+          "shots_sha256": "e9cd34ee1458fa544d515bd6121714be8a064dc17a68cea5157cd42b6ed654f2"
+        },
+        {
+          "index": 17,
+          "seed": 20261131190017,
+          "json_sha256": "602e37bb8de876d80589ec1e8362a697c7f1109fcb1c716afa3898f2b9b892c2",
+          "shots_sha256": "f972cb789f489ad86c81fc205d1f59ae4a05387b966f4784e30fe083eee5ddc5"
+        },
+        {
+          "index": 18,
+          "seed": 20261131190018,
+          "json_sha256": "3224461ac6e03d0069ecfc50c15431a3f2d8c128e66dc1a6a7903a4287c88d74",
+          "shots_sha256": "09555311378cee9623eca82e58f46d599a4227302f57791d82a52444868eec95"
+        },
+        {
+          "index": 19,
+          "seed": 20261131190019,
+          "json_sha256": "0ce41ebd3e29cd4c5490a48b7c3582383fa52473f204dd74e875e82c27352cee",
+          "shots_sha256": "d3dec937307374e55f0afb281316d8479debf9b1624cd093fa261201f7f86acb"
+        }
+      ],
+      "workers": 4,
+      "seconds": 180.1076004151255,
+      "location_counts": {
+        "corner": 0,
+        "edge": 4,
+        "interior": 4
+      }
+    },
+    {
+      "shots": 1000000,
+      "parallel_ICs": 9,
+      "at_least_one_IC_passed": 1000000,
+      "IC_supply_probability": 1.0,
+      "IC_supply_wilson95": [
+        0.9999961585559362,
+        1.0
+      ],
+      "individual_IC_passes": 7577310,
+      "individual_IC_attempts": 9000000,
+      "individual_IC_acceptance": 0.8419233333333334,
+      "all_IC_failed": 0,
+      "escape_postselection_failed": 291468,
+      "gap_below_20": 19,
+      "escape_postselection_accepted": 708532,
+      "final_accepted": 708513,
+      "final_errors": 4,
+      "final_acceptance": 0.708513,
+      "final_acceptance_wilson95": [
+        0.7076215000610984,
+        0.7094028979568494
+      ],
+      "escape_acceptance_given_IC_supply": 0.708513,
+      "conditional_escape_wilson95": [
+        0.7076215000610984,
+        0.7094028979568494
+      ],
+      "accepted_logical_error_rate": 5.645626826889556e-06,
+      "accepted_logical_error_wilson95": [
+        2.1954761400247137e-06,
+        1.4517547641192428e-05
+      ],
+      "by_site": [
+        {
+          "site": 0,
+          "IC_passed": 841577,
+          "chosen": 110999,
+          "accepted": 78472,
+          "accepted_errors": 0
+        },
+        {
+          "site": 1,
+          "IC_passed": 842017,
+          "chosen": 111590,
+          "accepted": 82895,
+          "accepted_errors": 1
+        },
+        {
+          "site": 2,
+          "IC_passed": 841971,
+          "chosen": 111255,
+          "accepted": 82930,
+          "accepted_errors": 0
+        },
+        {
+          "site": 3,
+          "IC_passed": 842309,
+          "chosen": 111030,
+          "accepted": 80279,
+          "accepted_errors": 0
+        },
+        {
+          "site": 4,
+          "IC_passed": 841995,
+          "chosen": 110401,
+          "accepted": 74407,
+          "accepted_errors": 0
+        },
+        {
+          "site": 5,
+          "IC_passed": 841929,
+          "chosen": 111213,
+          "accepted": 74697,
+          "accepted_errors": 0
+        },
+        {
+          "site": 6,
+          "IC_passed": 841568,
+          "chosen": 111483,
+          "accepted": 78288,
+          "accepted_errors": 2
+        },
+        {
+          "site": 7,
+          "IC_passed": 841801,
+          "chosen": 111032,
+          "accepted": 78595,
+          "accepted_errors": 0
+        },
+        {
+          "site": 8,
+          "IC_passed": 842143,
+          "chosen": 110997,
+          "accepted": 77950,
+          "accepted_errors": 1
+        }
+      ],
+      "d": 5,
+      "D": 23,
+      "p": 0.0001,
+      "gap_threshold": 20,
+      "completed": true,
+      "allocation_qubits": 1097,
+      "layout": [
+        {
+          "site": 0,
+          "name": "d5_first_graft",
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            18.0
+          ],
+          "support_xy": [
+            [
+              22.0,
+              10.0
+            ],
+            [
+              22.0,
+              11.0
+            ],
+            [
+              22.0,
+              12.0
+            ],
+            [
+              22.0,
+              13.0
+            ],
+            [
+              22.0,
+              14.0
+            ],
+            [
+              22.0,
+              15.0
+            ],
+            [
+              22.0,
+              16.0
+            ],
+            [
+              22.0,
+              17.0
+            ],
+            [
+              22.0,
+              18.0
+            ],
+            [
+              23.0,
+              10.0
+            ],
+            [
+              23.0,
+              11.0
+            ],
+            [
+              23.0,
+              12.0
+            ],
+            [
+              23.0,
+              13.0
+            ],
+            [
+              23.0,
+              14.0
+            ],
+            [
+              23.0,
+              15.0
+            ],
+            [
+              23.0,
+              16.0
+            ],
+            [
+              23.0,
+              17.0
+            ],
+            [
+              23.0,
+              18.0
+            ],
+            [
+              24.0,
+              11.0
+            ],
+            [
+              24.0,
+              12.0
+            ],
+            [
+              24.0,
+              13.0
+            ],
+            [
+              24.0,
+              14.0
+            ],
+            [
+              24.0,
+              15.0
+            ],
+            [
+              24.0,
+              16.0
+            ],
+            [
+              24.0,
+              17.0
+            ],
+            [
+              25.0,
+              11.0
+            ],
+            [
+              25.0,
+              12.0
+            ],
+            [
+              25.0,
+              13.0
+            ],
+            [
+              25.0,
+              14.0
+            ],
+            [
+              25.0,
+              15.0
+            ],
+            [
+              25.0,
+              16.0
+            ],
+            [
+              25.0,
+              17.0
+            ],
+            [
+              26.0,
+              12.0
+            ],
+            [
+              26.0,
+              13.0
+            ],
+            [
+              26.0,
+              14.0
+            ],
+            [
+              26.0,
+              15.0
+            ],
+            [
+              26.0,
+              16.0
+            ],
+            [
+              27.0,
+              13.0
+            ],
+            [
+              27.0,
+              14.0
+            ],
+            [
+              27.0,
+              15.0
+            ],
+            [
+              28.0,
+              13.0
+            ],
+            [
+              28.0,
+              14.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            2.0,
+            7.5,
+            16.0,
+            21.0
+          ],
+          "figure_label": "I1"
+        },
+        {
+          "site": 1,
+          "name": "d5_extended_0",
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            42.0,
+            2.0
+          ],
+          "support_xy": [
+            [
+              34.0,
+              1.0
+            ],
+            [
+              34.0,
+              2.0
+            ],
+            [
+              35.0,
+              -1.0
+            ],
+            [
+              35.0,
+              0.0
+            ],
+            [
+              35.0,
+              1.0
+            ],
+            [
+              35.0,
+              2.0
+            ],
+            [
+              36.0,
+              -2.0
+            ],
+            [
+              36.0,
+              -1.0
+            ],
+            [
+              36.0,
+              0.0
+            ],
+            [
+              36.0,
+              1.0
+            ],
+            [
+              36.0,
+              2.0
+            ],
+            [
+              37.0,
+              -4.0
+            ],
+            [
+              37.0,
+              -3.0
+            ],
+            [
+              37.0,
+              -2.0
+            ],
+            [
+              37.0,
+              -1.0
+            ],
+            [
+              37.0,
+              0.0
+            ],
+            [
+              37.0,
+              1.0
+            ],
+            [
+              37.0,
+              2.0
+            ],
+            [
+              38.0,
+              -4.0
+            ],
+            [
+              38.0,
+              -3.0
+            ],
+            [
+              38.0,
+              -2.0
+            ],
+            [
+              38.0,
+              -1.0
+            ],
+            [
+              38.0,
+              0.0
+            ],
+            [
+              38.0,
+              1.0
+            ],
+            [
+              38.0,
+              2.0
+            ],
+            [
+              39.0,
+              -3.0
+            ],
+            [
+              39.0,
+              -2.0
+            ],
+            [
+              39.0,
+              -1.0
+            ],
+            [
+              39.0,
+              0.0
+            ],
+            [
+              39.0,
+              1.0
+            ],
+            [
+              39.0,
+              2.0
+            ],
+            [
+              40.0,
+              -2.0
+            ],
+            [
+              40.0,
+              -1.0
+            ],
+            [
+              40.0,
+              0.0
+            ],
+            [
+              40.0,
+              1.0
+            ],
+            [
+              40.0,
+              2.0
+            ],
+            [
+              41.0,
+              -1.0
+            ],
+            [
+              41.0,
+              0.0
+            ],
+            [
+              41.0,
+              1.0
+            ],
+            [
+              41.0,
+              2.0
+            ],
+            [
+              42.0,
+              1.0
+            ],
+            [
+              42.0,
+              2.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=L"
+          ],
+          "support_bounds_uv": [
+            16.0,
+            21.0,
+            16.5,
+            22.0
+          ],
+          "figure_label": "E2"
+        },
+        {
+          "site": 2,
+          "name": "d5_extended_2",
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            4.0,
+            -4.0
+          ],
+          "support_xy": [
+            [
+              4.0,
+              -4.0
+            ],
+            [
+              4.0,
+              -3.0
+            ],
+            [
+              5.0,
+              -4.0
+            ],
+            [
+              5.0,
+              -3.0
+            ],
+            [
+              5.0,
+              -2.0
+            ],
+            [
+              5.0,
+              -1.0
+            ],
+            [
+              6.0,
+              -4.0
+            ],
+            [
+              6.0,
+              -3.0
+            ],
+            [
+              6.0,
+              -2.0
+            ],
+            [
+              6.0,
+              -1.0
+            ],
+            [
+              6.0,
+              0.0
+            ],
+            [
+              7.0,
+              -4.0
+            ],
+            [
+              7.0,
+              -3.0
+            ],
+            [
+              7.0,
+              -2.0
+            ],
+            [
+              7.0,
+              -1.0
+            ],
+            [
+              7.0,
+              0.0
+            ],
+            [
+              7.0,
+              1.0
+            ],
+            [
+              8.0,
+              -4.0
+            ],
+            [
+              8.0,
+              -3.0
+            ],
+            [
+              8.0,
+              -2.0
+            ],
+            [
+              8.0,
+              -1.0
+            ],
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              1.0
+            ],
+            [
+              8.0,
+              2.0
+            ],
+            [
+              9.0,
+              -4.0
+            ],
+            [
+              9.0,
+              -3.0
+            ],
+            [
+              9.0,
+              -2.0
+            ],
+            [
+              9.0,
+              -1.0
+            ],
+            [
+              9.0,
+              0.0
+            ],
+            [
+              9.0,
+              1.0
+            ],
+            [
+              9.0,
+              2.0
+            ],
+            [
+              10.0,
+              -4.0
+            ],
+            [
+              10.0,
+              -3.0
+            ],
+            [
+              10.0,
+              -2.0
+            ],
+            [
+              10.0,
+              -1.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              11.0,
+              -4.0
+            ],
+            [
+              11.0,
+              -3.0
+            ],
+            [
+              11.0,
+              -2.0
+            ],
+            [
+              11.0,
+              -1.0
+            ],
+            [
+              12.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -3.0
+            ]
+          ],
+          "location_class": "edge",
+          "nominal_boundary_segments_touched": [
+            "v=0"
+          ],
+          "support_bounds_uv": [
+            3.0,
+            8.0,
+            0.0,
+            5.5
+          ],
+          "figure_label": "E3"
+        },
+        {
+          "site": 3,
+          "name": "d5_extended_3",
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            26.0,
+            -14.0
+          ],
+          "support_xy": [
+            [
+              20.0,
+              -10.0
+            ],
+            [
+              20.0,
+              -9.0
+            ],
+            [
+              21.0,
+              -11.0
+            ],
+            [
+              21.0,
+              -10.0
+            ],
+            [
+              21.0,
+              -9.0
+            ],
+            [
+              22.0,
+              -12.0
+            ],
+            [
+              22.0,
+              -11.0
+            ],
+            [
+              22.0,
+              -10.0
+            ],
+            [
+              22.0,
+              -9.0
+            ],
+            [
+              22.0,
+              -8.0
+            ],
+            [
+              23.0,
+              -13.0
+            ],
+            [
+              23.0,
+              -12.0
+            ],
+            [
+              23.0,
+              -11.0
+            ],
+            [
+              23.0,
+              -10.0
+            ],
+            [
+              23.0,
+              -9.0
+            ],
+            [
+              23.0,
+              -8.0
+            ],
+            [
+              23.0,
+              -7.0
+            ],
+            [
+              24.0,
+              -13.0
+            ],
+            [
+              24.0,
+              -12.0
+            ],
+            [
+              24.0,
+              -11.0
+            ],
+            [
+              24.0,
+              -10.0
+            ],
+            [
+              24.0,
+              -9.0
+            ],
+            [
+              24.0,
+              -8.0
+            ],
+            [
+              24.0,
+              -7.0
+            ],
+            [
+              25.0,
+              -14.0
+            ],
+            [
+              25.0,
+              -13.0
+            ],
+            [
+              25.0,
+              -12.0
+            ],
+            [
+              25.0,
+              -11.0
+            ],
+            [
+              25.0,
+              -10.0
+            ],
+            [
+              25.0,
+              -9.0
+            ],
+            [
+              25.0,
+              -8.0
+            ],
+            [
+              25.0,
+              -7.0
+            ],
+            [
+              25.0,
+              -6.0
+            ],
+            [
+              26.0,
+              -14.0
+            ],
+            [
+              26.0,
+              -13.0
+            ],
+            [
+              26.0,
+              -12.0
+            ],
+            [
+              26.0,
+              -11.0
+            ],
+            [
+              26.0,
+              -10.0
+            ],
+            [
+              26.0,
+              -9.0
+            ],
+            [
+              26.0,
+              -8.0
+            ],
+            [
+              26.0,
+              -7.0
+            ],
+            [
+              26.0,
+              -6.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            14.5,
+            20.0,
+            5.0,
+            10.0
+          ],
+          "figure_label": "I4"
+        },
+        {
+          "site": 4,
+          "name": "d5_large_0",
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            -12.0
+          ],
+          "support_xy": [
+            [
+              10.0,
+              -8.0
+            ],
+            [
+              10.0,
+              -7.0
+            ],
+            [
+              11.0,
+              -9.0
+            ],
+            [
+              11.0,
+              -8.0
+            ],
+            [
+              11.0,
+              -7.0
+            ],
+            [
+              12.0,
+              -10.0
+            ],
+            [
+              12.0,
+              -9.0
+            ],
+            [
+              12.0,
+              -8.0
+            ],
+            [
+              12.0,
+              -7.0
+            ],
+            [
+              12.0,
+              -6.0
+            ],
+            [
+              13.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -10.0
+            ],
+            [
+              13.0,
+              -9.0
+            ],
+            [
+              13.0,
+              -8.0
+            ],
+            [
+              13.0,
+              -7.0
+            ],
+            [
+              13.0,
+              -6.0
+            ],
+            [
+              13.0,
+              -5.0
+            ],
+            [
+              14.0,
+              -11.0
+            ],
+            [
+              14.0,
+              -10.0
+            ],
+            [
+              14.0,
+              -9.0
+            ],
+            [
+              14.0,
+              -8.0
+            ],
+            [
+              14.0,
+              -7.0
+            ],
+            [
+              14.0,
+              -6.0
+            ],
+            [
+              14.0,
+              -5.0
+            ],
+            [
+              15.0,
+              -12.0
+            ],
+            [
+              15.0,
+              -11.0
+            ],
+            [
+              15.0,
+              -10.0
+            ],
+            [
+              15.0,
+              -9.0
+            ],
+            [
+              15.0,
+              -8.0
+            ],
+            [
+              15.0,
+              -7.0
+            ],
+            [
+              15.0,
+              -6.0
+            ],
+            [
+              15.0,
+              -5.0
+            ],
+            [
+              15.0,
+              -4.0
+            ],
+            [
+              16.0,
+              -12.0
+            ],
+            [
+              16.0,
+              -11.0
+            ],
+            [
+              16.0,
+              -10.0
+            ],
+            [
+              16.0,
+              -9.0
+            ],
+            [
+              16.0,
+              -8.0
+            ],
+            [
+              16.0,
+              -7.0
+            ],
+            [
+              16.0,
+              -6.0
+            ],
+            [
+              16.0,
+              -5.0
+            ],
+            [
+              16.0,
+              -4.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            8.5,
+            14.0,
+            1.0,
+            6.0
+          ],
+          "figure_label": "I5"
+        },
+        {
+          "site": 5,
+          "name": "d5_large_0",
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            28.0,
+            12.0
+          ],
+          "support_xy": [
+            [
+              28.0,
+              4.0
+            ],
+            [
+              28.0,
+              5.0
+            ],
+            [
+              28.0,
+              6.0
+            ],
+            [
+              28.0,
+              7.0
+            ],
+            [
+              28.0,
+              8.0
+            ],
+            [
+              28.0,
+              9.0
+            ],
+            [
+              28.0,
+              10.0
+            ],
+            [
+              28.0,
+              11.0
+            ],
+            [
+              28.0,
+              12.0
+            ],
+            [
+              29.0,
+              4.0
+            ],
+            [
+              29.0,
+              5.0
+            ],
+            [
+              29.0,
+              6.0
+            ],
+            [
+              29.0,
+              7.0
+            ],
+            [
+              29.0,
+              8.0
+            ],
+            [
+              29.0,
+              9.0
+            ],
+            [
+              29.0,
+              10.0
+            ],
+            [
+              29.0,
+              11.0
+            ],
+            [
+              29.0,
+              12.0
+            ],
+            [
+              30.0,
+              5.0
+            ],
+            [
+              30.0,
+              6.0
+            ],
+            [
+              30.0,
+              7.0
+            ],
+            [
+              30.0,
+              8.0
+            ],
+            [
+              30.0,
+              9.0
+            ],
+            [
+              30.0,
+              10.0
+            ],
+            [
+              30.0,
+              11.0
+            ],
+            [
+              31.0,
+              5.0
+            ],
+            [
+              31.0,
+              6.0
+            ],
+            [
+              31.0,
+              7.0
+            ],
+            [
+              31.0,
+              8.0
+            ],
+            [
+              31.0,
+              9.0
+            ],
+            [
+              31.0,
+              10.0
+            ],
+            [
+              31.0,
+              11.0
+            ],
+            [
+              32.0,
+              6.0
+            ],
+            [
+              32.0,
+              7.0
+            ],
+            [
+              32.0,
+              8.0
+            ],
+            [
+              32.0,
+              9.0
+            ],
+            [
+              32.0,
+              10.0
+            ],
+            [
+              33.0,
+              7.0
+            ],
+            [
+              33.0,
+              8.0
+            ],
+            [
+              33.0,
+              9.0
+            ],
+            [
+              34.0,
+              7.0
+            ],
+            [
+              34.0,
+              8.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            8.0,
+            13.5,
+            16.0,
+            21.0
+          ],
+          "figure_label": "I6"
+        },
+        {
+          "site": 6,
+          "name": "d5_large_1",
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            32.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              24.0,
+              -1.0
+            ],
+            [
+              24.0,
+              0.0
+            ],
+            [
+              25.0,
+              -3.0
+            ],
+            [
+              25.0,
+              -2.0
+            ],
+            [
+              25.0,
+              -1.0
+            ],
+            [
+              25.0,
+              0.0
+            ],
+            [
+              26.0,
+              -4.0
+            ],
+            [
+              26.0,
+              -3.0
+            ],
+            [
+              26.0,
+              -2.0
+            ],
+            [
+              26.0,
+              -1.0
+            ],
+            [
+              26.0,
+              0.0
+            ],
+            [
+              27.0,
+              -6.0
+            ],
+            [
+              27.0,
+              -5.0
+            ],
+            [
+              27.0,
+              -4.0
+            ],
+            [
+              27.0,
+              -3.0
+            ],
+            [
+              27.0,
+              -2.0
+            ],
+            [
+              27.0,
+              -1.0
+            ],
+            [
+              27.0,
+              0.0
+            ],
+            [
+              28.0,
+              -6.0
+            ],
+            [
+              28.0,
+              -5.0
+            ],
+            [
+              28.0,
+              -4.0
+            ],
+            [
+              28.0,
+              -3.0
+            ],
+            [
+              28.0,
+              -2.0
+            ],
+            [
+              28.0,
+              -1.0
+            ],
+            [
+              28.0,
+              0.0
+            ],
+            [
+              29.0,
+              -5.0
+            ],
+            [
+              29.0,
+              -4.0
+            ],
+            [
+              29.0,
+              -3.0
+            ],
+            [
+              29.0,
+              -2.0
+            ],
+            [
+              29.0,
+              -1.0
+            ],
+            [
+              29.0,
+              0.0
+            ],
+            [
+              30.0,
+              -4.0
+            ],
+            [
+              30.0,
+              -3.0
+            ],
+            [
+              30.0,
+              -2.0
+            ],
+            [
+              30.0,
+              -1.0
+            ],
+            [
+              30.0,
+              0.0
+            ],
+            [
+              31.0,
+              -3.0
+            ],
+            [
+              31.0,
+              -2.0
+            ],
+            [
+              31.0,
+              -1.0
+            ],
+            [
+              31.0,
+              0.0
+            ],
+            [
+              32.0,
+              -1.0
+            ],
+            [
+              32.0,
+              0.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            12.0,
+            17.0,
+            10.5,
+            16.0
+          ],
+          "figure_label": "I7"
+        },
+        {
+          "site": 7,
+          "name": "d5_large_2",
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            16.0,
+            12.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              4.0
+            ],
+            [
+              16.0,
+              5.0
+            ],
+            [
+              16.0,
+              6.0
+            ],
+            [
+              16.0,
+              7.0
+            ],
+            [
+              16.0,
+              8.0
+            ],
+            [
+              16.0,
+              9.0
+            ],
+            [
+              16.0,
+              10.0
+            ],
+            [
+              16.0,
+              11.0
+            ],
+            [
+              16.0,
+              12.0
+            ],
+            [
+              17.0,
+              4.0
+            ],
+            [
+              17.0,
+              5.0
+            ],
+            [
+              17.0,
+              6.0
+            ],
+            [
+              17.0,
+              7.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              17.0,
+              9.0
+            ],
+            [
+              17.0,
+              10.0
+            ],
+            [
+              17.0,
+              11.0
+            ],
+            [
+              17.0,
+              12.0
+            ],
+            [
+              18.0,
+              5.0
+            ],
+            [
+              18.0,
+              6.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              18.0,
+              8.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              18.0,
+              10.0
+            ],
+            [
+              18.0,
+              11.0
+            ],
+            [
+              19.0,
+              5.0
+            ],
+            [
+              19.0,
+              6.0
+            ],
+            [
+              19.0,
+              7.0
+            ],
+            [
+              19.0,
+              8.0
+            ],
+            [
+              19.0,
+              9.0
+            ],
+            [
+              19.0,
+              10.0
+            ],
+            [
+              19.0,
+              11.0
+            ],
+            [
+              20.0,
+              6.0
+            ],
+            [
+              20.0,
+              7.0
+            ],
+            [
+              20.0,
+              8.0
+            ],
+            [
+              20.0,
+              9.0
+            ],
+            [
+              20.0,
+              10.0
+            ],
+            [
+              21.0,
+              7.0
+            ],
+            [
+              21.0,
+              8.0
+            ],
+            [
+              21.0,
+              9.0
+            ],
+            [
+              22.0,
+              7.0
+            ],
+            [
+              22.0,
+              8.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            2.0,
+            7.5,
+            10.0,
+            15.0
+          ],
+          "figure_label": "I8"
+        },
+        {
+          "site": 8,
+          "name": "d5_large_4",
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              -2.0
+            ],
+            [
+              16.0,
+              -1.0
+            ],
+            [
+              17.0,
+              -3.0
+            ],
+            [
+              17.0,
+              -2.0
+            ],
+            [
+              17.0,
+              -1.0
+            ],
+            [
+              18.0,
+              -4.0
+            ],
+            [
+              18.0,
+              -3.0
+            ],
+            [
+              18.0,
+              -2.0
+            ],
+            [
+              18.0,
+              -1.0
+            ],
+            [
+              18.0,
+              0.0
+            ],
+            [
+              19.0,
+              -5.0
+            ],
+            [
+              19.0,
+              -4.0
+            ],
+            [
+              19.0,
+              -3.0
+            ],
+            [
+              19.0,
+              -2.0
+            ],
+            [
+              19.0,
+              -1.0
+            ],
+            [
+              19.0,
+              0.0
+            ],
+            [
+              19.0,
+              1.0
+            ],
+            [
+              20.0,
+              -5.0
+            ],
+            [
+              20.0,
+              -4.0
+            ],
+            [
+              20.0,
+              -3.0
+            ],
+            [
+              20.0,
+              -2.0
+            ],
+            [
+              20.0,
+              -1.0
+            ],
+            [
+              20.0,
+              0.0
+            ],
+            [
+              20.0,
+              1.0
+            ],
+            [
+              21.0,
+              -6.0
+            ],
+            [
+              21.0,
+              -5.0
+            ],
+            [
+              21.0,
+              -4.0
+            ],
+            [
+              21.0,
+              -3.0
+            ],
+            [
+              21.0,
+              -2.0
+            ],
+            [
+              21.0,
+              -1.0
+            ],
+            [
+              21.0,
+              0.0
+            ],
+            [
+              21.0,
+              1.0
+            ],
+            [
+              21.0,
+              2.0
+            ],
+            [
+              22.0,
+              -6.0
+            ],
+            [
+              22.0,
+              -5.0
+            ],
+            [
+              22.0,
+              -4.0
+            ],
+            [
+              22.0,
+              -3.0
+            ],
+            [
+              22.0,
+              -2.0
+            ],
+            [
+              22.0,
+              -1.0
+            ],
+            [
+              22.0,
+              0.0
+            ],
+            [
+              22.0,
+              1.0
+            ],
+            [
+              22.0,
+              2.0
+            ]
+          ],
+          "location_class": "interior",
+          "nominal_boundary_segments_touched": [],
+          "support_bounds_uv": [
+            8.5,
+            14.0,
+            7.0,
+            12.0
+          ],
+          "figure_label": "I9"
+        }
+      ],
+      "capacity_scope": "exact maximum in the frozen audited candidate family; not a global maximum over arbitrary Escape designs",
+      "manifest_sha256": "eb266d1747360fb6a16bcba9c95a058e9da2d7f798e041364499889216405d81",
+      "shards": [
+        {
+          "index": 0,
+          "seed": 20261131230000,
+          "json_sha256": "64919d4d1c4bca987e6303212c7cf6125465ebb45fd29db2c69dc0ce45b82288",
+          "shots_sha256": "b1f5c0ba9100bd64bfd4717e306fbadfd772789c56d1c587ca07b103228dfbca"
+        },
+        {
+          "index": 1,
+          "seed": 20261131230001,
+          "json_sha256": "6d5a4314ff208a629dd1fad5bbbfff481f503a27b7e85be2b65a967c2813c25d",
+          "shots_sha256": "c14cfc8546f4f537ade400e327dfd53b04c93f9af0a36a37e92af85be9f9e5ce"
+        },
+        {
+          "index": 2,
+          "seed": 20261131230002,
+          "json_sha256": "a17dd17725c0237f44030946ea29da971e38e8c5b591aafce90fae98734d5849",
+          "shots_sha256": "cc590ade566b6a6f75941feb7eed7fe448159a4498f74f0a04eeed8b7a141017"
+        },
+        {
+          "index": 3,
+          "seed": 20261131230003,
+          "json_sha256": "39296cc0f2d2030559c009041ada6ac42c65f1e57fe3bd999ff9e1db4e6ad443",
+          "shots_sha256": "20f8b27494f2cb285c8f8bcf54283fab008e112425d93620b30fe9cae25e427d"
+        },
+        {
+          "index": 4,
+          "seed": 20261131230004,
+          "json_sha256": "24e87fd9aabb0bd8f34c73baad03c0f4807aa68e2587f12618b498acee88f1f9",
+          "shots_sha256": "f3250ee281ae5e9d4c5d02839074388484a586a424897eb988424bf6445eaa81"
+        },
+        {
+          "index": 5,
+          "seed": 20261131230005,
+          "json_sha256": "7315309f80d2c08aad0c4d709e9f8381e1f10f263f42f733c348b7fc90ba8f9a",
+          "shots_sha256": "97531d7224415ea51fafae5dd686dabe899cf6b723a45d556a2c744ffbdda1a0"
+        },
+        {
+          "index": 6,
+          "seed": 20261131230006,
+          "json_sha256": "407535c15574805d8698c62789a5ff7e0c24b2e63245b7d81f6da96a7710a431",
+          "shots_sha256": "477e2d2f2c8e7679e3697e739bb9158902fa92057b2fa18665e3e2a69abeabc2"
+        },
+        {
+          "index": 7,
+          "seed": 20261131230007,
+          "json_sha256": "fd5fd4b169367e2d2aaa0856e83100d9d96cd679fbe01c31d42279d0f9943b32",
+          "shots_sha256": "876812fc36e0f05d48d6326c16a1de7187fc220abe83de6964c82d94ba7654be"
+        },
+        {
+          "index": 8,
+          "seed": 20261131230008,
+          "json_sha256": "b20f3debb9785e664bb65757524cc7887896ddba4a0c4d2ccc7a738af63a9d7f",
+          "shots_sha256": "f36422859cbd5f7233a449c69b09222d7ef2476a6c8daec4151d226175bfd830"
+        },
+        {
+          "index": 9,
+          "seed": 20261131230009,
+          "json_sha256": "9beac476cfdac29f1274d78387109d492858db32c52fd2be0fcb5f08aae8d0df",
+          "shots_sha256": "f71073b84345fdf832570c5f6241c69005fbb8fbac107d793c7adfd1f6b028e6"
+        },
+        {
+          "index": 10,
+          "seed": 20261131230010,
+          "json_sha256": "568153eca7271fecde285a6e0f4ba08f93ffae2342b0daeae9bb98ec9fe7f4d9",
+          "shots_sha256": "d037de2a2154d4496f27a8f038544b7c9d3f120f39acb6dc3ce5c7e8b9915319"
+        },
+        {
+          "index": 11,
+          "seed": 20261131230011,
+          "json_sha256": "3545582024fa44026b9a8ad61376c2d80b33c2952908c5acb1bfe62746334250",
+          "shots_sha256": "370f702e717ca034a54a9fd67232d4ba7ec6703fb6eefbc8f9782492dca14d4a"
+        },
+        {
+          "index": 12,
+          "seed": 20261131230012,
+          "json_sha256": "b4e605fd4998287ac0366f3bc274ba88dfb22660f8975943f4cacf811013a9ce",
+          "shots_sha256": "2bd577498fec82721580924a2103a117a3249b573098e76a958adc442487e50d"
+        },
+        {
+          "index": 13,
+          "seed": 20261131230013,
+          "json_sha256": "6935b9dd876312a939cab345b0fbbcdf2d00833c8d5f0dac0b604b7f9809e58e",
+          "shots_sha256": "88daf377d9b10dafaaa3a6d07a7f35d9f97d8772ed8f4e1402ca824c40ac9794"
+        },
+        {
+          "index": 14,
+          "seed": 20261131230014,
+          "json_sha256": "3b446ed385a072f5d76e0bcf22d4cb07d8f310b7210e5daaf53c08dfe3038456",
+          "shots_sha256": "90b4f8da54a4e0e2e95050b4eccbd1b439df5388733b37698cf54080bab9b9d8"
+        },
+        {
+          "index": 15,
+          "seed": 20261131230015,
+          "json_sha256": "01f489712e3d8e5b63df828486fa4c1c2bbf46f358e11ea19c44903b00bb8793",
+          "shots_sha256": "d023e7a91462f04631bb1685344d847e70e5dc496817b746e2fb88c8288214ab"
+        },
+        {
+          "index": 16,
+          "seed": 20261131230016,
+          "json_sha256": "d4037407e61b73b0ccc5b4e58836120537c2ef41fb6061a79d2f692e395bb6c1",
+          "shots_sha256": "82639534c2d0598b494664370a5840cb843f970698e2ef25dcb93b7aa476fe25"
+        },
+        {
+          "index": 17,
+          "seed": 20261131230017,
+          "json_sha256": "d923d888c103e17152481ef03856ce3052005db49c69afe981cb11a785a9c910",
+          "shots_sha256": "16d9f732604acb3a47787abe7c641dd7e23d7dcc800ff7d0c50fbd86462dc013"
+        },
+        {
+          "index": 18,
+          "seed": 20261131230018,
+          "json_sha256": "f529367f8bc0f54da2569b70c3fcc3819e496073d49d532d7cb77757e5269352",
+          "shots_sha256": "7d41f3c6af150723b0e7d67f4293ea3fd83aabe1673ef6ee8749089821bc7918"
+        },
+        {
+          "index": 19,
+          "seed": 20261131230019,
+          "json_sha256": "c6d3903594d4a069c1b302a5928056a91745073d702dd5665ea50c11cd590d7e",
+          "shots_sha256": "0da57eb4eb86bae49b9f0e838872d1f14d8b1cecf926b7673d3092268b6dc063"
+        }
+      ],
+      "workers": 4,
+      "seconds": 418.8274664003402,
+      "location_counts": {
+        "corner": 0,
+        "edge": 2,
+        "interior": 7
+      }
+    }
+  ],
+  "input_sha256": {
+    "code/docs/ic_million_operational_20261126/d3_D15/result.json": "28014b5daa357835280f5cffb0223631f4412ce8fa44cd44a5356c35c540512c",
+    "code/docs/ic_million_operational_20261126/d3_D15/manifest.json": "b67d70a6e25581a475a70c8260d3dde50ac800a312046de000086baf930b1b6f",
+    "code/docs/ic_million_operational_20261126/d3_D19/result.json": "c5c51550109f16f02e9bbc607efc491f8857e11ed3634a20df5208b2d7c46731",
+    "code/docs/ic_million_operational_20261126/d3_D19/manifest.json": "9630253188ba0a09c562974d9f6e1266b27e2cf86817cad5787dddf1e1881c55",
+    "code/docs/ic_million_operational_20261126/d3_D23/result.json": "64678c5b9bc93d6f7b5e22a86c3dbba477ce4b586e83d8d8da6bb023bad9df7c",
+    "code/docs/ic_million_operational_20261126/d3_D23/manifest.json": "2ed6115000510f93704c9e9056bf147e34b9af36ee535c07bfa22f4db06da935",
+    "code/docs/ic_million_operational_20261126/d5_D15/result.json": "bd980bfba1af50699b21dfc0b65ec62afb491e5be155a3a7a14dc48a50c74bb7",
+    "code/docs/ic_million_operational_20261126/d5_D15/manifest.json": "9cb1920a555ae349985abef30e093f15897b682be1ec21f27bce2fb34bc98dd6",
+    "code/docs/ic_million_operational_20261126/d5_D19/result.json": "861d0eb13a59f7eba743e89b1d9a120b2266e3c3cdeeff56238f3b71c6a3c353",
+    "code/docs/ic_million_operational_20261126/d5_D19/manifest.json": "147a576009900b92d10f36b61170618a05b7c13595b42e3d96be04c5a515cd50",
+    "code/docs/ic_million_operational_20261126/d5_D23/result.json": "a7295acdfdd1251a19af1fec9fd0e9fe46aad3e736fab415242157a185c814a4",
+    "code/docs/ic_million_operational_20261126/d5_D23/manifest.json": "eb266d1747360fb6a16bcba9c95a058e9da2d7f798e041364499889216405d81"
+  }
+}

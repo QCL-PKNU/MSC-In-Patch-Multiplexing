@@ -1,0 +1,638 @@
+{
+ "key": {
+  "attempts": 4,
+  "c": 2,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "d": 3,
+  "stage": "retry stream on the evaluation chain (not adopted)"
+ },
+ "kind": "connection",
+ "payload": {
+  "boundaries": {
+   "B_conv": 648,
+   "B_if": 648,
+   "B_open": 210,
+   "B_out": 660,
+   "B_prep": 338
+  },
+  "composition": {
+   "B_prep_connection": {
+    "compiler_frame_b": 1,
+    "equivalent": {
+     "delta_size": 237,
+     "equivalent": true,
+     "reason": null
+    },
+    "s_prep": 1
+   },
+   "R_if_direct": {
+    "b": 1,
+    "n_r": 145,
+    "status": "ok"
+   },
+   "R_if_pred_equiv_direct": {
+    "delta_size": 0,
+    "equivalent": true,
+    "reason": null
+   },
+   "R_open": {
+    "b": 1,
+    "n_r": 0,
+    "status": "ok"
+   },
+   "kappa": 1
+  },
+  "declared_table": {},
+  "interface": {
+   "built": false,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "seam_status": "no_seam"
+  },
+  "leakage": {
+   "determined_alone": [],
+   "tableau_seeds": [
+    0,
+    1
+   ]
+  },
+  "name": "d3_c2_k4",
+  "notes": [],
+  "ok": false,
+  "output_tiles": {
+   "k_out": 1,
+   "n": 224,
+   "not_deterministic": []
+  },
+  "padding_ledger": {
+   "n_padding_sites": 24,
+   "n_used": 18,
+   "rows": {
+    "1,-1": {
+     "first_layer": 211,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 176
+    },
+    "12,-14": {
+     "first_layer": 359,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 134
+    },
+    "12,12": {
+     "first_layer": 211,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 142
+    },
+    "13,-15": {
+     "first_layer": 359,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 102
+    },
+    "13,11": {
+     "first_layer": 211,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 201
+    },
+    "13,12": {
+     "first_layer": 212,
+     "first_op": "RX",
+     "n_measurements": 48,
+     "n_ops": 279
+    },
+    "13,13": {
+     "first_layer": 211,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 145
+    },
+    "15,-11": {
+     "first_layer": 211,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 189
+    },
+    "15,-12": {
+     "first_layer": 212,
+     "first_op": "RX",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "15,-13": {
+     "first_layer": 211,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 143
+    },
+    "16,-12": {
+     "first_layer": 211,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 141
+    },
+    "2,-1": {
+     "first_layer": 212,
+     "first_op": "R",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "2,-2": {
+     "first_layer": 211,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 176
+    },
+    "25,-1": {
+     "first_layer": 211,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 189
+    },
+    "26,-1": {
+     "first_layer": 212,
+     "first_op": "R",
+     "n_measurements": 47,
+     "n_ops": 282
+    },
+    "26,-2": {
+     "first_layer": 211,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 141
+    },
+    "27,-1": {
+     "first_layer": 211,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 143
+    },
+    "3,-1": {
+     "first_layer": 211,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 189
+    }
+   },
+   "rule": "padding is reserved space; an outer use must start with an initialisation after B_open",
+   "violations": []
+  },
+  "prefix_projection": {
+   "problems": [],
+   "rows": {
+    "0": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "1": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "2": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "3": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "4": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    }
+   }
+  },
+  "problems": [
+   "IF-3 interface not built for this chain ({'built': False, 'seam_status': 'no_seam', 'normalisation_status': 'constructed_rot', 'rid': 'Sb|BR:sync,CW,first|r2|keep'}); section 1 evaluated at B_conv only"
+  ],
+  "retry_stream": {
+   "attempt_layers": 42,
+   "declared_unmapped": [],
+   "detector_count_expected": 42374,
+   "detector_count_ok": true,
+   "determinism": {
+    "deterministic": true,
+    "n_detectors": 42374
+   },
+   "k": 4,
+   "layers": 660,
+   "merge_wait": 0,
+   "mixed_before_B_if": 0,
+   "n_annotations_new": 42374,
+   "n_annotations_old": 36102,
+   "n_steady_patterns_per_round": 224,
+   "nt_continuity_problems": [],
+   "nt_pattern_steady": true,
+   "nt_period_breaks": [],
+   "nt_periodic_before_B_if": true,
+   "ok": true,
+   "phase_at_B_prep": 2,
+   "premises": {
+    "P1_inserted_ops_local_to_N_T": true,
+    "P2_failed_records_not_referenced": true,
+    "P3_nt_periodic": true,
+    "P4_same_round_operations": true,
+    "P5_no_coupling_before_B_if": true
+   },
+   "record_map": {
+    "delta_nt_rounds": 28,
+    "n_failed_block_records": 224,
+    "nt_rounds_new": 108,
+    "nt_rounds_old": 80
+   },
+   "success_annotations_referencing_failed_records": 0,
+   "unmapped_annotations": 0,
+   "wait_layers_failed_attempts": 168
+  },
+  "section1": {
+   "X": {
+    "b": 0,
+    "c_L": [
+     "h_AX"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 74,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     14864,
+     39833,
+     41659,
+     41660,
+     41661,
+     41662,
+     41663,
+     41664,
+     41665,
+     41666,
+     41667,
+     41668,
+     41669,
+     41670,
+     41671,
+     41672,
+     41673,
+     41674,
+     42459,
+     42460,
+     42461,
+     42462,
+     42463,
+     42464,
+     42465,
+     42467,
+     42468,
+     42469,
+     42470,
+     42471,
+     42472,
+     42473,
+     42475,
+     42476,
+     42477,
+     42478,
+     42479,
+     42480,
+     42483,
+     42484,
+     42485,
+     42486,
+     42487,
+     42488,
+     42491,
+     42492,
+     42493,
+     42494,
+     42495,
+     42499,
+     42500,
+     42501,
+     42502,
+     42503,
+     42507,
+     42508,
+     42509,
+     42510,
+     42515,
+     42516,
+     42517,
+     42518,
+     42523,
+     42524,
+     42525,
+     42531,
+     42532,
+     42533,
+     42539,
+     42540,
+     42547,
+     42548,
+     42555,
+     42563
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y": {
+    "b": 1,
+    "c_L": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 145,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     14864,
+     14867,
+     19056,
+     20692,
+     22328,
+     23962,
+     25596,
+     27230,
+     39833,
+     40985,
+     41659,
+     41660,
+     41661,
+     41662,
+     41663,
+     41664,
+     41665,
+     41666,
+     41667,
+     41668,
+     41669,
+     41670,
+     41671,
+     41672,
+     41673,
+     41674,
+     42360,
+     42367,
+     42373,
+     42374,
+     42380,
+     42381,
+     42386,
+     42387,
+     42388,
+     42393,
+     42394,
+     42395,
+     42399,
+     42400,
+     42401,
+     42402,
+     42406,
+     42407,
+     42408,
+     42409,
+     42412,
+     42413,
+     42414,
+     42415,
+     42416,
+     42419,
+     42420,
+     42421,
+     42422,
+     42423,
+     42425,
+     42426,
+     42427,
+     42428,
+     42429,
+     42430,
+     42432,
+     42433,
+     42434,
+     42435,
+     42436,
+     42437,
+     42438,
+     42439,
+     42440,
+     42441,
+     42442,
+     42443,
+     42444,
+     42445,
+     42446,
+     42447,
+     42448,
+     42449,
+     42450,
+     42451,
+     42452,
+     42453,
+     42454,
+     42455,
+     42456,
+     42457,
+     42458,
+     42459,
+     42460,
+     42461,
+     42462,
+     42463,
+     42464,
+     42465,
+     42467,
+     42468,
+     42469,
+     42470,
+     42471,
+     42472,
+     42473,
+     42475,
+     42476,
+     42477,
+     42478,
+     42479,
+     42480,
+     42483,
+     42484,
+     42485,
+     42486,
+     42487,
+     42488,
+     42491,
+     42492,
+     42493,
+     42494,
+     42495,
+     42499,
+     42500,
+     42501,
+     42502,
+     42503,
+     42507,
+     42508,
+     42509,
+     42510,
+     42515,
+     42516,
+     42517,
+     42518,
+     42523,
+     42524,
+     42525,
+     42531,
+     42532,
+     42533,
+     42539,
+     42540,
+     42547,
+     42548,
+     42555,
+     42563
+    ],
+    "reason": null,
+    "status": "opposite_sign"
+   },
+   "Z": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 71,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     14867,
+     19056,
+     20692,
+     22328,
+     23962,
+     25596,
+     27230,
+     40985,
+     42360,
+     42367,
+     42373,
+     42374,
+     42380,
+     42381,
+     42386,
+     42387,
+     42388,
+     42393,
+     42394,
+     42395,
+     42399,
+     42400,
+     42401,
+     42402,
+     42406,
+     42407,
+     42408,
+     42409,
+     42412,
+     42413,
+     42414,
+     42415,
+     42416,
+     42419,
+     42420,
+     42421,
+     42422,
+     42423,
+     42425,
+     42426,
+     42427,
+     42428,
+     42429,
+     42430,
+     42432,
+     42433,
+     42434,
+     42435,
+     42436,
+     42437,
+     42438,
+     42439,
+     42440,
+     42441,
+     42442,
+     42443,
+     42444,
+     42445,
+     42446,
+     42447,
+     42448,
+     42449,
+     42450,
+     42451,
+     42452,
+     42453,
+     42454,
+     42455,
+     42456,
+     42457,
+     42458
+    ],
+    "reason": null,
+    "status": "holds"
+   }
+  },
+  "section1_meta": {
+   "h_coefficient_ambiguity_rank": 0,
+   "n_records": 43023,
+   "reduced": true,
+   "reduction_unavailable": null,
+   "spurious_solver_rows_touching_h": 0
+  },
+  "section2": {
+   "not_applicable": "IF-3 not built"
+  },
+  "stream_layers_sha256": "a549fd164358e2ead87ab9b752ddc033f5fda59b7dc6147fc48000da33211c52",
+  "time_maps": {
+   "B_conv": {
+    "layers": 648,
+    "ok": true,
+    "phase": 0
+   },
+   "B_if": {
+    "layers": 648,
+    "ok": true,
+    "phase": 0
+   },
+   "B_prep": {
+    "layers": 338,
+    "ok": true,
+    "phase": 2
+   }
+  },
+  "y_from_xz": {
+   "delta_size": 0,
+   "equivalent": true,
+   "reason": null
+  }
+ },
+ "payload_sha256": "aac3cacb63b7f925d39ba6a9f5b68749199bba24150cd3360aa85639f3c312bc",
+ "source_fingerprint": "c07219abc9922af1805e9138a5aa038d7ee84874117a0507838f3503d342bf40"
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/_snapshot_bootstrap.py", line 231, in <module>
+    sys.exit(main(sys.argv))
+             ^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/_snapshot_bootstrap.py", line 225, in main
+    res = fn(**args) if isinstance(args, dict) else fn(*args)
+          ^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/.outer_snapshots/f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8/src/cultiv/_outer/_phi.py", line 472, in phi_entry
+    raise RuntimeError(f'd{d} c{c}: connection records k = {missing} not current; run test_connection first')
+RuntimeError: d3 c3: connection records k = [0, 1, 2, 3, 4, 5, 6] not current; run test_connection first

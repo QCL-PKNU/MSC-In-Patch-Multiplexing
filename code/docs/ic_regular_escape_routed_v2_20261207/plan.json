@@ -1,0 +1,104 @@
+{
+  "jobs": [
+    {
+      "d": 3,
+      "D": 15,
+      "job": -1,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "reflected_allocation": false,
+      "location_class": "corner"
+    },
+    {
+      "d": 3,
+      "D": 15,
+      "job": 425,
+      "origin_xy": [
+        7.0,
+        -1.0
+      ],
+      "reflected_allocation": true,
+      "location_class": "interior"
+    },
+    {
+      "d": 3,
+      "D": 15,
+      "job": 75,
+      "origin_xy": [
+        7.0,
+        5.0
+      ],
+      "reflected_allocation": false,
+      "location_class": "edge"
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "job": 364,
+      "origin_xy": [
+        19.0,
+        -13.0
+      ],
+      "reflected_allocation": false,
+      "location_class": "edge"
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "job": -1,
+      "origin_xy": [
+        0,
+        0
+      ],
+      "reflected_allocation": false,
+      "location_class": "corner"
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "job": 280,
+      "origin_xy": [
+        5.0,
+        -8.0
+      ],
+      "reflected_allocation": true,
+      "location_class": "edge"
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "job": 119,
+      "origin_xy": [
+        10.0,
+        -1.0
+      ],
+      "reflected_allocation": false,
+      "location_class": "interior"
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "job": 62,
+      "origin_xy": [
+        7.0,
+        5.0
+      ],
+      "reflected_allocation": false,
+      "location_class": "edge"
+    }
+  ],
+  "source_sha256": {
+    "tests/test_ic_regular_escape_routed_v2_20261207.py": "198c7097b86e1f4a820eb52af53b49e6fe8648d4e77bc71adbb74a63ba470be7",
+    "code/src/cultiv/_construction/_adaptive_regular_graft.py": "309e75f0e3de346300b4427aff75b85f1bceac891ca0936d053c5b4c1778b90f",
+    "code/src/cultiv/_construction/_routed_regular_graft_v2.py": "5d67d73ae215b32bfeb22bd222f315bf7b14828daad9c9462dc8873430d75d00",
+    "code/src/cultiv/_construction/_regular_graft_geometry.py": "7124ad39da6b675445c2b7f04648c9c0144ecc07331b68bc76f10d068a35ad36",
+    "code/src/cultiv/_construction/_regular_graft_search.py": "2e2d90d699c81c72dcf80ba59c2850111b8e7293f0d2993381303f9660abe841",
+    "code/src/cultiv/_construction/_regular_layout_graft.py": "a2e0343d6438d670bac5a84547e046e78e603af6e59f82c11d0ad294af132c55"
+  },
+  "unchanged_layout": true,
+  "unchanged_hardware": true,
+  "IC_state_never_reset": true,
+  "status": "research prototype; no circuit accepted without complete audit"
+}

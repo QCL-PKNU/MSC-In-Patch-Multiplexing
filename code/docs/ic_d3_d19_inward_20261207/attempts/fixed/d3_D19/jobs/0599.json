@@ -1,0 +1,117 @@
+{
+  "job": 599,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    4.0,
+    2.0
+  ],
+  "reflected_allocation": true,
+  "local_missing_xy": [],
+  "location_class": "edge",
+  "passed": false,
+  "status": "outside_unchanged_hardware",
+  "protocol": "in-place Gidney graft, then boundary deformation",
+  "geometry": {
+    "dcolor": 3,
+    "dsurface": 19,
+    "origin": [
+      4.0,
+      2.0
+    ],
+    "intermediate_size": 16,
+    "core_width": 13,
+    "common_target_moved": false,
+    "original_graft_and_ablation_unchanged": true,
+    "boundary_growth_stages": [
+      {
+        "bounds": [
+          0,
+          16,
+          6,
+          18
+        ],
+        "preparation": "Z",
+        "rounds": 3
+      },
+      {
+        "bounds": [
+          0,
+          18,
+          6,
+          18
+        ],
+        "preparation": "Z",
+        "rounds": 3
+      },
+      {
+        "bounds": [
+          0,
+          18,
+          0,
+          18
+        ],
+        "preparation": "X",
+        "rounds": 3
+      }
+    ],
+    "r_growing": 3,
+    "r_local": 2,
+    "r_deform": 3,
+    "quarter_turns": 0,
+    "simulation_basis": "Clifford Y proxy",
+    "experimental": true
+  },
+  "missing_xy": [
+    [
+      1.0,
+      2.0
+    ],
+    [
+      3.0,
+      4.0
+    ],
+    [
+      5.0,
+      6.0
+    ],
+    [
+      12.0,
+      -13.0
+    ],
+    [
+      14.0,
+      -15.0
+    ],
+    [
+      16.0,
+      -17.0
+    ],
+    [
+      20.0,
+      17.0
+    ],
+    [
+      22.0,
+      15.0
+    ],
+    [
+      24.0,
+      13.0
+    ],
+    [
+      31.0,
+      -6.0
+    ],
+    [
+      33.0,
+      -4.0
+    ],
+    [
+      35.0,
+      -2.0
+    ]
+  ],
+  "completed": true,
+  "seconds": 15.436838895955589
+}

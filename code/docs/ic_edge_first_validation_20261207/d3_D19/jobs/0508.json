@@ -1,0 +1,28 @@
+{
+  "job": 508,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    25.0,
+    -7.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "edge",
+  "passed": false,
+  "completed": true,
+  "source": {
+    "source_manifest": "code/docs/ic_edge_first_validation_20261207/source_snapshots/d578f431241c89cd535d7a413747f17f97d34ddb7038996a1514df7ac0edf0db/hashes.json",
+    "source_manifest_sha256": "0b6e9fbf0650448971ef1f58a7a3e2d30048757f03eadf20e6cd9bc813624445",
+    "test_source_snapshot": "code/docs/ic_edge_first_validation_20261207/source_snapshots/d578f431241c89cd535d7a413747f17f97d34ddb7038996a1514df7ac0edf0db/test_ic_edge_first_validation_20261207.py",
+    "test_source_sha256": "d684f5f0224ee44f1c51d3ea6d10520e986712ae8ed78d9e9b0c76b2f066e78c"
+  },
+  "old_status": "construction_or_audit_failed",
+  "old_evidence": "code/docs/ic_corner_inclusive_20261126/d3_D19/jobs/0508.json",
+  "old_evidence_sha256": "ea6b76df15da84a3bcd2470bf3235219f535b8d90e5a54bc900a5b4e09779bbf",
+  "attempts": [],
+  "status": "construction_or_channel_audit_failed",
+  "error": "ValueError(\"Tile stabilizer tile=gen.Tile(\\n        data_qubits=((25-7j), (26-6j), (27-6j), (28-7j), (28-8j), (26-8j)),\\n        measure_qubit=(27-7j),\\n        bases='Z',\\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\\n    ) anticommutes with obs=gen.PauliMap({(18-18j): 'X', (19-17j): 'X', (20-16j): 'X', (21-15j): 'X', (22-14j): 'X', (23-13j): 'X', (24-12j): 'X', (25-11j): 'X', (26-10j): 'X', (27-9j): 'X', (28-8j): 'X', (29-7j): 'X', (30-6j): 'X', (31-5j): 'X', (32-4j): 'X', (33-3j): 'X', (34-2j): 'X', (35-1j): 'X', (36+0j): 'X'}).\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_edge_first_validation_20261207.py\", line 145, in candidate_worker\n    e,initial,final,evidence = study.construct(job,seconds=30)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 104, in construct\n    return OLD_CONSTRUCT(job,seconds=seconds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 215, in construct\n    base=make_base(d,D,o,A)\n         ^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 31, in cached_base\n    return BASE_BUILDER(d,D,o,A)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 128, in make_base\n    base=make_anchored_graft_candidate(dcolor=d,dsurface=D,frame=SiteFrame(origin=o),\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_anchored_graft.py\", line 153, in make_anchored_graft_candidate\n    fixed_code.verify()\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/gen/_chunk/_stabilizer_code.py\", line 638, in verify\n    raise ValueError(\nValueError: Tile stabilizer tile=gen.Tile(\n        data_qubits=((25-7j), (26-6j), (27-6j), (28-7j), (28-8j), (26-8j)),\n        measure_qubit=(27-7j),\n        bases='Z',\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\n    ) anticommutes with obs=gen.PauliMap({(18-18j): 'X', (19-17j): 'X', (20-16j): 'X', (21-15j): 'X', (22-14j): 'X', (23-13j): 'X', (24-12j): 'X', (25-11j): 'X', (26-10j): 'X', (27-9j): 'X', (28-8j): 'X', (29-7j): 'X', (30-6j): 'X', (31-5j): 'X', (32-4j): 'X', (33-3j): 'X', (34-2j): 'X', (35-1j): 'X', (36+0j): 'X'}).\n",
+  "seconds": 7.62797844898887
+}

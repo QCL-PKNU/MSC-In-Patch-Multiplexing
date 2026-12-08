@@ -1,0 +1,52 @@
+"""Exact signed transport of independently assembled maximum-retry circuits."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import pytest
+import stim
+from cultiv._outer import REPO_ROOT, _metrics
+from cultiv._outer._four_d4_retry_transport import transport
+from cultiv._outer._four_d4_full_program_test import CASES
+from cultiv._outer._four_d4_prefix_evidence import verified_prefix_evidence
+RETRY_CHECKS = ['20261118-231743-717896', '20261118-231746-947976',
+                '20261119-011930-535931', '20261119-011934-668279']
+
+@pytest.mark.parametrize('c,side,colour,check,name,pin', CASES, ids=['c0', 'c1', 'c2', 'c3'])
+def test_actual_retry_six_signed_transport(tmp_path, c, side, colour, check, name, pin):
+    old = REPO_ROOT/f'.collab/checks/{check}/pytest-outer-diagnostic'
+    new = REPO_ROOT/f'.collab/checks/{RETRY_CHECKS[c]}/pytest-outer-diagnostic'
+    read = lambda folder, filename: json.loads((folder/filename).read_text())
+    original, actual = read(old, name), read(new, f'd4_d3c{c}{side}_retry6.json')
+    assert original['program_digest'] == pin
+    assert actual['program_flow']['ok'] and actual['restart_certificate']['ok']
+    prefix = stim.Circuit.from_file(new/'actual_prefix.stim')
+    relations = read(new, 'actual_prefix_relations.json')
+    folder = Path(os.environ['COLLAB_METRICS_FILE']).parent
+    evidence = {'status': 'actual_prefix_verified_not_production_adopted',
+        'check': RETRY_CHECKS[c], 'contract': read(new, 'actual_prefix_contract.json'),
+        'snapshot': read(new, 'actual_snapshot_0.json'),
+        'inputs': {f: hashlib.sha256((new/f).read_bytes()).hexdigest()
+                   for f in ('actual_prefix.stim', 'actual_prefix_relations.json')}}
+    certificate = folder/f'd3c{c}{side}_retry6_prefix_certificate.json'
+    certificate.write_text(json.dumps(evidence, indent=2)+'\n')
+    verified_prefix_evidence(prefix, [dict(r, records=int(r['records'], 16)) for r in relations],
+                             certificate=certificate, sha256=hashlib.sha256(certificate.read_bytes()).hexdigest())
+    if c == 0:
+        frame_path = REPO_ROOT/'code/docs/outer/d4_d3c0W_actual_global_frame_candidate_20261118.json'
+        key = 'physical_output_frame'
+    else:
+        frame_check = {1: '20261118-185023-449007', 2: '20261118-210039-842562', 3: '20261118-210629-979776'}[c]
+        frame_path = REPO_ROOT/f'.collab/checks/{frame_check}/pytest-outer-diagnostic/d4_actual_physical_output_frame.json'
+        key = 'output_frame'
+    frame = json.loads(frame_path.read_text())
+    assert frame['program_digest'] == pin
+    result = transport(original, actual, read(old, 'd4_actual_body_records.json'), read(new, 'd4_actual_body_records.json'),
+        stim.Circuit.from_file(old/('actual_snapshot_0.stim' if c == 0 else 'actual_snapshot_1.stim')),
+        stim.Circuit.from_file(new/'actual_snapshot_1.stim'),
+        read(old, 'actual_prefix_relations.json'), relations, frame[key])
+    result.update(fresh_actual_prefix_verified=True, source_frame_sha256=hashlib.sha256(frame_path.read_bytes()).hexdigest(),
+                  source_program_check=check, retry_program_check=RETRY_CHECKS[c],
+                  scope='exact complete signed P-N instrument and output frame transport, conditioned on freshly verified retry prefix')
+    (folder/f'd3c{c}{side}_retry6_signed_transport.json').write_text(json.dumps(result, indent=2)+'\n')
+    _metrics.record('four_d4_retry_signed_transport_mismatch_count', f'd3c{c}{side}', [], result)

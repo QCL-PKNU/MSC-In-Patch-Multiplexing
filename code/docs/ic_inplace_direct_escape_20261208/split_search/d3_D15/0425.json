@@ -1,0 +1,150 @@
+{
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 425,
+    "origin_xy": [
+      7.0,
+      -1.0
+    ],
+    "reflected_allocation": true,
+    "location_class": "interior"
+  },
+  "attempts": [
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        1,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 156,
+        "encoded_qubits": 68,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 68,
+        "added_checks": 0,
+        "candidate_pool": 1308,
+        "pool_rank_upper_bound": 290,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 4080,
+        "constraints": 55068,
+        "candidate_checks": 1301,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        1,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 156,
+        "encoded_qubits": 68,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 68,
+        "added_checks": 0,
+        "candidate_pool": 1280,
+        "pool_rank_upper_bound": 289,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 4024,
+        "constraints": 54598,
+        "candidate_checks": 1273,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        0,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 156,
+        "encoded_qubits": 68,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 68,
+        "added_checks": 0,
+        "candidate_pool": 1284,
+        "pool_rank_upper_bound": 289,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 4032,
+        "constraints": 54688,
+        "candidate_checks": 1277,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        0,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 156,
+        "encoded_qubits": 68,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 68,
+        "added_checks": 0,
+        "candidate_pool": 1256,
+        "pool_rank_upper_bound": 288,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 3976,
+        "constraints": 54218,
+        "candidate_checks": 1249,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    }
+  ],
+  "passed": false,
+  "seconds": 361.9251264720224,
+  "completed": true
+}

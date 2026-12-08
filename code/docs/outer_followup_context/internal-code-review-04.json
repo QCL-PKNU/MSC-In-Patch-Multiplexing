@@ -1,0 +1,69 @@
+{
+  "approved": true,
+  "scope_preserved": true,
+  "summary": "승인합니다. 최초 생성·후속 생성·중단 재개 회귀가 해결됐고, 기존 소스 변경 거부와 무결성 검증도 유지됩니다. 최신 실제 컨트롤러 결과는 pytest 102개 통과(432.58초), pytest-packing 17개 통과(274.61초), 43개 지표 모두 0입니다. 남은 blocking/major 문제를 발견하지 못했습니다. 승인은 내부 모델 실험 범위이며 물리 T 성능이나 독립성의 통계적 입증을 뜻하지 않습니다.",
+  "coverage": [
+    {
+      "id": "Q0",
+      "satisfied": true,
+      "evidence": "현재 기준 커밋 대비 tracked diff는 비어 있습니다. untracked 목록은 지정된 신규 소스 3개, 복원 파일, 역사 스냅샷과 전용 산출물 범위입니다. 생산 소스·기존 테스트·보호 경로 변경이나 외곽 실험 실행 증거는 발견하지 못했습니다."
+    },
+    {
+      "id": "Q1",
+      "satisfied": true,
+      "evidence": "_ic_internal_stats.py:294–365의 47=8+39 목록·스냅샷·복원본 해시 및 충돌 검사가 유지됩니다. 최신 restoration 지표와 기존 33개 지표가 모두 0이며, 복원된 scope/artifact 검사를 포함한 pytest가 통과했습니다."
+    },
+    {
+      "id": "Q2",
+      "satisfied": true,
+      "evidence": "preconditions(:548)와 test_preconditions(:226)는 B_open·생산 마스크·끝 MPP 부재를 검사합니다. 현재 README는 Clifford 치환 모델 사건임을 명시하고 물리 T 수용·충실도·열린 출력·E2E·crosstalk 인증을 제외합니다."
+    },
+    {
+      "id": "Q3",
+      "satisfied": true,
+      "evidence": "독립 reference_open 경로(:470)가 유지됩니다. 전제 검사는 C0 48행, C1·C2·strip·마스크·spectator 원장 및 재구성한 인증 관계·매핑 해시를 대조하며 최신 지표는 0입니다."
+    },
+    {
+      "id": "Q4",
+      "satisfied": true,
+      "evidence": "test_shot_totals(:730)가 분석 9,216,000·대조 10,240·pilot 102,400·총 9,328,640을 확인합니다. RNG·attempt·제외 기록·환경·설정 검사가 통과했습니다. 전체 replay 9,318,400 shots, 계획된 부분 replay 307,200 shots, 무작위화 599,994개 표를 별도로 분류합니다."
+    },
+    {
+      "id": "Q5",
+      "satisfied": true,
+      "evidence": "generate(:1328)는 committed와 data_only 배치를 쓰기 전에 재현·검증합니다. test_first_run_lifecycle(:487)의 실제 생성·후속 생성·대조·증명·집계·중단 재개 12개 항목이 모두 통과했습니다. test_raw_batches(:712)는 900개 분석 배치와 전체 910개 배치의 바이트·독립 검출기·통과 비트 일치를 확인했습니다."
+    },
+    {
+      "id": "Q6",
+      "satisfied": true,
+      "evidence": "Wilson·Newcombe·영향함수 분산·퇴화 처리·MDE·역수 비용 구현이 유지됩니다. test_harness_fixtures(:70)의 Fisher 17/35, δ=0.15·SE=0.02·φ=0.6, Holm·Wilson·D·MDE 및 장난감 회로 대조가 통과했습니다."
+    },
+    {
+      "id": "Q7",
+      "satisfied": true,
+      "evidence": "조건부 초기하 표집·정수 통계량·동률 포함 +1 공식과 E1–E4/MC 검사가 통과했습니다. 사전 등록 지표는 0이고 최신 재집계는 Holm α=0.01, 검정족 72개, 플래그 0개를 확인합니다. README는 비기각을 독립성·동등성 증거로 해석하지 않습니다."
+    },
+    {
+      "id": "Q8",
+      "satisfied": true,
+      "evidence": "cost_ledgers(:689), 손계산 fixture 및 test_cost_ledger(:269)가 두 원장과 저장 비용을 대조하며 지표는 0입니다. 네 IC 모두 끝까지 실행하는 블록 끝 회계, 예약 면적, 성공 0의 미정의 처리와 장치 시간·E2E 비용 제외가 유지됩니다."
+    },
+    {
+      "id": "Q9",
+      "satisfied": true,
+      "evidence": "R1–R4 실제 기록·매핑 결함 대조와 인증 해시 보존 검사가 통과했습니다. tests-04 음성 대조 보고서에서 소스 변경 사전 거부·파일 불변·manifest 지문 위조·제외 데이터 변조·뒤쪽 data_only 손상 검출을 확인했습니다. 새 양성 대조에서도 변경된 소스는 계속 거부됩니다."
+    },
+    {
+      "id": "Q10",
+      "satisfied": true,
+      "evidence": "필수 산출물과 추가 provenance epoch가 존재합니다. 최신 epoch는 910개 배치·9,318,400 shots의 바이트·검출기·통과 비트 불일치 0을 기록합니다. 실제 재집계 보고서에서 결과 재현과 count·table·SVG 위조 거부를 확인했습니다. 보호 경로를 피하는 summary.tsv 조정은 유지됩니다."
+    },
+    {
+      "id": "Q11",
+      "satisfied": true,
+      "evidence": "설정된 최신 두 체크가 총 119개 테스트와 기존 33개·신규 10개 지표를 모두 통과했습니다. 생성 노드는 단계·저장 표본·실행 shots·시간과 pilot 예상 시간을 구분합니다. 재집계 보고서에는 추가 전체 replay 9,318,400 shots가, 신규 실행 수명주기 보고서에는 범주별 실제 shots가 기록돼 있습니다."
+    }
+  ],
+  "findings": [],
+  "open_questions": []
+}

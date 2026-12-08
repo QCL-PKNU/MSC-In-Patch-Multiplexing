@@ -1,0 +1,698 @@
+{
+ "key": {
+  "attempts": 6,
+  "c": 0,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "source": "default_evaluation_chain"
+  },
+  "d": 3,
+  "stage": "retry stream on the evaluation chain (not adopted)"
+ },
+ "kind": "connection",
+ "payload": {
+  "boundaries": {
+   "B_conv": 443,
+   "B_if": 444,
+   "B_open": 294,
+   "B_out": 561,
+   "B_prep": 422
+  },
+  "composition": {
+   "B_prep_connection": {
+    "compiler_frame_b": 1,
+    "equivalent": {
+     "delta_size": 237,
+     "equivalent": true,
+     "reason": null
+    },
+    "s_prep": 1
+   },
+   "R_if_direct": {
+    "b": 1,
+    "n_r": 10,
+    "status": "ok"
+   },
+   "R_if_pred_equiv_direct": {
+    "delta_size": 0,
+    "equivalent": true,
+    "reason": null
+   },
+   "R_open": {
+    "b": 1,
+    "n_r": 0,
+    "status": "ok"
+   },
+   "kappa": 1
+  },
+  "declared_table": {},
+  "interface": {
+   "built": true,
+   "normalisation_status": "standard_identity",
+   "rid": "identity",
+   "seam_status": "ok"
+  },
+  "leakage": {
+   "determined_alone": [],
+   "tableau_seeds": [
+    0,
+    1
+   ]
+  },
+  "name": "d3_c0_k6",
+  "notes": [],
+  "ok": true,
+  "output_tiles": {
+   "k_out": 1,
+   "n": 224,
+   "not_deterministic": []
+  },
+  "padding_ledger": {
+   "n_padding_sites": 24,
+   "n_used": 20,
+   "rows": {
+    "1,-1": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 93
+    },
+    "12,12": {
+     "first_layer": 295,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "13,11": {
+     "first_layer": 295,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 121
+    },
+    "13,12": {
+     "first_layer": 296,
+     "first_op": "R",
+     "n_measurements": 30,
+     "n_ops": 180
+    },
+    "13,13": {
+     "first_layer": 295,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "15,-11": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 121
+    },
+    "15,-12": {
+     "first_layer": 296,
+     "first_op": "R",
+     "n_measurements": 30,
+     "n_ops": 180
+    },
+    "15,-13": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "15,15": {
+     "first_layer": 444,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 47
+    },
+    "16,-12": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "16,14": {
+     "first_layer": 444,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 62
+    },
+    "2,-1": {
+     "first_layer": 296,
+     "first_op": "RX",
+     "n_measurements": 31,
+     "n_ops": 177
+    },
+    "2,-2": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 92
+    },
+    "25,-1": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 121
+    },
+    "26,-1": {
+     "first_layer": 296,
+     "first_op": "RX",
+     "n_measurements": 30,
+     "n_ops": 180
+    },
+    "26,-2": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "27,-1": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 91
+    },
+    "28,2": {
+     "first_layer": 444,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 62
+    },
+    "29,1": {
+     "first_layer": 444,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 47
+    },
+    "3,-1": {
+     "first_layer": 295,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 133
+    }
+   },
+   "rule": "padding is reserved space; an outer use must start with an initialisation after B_open",
+   "violations": []
+  },
+  "prefix_projection": {
+   "problems": [],
+   "rows": {
+    "0": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "1": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "2": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "3": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "4": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "5": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "6": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    }
+   }
+  },
+  "problems": [],
+  "production_contract": {
+   "O1": {
+    "delta_size": 171,
+    "equivalent": true,
+    "reason": null
+   },
+   "ZZ": {
+    "delta_size": 49,
+    "equivalent": true,
+    "reason": null
+   },
+   "Z_in_frame_at_B_prep": {
+    "b": 0,
+    "found": true
+   },
+   "present": true
+  },
+  "retry_stream": {
+   "attempt_layers": 42,
+   "declared_unmapped": [],
+   "detector_count_expected": 27520,
+   "detector_count_ok": true,
+   "determinism": {
+    "deterministic": true,
+    "n_detectors": 27520
+   },
+   "k": 6,
+   "layers": 561,
+   "merge_wait": 1,
+   "mixed_before_B_if": 0,
+   "n_annotations_new": 27520,
+   "n_annotations_old": 18112,
+   "n_steady_patterns_per_round": 224,
+   "nt_continuity_problems": [],
+   "nt_pattern_steady": true,
+   "nt_period_breaks": [],
+   "nt_periodic_before_B_if": true,
+   "ok": true,
+   "phase_at_B_prep": 2,
+   "premises": {
+    "P1_inserted_ops_local_to_N_T": true,
+    "P2_failed_records_not_referenced": true,
+    "P3_nt_periodic": true,
+    "P4_same_round_operations": true,
+    "P5_no_coupling_before_B_if": true
+   },
+   "record_map": {
+    "delta_nt_rounds": 42,
+    "n_failed_block_records": 336,
+    "nt_rounds_new": 74,
+    "nt_rounds_old": 32
+   },
+   "success_annotations_referencing_failed_records": 0,
+   "unmapped_annotations": 0,
+   "wait_layers_failed_attempts": 252
+  },
+  "section1": {
+   "X": {
+    "b": 0,
+    "c_L": [
+     "h_AX"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 7,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     17889,
+     17895,
+     19136,
+     19137,
+     19143,
+     19144,
+     19152
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y": {
+    "b": 1,
+    "c_L": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 10,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     17889,
+     17895,
+     18114,
+     19023,
+     19037,
+     19136,
+     19137,
+     19143,
+     19144,
+     19152
+    ],
+    "reason": null,
+    "status": "opposite_sign"
+   },
+   "Z": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "n_r_prod": 3,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     18114,
+     19023,
+     19037
+    ],
+    "reason": null,
+    "status": "holds"
+   }
+  },
+  "section1_meta": {
+   "h_coefficient_ambiguity_rank": 0,
+   "n_records": 19699,
+   "reduced": true,
+   "reduction_unavailable": null,
+   "spurious_solver_rows_touching_h": 0
+  },
+  "section2": {
+   "O1": {
+    "b": 0,
+    "c_L": [
+     "h_AZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     18114,
+     27790,
+     27818
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "O2": {
+    "b": 0,
+    "c_L": [
+     "h_BZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_BZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [],
+    "reason": null,
+    "status": "holds"
+   },
+   "O3": {
+    "b": 0,
+    "c_L": [
+     "h_AX",
+     "h_BX"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AX",
+     "h_BX"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     17889,
+     17895,
+     26431,
+     28015,
+     28016,
+     28030,
+     28031,
+     28047
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "O4": {
+    "b": 0,
+    "c_L": [
+     "h_AZ",
+     "h_BZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [
+     "h_AZ",
+     "h_BZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     18114,
+     25981,
+     25982,
+     26004,
+     26019,
+     26034,
+     26049,
+     26064,
+     26079,
+     26094,
+     26109,
+     26124,
+     26139,
+     26154,
+     26169,
+     26184,
+     26199,
+     27791,
+     27792,
+     27793,
+     27794,
+     27795,
+     27796,
+     27797,
+     27798,
+     27799,
+     27800,
+     27801,
+     27802,
+     27803,
+     27819,
+     27820,
+     27821,
+     27822,
+     27823,
+     27824,
+     27833,
+     27834,
+     27835,
+     27836,
+     27837,
+     27838,
+     27847,
+     27848,
+     27849,
+     27850,
+     27851,
+     27852,
+     27862,
+     27863,
+     27864,
+     27865,
+     27866,
+     27876,
+     27877,
+     27878,
+     27879,
+     27880,
+     27891,
+     27892,
+     27893,
+     27894,
+     27905,
+     27906,
+     27907,
+     27908,
+     27920,
+     27921,
+     27922,
+     27934,
+     27935,
+     27936,
+     27949,
+     27950,
+     27963,
+     27964,
+     27978,
+     27992
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "O_Y": {
+    "b": 0,
+    "c_L": [
+     "h_AX",
+     "h_AZ",
+     "h_BX",
+     "h_BZ"
+    ],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "product_O3_O1_O2": {
+     "delta_size": 0,
+     "equivalent": true,
+     "reason": null
+    },
+    "product_phase_O3_O1_O2": 0,
+    "r_H": [
+     "h_AX",
+     "h_AZ",
+     "h_BX",
+     "h_BZ"
+    ],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     17889,
+     17895,
+     18114,
+     26431,
+     27790,
+     27818,
+     28015,
+     28016,
+     28030,
+     28031,
+     28047
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "Y_single_after_IF3": {
+    "determined": false,
+    "note": "Y_A Y_out after IF-3: anticommutes with Z_out Z_N, not determined, not required",
+    "required": false,
+    "status": "no_flow"
+   },
+   "ZZ": {
+    "b": 0,
+    "c_L": [],
+    "has_flow_agrees": true,
+    "opposite_sign_fails": true,
+    "r_H": [],
+    "r_H_equals_c_L": true,
+    "r_prod": [
+     25981,
+     25982,
+     26004,
+     26019,
+     26034,
+     26049,
+     26064,
+     26079,
+     26094,
+     26109,
+     26124,
+     26139,
+     26154,
+     26169,
+     26184,
+     26199,
+     27790,
+     27791,
+     27792,
+     27793,
+     27794,
+     27795,
+     27796,
+     27797,
+     27798,
+     27799,
+     27800,
+     27801,
+     27802,
+     27803,
+     27818,
+     27819,
+     27820,
+     27821,
+     27822,
+     27823,
+     27824,
+     27833,
+     27834,
+     27835,
+     27836,
+     27837,
+     27838,
+     27847,
+     27848,
+     27849,
+     27850,
+     27851,
+     27852,
+     27862,
+     27863,
+     27864,
+     27865,
+     27866,
+     27876,
+     27877,
+     27878,
+     27879,
+     27880,
+     27891,
+     27892,
+     27893,
+     27894,
+     27905,
+     27906,
+     27907,
+     27908,
+     27920,
+     27921,
+     27922,
+     27934,
+     27935,
+     27936,
+     27949,
+     27950,
+     27963,
+     27964,
+     27978,
+     27992
+    ],
+    "reason": null,
+    "status": "holds"
+   },
+   "meta": {
+    "h_coefficient_ambiguity_rank": 0,
+    "n_records": 28466
+   }
+  },
+  "stream_layers_sha256": "be6c731e710bf866a442b9f48b6643a55f530e1515ab7464efb861dcbcf4d6f2",
+  "time_maps": {
+   "B_conv": {
+    "layers": 443,
+    "ok": true,
+    "phase": 5
+   },
+   "B_if": {
+    "layers": 444,
+    "ok": true,
+    "phase": 0
+   },
+   "B_prep": {
+    "layers": 422,
+    "ok": true,
+    "phase": 2
+   }
+  },
+  "y_from_xz": {
+   "delta_size": 0,
+   "equivalent": true,
+   "reason": null
+  }
+ },
+ "payload_sha256": "ef18f9226f3678780188f17db9c4ac461e6689750da13046d0a404074ffb9219",
+ "source_fingerprint": "c07219abc9922af1805e9138a5aa038d7ee84874117a0507838f3503d342bf40"
+}

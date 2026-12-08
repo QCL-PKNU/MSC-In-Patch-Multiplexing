@@ -1,0 +1,134 @@
+{
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 425,
+    "origin_xy": [
+      7.0,
+      -1.0
+    ],
+    "reflected_allocation": true,
+    "location_class": "interior"
+  },
+  "attempts": [
+    {
+      "logical_sides": [
+        1,
+        1
+      ],
+      "search": {
+        "feasible": false,
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 385 redundant native XOR constraints; independently checked original linear constraints",
+        "candidate_checks": 1301,
+        "variables": 4266,
+        "constraints": 55633,
+        "dependency_cuts": 0,
+        "quotient": {
+          "X": {
+            "dim": 58,
+            "columns": 211,
+            "nonzero_relations": 4
+          },
+          "Z": {
+            "dim": 85,
+            "columns": 434,
+            "nonzero_relations": 4
+          }
+        },
+        "full_input_syndrome_required": true,
+        "fixed_product_initialization": true
+      }
+    },
+    {
+      "logical_sides": [
+        1,
+        0
+      ],
+      "search": {
+        "feasible": false,
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 385 redundant native XOR constraints; independently checked original linear constraints",
+        "candidate_checks": 1273,
+        "variables": 4238,
+        "constraints": 55191,
+        "dependency_cuts": 0,
+        "quotient": {
+          "X": {
+            "dim": 58,
+            "columns": 211,
+            "nonzero_relations": 4
+          },
+          "Z": {
+            "dim": 85,
+            "columns": 434,
+            "nonzero_relations": 4
+          }
+        },
+        "full_input_syndrome_required": true,
+        "fixed_product_initialization": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        1
+      ],
+      "search": {
+        "feasible": false,
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 385 redundant native XOR constraints; independently checked original linear constraints",
+        "candidate_checks": 1277,
+        "variables": 4242,
+        "constraints": 55277,
+        "dependency_cuts": 0,
+        "quotient": {
+          "X": {
+            "dim": 58,
+            "columns": 211,
+            "nonzero_relations": 4
+          },
+          "Z": {
+            "dim": 85,
+            "columns": 434,
+            "nonzero_relations": 4
+          }
+        },
+        "full_input_syndrome_required": true,
+        "fixed_product_initialization": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        0
+      ],
+      "search": {
+        "feasible": false,
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 385 redundant native XOR constraints; independently checked original linear constraints",
+        "candidate_checks": 1249,
+        "variables": 4214,
+        "constraints": 54835,
+        "dependency_cuts": 0,
+        "quotient": {
+          "X": {
+            "dim": 58,
+            "columns": 211,
+            "nonzero_relations": 4
+          },
+          "Z": {
+            "dim": 85,
+            "columns": 434,
+            "nonzero_relations": 4
+          }
+        },
+        "full_input_syndrome_required": true,
+        "fixed_product_initialization": true
+      }
+    }
+  ],
+  "scientific_task_complete": false,
+  "seconds": 5.367983981966972,
+  "completed": true
+}

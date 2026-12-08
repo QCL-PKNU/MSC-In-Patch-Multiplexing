@@ -1,0 +1,470 @@
+{
+  "case": "d3_D15_j0075",
+  "scheme": "flagged_knownfirst",
+  "passed": false,
+  "stage": "single_site_rejected",
+  "source_snapshot": "6107f75f71b8dbe9dde6d106ab91dc1a084d051dcf71f0beb79f2881c19e2ec3",
+  "seconds": 41.103287787991576,
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 75,
+    "origin_xy": [
+      7.0,
+      5.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "edge"
+  },
+  "preparation": {
+    "case": "d3_D15_j0075",
+    "baseline": {
+      "terms": 201,
+      "undetected": 0,
+      "collision_pairs": 3
+    },
+    "attempts": [
+      {
+        "roots": [
+          [
+            5.0,
+            5.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            8.0,
+            2.0
+          ]
+        ],
+        "screen": {
+          "terms": 206,
+          "undetected": 0,
+          "collision_pairs": 0
+        },
+        "protection": {
+          "protected_roots": [
+            [
+              5.0,
+              5.0
+            ],
+            [
+              6.0,
+              4.0
+            ],
+            [
+              8.0,
+              2.0
+            ],
+            [
+              8.0,
+              4.0
+            ]
+          ],
+          "added_data": 8,
+          "repetition_distance": 3,
+          "all_resource_endpoints_exterior_accessible": true
+        },
+        "distances": {
+          "X": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                -14.0
+              ],
+              [
+                15.0,
+                -13.0
+              ],
+              [
+                16.0,
+                -12.0
+              ],
+              [
+                17.0,
+                -11.0
+              ],
+              [
+                18.0,
+                -10.0
+              ],
+              [
+                19.0,
+                -9.0
+              ],
+              [
+                20.0,
+                -8.0
+              ],
+              [
+                21.0,
+                -7.0
+              ],
+              [
+                22.0,
+                -6.0
+              ],
+              [
+                23.0,
+                -5.0
+              ],
+              [
+                24.0,
+                -4.0
+              ],
+              [
+                25.0,
+                -3.0
+              ],
+              [
+                26.0,
+                -2.0
+              ],
+              [
+                27.0,
+                -1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          },
+          "Z": {
+            "distance": 15,
+            "exact": true,
+            "witness_xy": [
+              [
+                14.0,
+                14.0
+              ],
+              [
+                15.0,
+                13.0
+              ],
+              [
+                16.0,
+                12.0
+              ],
+              [
+                17.0,
+                11.0
+              ],
+              [
+                18.0,
+                10.0
+              ],
+              [
+                19.0,
+                9.0
+              ],
+              [
+                20.0,
+                8.0
+              ],
+              [
+                21.0,
+                7.0
+              ],
+              [
+                22.0,
+                6.0
+              ],
+              [
+                23.0,
+                5.0
+              ],
+              [
+                24.0,
+                4.0
+              ],
+              [
+                25.0,
+                3.0
+              ],
+              [
+                26.0,
+                2.0
+              ],
+              [
+                27.0,
+                1.0
+              ],
+              [
+                28.0,
+                0.0
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "physical_accepted": false,
+    "preparation_screen_passed": true
+  },
+  "generic_checks": [
+    35,
+    35
+  ],
+  "round_ticks": [
+    2300,
+    2212
+  ],
+  "coloring": {
+    "colored_checks": 10,
+    "solver_status": 0
+  },
+  "ticks": 11376,
+  "qubits": 459,
+  "circuit_sha256": "ea204d4308cacad5e035931891c217dbabbe0492feebe39bb6a5e4be93193974",
+  "audit": {
+    "complete_channel": {
+      "initialization": "solved_product_bases",
+      "harness_only": true,
+      "X": {
+        "preserved": true,
+        "measurement_indices": [
+          34,
+          1109,
+          1110,
+          1111,
+          1112,
+          1113,
+          1115,
+          1116,
+          1117,
+          1118,
+          1119,
+          1120,
+          1121,
+          1122,
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1130,
+          1131,
+          1132,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1143,
+          1144,
+          1149,
+          1150,
+          1151,
+          1152,
+          1153,
+          1154,
+          1155,
+          1156,
+          1157,
+          1162,
+          1163,
+          1164,
+          1165,
+          1166,
+          1167,
+          1168,
+          1169,
+          1173,
+          1174,
+          1175,
+          1176,
+          1177,
+          1178,
+          1179,
+          1182,
+          1183,
+          1184,
+          1185,
+          1186,
+          1187,
+          1189,
+          1190,
+          1191,
+          1192,
+          1193,
+          1194,
+          1195,
+          1196,
+          1197,
+          1305,
+          1335,
+          1337,
+          1339,
+          1349,
+          1365
+        ],
+        "negative_sign": false
+      },
+      "Y": {
+        "preserved": true,
+        "measurement_indices": [
+          34,
+          1109,
+          1110,
+          1111,
+          1112,
+          1113,
+          1115,
+          1116,
+          1117,
+          1118,
+          1119,
+          1120,
+          1121,
+          1122,
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1130,
+          1131,
+          1132,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1143,
+          1144,
+          1149,
+          1150,
+          1151,
+          1152,
+          1153,
+          1154,
+          1155,
+          1156,
+          1157,
+          1162,
+          1163,
+          1164,
+          1165,
+          1166,
+          1167,
+          1168,
+          1169,
+          1173,
+          1174,
+          1175,
+          1176,
+          1177,
+          1178,
+          1179,
+          1182,
+          1183,
+          1184,
+          1185,
+          1186,
+          1187,
+          1189,
+          1190,
+          1191,
+          1192,
+          1193,
+          1194,
+          1195,
+          1196,
+          1197,
+          1217,
+          1227,
+          1228,
+          1237,
+          1238,
+          1239,
+          1240,
+          1241,
+          1251,
+          1252,
+          1253,
+          1254,
+          1255,
+          1264,
+          1265,
+          1266,
+          1267,
+          1275,
+          1276,
+          1277,
+          1284,
+          1285,
+          1291,
+          1305,
+          1321,
+          1335,
+          1337,
+          1339,
+          1349,
+          1353,
+          1363,
+          1365,
+          1367
+        ],
+        "negative_sign": true
+      },
+      "Z": {
+        "preserved": true,
+        "measurement_indices": [
+          1217,
+          1227,
+          1228,
+          1237,
+          1238,
+          1239,
+          1240,
+          1241,
+          1251,
+          1252,
+          1253,
+          1254,
+          1255,
+          1264,
+          1265,
+          1266,
+          1267,
+          1275,
+          1276,
+          1277,
+          1284,
+          1285,
+          1291,
+          1321,
+          1353,
+          1363,
+          1367
+        ],
+        "negative_sign": false
+      },
+      "quantum_channel_preserved": true
+    },
+    "ideal_256_passed": true,
+    "single_faults": {
+      "terms": 41217,
+      "kept": 28687,
+      "misdecoded": 22,
+      "undetected": 1,
+      "opposite_observable_collisions": 29
+    },
+    "passed": false
+  },
+  "error": "AssertionError(\"{'complete_channel': {'X': {'measurement_indices': [34, 1109, 1110, 1111, 1112, 1113, ...], 'negative_sign': False, 'p...: False, 'single_faults': {'kept': 28687, 'misdecoded': 22, 'opposite_observable_collisions': 29, 'terms': 41217, ...}}\\nassert False\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_direct_escape_measurement_candidates_20261208.py\", line 79, in test_physical_measurement_candidate\n    assert row['passed'],row['audit']\nAssertionError: {'complete_channel': {'X': {'measurement_indices': [34, 1109, 1110, 1111, 1112, 1113, ...], 'negative_sign': False, 'p...: False, 'single_faults': {'kept': 28687, 'misdecoded': 22, 'opposite_observable_collisions': 29, 'terms': 41217, ...}}\nassert False\n"
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "d": 3,
+    "D": 23,
+    "origin_xy": [
+      12,
+      0
+    ],
+    "seam_extent": "local",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 11698,
+        "constraints": 11185,
+        "candidate_checks": 36,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 525,
+          "encoded_qubits": 3,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 18,
+          "added_checks": 4,
+          "candidate_pool": 37,
+          "pool_rank_upper_bound": 529,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 2,
+        "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 11578,
+        "constraints": 11090,
+        "candidate_checks": 12,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 3.0993384271860123
+  },
+  {
+    "d": 3,
+    "D": 23,
+    "origin_xy": [
+      16,
+      0
+    ],
+    "seam_extent": "local",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 11698,
+        "constraints": 11185,
+        "candidate_checks": 36,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 525,
+          "encoded_qubits": 3,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 18,
+          "added_checks": 4,
+          "candidate_pool": 37,
+          "pool_rank_upper_bound": 529,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 2,
+        "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 11578,
+        "constraints": 11090,
+        "candidate_checks": 12,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 2.406241949647665
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "origin_xy": [
+      12,
+      6
+    ],
+    "seam_extent": "local",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 27732,
+        "constraints": 24106,
+        "candidate_checks": 76,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 527,
+          "checks": 524,
+          "encoded_qubits": 3,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 42,
+          "added_checks": 6,
+          "candidate_pool": 79,
+          "pool_rank_upper_bound": 531,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 2,
+        "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 27149,
+        "constraints": 23577,
+        "candidate_checks": 23,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 3.7760704793035984
+  },
+  {
+    "d": 5,
+    "D": 23,
+    "origin_xy": [
+      14,
+      -10
+    ],
+    "seam_extent": "local",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 0,
+        "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 27666,
+        "constraints": 24038,
+        "candidate_checks": 70,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 527,
+          "checks": 524,
+          "encoded_qubits": 3,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 42,
+          "added_checks": 6,
+          "candidate_pool": 73,
+          "pool_rank_upper_bound": 530,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 2,
+        "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 27083,
+        "constraints": 23509,
+        "candidate_checks": 17,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 5.676674799993634
+  }
+]

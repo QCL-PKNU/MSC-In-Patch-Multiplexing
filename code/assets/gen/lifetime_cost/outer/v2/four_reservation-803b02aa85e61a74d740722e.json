@@ -1,0 +1,93 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {
+  "four_patch:{\"c\": 0, \"d\": 3}": "0177d44088fd659aa259a59a16d15f36e9926b40b3c69ba5ebd138424038385b",
+  "four_patch:{\"c\": 1, \"d\": 3}": "feae7023a0bb636194d38f9abe2cf5fda321bdb7492997ddb9502ff04eaf63ce",
+  "four_patch:{\"c\": 2, \"d\": 3}": "67efc9a1a13f5d9644f85d648e0872e629c37ddd2dd4b7e85704eb4845c98a8f",
+  "four_patch:{\"c\": 3, \"d\": 3}": "2056fb834f5a0eda346296f46f4f60228cfa719bbf02aa72b5f20230c81e0f19",
+  "four_patch:{\"d\": 3, \"footprint\": \"common\"}": "9f80af744f9f03f2f25664faea1013716b96fd82f7534c96d2a3e8447c428041"
+ },
+ "key": {
+  "d": 3
+ },
+ "kind": "four_reservation",
+ "kind_fp": "6902d47a41e91100046014f9da8d552f0a01b2baf84af78dcb0d9539ff288a08",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "R_d": [
+   -1,
+   14.5,
+   -1,
+   15
+  ],
+  "frame": {
+   "embedding": {
+    "0": [
+     0,
+     0
+    ],
+    "1": [
+     0,
+     0
+    ],
+    "2": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "rects": {
+    "0": [
+     0,
+     14,
+     0,
+     14
+    ],
+    "1": [
+     0,
+     14,
+     0,
+     14
+    ],
+    "2": [
+     0,
+     14,
+     0,
+     14
+    ],
+    "3": [
+     0,
+     14,
+     0,
+     14
+    ]
+   },
+   "same_frame": true
+  },
+  "res": {
+   "E": "x > 14.5, -1 <= y <= 15",
+   "N": "y > 15, -1 <= x <= 14.5",
+   "S": "y < -1, -1 <= x <= 14.5",
+   "W": "x < -1, -1 <= y <= 15"
+  },
+  "res_lemma": {
+   "ok": true,
+   "overlaps": 0
+  },
+  "status": "ok"
+ },
+ "payload_sha256": "d1597f85651ab91cf87f79ac59456434a8385224f710033af5987d11e24e553f",
+ "snapshot_id": "63abb1c60a534069e7dd76f165c7a2d890ebe984fa925d6ebfcef11ff76a7620",
+ "workers": []
+}

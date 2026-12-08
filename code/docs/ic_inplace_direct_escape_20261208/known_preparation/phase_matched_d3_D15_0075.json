@@ -1,0 +1,26 @@
+{
+  "search": {
+    "feasible": false,
+    "solver_status": 2,
+    "solver_message": "SCIP infeasible; 59 redundant native XOR constraints; independently checked original linear constraints",
+    "candidate_checks": 460,
+    "variables": 723,
+    "constraints": 7604,
+    "dependency_cuts": 0,
+    "quotient": {
+      "X": {
+        "dim": 104,
+        "columns": 195,
+        "nonzero_relations": 1
+      },
+      "Z": {
+        "dim": 26,
+        "columns": 9,
+        "nonzero_relations": 1
+      }
+    },
+    "full_input_syndrome_required": true,
+    "fixed_product_initialization": true
+  },
+  "scientific_task_complete": false
+}

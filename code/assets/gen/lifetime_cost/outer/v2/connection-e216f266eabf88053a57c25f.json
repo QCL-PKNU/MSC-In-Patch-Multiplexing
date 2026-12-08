@@ -1,0 +1,1245 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "attempts": 5,
+  "c": 2,
+  "d": 5
+ },
+ "kind": "connection",
+ "kind_fp": "b00901e9585d2b2c4064c1bbecf5437a53488ff71cb4e7b5191e4c9e6f28278b",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "certificate": {
+   "boundaries": {
+    "B_conv": 1048,
+    "B_if": 1048,
+    "B_open": 582,
+    "B_out": 1060,
+    "B_prep": 738
+   },
+   "composition": {
+    "B_prep_connection": {},
+    "R_if_direct": {
+     "b": 1,
+     "n_r": 147,
+     "status": "ok"
+    },
+    "R_if_pred_equiv_direct": {
+     "delta_size": 0,
+     "equivalent": true,
+     "reason": null
+    },
+    "R_open": {
+     "b": 1,
+     "n_r": 0,
+     "status": "ok"
+    },
+    "kappa": 1
+   },
+   "declared_table": {},
+   "interface": {
+    "built": false,
+    "normalisation_status": "constructed_rot",
+    "rid": "Sb|BR:sync,CW,first|r2|keep",
+    "seam_status": "no_seam"
+   },
+   "leakage": {
+    "determined_alone": [],
+    "tableau_seeds": [
+     0,
+     1
+    ]
+   },
+   "name": "d5_c2_k5",
+   "notes": [
+    "N_T (or ref_B) is coupled to the block before B_if: mixed operation CX on reduced and kept qubits in layer 587 (record sets solved on the full circuit; retry premise P5 fails)"
+   ],
+   "ok": false,
+   "output_tiles": {
+    "k_out": 1,
+    "n": 224,
+    "not_deterministic": []
+   },
+   "problems": [
+    "B_prep: Y_A Y_prep not fixed",
+    "IF-3 interface not built for this chain ({'built': False, 'seam_status': 'no_seam', 'normalisation_status': 'constructed_rot', 'rid': 'Sb|BR:sync,CW,first|r2|keep'}); section 1 evaluated at B_conv only"
+   ],
+   "section1": {
+    "X": {
+     "b": 0,
+     "c_L": [
+      "h_AX"
+     ],
+     "has_flow_agrees": true,
+     "n_r_prod": 81,
+     "opposite_sign_fails": true,
+     "r_H": [
+      "h_AX"
+     ],
+     "r_H_equals_c_L": true,
+     "r_prod": [
+      25178,
+      26080,
+      26757,
+      27423,
+      27434,
+      28324,
+      32309,
+      32313,
+      57307,
+      59133,
+      59134,
+      59135,
+      59136,
+      59137,
+      59138,
+      59139,
+      59140,
+      59141,
+      59142,
+      59143,
+      59144,
+      59145,
+      59146,
+      59147,
+      59148,
+      59933,
+      59934,
+      59935,
+      59936,
+      59937,
+      59938,
+      59939,
+      59941,
+      59942,
+      59943,
+      59944,
+      59945,
+      59946,
+      59947,
+      59949,
+      59950,
+      59951,
+      59952,
+      59953,
+      59954,
+      59957,
+      59958,
+      59959,
+      59960,
+      59961,
+      59962,
+      59965,
+      59966,
+      59967,
+      59968,
+      59969,
+      59973,
+      59974,
+      59975,
+      59976,
+      59977,
+      59981,
+      59982,
+      59983,
+      59984,
+      59989,
+      59990,
+      59991,
+      59992,
+      59997,
+      59998,
+      59999,
+      60005,
+      60006,
+      60007,
+      60013,
+      60014,
+      60021,
+      60022,
+      60029,
+      60037
+     ],
+     "reason": null,
+     "status": "holds"
+    },
+    "Y": {
+     "b": 1,
+     "c_L": [
+      "h_AX",
+      "h_AZ"
+     ],
+     "has_flow_agrees": true,
+     "n_r_prod": 147,
+     "opposite_sign_fails": true,
+     "r_H": [
+      "h_AX",
+      "h_AZ"
+     ],
+     "r_H_equals_c_L": true,
+     "r_prod": [
+      25178,
+      26080,
+      26757,
+      27423,
+      27434,
+      28324,
+      32309,
+      32313,
+      32317,
+      32318,
+      38166,
+      39802,
+      41436,
+      43070,
+      44704,
+      57307,
+      58459,
+      59133,
+      59134,
+      59135,
+      59136,
+      59137,
+      59138,
+      59139,
+      59140,
+      59141,
+      59142,
+      59143,
+      59144,
+      59145,
+      59146,
+      59147,
+      59148,
+      59847,
+      59854,
+      59860,
+      59861,
+      59867,
+      59868,
+      59869,
+      59873,
+      59874,
+      59875,
+      59876,
+      59880,
+      59881,
+      59882,
+      59883,
+      59886,
+      59887,
+      59888,
+      59889,
+      59890,
+      59893,
+      59894,
+      59895,
+      59896,
+      59897,
+      59899,
+      59900,
+      59901,
+      59902,
+      59903,
+      59904,
+      59906,
+      59907,
+      59908,
+      59909,
+      59910,
+      59911,
+      59912,
+      59913,
+      59914,
+      59915,
+      59916,
+      59917,
+      59918,
+      59919,
+      59920,
+      59921,
+      59922,
+      59923,
+      59924,
+      59925,
+      59926,
+      59927,
+      59928,
+      59929,
+      59930,
+      59931,
+      59932,
+      59933,
+      59934,
+      59935,
+      59936,
+      59937,
+      59938,
+      59939,
+      59941,
+      59942,
+      59943,
+      59944,
+      59945,
+      59946,
+      59947,
+      59949,
+      59950,
+      59951,
+      59952,
+      59953,
+      59954,
+      59957,
+      59958,
+      59959,
+      59960,
+      59961,
+      59962,
+      59965,
+      59966,
+      59967,
+      59968,
+      59969,
+      59973,
+      59974,
+      59975,
+      59976,
+      59977,
+      59981,
+      59982,
+      59983,
+      59984,
+      59989,
+      59990,
+      59991,
+      59992,
+      59997,
+      59998,
+      59999,
+      60005,
+      60006,
+      60007,
+      60013,
+      60014,
+      60021,
+      60022,
+      60029,
+      60037
+     ],
+     "reason": null,
+     "status": "opposite_sign"
+    },
+    "Z": {
+     "b": 0,
+     "c_L": [
+      "h_AZ"
+     ],
+     "has_flow_agrees": true,
+     "n_r_prod": 66,
+     "opposite_sign_fails": true,
+     "r_H": [
+      "h_AZ"
+     ],
+     "r_H_equals_c_L": true,
+     "r_prod": [
+      32317,
+      32318,
+      38166,
+      39802,
+      41436,
+      43070,
+      44704,
+      58459,
+      59847,
+      59854,
+      59860,
+      59861,
+      59867,
+      59868,
+      59869,
+      59873,
+      59874,
+      59875,
+      59876,
+      59880,
+      59881,
+      59882,
+      59883,
+      59886,
+      59887,
+      59888,
+      59889,
+      59890,
+      59893,
+      59894,
+      59895,
+      59896,
+      59897,
+      59899,
+      59900,
+      59901,
+      59902,
+      59903,
+      59904,
+      59906,
+      59907,
+      59908,
+      59909,
+      59910,
+      59911,
+      59912,
+      59913,
+      59914,
+      59915,
+      59916,
+      59917,
+      59918,
+      59919,
+      59920,
+      59921,
+      59922,
+      59923,
+      59924,
+      59925,
+      59926,
+      59927,
+      59928,
+      59929,
+      59930,
+      59931,
+      59932
+     ],
+     "reason": null,
+     "status": "holds"
+    }
+   },
+   "section1_meta": {
+    "h_coefficient_ambiguity_rank": 0,
+    "n_records": 60273,
+    "reduced": false,
+    "reduction_unavailable": "mixed operation CX on reduced and kept qubits in layer 587",
+    "spurious_solver_rows_touching_h": 0
+   },
+   "section2": {
+    "not_applicable": "IF-3 not built"
+   },
+   "time_maps": {
+    "B_conv": {
+     "layers": 1048,
+     "ok": true,
+     "phase": 4
+    },
+    "B_if": {
+     "layers": 1048,
+     "ok": true,
+     "phase": 4
+    },
+    "B_prep": {
+     "layers": 738,
+     "ok": true,
+     "phase": 0
+    }
+   },
+   "y_from_xz": {
+    "delta_size": 0,
+    "equivalent": true,
+    "reason": null
+   }
+  },
+  "certificate_ok": false,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "ok": false,
+  "padding_ledger": {
+   "n_padding_sites": 96,
+   "n_used": 90,
+   "rows": {
+    "1,-1": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "10,-7": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "10,10": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "11,-6": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "11,10": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "11,11": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "11,9": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "12,-14": {
+     "first_layer": 759,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 134
+    },
+    "12,-5": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "12,-6": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "12,10": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 198
+    },
+    "12,11": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "12,12": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 148
+    },
+    "12,8": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 198
+    },
+    "12,9": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "13,-15": {
+     "first_layer": 759,
+     "first_op": "RX",
+     "n_measurements": 1,
+     "n_ops": 102
+    },
+    "13,-5": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "13,10": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 50,
+     "n_ops": 300
+    },
+    "13,11": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 211
+    },
+    "13,12": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 50,
+     "n_ops": 289
+    },
+    "13,13": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 151
+    },
+    "13,7": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 211
+    },
+    "13,8": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 50,
+     "n_ops": 289
+    },
+    "13,9": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 200
+    },
+    "15,-10": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "15,-11": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "15,-12": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "15,-13": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "15,-7": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "15,-8": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "15,-9": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "15,5": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 198
+    },
+    "16,-10": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "16,-11": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "16,-12": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "16,-8": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "16,-9": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "16,5": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "16,6": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 200
+    },
+    "17,-10": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "17,-11": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "17,-9": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "17,6": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 50,
+     "n_ops": 322
+    },
+    "18,-10": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "18,7": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 40,
+     "n_ops": 280
+    },
+    "19,1": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "19,2": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "19,8": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 40,
+     "n_ops": 280
+    },
+    "2,-1": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "2,-2": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "20,2": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "20,3": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "21,-1": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "21,4": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "22,-1": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "22,-2": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "22,5": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "23,-1": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "23,-2": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "23,-3": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "24,-1": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "24,-2": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "24,-3": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "24,-4": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "25,-1": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "25,-2": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "25,-3": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "26,-1": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "26,-2": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 147
+    },
+    "27,-1": {
+     "first_layer": 583,
+     "first_op": "RX",
+     "n_measurements": 0,
+     "n_ops": 149
+    },
+    "3,-1": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "3,-2": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "3,-3": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "4,-1": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "4,-2": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "4,-3": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "4,-4": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 182
+    },
+    "5,-1": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "5,-2": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "5,-3": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "6,-1": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "6,-2": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "6,5": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "7,-1": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "7,4": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "8,2": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "8,3": {
+     "first_layer": 584,
+     "first_op": "R",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "9,-8": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    },
+    "9,1": {
+     "first_layer": 583,
+     "first_op": "R",
+     "n_measurements": 0,
+     "n_ops": 197
+    },
+    "9,2": {
+     "first_layer": 584,
+     "first_op": "RX",
+     "n_measurements": 49,
+     "n_ops": 294
+    }
+   },
+   "rule": "padding is reserved space; an outer use must start with an initialisation after B_open",
+   "violations": []
+  },
+  "prefix_projection": {
+   "problems": [],
+   "rows": {
+    "0": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "1": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "2": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "3": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "4": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    },
+    "5": {
+     "equal": true,
+     "padding_ops_before_b_open": 0
+    }
+   }
+  },
+  "problems": [
+   "B_prep: Y_A Y_prep not fixed",
+   "IF-3 interface not built for this chain ({'built': False, 'seam_status': 'no_seam', 'normalisation_status': 'constructed_rot', 'rid': 'Sb|BR:sync,CW,first|r2|keep'}); section 1 evaluated at B_conv only",
+   "contract_v2: production_contract_unavailable: harness X_A X_in / Z_A Z_in frame at B_prep not found",
+   "contract_v2: Z: production_contract_unavailable ({})",
+   "contract_v2: Y: production_contract_unavailable ({})",
+   "contract_v2: section 2 not_applicable (IF-3 not built): the B_out contract does not exist, contract not ok"
+  ],
+  "production_contract_v2": {
+   "B_prep_frames": {
+    "X": 0,
+    "Z": null
+   },
+   "ok": false,
+   "present": true,
+   "problems": [
+    "production_contract_unavailable: harness X_A X_in / Z_A Z_in frame at B_prep not found",
+    "Z: production_contract_unavailable ({})",
+    "Y: production_contract_unavailable ({})",
+    "section 2 not_applicable (IF-3 not built): the B_out contract does not exist, contract not ok"
+   ],
+   "section1": {
+    "X": {
+     "b_contract": 0,
+     "equivalent": {
+      "delta_size": 121,
+      "equivalent": true,
+      "reason": null
+     },
+     "n_production_records": 100,
+     "r_H": [
+      "h_AX"
+     ],
+     "r_prod": [
+      25178,
+      26080,
+      26757,
+      27423,
+      27434,
+      28324,
+      31855,
+      31856,
+      31857,
+      31858,
+      31859,
+      31860,
+      31861,
+      31862,
+      31863,
+      31864,
+      31865,
+      31866,
+      31867,
+      31868,
+      31869,
+      31870,
+      31871,
+      31872,
+      31873,
+      31874,
+      31875,
+      31876,
+      31877,
+      31878,
+      31879,
+      31880,
+      31881,
+      31882,
+      31883,
+      31884,
+      31885,
+      31886,
+      31887,
+      31888,
+      31889,
+      31890,
+      31891,
+      31892,
+      31893,
+      31894,
+      31895,
+      31896,
+      31897,
+      31898,
+      31899,
+      31900,
+      31901,
+      31902,
+      31903,
+      31904,
+      31905,
+      31906,
+      31907,
+      31908,
+      31909,
+      31910,
+      36700,
+      38305,
+      39910,
+      41515,
+      43120,
+      44725,
+      46330,
+      46547,
+      48149,
+      49750,
+      51127,
+      52728,
+      54329,
+      55706,
+      57307,
+      59133,
+      59134,
+      59135,
+      59136,
+      59137,
+      59138,
+      59139,
+      59140,
+      59141,
+      59142,
+      59143,
+      59144,
+      59145,
+      59146,
+      59147,
+      59148,
+      59941,
+      59957,
+      59973,
+      59989,
+      60005,
+      60021,
+      60037
+     ],
+     "status": "equivalent"
+    },
+    "Y": {
+     "status": "production_contract_unavailable"
+    },
+    "Z": {
+     "status": "production_contract_unavailable"
+    }
+   },
+   "section2": {
+    "not_applicable": "IF-3 not built"
+   },
+   "unavailable": {}
+  },
+  "retry_stream": {
+   "attempt_layers": 97,
+   "declared_unmapped": [],
+   "detector_count_expected": 57976,
+   "detector_count_ok": false,
+   "determinism": {
+    "deterministic": false,
+    "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(727, 737), filter_coords=['D11913', 'D11938', 'D12164', ])\nor the command line API like this:\n    stim diagram ",
+    "n_detectors": 39798
+   },
+   "k": 5,
+   "layers": 1060,
+   "merge_wait": 0,
+   "mixed_before_B_if": 51,
+   "n_annotations_new": 39798,
+   "n_annotations_old": 39832,
+   "n_steady_patterns_per_round": 224,
+   "nt_continuity_problems": [],
+   "nt_pattern_steady": false,
+   "nt_period_breaks": [
+    99,
+    105,
+    112,
+    113,
+    118
+   ],
+   "nt_periodic_before_B_if": false,
+   "ok": false,
+   "phase_at_B_prep": 0,
+   "premises": {
+    "P1_inserted_ops_local_to_N_T": false,
+    "P2_failed_records_not_referenced": true,
+    "P3_nt_periodic": false,
+    "P4_same_round_operations": false,
+    "P5_no_coupling_before_B_if": false
+   },
+   "record_map": {
+    "delta_nt_rounds": 81,
+    "n_failed_block_records": 1860,
+    "nt_rounds_new": 174,
+    "nt_rounds_old": 93
+   },
+   "success_annotations_referencing_failed_records": 0,
+   "unmapped_annotations": 35,
+   "wait_layers_failed_attempts": 485
+  },
+  "stream_layers_sha256": "6f82fb87b70e7bf68d34a8337c145c0aca9b8244723eff5bfed6367e8fd5ccd3"
+ },
+ "payload_sha256": "6a756c70c933a0f42e25dedb5ffb905fec8230655aeba481b1cec08d4f7d8a1b",
+ "snapshot_id": "1f128e70469810377c1947cbcf7908560ba53595f96fe3c583456ad72961471e",
+ "workers": []
+}

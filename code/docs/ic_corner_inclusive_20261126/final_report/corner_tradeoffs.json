@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "d": 5,
+      "D": 15,
+      "inserted_original_corner": [
+        0.0,
+        0.0
+      ],
+      "conflicting_maximum_sites": [
+        {
+          "site": 0,
+          "location": "edge",
+          "origin_xy": [
+            4.0,
+            -4.0
+          ],
+          "shared_qubits": 5
+        },
+        {
+          "site": 1,
+          "location": "edge",
+          "origin_xy": [
+            6.0,
+            4.0
+          ],
+          "shared_qubits": 1
+        }
+      ],
+      "maximum_N": 6,
+      "four_corner_N": 5
+    }
+  ]
+}

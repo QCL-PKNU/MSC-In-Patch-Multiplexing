@@ -1,0 +1,59 @@
+{
+  "job": 154,
+  "d": 3,
+  "D": 23,
+  "origin_xy": [
+    12.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "passed": false,
+  "construction": {
+    "first_search": {
+      "engine": "CryptoMiniSat native XOR; every original CNF clause rechecked",
+      "solver_status": 0,
+      "feasible": true,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 170472,
+      "clauses": 381343,
+      "candidate_checks": 983,
+      "dependency_cuts": 59,
+      "solver_message": "independently verified SAT witness",
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 528,
+        "checks": 527,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 101,
+        "added_checks": 73,
+        "candidate_pool": 1016,
+        "pool_rank_upper_bound": 598,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "reference_initialization": true
+    },
+    "third_search": {
+      "engine": "CryptoMiniSat native XOR; every original CNF clause rechecked",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 154707,
+      "clauses": 348014,
+      "candidate_checks": 874,
+      "dependency_cuts": 105,
+      "solver_message": "SAT time limit; unknown, not UNSAT"
+    }
+  },
+  "seconds": 44.653700867667794,
+  "completed": true
+}

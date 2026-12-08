@@ -1,0 +1,547 @@
+{
+  "rows": [
+    {
+      "d": 3,
+      "D": 15,
+      "variant": "current",
+      "N": 20,
+      "corner": 4,
+      "edge": 7,
+      "interior": 9,
+      "audited_sites": 20,
+      "sites_requiring_escape": 0,
+      "upper": null,
+      "optimal": null,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 15,
+      "variant": "audited_C4",
+      "N": 20,
+      "corner": 4,
+      "edge": 8,
+      "interior": 8,
+      "audited_sites": 20,
+      "sites_requiring_escape": 0,
+      "upper": 20,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 15,
+      "variant": "geometry_C4",
+      "N": 28,
+      "corner": 4,
+      "edge": 16,
+      "interior": 8,
+      "audited_sites": 4,
+      "sites_requiring_escape": 24,
+      "upper": 28,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 15,
+      "variant": "periodic_geometry",
+      "N": 21,
+      "corner": 4,
+      "edge": 8,
+      "interior": 9,
+      "audited_sites": 12,
+      "sites_requiring_escape": 9,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 5,
+        "b": 4,
+        "shear": 3,
+        "phase": [
+          1,
+          0
+        ]
+      },
+      "central_exception": 535
+    },
+    {
+      "d": 3,
+      "D": 15,
+      "variant": "aligned_grid",
+      "N": 23,
+      "corner": 4,
+      "edge": 6,
+      "interior": 13,
+      "audited_sites": 4,
+      "sites_requiring_escape": 19,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 8,
+        "b": 2,
+        "shear": 4,
+        "phase": [
+          7,
+          1
+        ]
+      },
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "variant": "current",
+      "N": 28,
+      "corner": 4,
+      "edge": 12,
+      "interior": 12,
+      "audited_sites": 28,
+      "sites_requiring_escape": 0,
+      "upper": null,
+      "optimal": null,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "variant": "audited_C4",
+      "N": 28,
+      "corner": 4,
+      "edge": 8,
+      "interior": 16,
+      "audited_sites": 28,
+      "sites_requiring_escape": 0,
+      "upper": 28,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "variant": "geometry_C4",
+      "N": 48,
+      "corner": 4,
+      "edge": 20,
+      "interior": 24,
+      "audited_sites": 4,
+      "sites_requiring_escape": 44,
+      "upper": 48,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "variant": "periodic_geometry",
+      "N": 33,
+      "corner": 4,
+      "edge": 12,
+      "interior": 17,
+      "audited_sites": 4,
+      "sites_requiring_escape": 29,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 5,
+        "b": 4,
+        "shear": 2,
+        "phase": [
+          3,
+          3
+        ]
+      },
+      "central_exception": 875
+    },
+    {
+      "d": 3,
+      "D": 19,
+      "variant": "aligned_grid",
+      "N": 37,
+      "corner": 4,
+      "edge": 8,
+      "interior": 25,
+      "audited_sites": 10,
+      "sites_requiring_escape": 27,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 8,
+        "b": 2,
+        "shear": 4,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "variant": "current",
+      "N": 36,
+      "corner": 4,
+      "edge": 16,
+      "interior": 16,
+      "audited_sites": 36,
+      "sites_requiring_escape": 0,
+      "upper": null,
+      "optimal": null,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "variant": "audited_C4",
+      "N": 36,
+      "corner": 4,
+      "edge": 16,
+      "interior": 16,
+      "audited_sites": 36,
+      "sites_requiring_escape": 0,
+      "upper": 36,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "variant": "geometry_C4",
+      "N": 68,
+      "corner": 4,
+      "edge": 24,
+      "interior": 40,
+      "audited_sites": 4,
+      "sites_requiring_escape": 64,
+      "upper": 68,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "variant": "periodic_geometry",
+      "N": 45,
+      "corner": 4,
+      "edge": 8,
+      "interior": 33,
+      "audited_sites": 20,
+      "sites_requiring_escape": 25,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 5,
+        "b": 4,
+        "shear": 2,
+        "phase": [
+          1,
+          2
+        ]
+      },
+      "central_exception": 1311
+    },
+    {
+      "d": 3,
+      "D": 23,
+      "variant": "aligned_grid",
+      "N": 56,
+      "corner": 4,
+      "edge": 8,
+      "interior": 44,
+      "audited_sites": 4,
+      "sites_requiring_escape": 52,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 8,
+        "b": 2,
+        "shear": 4,
+        "phase": [
+          6,
+          1
+        ]
+      },
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "variant": "current",
+      "N": 5,
+      "corner": 4,
+      "edge": 0,
+      "interior": 1,
+      "audited_sites": 5,
+      "sites_requiring_escape": 0,
+      "upper": null,
+      "optimal": null,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "variant": "audited_C4",
+      "N": 4,
+      "corner": 4,
+      "edge": 0,
+      "interior": 0,
+      "audited_sites": 4,
+      "sites_requiring_escape": 0,
+      "upper": 4,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "variant": "geometry_C4",
+      "N": 8,
+      "corner": 4,
+      "edge": 4,
+      "interior": 0,
+      "audited_sites": 4,
+      "sites_requiring_escape": 4,
+      "upper": 8,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "variant": "periodic_geometry",
+      "N": 5,
+      "corner": 4,
+      "edge": 0,
+      "interior": 1,
+      "audited_sites": 4,
+      "sites_requiring_escape": 1,
+      "upper": null,
+      "optimal": null,
+      "lattice": null,
+      "central_exception": 365
+    },
+    {
+      "d": 5,
+      "D": 15,
+      "variant": "aligned_grid",
+      "N": 7,
+      "corner": 4,
+      "edge": 0,
+      "interior": 3,
+      "audited_sites": 4,
+      "sites_requiring_escape": 3,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 12,
+        "b": 5,
+        "shear": 6,
+        "phase": [
+          3,
+          2
+        ]
+      },
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "variant": "current",
+      "N": 9,
+      "corner": 4,
+      "edge": 2,
+      "interior": 3,
+      "audited_sites": 9,
+      "sites_requiring_escape": 0,
+      "upper": null,
+      "optimal": null,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "variant": "audited_C4",
+      "N": 8,
+      "corner": 4,
+      "edge": 0,
+      "interior": 4,
+      "audited_sites": 8,
+      "sites_requiring_escape": 0,
+      "upper": 8,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "variant": "geometry_C4",
+      "N": 12,
+      "corner": 4,
+      "edge": 0,
+      "interior": 8,
+      "audited_sites": 4,
+      "sites_requiring_escape": 8,
+      "upper": 12,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "variant": "periodic_geometry",
+      "N": 12,
+      "corner": 4,
+      "edge": 4,
+      "interior": 4,
+      "audited_sites": 8,
+      "sites_requiring_escape": 4,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 9,
+        "b": 7,
+        "shear": 7,
+        "phase": [
+          6,
+          5
+        ]
+      },
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 19,
+      "variant": "aligned_grid",
+      "N": 11,
+      "corner": 4,
+      "edge": 1,
+      "interior": 6,
+      "audited_sites": 4,
+      "sites_requiring_escape": 7,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 12,
+        "b": 5,
+        "shear": 6,
+        "phase": [
+          1,
+          1
+        ]
+      },
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "variant": "current",
+      "N": 14,
+      "corner": 4,
+      "edge": 3,
+      "interior": 7,
+      "audited_sites": 14,
+      "sites_requiring_escape": 0,
+      "upper": null,
+      "optimal": null,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "variant": "audited_C4",
+      "N": 12,
+      "corner": 4,
+      "edge": 4,
+      "interior": 4,
+      "audited_sites": 12,
+      "sites_requiring_escape": 0,
+      "upper": 12,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "variant": "geometry_C4",
+      "N": 20,
+      "corner": 4,
+      "edge": 8,
+      "interior": 8,
+      "audited_sites": 4,
+      "sites_requiring_escape": 16,
+      "upper": 20,
+      "optimal": true,
+      "lattice": null,
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "variant": "periodic_geometry",
+      "N": 16,
+      "corner": 4,
+      "edge": 8,
+      "interior": 4,
+      "audited_sites": 12,
+      "sites_requiring_escape": 4,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 11,
+        "b": 6,
+        "shear": 6,
+        "phase": [
+          1,
+          0
+        ]
+      },
+      "central_exception": null
+    },
+    {
+      "d": 5,
+      "D": 23,
+      "variant": "aligned_grid",
+      "N": 15,
+      "corner": 4,
+      "edge": 2,
+      "interior": 9,
+      "audited_sites": 6,
+      "sites_requiring_escape": 9,
+      "upper": null,
+      "optimal": null,
+      "lattice": {
+        "a": 12,
+        "b": 5,
+        "shear": 6,
+        "phase": [
+          6,
+          3
+        ]
+      },
+      "central_exception": null
+    }
+  ],
+  "analysis_date": "2026-12-07",
+  "policy": "Analysis only; keep four original corners and unchanged hardware/IC.",
+  "new_escape_circuits": 0,
+  "new_monte_carlo_shots": 0,
+  "warning": "No new-layout acceptance rate is inferred from the old million-shot runs."
+}

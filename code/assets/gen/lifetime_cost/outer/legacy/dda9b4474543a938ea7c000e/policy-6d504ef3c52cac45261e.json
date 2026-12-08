@@ -1,0 +1,186 @@
+{
+ "key": {
+  "c": 2,
+  "d": 5
+ },
+ "kind": "policy",
+ "payload": {
+  "B1": false,
+  "B1_alignment": {
+   "B1": false,
+   "idle_layers": [
+    96
+   ],
+   "layers_compared": 251,
+   "n_problems": 54,
+   "problems": [
+    "neighbour qubits overlap R qubits: [419, 454]",
+    "layer 96 (no R counterpart) carries 2 operations on R qubits: [('RX', (419,)), ('RX', (454,))]",
+    "layer 101 (R layer 99) differs: 44 vs 46 atoms; only R [], only Pi [('MX', (419,)), ('MX', (454,))]",
+    "layer 102 (R layer 100) differs: 30 vs 32 atoms; only R [], only Pi [('RX', (419,)), ('RX', (454,))]",
+    "layer 107 (R layer 105) differs: 192 vs 194 atoms; only R [], only Pi [('MX', (419,)), ('MX', (454,))]",
+    "layer 108 (R layer 106) differs: 0 vs 2 atoms; only R [], only Pi [('RX', (419,)), ('RX', (454,))]"
+   ],
+   "rule": "instruction-level layer alignment (noise excluded), harness excluded"
+  },
+  "B2": false,
+  "B2_detail": {
+   "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), "
+  },
+  "B3": false,
+  "B3_mechanisms_flipping_prep": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), ",
+  "B4": false,
+  "B4_detail": {
+   "B4": false,
+   "error": "The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), "
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "draft_policy_adopted_cell": false,
+  "frozen_mask_sha256": "d1099e966e5571b1d79e59b1fb55791fe93d9ac8e603708802e080b9344fe528",
+  "frozen_mask_size": 135,
+  "interface_built": false,
+  "interface_observables_in_mask": [],
+  "judgement_A_counts": {
+   "o": 135
+  },
+  "judgement_A_replacement_candidates": [],
+  "judgement_A_unresolved": [],
+  "no_interface_postselection": true,
+  "policy_adopted_cell": false,
+  "production_timeline": {
+   "aligned_approximation_equals_production": false,
+   "block_layers": [
+    1,
+    2,
+    6,
+    6,
+    6,
+    1,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    4,
+    6,
+    6,
+    4,
+    6,
+    6,
+    4,
+    6,
+    6,
+    4,
+    6,
+    6,
+    4,
+    6,
+    6,
+    4,
+    6,
+    6,
+    4,
+    6,
+    6,
+    2,
+    6,
+    6
+   ],
+   "conversion_start_layer": 253,
+   "merge_wait_equal": true,
+   "merge_wait_model": 1,
+   "merge_wait_production": null,
+   "model_equals_production": false,
+   "n_events": 108,
+   "n_groups": 108,
+   "n_simultaneous": 0,
+   "ok": false,
+   "phase_at_conversion_start": 1
+  },
+  "retry_streams": {
+   "ok": false,
+   "problems": [
+    "k0: stream or prefix projection does not verify",
+    "k1: stream or prefix projection does not verify",
+    "k2: stream or prefix projection does not verify",
+    "k3: stream or prefix projection does not verify",
+    "k4: stream or prefix projection does not verify",
+    "k5: stream or prefix projection does not verify",
+    "k6: stream or prefix projection does not verify"
+   ],
+   "rows": {
+    "0": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": false
+    },
+    "1": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": false
+    },
+    "2": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": false
+    },
+    "3": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": false
+    },
+    "4": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": false
+    },
+    "5": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": false
+    },
+    "6": {
+     "attempts_equal": true,
+     "prefix_problems": 0,
+     "stream_ok": false
+    }
+   }
+  },
+  "retry_streams_checked": false,
+  "status": "not_adopted",
+  "tool_errors": {
+   "original_dem": "ValueError: The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), filter_coords=['D11929', 'D11970', ])\nor the command line API like this:\n    stim diagram --in your_"
+  }
+ },
+ "payload_sha256": "c4784dd67f89dbd813b33884ef6d9dcee4e416f8ddd52e61971615e3c27dccf3",
+ "source_fingerprint": "5740b97e7d4e7ab3f5b8991708940702da3fae56cfaf9353aa0e3e04f04759df"
+}

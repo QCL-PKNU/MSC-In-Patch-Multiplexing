@@ -1,0 +1,362 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "c": 2,
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sb|BR:sync,CW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "d": 3
+ },
+ "kind": "retry",
+ "kind_fp": "01f5472ebf288e1fbbf3506156915cafed25f7c8fc87b40bd10576e9b5beae26",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "attempt_layers": 42,
+  "ok": false,
+  "open_items": [
+   "\u03a61-\u03a66 / \u03a8 on the actual windows: separate phi records (R6)"
+  ],
+  "phi_proof_status": "not_proved: one-direction draft (code/docs/outer/phi_lemma.md); premise P6 unverified; review pending",
+  "restart_negative": {
+   "note": "trivially continuous when k*A is a multiple of 6",
+   "rejected": true
+  },
+  "streams": {
+   "0": {
+    "attempt_layers": 42,
+    "declared_unmapped": [],
+    "detector_count_expected": 36102,
+    "detector_count_ok": true,
+    "determinism": {
+     "deterministic": true,
+     "n_detectors": 36102
+    },
+    "k": 0,
+    "k0_annotations_equal_production": true,
+    "k0_equals_production": true,
+    "k0_layers_equal_production": true,
+    "layers": 492,
+    "merge_wait": 0,
+    "mixed_before_B_if": 0,
+    "n_annotations_new": 36102,
+    "n_annotations_old": 36102,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": true,
+    "nt_period_breaks": [],
+    "nt_periodic_before_B_if": true,
+    "ok": true,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": true,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": true,
+     "P4_same_round_operations": true,
+     "P5_no_coupling_before_B_if": true
+    },
+    "record_map": {
+     "delta_nt_rounds": 0,
+     "n_failed_block_records": 0,
+     "nt_rounds_new": 80,
+     "nt_rounds_old": 80
+    },
+    "restart_rule": {
+     "n_qubits": 60,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 0,
+    "wait_layers_failed_attempts": 0
+   },
+   "1": {
+    "attempt_layers": 42,
+    "declared_unmapped": [],
+    "detector_count_expected": 37670,
+    "detector_count_ok": true,
+    "determinism": {
+     "deterministic": true,
+     "n_detectors": 37670
+    },
+    "k": 1,
+    "layers": 534,
+    "merge_wait": 0,
+    "mixed_before_B_if": 0,
+    "n_annotations_new": 37670,
+    "n_annotations_old": 36102,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": true,
+    "nt_period_breaks": [],
+    "nt_periodic_before_B_if": true,
+    "ok": true,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": true,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": true,
+     "P4_same_round_operations": true,
+     "P5_no_coupling_before_B_if": true
+    },
+    "record_map": {
+     "delta_nt_rounds": 7,
+     "n_failed_block_records": 56,
+     "nt_rounds_new": 87,
+     "nt_rounds_old": 80
+    },
+    "restart_rule": {
+     "n_qubits": 60,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 0,
+    "wait_layers_failed_attempts": 42
+   },
+   "2": {
+    "attempt_layers": 42,
+    "declared_unmapped": [],
+    "detector_count_expected": 39238,
+    "detector_count_ok": true,
+    "determinism": {
+     "deterministic": true,
+     "n_detectors": 39238
+    },
+    "k": 2,
+    "layers": 576,
+    "merge_wait": 0,
+    "mixed_before_B_if": 0,
+    "n_annotations_new": 39238,
+    "n_annotations_old": 36102,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": true,
+    "nt_period_breaks": [],
+    "nt_periodic_before_B_if": true,
+    "ok": true,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": true,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": true,
+     "P4_same_round_operations": true,
+     "P5_no_coupling_before_B_if": true
+    },
+    "record_map": {
+     "delta_nt_rounds": 14,
+     "n_failed_block_records": 112,
+     "nt_rounds_new": 94,
+     "nt_rounds_old": 80
+    },
+    "restart_rule": {
+     "n_qubits": 60,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 0,
+    "wait_layers_failed_attempts": 84
+   },
+   "3": {
+    "attempt_layers": 42,
+    "declared_unmapped": [],
+    "detector_count_expected": 40806,
+    "detector_count_ok": true,
+    "determinism": {
+     "deterministic": true,
+     "n_detectors": 40806
+    },
+    "k": 3,
+    "layers": 618,
+    "merge_wait": 0,
+    "mixed_before_B_if": 0,
+    "n_annotations_new": 40806,
+    "n_annotations_old": 36102,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": true,
+    "nt_period_breaks": [],
+    "nt_periodic_before_B_if": true,
+    "ok": true,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": true,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": true,
+     "P4_same_round_operations": true,
+     "P5_no_coupling_before_B_if": true
+    },
+    "record_map": {
+     "delta_nt_rounds": 21,
+     "n_failed_block_records": 168,
+     "nt_rounds_new": 101,
+     "nt_rounds_old": 80
+    },
+    "restart_rule": {
+     "n_qubits": 60,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 0,
+    "wait_layers_failed_attempts": 126
+   },
+   "4": {
+    "attempt_layers": 42,
+    "declared_unmapped": [],
+    "detector_count_expected": 42374,
+    "detector_count_ok": true,
+    "determinism": {
+     "deterministic": true,
+     "n_detectors": 42374
+    },
+    "k": 4,
+    "layers": 660,
+    "merge_wait": 0,
+    "mixed_before_B_if": 0,
+    "n_annotations_new": 42374,
+    "n_annotations_old": 36102,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": true,
+    "nt_period_breaks": [],
+    "nt_periodic_before_B_if": true,
+    "ok": true,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": true,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": true,
+     "P4_same_round_operations": true,
+     "P5_no_coupling_before_B_if": true
+    },
+    "record_map": {
+     "delta_nt_rounds": 28,
+     "n_failed_block_records": 224,
+     "nt_rounds_new": 108,
+     "nt_rounds_old": 80
+    },
+    "restart_rule": {
+     "n_qubits": 60,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 0,
+    "wait_layers_failed_attempts": 168
+   },
+   "5": {
+    "attempt_layers": 42,
+    "declared_unmapped": [],
+    "detector_count_expected": 43942,
+    "detector_count_ok": true,
+    "determinism": {
+     "deterministic": true,
+     "n_detectors": 43942
+    },
+    "k": 5,
+    "layers": 702,
+    "merge_wait": 0,
+    "mixed_before_B_if": 0,
+    "n_annotations_new": 43942,
+    "n_annotations_old": 36102,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": true,
+    "nt_period_breaks": [],
+    "nt_periodic_before_B_if": true,
+    "ok": true,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": true,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": true,
+     "P4_same_round_operations": true,
+     "P5_no_coupling_before_B_if": true
+    },
+    "record_map": {
+     "delta_nt_rounds": 35,
+     "n_failed_block_records": 280,
+     "nt_rounds_new": 115,
+     "nt_rounds_old": 80
+    },
+    "restart_rule": {
+     "n_qubits": 60,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 0,
+    "wait_layers_failed_attempts": 210
+   },
+   "6": {
+    "attempt_layers": 42,
+    "declared_unmapped": [],
+    "detector_count_expected": 45510,
+    "detector_count_ok": true,
+    "determinism": {
+     "deterministic": true,
+     "n_detectors": 45510
+    },
+    "k": 6,
+    "layers": 744,
+    "merge_wait": 0,
+    "mixed_before_B_if": 0,
+    "n_annotations_new": 45510,
+    "n_annotations_old": 36102,
+    "n_steady_patterns_per_round": 224,
+    "nt_continuity_problems": [],
+    "nt_pattern_steady": true,
+    "nt_period_breaks": [],
+    "nt_periodic_before_B_if": true,
+    "ok": true,
+    "phase_at_B_prep": 2,
+    "premises": {
+     "P1_inserted_ops_local_to_N_T": true,
+     "P2_failed_records_not_referenced": true,
+     "P3_nt_periodic": true,
+     "P4_same_round_operations": true,
+     "P5_no_coupling_before_B_if": true
+    },
+    "record_map": {
+     "delta_nt_rounds": 42,
+     "n_failed_block_records": 336,
+     "nt_rounds_new": 122,
+     "nt_rounds_old": 80
+    },
+    "restart_rule": {
+     "n_qubits": 60,
+     "not_reset_first": [],
+     "source": "SharedQubitCultivationSampler restarts a failed shot from a fresh simulator (_run_ic_batch)",
+     "status": "first_touch_reset"
+    },
+    "success_annotations_referencing_failed_records": 0,
+    "unmapped_annotations": 0,
+    "wait_layers_failed_attempts": 252
+   }
+  }
+ },
+ "payload_sha256": "9a5d85f374f16b00fd85a14d245bda2e167c950f38aefb8a0f0787146a4ebc8c",
+ "snapshot_id": "f9f18ea12d208027bd9bc3f76aad13d92b4c843d3231e7029261bd4bd73ae0d8",
+ "workers": []
+}

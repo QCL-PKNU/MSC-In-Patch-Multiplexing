@@ -1,0 +1,6962 @@
+{
+ "key": {
+  "c": 1,
+  "d": 5,
+  "kind": "table"
+ },
+ "kind": "injection",
+ "payload": {
+  "c_full_diagnostics": {
+   "acceptance_status": "approved_p2_async_mapping_unresolved",
+   "actual_phase": 1,
+   "chain": {
+    "band": null,
+    "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+    "e_v_star": 0,
+    "normalisation_status": "constructed_rot",
+    "rid": "Sa|BR:sync,CCW,first|r2|keep",
+    "source": "default_evaluation_chain"
+   },
+   "label": "diagnostic comparison D-glob vs D-code; not acceptance; evaluation chain unless adopted",
+   "rows": {
+    "0": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 47330,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 78200,
+      "only_in_D-glob": 30870,
+      "only_in_D-glob_by_slice": {
+       "100": 465,
+       "101": 225,
+       "102": 465,
+       "103": 465,
+       "104": 225,
+       "105": 465,
+       "106": 225,
+       "107": 465,
+       "108": 465,
+       "109": 225,
+       "110": 465,
+       "111": 225,
+       "112": 465,
+       "113": 465,
+       "114": 225,
+       "115": 465,
+       "116": 225,
+       "117": 465,
+       "118": 465,
+       "119": 225,
+       "120": 465,
+       "121": 225,
+       "122": 465,
+       "123": 465,
+       "124": 225,
+       "125": 465,
+       "126": 225,
+       "127": 465,
+       "128": 465,
+       "129": 225,
+       "130": 465,
+       "131": 225,
+       "132": 225,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "50": 225,
+       "52": 465,
+       "53": 465,
+       "54": 225,
+       "55": 465,
+       "56": 225,
+       "57": 465,
+       "58": 465,
+       "59": 225,
+       "60": 465,
+       "61": 225,
+       "62": 465,
+       "63": 465,
+       "64": 225,
+       "65": 465,
+       "66": 225,
+       "67": 465,
+       "68": 465,
+       "69": 225,
+       "70": 465,
+       "71": 225,
+       "72": 465,
+       "73": 465,
+       "74": 225,
+       "75": 465,
+       "76": 225,
+       "77": 465,
+       "78": 465,
+       "79": 225,
+       "80": 465,
+       "81": 225,
+       "82": 465,
+       "83": 465,
+       "84": 225,
+       "85": 465,
+       "86": 225,
+       "87": 465,
+       "88": 465,
+       "89": 225,
+       "90": 465,
+       "91": 225,
+       "92": 465,
+       "93": 465,
+       "94": 225,
+       "95": 465,
+       "96": 225,
+       "97": 465,
+       "98": 465,
+       "99": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 43,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 0,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 324,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 6,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 12,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 18,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "reset",
+         "layer": 22,
+         "stage": 5,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 24,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 28,
+         "stage": 6,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 30,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 34,
+         "stage": 7,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 36,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 40,
+         "stage": 8,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 42,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 46,
+         "stage": 9,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 48,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 52,
+         "stage": 10,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 54,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 58,
+         "stage": 11,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 60,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 64,
+         "stage": 12,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 66,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 70,
+         "stage": 13,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 72,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 76,
+         "stage": 14,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 78,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 82,
+         "stage": 15,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 84,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 88,
+         "stage": 16,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 90,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 94,
+         "stage": 17,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 96,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 100,
+         "stage": 18,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 102,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 106,
+         "stage": 19,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 108,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 112,
+         "stage": 20,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 114,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 118,
+         "stage": 21,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 120,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 124,
+         "stage": 22,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 126,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 130,
+         "stage": 23,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 132,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 136,
+         "stage": 24,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 138,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 142,
+         "stage": 25,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 144,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 148,
+         "stage": 26,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 150,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 154,
+         "stage": 27,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 156,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 160,
+         "stage": 28,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 162,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 166,
+         "stage": 29,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 168,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 172,
+         "stage": 30,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 174,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 178,
+         "stage": 31,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 180,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 184,
+         "stage": 32,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 186,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 190,
+         "stage": 33,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 192,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 196,
+         "stage": 34,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 198,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 202,
+         "stage": 35,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 204,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 208,
+         "stage": 36,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 210,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 214,
+         "stage": 37,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 216,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 220,
+         "stage": 38,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 222,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 226,
+         "stage": 39,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 228,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 232,
+         "stage": 40,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 234,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 238,
+         "stage": 41,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 240,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 244,
+         "stage": 42,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 246,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 250,
+         "stage": 43,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 252,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 256,
+         "stage": 44,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 258,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 262,
+         "stage": 45,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 264,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 268,
+         "stage": 46,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 270,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 274,
+         "stage": 47,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 276,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 280,
+         "stage": 48,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 282,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 286,
+         "stage": 49,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 288,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 292,
+         "stage": 50,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 294,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 298,
+         "stage": 51,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 300,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 304,
+         "stage": 52,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 306,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 310,
+         "stage": 53,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 312,
+         "stage": 54,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 312,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 318,
+         "stage": 55,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 318,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 324,
+         "stage": 56,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 324,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 324,
+      "merge_wait": 0,
+      "n_simultaneous": 3,
+      "n_t_rounds": 54,
+      "phase": 0
+     }
+    },
+    "1": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 47330,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 79565,
+      "only_in_D-glob": 32235,
+      "only_in_D-glob_by_slice": {
+       "100": 225,
+       "101": 465,
+       "102": 465,
+       "103": 225,
+       "104": 465,
+       "105": 225,
+       "106": 465,
+       "107": 465,
+       "108": 225,
+       "109": 465,
+       "110": 225,
+       "111": 465,
+       "112": 465,
+       "113": 225,
+       "114": 465,
+       "115": 225,
+       "116": 465,
+       "117": 465,
+       "118": 225,
+       "119": 465,
+       "120": 225,
+       "121": 465,
+       "122": 465,
+       "123": 225,
+       "124": 465,
+       "125": 225,
+       "126": 465,
+       "127": 465,
+       "128": 225,
+       "129": 465,
+       "130": 225,
+       "131": 465,
+       "132": 225,
+       "133": 225,
+       "134": 225,
+       "135": 225,
+       "136": 225,
+       "45": 225,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "51": 465,
+       "52": 465,
+       "53": 225,
+       "54": 465,
+       "55": 225,
+       "56": 465,
+       "57": 465,
+       "58": 225,
+       "59": 465,
+       "60": 225,
+       "61": 465,
+       "62": 465,
+       "63": 225,
+       "64": 465,
+       "65": 225,
+       "66": 465,
+       "67": 465,
+       "68": 225,
+       "69": 465,
+       "70": 225,
+       "71": 465,
+       "72": 465,
+       "73": 225,
+       "74": 465,
+       "75": 225,
+       "76": 465,
+       "77": 465,
+       "78": 225,
+       "79": 465,
+       "80": 225,
+       "81": 465,
+       "82": 465,
+       "83": 225,
+       "84": 465,
+       "85": 225,
+       "86": 465,
+       "87": 465,
+       "88": 225,
+       "89": 465,
+       "90": 225,
+       "91": 465,
+       "92": 465,
+       "93": 225,
+       "94": 465,
+       "95": 225,
+       "96": 465,
+       "97": 465,
+       "98": 225,
+       "99": 465
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 1,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 324,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 5,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 11,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 17,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "reset",
+         "layer": 22,
+         "stage": 5,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 23,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 28,
+         "stage": 6,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 29,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 34,
+         "stage": 7,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 35,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 40,
+         "stage": 8,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 41,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 46,
+         "stage": 9,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 47,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 52,
+         "stage": 10,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 53,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 58,
+         "stage": 11,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 59,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 64,
+         "stage": 12,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 65,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 70,
+         "stage": 13,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 71,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 76,
+         "stage": 14,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 77,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 82,
+         "stage": 15,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 83,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 88,
+         "stage": 16,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 89,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 94,
+         "stage": 17,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 95,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 100,
+         "stage": 18,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 101,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 106,
+         "stage": 19,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 107,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 112,
+         "stage": 20,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 113,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 118,
+         "stage": 21,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 119,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 124,
+         "stage": 22,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 125,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 130,
+         "stage": 23,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 131,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 136,
+         "stage": 24,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 137,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 142,
+         "stage": 25,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 143,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 148,
+         "stage": 26,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 149,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 154,
+         "stage": 27,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 155,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 160,
+         "stage": 28,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 161,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 166,
+         "stage": 29,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 167,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 172,
+         "stage": 30,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 173,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 178,
+         "stage": 31,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 179,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 184,
+         "stage": 32,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 185,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 190,
+         "stage": 33,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 191,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 196,
+         "stage": 34,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 197,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 202,
+         "stage": 35,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 203,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 208,
+         "stage": 36,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 209,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 214,
+         "stage": 37,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 215,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 220,
+         "stage": 38,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 221,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 226,
+         "stage": 39,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 227,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 232,
+         "stage": 40,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 233,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 238,
+         "stage": 41,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 239,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 244,
+         "stage": 42,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 245,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 250,
+         "stage": 43,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 251,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 256,
+         "stage": 44,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 257,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 262,
+         "stage": 45,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 263,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 268,
+         "stage": 46,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 269,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 274,
+         "stage": 47,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 275,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 280,
+         "stage": 48,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 281,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 286,
+         "stage": 49,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 287,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 292,
+         "stage": 50,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 293,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 298,
+         "stage": 51,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 299,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 304,
+         "stage": 52,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 305,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 310,
+         "stage": 53,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 311,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 312,
+         "stage": 54,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 317,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 318,
+         "stage": 55,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 323,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 324,
+         "stage": 56,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 329,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 329,
+      "merge_wait": 5,
+      "n_simultaneous": 0,
+      "n_t_rounds": 55,
+      "phase": 1
+     }
+    },
+    "2": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 47105,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 56795,
+      "only_in_D-glob": 9690,
+      "only_in_D-glob_by_slice": {
+       "100": 225,
+       "101": 225,
+       "102": 225,
+       "103": 225,
+       "45": 225,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "51": 465,
+       "54": 465,
+       "57": 465,
+       "60": 465,
+       "63": 465,
+       "66": 465,
+       "69": 465,
+       "72": 465,
+       "75": 465,
+       "78": 465,
+       "81": 465,
+       "84": 465,
+       "87": 465,
+       "90": 465,
+       "93": 465,
+       "96": 465,
+       "99": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 2,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 324,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 4,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 10,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 16,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "reset",
+         "layer": 22,
+         "stage": 5,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 22,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 28,
+         "stage": 6,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 28,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 34,
+         "stage": 7,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 34,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 40,
+         "stage": 8,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 40,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 46,
+         "stage": 9,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 46,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 52,
+         "stage": 10,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 52,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 58,
+         "stage": 11,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 58,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 64,
+         "stage": 12,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 64,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 70,
+         "stage": 13,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 70,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 76,
+         "stage": 14,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 76,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 82,
+         "stage": 15,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 82,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 88,
+         "stage": 16,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 88,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 94,
+         "stage": 17,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 94,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 100,
+         "stage": 18,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 100,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 106,
+         "stage": 19,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 106,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 112,
+         "stage": 20,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 112,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 118,
+         "stage": 21,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 118,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 124,
+         "stage": 22,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 124,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 130,
+         "stage": 23,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 130,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 136,
+         "stage": 24,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 136,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 142,
+         "stage": 25,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 142,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 148,
+         "stage": 26,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 148,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 154,
+         "stage": 27,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 154,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 160,
+         "stage": 28,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 160,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 166,
+         "stage": 29,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 166,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 172,
+         "stage": 30,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 172,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 178,
+         "stage": 31,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 178,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 184,
+         "stage": 32,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 184,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 190,
+         "stage": 33,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 190,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 196,
+         "stage": 34,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 196,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 202,
+         "stage": 35,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 202,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 208,
+         "stage": 36,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 208,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 214,
+         "stage": 37,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 214,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 220,
+         "stage": 38,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 220,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 226,
+         "stage": 39,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 226,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 232,
+         "stage": 40,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 232,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 238,
+         "stage": 41,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 238,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 244,
+         "stage": 42,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 244,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 250,
+         "stage": 43,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 250,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 256,
+         "stage": 44,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 256,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 262,
+         "stage": 45,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 262,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 268,
+         "stage": 46,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 268,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 274,
+         "stage": 47,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 274,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 280,
+         "stage": 48,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 280,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 286,
+         "stage": 49,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 286,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 292,
+         "stage": 50,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 292,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 298,
+         "stage": 51,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 298,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 304,
+         "stage": 52,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 304,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 310,
+         "stage": 53,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 310,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 312,
+         "stage": 54,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 316,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 318,
+         "stage": 55,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 322,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 324,
+         "stage": 56,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 328,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 328,
+      "merge_wait": 4,
+      "n_simultaneous": 49,
+      "n_t_rounds": 55,
+      "phase": 2
+     }
+    },
+    "3": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 47330,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 78425,
+      "only_in_D-glob": 31095,
+      "only_in_D-glob_by_slice": {
+       "100": 465,
+       "101": 465,
+       "102": 225,
+       "103": 465,
+       "104": 225,
+       "105": 465,
+       "106": 465,
+       "107": 225,
+       "108": 465,
+       "109": 225,
+       "110": 465,
+       "111": 465,
+       "112": 225,
+       "113": 465,
+       "114": 225,
+       "115": 465,
+       "116": 465,
+       "117": 225,
+       "118": 465,
+       "119": 225,
+       "120": 465,
+       "121": 465,
+       "122": 225,
+       "123": 465,
+       "124": 225,
+       "125": 465,
+       "126": 465,
+       "127": 225,
+       "128": 465,
+       "129": 225,
+       "130": 225,
+       "131": 225,
+       "132": 225,
+       "133": 225,
+       "134": 225,
+       "45": 225,
+       "46": 225,
+       "50": 465,
+       "51": 465,
+       "52": 225,
+       "53": 465,
+       "54": 225,
+       "55": 465,
+       "56": 465,
+       "57": 225,
+       "58": 465,
+       "59": 225,
+       "60": 465,
+       "61": 465,
+       "62": 225,
+       "63": 465,
+       "64": 225,
+       "65": 465,
+       "66": 465,
+       "67": 225,
+       "68": 465,
+       "69": 225,
+       "70": 465,
+       "71": 465,
+       "72": 225,
+       "73": 465,
+       "74": 225,
+       "75": 465,
+       "76": 465,
+       "77": 225,
+       "78": 465,
+       "79": 225,
+       "80": 465,
+       "81": 465,
+       "82": 225,
+       "83": 465,
+       "84": 225,
+       "85": 465,
+       "86": 465,
+       "87": 225,
+       "88": 465,
+       "89": 225,
+       "90": 465,
+       "91": 465,
+       "92": 225,
+       "93": 465,
+       "94": 225,
+       "95": 465,
+       "96": 465,
+       "97": 225,
+       "98": 465,
+       "99": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 3,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 324,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 3,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 9,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 15,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 21,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "reset",
+         "layer": 22,
+         "stage": 5,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 27,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 28,
+         "stage": 6,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 33,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 34,
+         "stage": 7,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 39,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 40,
+         "stage": 8,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 45,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 46,
+         "stage": 9,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 51,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 52,
+         "stage": 10,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 57,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 58,
+         "stage": 11,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 63,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 64,
+         "stage": 12,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 69,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 70,
+         "stage": 13,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 75,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 76,
+         "stage": 14,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 81,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 82,
+         "stage": 15,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 87,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 88,
+         "stage": 16,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 93,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 94,
+         "stage": 17,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 99,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 100,
+         "stage": 18,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 105,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 106,
+         "stage": 19,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 111,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 112,
+         "stage": 20,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 117,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 118,
+         "stage": 21,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 123,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 124,
+         "stage": 22,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 129,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 130,
+         "stage": 23,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 135,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 136,
+         "stage": 24,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 141,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 142,
+         "stage": 25,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 147,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 148,
+         "stage": 26,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 153,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 154,
+         "stage": 27,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 159,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 160,
+         "stage": 28,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 165,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 166,
+         "stage": 29,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 171,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 172,
+         "stage": 30,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 177,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 178,
+         "stage": 31,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 183,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 184,
+         "stage": 32,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 189,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 190,
+         "stage": 33,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 195,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 196,
+         "stage": 34,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 201,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 202,
+         "stage": 35,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 207,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 208,
+         "stage": 36,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 213,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 214,
+         "stage": 37,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 219,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 220,
+         "stage": 38,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 225,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 226,
+         "stage": 39,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 231,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 232,
+         "stage": 40,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 237,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 238,
+         "stage": 41,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 243,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 244,
+         "stage": 42,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 249,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 250,
+         "stage": 43,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 255,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 256,
+         "stage": 44,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 261,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 262,
+         "stage": 45,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 267,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 268,
+         "stage": 46,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 273,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 274,
+         "stage": 47,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 279,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 280,
+         "stage": 48,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 285,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 286,
+         "stage": 49,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 291,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 292,
+         "stage": 50,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 297,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 298,
+         "stage": 51,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 303,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 304,
+         "stage": 52,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 309,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 310,
+         "stage": 53,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 312,
+         "stage": 54,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 315,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 318,
+         "stage": 55,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 321,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 324,
+         "stage": 56,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 327,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 327,
+      "merge_wait": 3,
+      "n_simultaneous": 4,
+      "n_t_rounds": 55,
+      "phase": 3
+     }
+    },
+    "4": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 47330,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 79341,
+      "only_in_D-glob": 32011,
+      "only_in_D-glob_by_slice": {
+       "100": 465,
+       "101": 225,
+       "102": 465,
+       "103": 465,
+       "104": 225,
+       "105": 465,
+       "106": 225,
+       "107": 465,
+       "108": 465,
+       "109": 225,
+       "110": 465,
+       "111": 225,
+       "112": 465,
+       "113": 465,
+       "114": 225,
+       "115": 465,
+       "116": 225,
+       "117": 465,
+       "118": 465,
+       "119": 225,
+       "120": 465,
+       "121": 225,
+       "122": 465,
+       "123": 465,
+       "124": 225,
+       "125": 465,
+       "126": 225,
+       "127": 465,
+       "128": 465,
+       "129": 225,
+       "130": 465,
+       "131": 225,
+       "132": 225,
+       "133": 225,
+       "134": 225,
+       "135": 225,
+       "136": 225,
+       "45": 241,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "50": 225,
+       "52": 465,
+       "53": 465,
+       "54": 225,
+       "55": 465,
+       "56": 225,
+       "57": 465,
+       "58": 465,
+       "59": 225,
+       "60": 465,
+       "61": 225,
+       "62": 465,
+       "63": 465,
+       "64": 225,
+       "65": 465,
+       "66": 225,
+       "67": 465,
+       "68": 465,
+       "69": 225,
+       "70": 465,
+       "71": 225,
+       "72": 465,
+       "73": 465,
+       "74": 225,
+       "75": 465,
+       "76": 225,
+       "77": 465,
+       "78": 465,
+       "79": 225,
+       "80": 465,
+       "81": 225,
+       "82": 465,
+       "83": 465,
+       "84": 225,
+       "85": 465,
+       "86": 225,
+       "87": 465,
+       "88": 465,
+       "89": 225,
+       "90": 465,
+       "91": 225,
+       "92": 465,
+       "93": 465,
+       "94": 225,
+       "95": 465,
+       "96": 225,
+       "97": 465,
+       "98": 465,
+       "99": 225
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 4,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 324,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 2,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 8,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 14,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 20,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "reset",
+         "layer": 22,
+         "stage": 5,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 26,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 28,
+         "stage": 6,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 32,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 34,
+         "stage": 7,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 38,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 40,
+         "stage": 8,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 44,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 46,
+         "stage": 9,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 50,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 52,
+         "stage": 10,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 56,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 58,
+         "stage": 11,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 62,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 64,
+         "stage": 12,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 68,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 70,
+         "stage": 13,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 74,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 76,
+         "stage": 14,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 80,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 82,
+         "stage": 15,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 86,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 88,
+         "stage": 16,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 92,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 94,
+         "stage": 17,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 98,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 100,
+         "stage": 18,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 104,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 106,
+         "stage": 19,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 110,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 112,
+         "stage": 20,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 116,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 118,
+         "stage": 21,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 122,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 124,
+         "stage": 22,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 128,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 130,
+         "stage": 23,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 134,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 136,
+         "stage": 24,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 140,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 142,
+         "stage": 25,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 146,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 148,
+         "stage": 26,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 152,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 154,
+         "stage": 27,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 158,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 160,
+         "stage": 28,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 164,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 166,
+         "stage": 29,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 170,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 172,
+         "stage": 30,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 176,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 178,
+         "stage": 31,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 182,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 184,
+         "stage": 32,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 188,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 190,
+         "stage": 33,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 194,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 196,
+         "stage": 34,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 200,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 202,
+         "stage": 35,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 206,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 208,
+         "stage": 36,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 212,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 214,
+         "stage": 37,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 218,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 220,
+         "stage": 38,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 224,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 226,
+         "stage": 39,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 230,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 232,
+         "stage": 40,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 236,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 238,
+         "stage": 41,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 242,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 244,
+         "stage": 42,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 248,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 250,
+         "stage": 43,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 254,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 256,
+         "stage": 44,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 260,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 262,
+         "stage": 45,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 266,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 268,
+         "stage": 46,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 272,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 274,
+         "stage": 47,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 278,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 280,
+         "stage": 48,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 284,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 286,
+         "stage": 49,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 290,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 292,
+         "stage": 50,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 296,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 298,
+         "stage": 51,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 302,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 304,
+         "stage": 52,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 308,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 310,
+         "stage": 53,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 312,
+         "stage": 54,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 314,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 318,
+         "stage": 55,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 320,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 324,
+         "stage": 56,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 326,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 326,
+      "merge_wait": 2,
+      "n_simultaneous": 0,
+      "n_t_rounds": 55,
+      "phase": 4
+     }
+    },
+    "5": {
+     "acceptance_status": "approved_p2_async_mapping_unresolved",
+     "d_glob_le_d_code": true,
+     "detector_map_identical": true,
+     "distances": {
+      "D-code": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      },
+      "D-glob": {
+       "0": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "1": {
+        "L": 15,
+        "U": 15,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": true,
+        "status": "exact",
+        "value": 15
+       },
+       "2": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       },
+       "3": {
+        "L": 7,
+        "U": 7,
+        "method": "decomposed_lower_bound+reinjected_upper_bound",
+        "passes": false,
+        "status": "failed",
+        "value": 7
+       }
+      }
+     },
+     "label": "diagnostic comparison only; neither model is the acceptance model",
+     "locations": {
+      "D-code": 47105,
+      "D-code_subset_of_D-glob": true,
+      "D-glob": 78875,
+      "only_in_D-glob": 31770,
+      "only_in_D-glob_by_slice": {
+       "100": 225,
+       "101": 465,
+       "102": 465,
+       "103": 225,
+       "104": 465,
+       "105": 225,
+       "106": 465,
+       "107": 465,
+       "108": 225,
+       "109": 465,
+       "110": 225,
+       "111": 465,
+       "112": 465,
+       "113": 225,
+       "114": 465,
+       "115": 225,
+       "116": 465,
+       "117": 465,
+       "118": 225,
+       "119": 465,
+       "120": 225,
+       "121": 465,
+       "122": 465,
+       "123": 225,
+       "124": 465,
+       "125": 225,
+       "126": 465,
+       "127": 465,
+       "128": 225,
+       "129": 465,
+       "130": 225,
+       "131": 225,
+       "132": 225,
+       "133": 225,
+       "134": 225,
+       "135": 225,
+       "45": 225,
+       "46": 225,
+       "47": 225,
+       "48": 225,
+       "49": 225,
+       "51": 465,
+       "52": 465,
+       "53": 225,
+       "54": 465,
+       "55": 225,
+       "56": 465,
+       "57": 465,
+       "58": 225,
+       "59": 465,
+       "60": 225,
+       "61": 465,
+       "62": 465,
+       "63": 225,
+       "64": 465,
+       "65": 225,
+       "66": 465,
+       "67": 465,
+       "68": 225,
+       "69": 465,
+       "70": 225,
+       "71": 465,
+       "72": 465,
+       "73": 225,
+       "74": 465,
+       "75": 225,
+       "76": 465,
+       "77": 465,
+       "78": 225,
+       "79": 465,
+       "80": 225,
+       "81": 465,
+       "82": 465,
+       "83": 225,
+       "84": 465,
+       "85": 225,
+       "86": 465,
+       "87": 465,
+       "88": 225,
+       "89": 465,
+       "90": 225,
+       "91": 465,
+       "92": 465,
+       "93": 225,
+       "94": 465,
+       "95": 225,
+       "96": 465,
+       "97": 465,
+       "98": 225,
+       "99": 465
+      }
+     },
+     "measurement_flip_locations_identical": true,
+     "n_wait": 42,
+     "noiseless_identical": true,
+     "observable_map_identical": true,
+     "phase": 5,
+     "status": "evaluated",
+     "timeline": {
+      "b_conv": 324,
+      "groups": [
+       [
+        {
+         "kind": "reset",
+         "layer": 1,
+         "stage": 0,
+         "who": "block"
+        },
+        {
+         "kind": "round",
+         "layer": 1,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 3,
+         "stage": 1,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 7,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 9,
+         "stage": 2,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 13,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 15,
+         "stage": 3,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 19,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 21,
+         "stage": 4,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "reset",
+         "layer": 22,
+         "stage": 5,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 25,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 28,
+         "stage": 6,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 31,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 34,
+         "stage": 7,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 37,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 40,
+         "stage": 8,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 43,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 46,
+         "stage": 9,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 49,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 52,
+         "stage": 10,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 55,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 58,
+         "stage": 11,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 61,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 64,
+         "stage": 12,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 67,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 70,
+         "stage": 13,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 73,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 76,
+         "stage": 14,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 79,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 82,
+         "stage": 15,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 85,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 88,
+         "stage": 16,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 91,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 94,
+         "stage": 17,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 97,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 100,
+         "stage": 18,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 103,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 106,
+         "stage": 19,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 109,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 112,
+         "stage": 20,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 115,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 118,
+         "stage": 21,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 121,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 124,
+         "stage": 22,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 127,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 130,
+         "stage": 23,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 133,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 136,
+         "stage": 24,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 139,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 142,
+         "stage": 25,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 145,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 148,
+         "stage": 26,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 151,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 154,
+         "stage": 27,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 157,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 160,
+         "stage": 28,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 163,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 166,
+         "stage": 29,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 169,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 172,
+         "stage": 30,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 175,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 178,
+         "stage": 31,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 181,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 184,
+         "stage": 32,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 187,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 190,
+         "stage": 33,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 193,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 196,
+         "stage": 34,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 199,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 202,
+         "stage": 35,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 205,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 208,
+         "stage": 36,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 211,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 214,
+         "stage": 37,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 217,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 220,
+         "stage": 38,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 223,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 226,
+         "stage": 39,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 229,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 232,
+         "stage": 40,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 235,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 238,
+         "stage": 41,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 241,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 244,
+         "stage": 42,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 247,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 250,
+         "stage": 43,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 253,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 256,
+         "stage": 44,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 259,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 262,
+         "stage": 45,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 265,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 268,
+         "stage": 46,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 271,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 274,
+         "stage": 47,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 277,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 280,
+         "stage": 48,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 283,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 286,
+         "stage": 49,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 289,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 292,
+         "stage": 50,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 295,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 298,
+         "stage": 51,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 301,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 304,
+         "stage": 52,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 307,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 310,
+         "stage": 53,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "measure",
+         "layer": 312,
+         "stage": 54,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 313,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 318,
+         "stage": 55,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 319,
+         "who": "N_T"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 324,
+         "stage": 56,
+         "who": "block"
+        }
+       ],
+       [
+        {
+         "kind": "round",
+         "layer": 325,
+         "who": "N_T"
+        }
+       ]
+      ],
+      "merge_start": 325,
+      "merge_wait": 1,
+      "n_simultaneous": 1,
+      "n_t_rounds": 55,
+      "phase": 5
+     }
+    }
+   }
+  },
+  "chain": {
+   "band": null,
+   "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+   "e_v_star": 0,
+   "normalisation_status": "constructed_rot",
+   "rid": "Sa|BR:sync,CCW,first|r2|keep",
+   "source": "default_evaluation_chain"
+  },
+  "interface_built": true,
+  "table": {
+   "N0": {
+    "count": null,
+    "probability": null,
+    "used_as_verdict": false
+   },
+   "as_expected": true,
+   "harness_deterministic": {
+    "Y": true,
+    "ZZ": true
+   },
+   "harnesses": {
+    "Y": {
+     "declared_observable": "Y readout of the output (compiler frame; test-only destructive harness)",
+     "deterministic": true,
+     "harness": [
+      {
+       "kind": "Y",
+       "observable": "compiler Y frame xor conversion frames xor MPP(Y_out)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Y"
+        ],
+        [
+         0,
+         1,
+         "X"
+        ],
+        [
+         0,
+         2,
+         "X"
+        ],
+        [
+         0,
+         3,
+         "X"
+        ],
+        [
+         0,
+         4,
+         "X"
+        ],
+        [
+         0,
+         5,
+         "X"
+        ],
+        [
+         0,
+         6,
+         "X"
+        ],
+        [
+         0,
+         7,
+         "X"
+        ],
+        [
+         0,
+         8,
+         "X"
+        ],
+        [
+         0,
+         9,
+         "X"
+        ],
+        [
+         0,
+         10,
+         "X"
+        ],
+        [
+         0,
+         11,
+         "X"
+        ],
+        [
+         0,
+         12,
+         "X"
+        ],
+        [
+         0,
+         13,
+         "X"
+        ],
+        [
+         0,
+         14,
+         "X"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ]
+       ]
+      }
+     ],
+     "y_audit": {
+      "harness_deterministic": true,
+      "harness_noiseless_zero": true,
+      "role": "determinism diagnostic only; the signed Y decision is y_sign_reconciliation",
+      "xz_overlap": 1,
+      "y_in_frame_deterministic": true,
+      "y_in_frame_noiseless_zero": true
+     }
+    },
+    "ZZ": {
+     "declared_observable": "ZZ merge outcome m (corrected by the tracked record relation); test MPP(Z_P Z_N) closes it",
+     "deterministic": true,
+     "harness": [
+      {
+       "kind": "ZZ",
+       "observable": "m_corrected xor MPP(Z_P Z_N)",
+       "pauli": [
+        [
+         0,
+         0,
+         "Z"
+        ],
+        [
+         0,
+         16,
+         "Z"
+        ],
+        [
+         1,
+         0,
+         "Z"
+        ],
+        [
+         1,
+         16,
+         "Z"
+        ],
+        [
+         2,
+         0,
+         "Z"
+        ],
+        [
+         2,
+         16,
+         "Z"
+        ],
+        [
+         3,
+         0,
+         "Z"
+        ],
+        [
+         3,
+         16,
+         "Z"
+        ],
+        [
+         4,
+         0,
+         "Z"
+        ],
+        [
+         4,
+         16,
+         "Z"
+        ],
+        [
+         5,
+         0,
+         "Z"
+        ],
+        [
+         5,
+         16,
+         "Z"
+        ],
+        [
+         6,
+         0,
+         "Z"
+        ],
+        [
+         6,
+         16,
+         "Z"
+        ],
+        [
+         7,
+         0,
+         "Z"
+        ],
+        [
+         7,
+         16,
+         "Z"
+        ],
+        [
+         8,
+         0,
+         "Z"
+        ],
+        [
+         8,
+         16,
+         "Z"
+        ],
+        [
+         9,
+         0,
+         "Z"
+        ],
+        [
+         9,
+         16,
+         "Z"
+        ],
+        [
+         10,
+         0,
+         "Z"
+        ],
+        [
+         10,
+         16,
+         "Z"
+        ],
+        [
+         11,
+         0,
+         "Z"
+        ],
+        [
+         11,
+         16,
+         "Z"
+        ],
+        [
+         12,
+         0,
+         "Z"
+        ],
+        [
+         12,
+         16,
+         "Z"
+        ],
+        [
+         13,
+         0,
+         "Z"
+        ],
+        [
+         13,
+         16,
+         "Z"
+        ],
+        [
+         14,
+         0,
+         "Z"
+        ],
+        [
+         14,
+         16,
+         "Z"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "injection_rows": {
+    "Y:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:O_logical_X_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:O_logical_Z_before_readout": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": true,
+     "response": "detectors",
+     "weight": 1
+    },
+    "Y:W_logical_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "Y:W_logical_Z_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "ZZ:IC_Escape_junction_X": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:N_T_data_X_during_IC": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:O_data_X_after_split": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:O_logical_X_after_split": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "observable_only",
+     "observable_flipped": true,
+     "response": "observable_only",
+     "weight": 15
+    },
+    "ZZ:O_logical_Z_after_split": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:W_data_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 1,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    },
+    "ZZ:W_logical_X_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:W_logical_Z_at_B_prep": {
+     "as_expected": true,
+     "detectors_fired": 0,
+     "error": null,
+     "expected": "silent",
+     "observable_flipped": false,
+     "response": "silent",
+     "weight": 15
+    },
+    "ZZ:strip_Z_after_RX": {
+     "as_expected": true,
+     "detectors_fired": 2,
+     "error": null,
+     "expected": "detectors",
+     "observable_flipped": false,
+     "response": "detectors",
+     "weight": 1
+    }
+   },
+   "label_p3": "P3 evidence (re-injected upper bounds); never P2",
+   "p3_bounds": {
+    "graphlike": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 53765,
+       "paulis": [
+        [
+         1,
+         "X"
+        ]
+       ],
+       "tick": 695
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    },
+    "heuristic": {
+     "faults": [
+      {
+       "flip": null,
+       "instruction": 53765,
+       "paulis": [
+        [
+         1,
+         "X"
+        ]
+       ],
+       "tick": 695
+      }
+     ],
+     "label": "P3",
+     "reinjection": {
+      "detectors_fired": 0,
+      "observables_flipped": [
+       0
+      ],
+      "verified": true
+     },
+     "reinjection_verified": true,
+     "value": 1
+    }
+   },
+   "p3_p2_consistency": {
+    "check": "evaluated",
+    "counterexamples": [],
+    "models": "diagnostic D-glob / D-code at the actual N_T phase (C_full acceptance mapping unresolved)",
+    "rows": [
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-glob",
+      "p3_weight": 1,
+      "source": "graphlike",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 695 outside the window (B_prep 253, last event 687)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-code",
+      "p3_weight": 1,
+      "source": "graphlike",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 695 outside the window (B_prep 253, last event 687)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-glob",
+      "p3_weight": 1,
+      "source": "heuristic",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 695 outside the window (B_prep 253, last event 687)"
+      ]
+     },
+     {
+      "condition_1_mapped": false,
+      "counterexample": false,
+      "evidence_only": true,
+      "model": "D-code",
+      "p3_weight": 1,
+      "source": "heuristic",
+      "status": "unmappable",
+      "unmapped_reasons": [
+       "Pauli at layer 695 outside the window (B_prep 253, last event 687)"
+      ]
+     }
+    ],
+    "rule": "counterexample iff (1) every fault mapped to concrete P2 mechanisms (Y = 2, pairs per qubit, XOR cancellation), (2) re-injected into the P2 window: no detector, observable flipped, (3) P2 count < sound L"
+   },
+   "p3_p2_counterexamples": 0,
+   "p3_sources_evaluated": [
+    "graphlike",
+    "heuristic"
+   ],
+   "p3_unverified": {},
+   "p3_upper_bound": 1,
+   "parallel_obs_conflict": {
+    "count": null,
+    "used_as_verdict": false
+   },
+   "tool_errors": {},
+   "y_sign_reconciliation": {
+    "B1_alignment_ok": true,
+    "B1_mapping": {
+     "n_mapped": 131,
+     "n_unmapped": 0,
+     "unmapped": []
+    },
+    "B1_record_map": "g_of: reference / compiler record j -> production record (the map verified by the B1 alignment)",
+    "P_cand": "+Y1X4Z6X10Z14X18Z24X29Z37X42Z52X59Z71X76Z90X96Z112X116Z134X138Z158X162Z184X187Z211X214Z240X242Z270",
+    "P_ref": "+Y1X4Z6X10Z14X18Z24X29Z37X42Z52X59Z71X76Z90X96Z112X116Z134X138Z158X162Z184X187Z211X214Z240X242Z270",
+    "R_c": {
+     "P": "+Y42X45Z47X48Z52X55Z61X62Z70X73Z83X84Z96X99Z113X114Z130X133Z151X152Z172X175Z197X198Z222X225Z251X252Z280",
+     "b": 1,
+     "compiler_circuit_sha256": "a248f9ad8a78804eab813e855cd21fe5a24b8c9eaa489f38d4b52cddac4508f3",
+     "r_n": 131
+    },
+    "R_p": {
+     "b": 1,
+     "n_records": 115,
+     "r": [
+      5417,
+      12091,
+      12094,
+      12095,
+      12099,
+      12100,
+      12101,
+      12106,
+      12107,
+      12108,
+      12109,
+      12115,
+      12116,
+      12117,
+      12118,
+      12119,
+      12126,
+      12127,
+      12128,
+      12129,
+      12130,
+      12131,
+      12139,
+      12140,
+      12141,
+      12142,
+      12143,
+      12144,
+      12145,
+      12153,
+      12154,
+      12155,
+      12156,
+      12157,
+      12158,
+      12159,
+      12166,
+      12167,
+      12168,
+      12169,
+      12170,
+      12171,
+      12177,
+      12178,
+      12179,
+      12180,
+      12181,
+      12187,
+      12188,
+      12189,
+      12190,
+      12192,
+      12196,
+      12197,
+      12198,
+      12202,
+      12203,
+      12206,
+      12208,
+      12211,
+      12212,
+      12216,
+      12217,
+      12218,
+      12223,
+      12224,
+      12225,
+      12226,
+      12232,
+      12233,
+      12234,
+      12235,
+      12236,
+      12243,
+      12244,
+      12245,
+      12246,
+      12247,
+      12248,
+      12256,
+      12257,
+      12258,
+      12259,
+      12260,
+      12261,
+      12262,
+      12269,
+      12270,
+      12271,
+      12272,
+      12273,
+      12274,
+      12275,
+      12276,
+      12282,
+      12283,
+      12284,
+      12285,
+      12286,
+      12287,
+      12288,
+      12293,
+      12294,
+      12295,
+      12296,
+      12297,
+      12298,
+      12300,
+      12301,
+      12302,
+      12303,
+      12309,
+      12310,
+      12311,
+      12318
+     ]
+    },
+    "R_ref": {
+     "b": 1,
+     "n_records": 131,
+     "r": [
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      66,
+      68,
+      71,
+      73,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      94,
+      97,
+      98,
+      102,
+      103,
+      104,
+      109,
+      110,
+      111,
+      112,
+      118,
+      119,
+      120,
+      121,
+      122,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      180,
+      181,
+      182,
+      183,
+      184,
+      190,
+      191,
+      192,
+      193,
+      199,
+      200,
+      201,
+      205,
+      206,
+      209,
+      211,
+      214,
+      215,
+      219,
+      220,
+      221,
+      226,
+      227,
+      228,
+      229,
+      235,
+      236,
+      237,
+      238,
+      239,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      303,
+      304,
+      305,
+      306,
+      313,
+      314
+     ]
+    },
+    "chain": {
+     "band": null,
+     "cid": "e00|o0,0|REG:tip_first,all,nbnb|r2",
+     "e_v_star": 0,
+     "normalisation_status": "constructed_rot",
+     "rid": "Sa|BR:sync,CCW,first|r2|keep",
+     "source": "default_evaluation_chain"
+    },
+    "corner": 1,
+    "dcolor": 5,
+    "diagnostic": {
+     "compiler_frame_vs_unsigned_letters": "opposite_sign",
+     "holds_or_opposite": true,
+     "n_compiler_frame_records": 131,
+     "n_solved_production_records": 115,
+     "role": "diagnostic only; not used by the verdict",
+     "signed_Y_vs_letters_sign": 1
+    },
+    "equivalence": {
+     "compiler": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 246,
+      "equivalent": true,
+      "reason": null
+     },
+     "reference": {
+      "b_xor": 0,
+      "c_delta": 0,
+      "delta_size": 246,
+      "equivalent": true,
+      "reason": null
+     }
+    },
+    "label": "Y proxy (stabilizer inject_Y) sign convention at B_prep; not an actual-T preparation claim",
+    "n_body_records": 2635,
+    "reasons": [],
+    "reference": {
+     "b_prep_records": 2635,
+     "harness_letters_equal_production_Y_in": true,
+     "n_harness_records_in_observable": 1,
+     "source": "production_sampler(d).e2e_remapped_circuits[c] (main baseline, inject_Y proxy, unitary style)"
+    },
+    "reference_circuit_sha256": "9e10f480e3a0aeea91997c39d0038db8b37f0441a5236b9827a724fe7b8b1371",
+    "status": "consistent",
+    "xz_overlap": 1
+   },
+   "y_status": "consistent"
+  }
+ },
+ "payload_sha256": "db4c04e089b3a6583c9cbfb6e3ecb0545c7b48c1c6e575afebfaf2d107225e53",
+ "source_fingerprint": "929c341fb61eabc7725e81e759dff7777807bf837d479a2a3a1cda2186126d69"
+}

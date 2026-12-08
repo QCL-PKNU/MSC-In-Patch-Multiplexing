@@ -1,0 +1,346 @@
+{
+ "chain_ref": "evaluation",
+ "input_digests": {},
+ "key": {
+  "d": 5,
+  "footprint": "common"
+ },
+ "kind": "four_patch",
+ "kind_fp": "cf74a3b7a5faac684a5986089cd27667ab7f9ee261d84a89ddfc30163ef4dd1f",
+ "libs": {
+  "networkx": "3.6.1",
+  "numpy": "1.26.4",
+  "pymatching": "2.3.1",
+  "python": "3.12.3",
+  "scipy": "1.17.1",
+  "sinter": "1.14.0",
+  "stim": "1.14.0"
+ },
+ "payload": {
+  "construction_certified": true,
+  "d": 5,
+  "family_failure": {
+   "claimed": false,
+   "open_candidates": [],
+   "status": "not_applicable"
+  },
+  "footprint": {
+   "across_graft": 17.0,
+   "along_graft": 16.0,
+   "grafted_side": "W",
+   "n_data": 229,
+   "n_support": 461,
+   "support_rect": [
+    -1.5,
+    14.5,
+    -0.5,
+    14.5
+   ]
+  },
+  "minimality": {
+   "claim_allowed": true,
+   "open_earlier_candidates": [],
+   "status": "established"
+  },
+  "per_candidate": {
+   "0/0": {
+    "accepted": {
+     "0": true,
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "decided": "accepted",
+    "footprint": {
+     "across_graft": 17.0,
+     "along_graft": 16.0,
+     "grafted_side": "W",
+     "n_data": 229,
+     "n_support": 461,
+     "support_rect": [
+      -1.5,
+      14.5,
+      -0.5,
+      14.5
+     ]
+    },
+    "n_footprints": 1,
+    "states": {
+     "0": "accepted",
+     "1": "accepted",
+     "2": "accepted",
+     "3": "accepted"
+    }
+   },
+   "0/1": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "unverified",
+    "footprint": {
+     "across_graft": 18.0,
+     "along_graft": 16.0,
+     "grafted_side": "W",
+     "n_data": 231,
+     "n_support": 465,
+     "support_rect": [
+      -2.5,
+      14.5,
+      -0.5,
+      14.5
+     ]
+    },
+    "n_footprints": 1,
+    "states": {
+     "0": "unverified",
+     "1": "unverified",
+     "2": "unverified",
+     "3": "unverified"
+    }
+   },
+   "0/2": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "rejected",
+    "footprint": null,
+    "n_footprints": 1,
+    "states": {
+     "0": "construction_rejected",
+     "1": "construction_rejected",
+     "2": "construction_rejected",
+     "3": "construction_rejected"
+    }
+   },
+   "0/3": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "rejected",
+    "footprint": null,
+    "n_footprints": 1,
+    "states": {
+     "0": "construction_rejected",
+     "1": "construction_rejected",
+     "2": "construction_rejected",
+     "3": "construction_rejected"
+    }
+   },
+   "1/0": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "unverified",
+    "footprint": {
+     "across_graft": 18.0,
+     "along_graft": 18.0,
+     "grafted_side": "W",
+     "n_data": 276,
+     "n_support": 555,
+     "support_rect": [
+      -1.5,
+      15.5,
+      -1.5,
+      15.5
+     ]
+    },
+    "n_footprints": 1,
+    "states": {
+     "0": "unverified",
+     "1": "unverified",
+     "2": "unverified",
+     "3": "unverified"
+    }
+   },
+   "1/1": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "unverified",
+    "footprint": {
+     "across_graft": 19.0,
+     "along_graft": 18.0,
+     "grafted_side": "W",
+     "n_data": 278,
+     "n_support": 559,
+     "support_rect": [
+      -2.5,
+      15.5,
+      -1.5,
+      15.5
+     ]
+    },
+    "n_footprints": 1,
+    "states": {
+     "0": "unverified",
+     "1": "unverified",
+     "2": "unverified",
+     "3": "unverified"
+    }
+   },
+   "1/2": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "rejected",
+    "footprint": null,
+    "n_footprints": 1,
+    "states": {
+     "0": "construction_rejected",
+     "1": "construction_rejected",
+     "2": "construction_rejected",
+     "3": "construction_rejected"
+    }
+   },
+   "1/3": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "rejected",
+    "footprint": null,
+    "n_footprints": 1,
+    "states": {
+     "0": "construction_rejected",
+     "1": "construction_rejected",
+     "2": "construction_rejected",
+     "3": "construction_rejected"
+    }
+   },
+   "2/0": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "unverified",
+    "footprint": {
+     "across_graft": 19.0,
+     "along_graft": 20.0,
+     "grafted_side": "W",
+     "n_data": 327,
+     "n_support": 657,
+     "support_rect": [
+      -1.5,
+      16.5,
+      -2.5,
+      16.5
+     ]
+    },
+    "n_footprints": 1,
+    "states": {
+     "0": "unverified",
+     "1": "unverified",
+     "2": "unverified",
+     "3": "unverified"
+    }
+   },
+   "2/1": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "rejected",
+    "footprint": {
+     "across_graft": 20.0,
+     "along_graft": 20.0,
+     "grafted_side": "W",
+     "n_data": 329,
+     "n_support": 661,
+     "support_rect": [
+      -2.5,
+      16.5,
+      -2.5,
+      16.5
+     ]
+    },
+    "n_footprints": 2,
+    "states": {
+     "0": "unverified",
+     "1": "construction_rejected",
+     "2": "unverified",
+     "3": "construction_rejected"
+    }
+   },
+   "2/2": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "rejected",
+    "footprint": null,
+    "n_footprints": 1,
+    "states": {
+     "0": "construction_rejected",
+     "1": "construction_rejected",
+     "2": "construction_rejected",
+     "3": "construction_rejected"
+    }
+   },
+   "2/3": {
+    "accepted": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false
+    },
+    "decided": "rejected",
+    "footprint": null,
+    "n_footprints": 1,
+    "states": {
+     "0": "construction_rejected",
+     "1": "construction_rejected",
+     "2": "construction_rejected",
+     "3": "construction_rejected"
+    }
+   }
+  },
+  "rule": "first (theta, theta_g) in the objective order accepted at all four corners with one actual-support footprint; construction certification from its own checks only; minimality established only when every earlier candidate is decisively not accepted; none = a finite-family result only when every candidate is decided",
+  "selected": "0/0",
+  "selection": {
+   "earlier": {},
+   "footprint": {
+    "across_graft": 17.0,
+    "along_graft": 16.0,
+    "grafted_side": "W",
+    "n_data": 229,
+    "n_support": 461,
+    "support_rect": [
+     -1.5,
+     14.5,
+     -0.5,
+     14.5
+    ]
+   },
+   "selected": "0/0"
+  }
+ },
+ "payload_sha256": "25c17c5e0b4503254b6a96e57b0dc555afcb36a21cbf3e43708c8141e06b2a10",
+ "snapshot_id": "bccd9e486ff8a150be9371b515c68b710b1429fa2b091a057a094913a5e7b76d",
+ "workers": []
+}

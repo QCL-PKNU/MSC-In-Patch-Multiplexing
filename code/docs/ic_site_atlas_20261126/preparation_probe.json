@@ -1,0 +1,277 @@
+[
+  {
+    "job": 112,
+    "d": 3,
+    "D": 23,
+    "origin_xy": [
+      10.0,
+      2.0
+    ],
+    "reflected_allocation": false,
+    "local_missing_xy": [],
+    "location_class": "interior",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached); discovery-only fixed 495 far-field preparation variables",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 15160,
+        "constraints": 23937,
+        "candidate_checks": 770,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 527,
+          "encoded_qubits": 1,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 86,
+          "added_checks": 58,
+          "candidate_pool": 772,
+          "pool_rank_upper_bound": 583,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "third_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None); discovery-only fixed 495 far-field preparation variables",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 14593,
+        "constraints": 22172,
+        "candidate_checks": 653,
+        "single_logical_required": true,
+        "dependency_cuts": 3,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 34.575063379481435
+  },
+  {
+    "job": 271,
+    "d": 3,
+    "D": 23,
+    "origin_xy": [
+      16.0,
+      0.0
+    ],
+    "reflected_allocation": false,
+    "local_missing_xy": [],
+    "location_class": "interior",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached); discovery-only fixed 495 far-field preparation variables",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 18160,
+        "constraints": 37775,
+        "candidate_checks": 1402,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 526,
+          "encoded_qubits": 2,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 126,
+          "added_checks": 97,
+          "candidate_pool": 1404,
+          "pool_rank_upper_bound": 623,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None); discovery-only fixed 495 far-field preparation variables",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 18000,
+        "constraints": 37667,
+        "candidate_checks": 1370,
+        "single_logical_required": true,
+        "dependency_cuts": 19,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 33.985802398994565
+  },
+  {
+    "job": 160,
+    "d": 3,
+    "D": 23,
+    "origin_xy": [
+      12.0,
+      4.0
+    ],
+    "reflected_allocation": false,
+    "local_missing_xy": [],
+    "location_class": "interior",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached); discovery-only fixed 495 far-field preparation variables",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 16032,
+        "constraints": 27883,
+        "candidate_checks": 954,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 527,
+          "encoded_qubits": 1,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 98,
+          "added_checks": 70,
+          "candidate_pool": 956,
+          "pool_rank_upper_bound": 595,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "third_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None); discovery-only fixed 495 far-field preparation variables",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 15365,
+        "constraints": 25621,
+        "candidate_checks": 817,
+        "single_logical_required": true,
+        "dependency_cuts": 4,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 34.19742036610842
+  },
+  {
+    "job": 155,
+    "d": 5,
+    "D": 23,
+    "origin_xy": [
+      12.0,
+      6.0
+    ],
+    "reflected_allocation": false,
+    "local_missing_xy": [],
+    "location_class": "interior",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached); discovery-only fixed 470 far-field preparation variables",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 43357,
+        "constraints": 62416,
+        "candidate_checks": 1581,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 527,
+          "checks": 524,
+          "encoded_qubits": 3,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 171,
+          "added_checks": 99,
+          "candidate_pool": 1585,
+          "pool_rank_upper_bound": 625,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None); discovery-only fixed 470 far-field preparation variables",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 42510,
+        "constraints": 61653,
+        "candidate_checks": 1504,
+        "single_logical_required": true,
+        "dependency_cuts": 6,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 34.65536189079285
+  },
+  {
+    "job": 158,
+    "d": 5,
+    "D": 19,
+    "origin_xy": [
+      12.0,
+      6.0
+    ],
+    "reflected_allocation": false,
+    "local_missing_xy": [],
+    "location_class": "interior",
+    "passed": false,
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached); discovery-only fixed 302 far-field preparation variables",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 34479,
+        "constraints": 54607,
+        "candidate_checks": 1569,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 359,
+          "checks": 357,
+          "encoded_qubits": 2,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 166,
+          "added_checks": 101,
+          "candidate_pool": 1573,
+          "pool_rank_upper_bound": 458,
+          "target_distance": 19,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None); discovery-only fixed 302 far-field preparation variables",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 33698,
+        "constraints": 53911,
+        "candidate_checks": 1498,
+        "single_logical_required": true,
+        "dependency_cuts": 13,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds": 32.60007926262915
+  }
+]

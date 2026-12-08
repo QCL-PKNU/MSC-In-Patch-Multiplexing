@@ -1,0 +1,105 @@
+{
+  "job": 331,
+  "d": 3,
+  "D": 23,
+  "origin_xy": [
+    18.0,
+    -10.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "completed": true,
+  "passed": false,
+  "refinement_seconds": 120,
+  "first_pass_sha256": "0d4a86967bf45880d678e4c7952c5f6cb55c9f601c1cc5bc2680078ab3fa9e98",
+  "same_constraints_preflight": {
+    "construction": {
+      "first_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 4224 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 19608,
+        "constraints": 44727,
+        "candidate_checks": 1706,
+        "single_logical_required": false,
+        "dependency_cuts": 0,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 520,
+          "encoded_qubits": 8,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 144,
+          "added_checks": 109,
+          "candidate_pool": 1708,
+          "pool_rank_upper_bound": 641,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        }
+      },
+      "rank_constrained_search": {
+        "solver_status": 1,
+        "solver_message": "time limit reached before an independent full-rank witness",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 19448,
+        "constraints": 44607,
+        "candidate_checks": 1674,
+        "single_logical_required": true,
+        "dependency_cuts": 7,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true
+      }
+    },
+    "seconds_per_solve": 12,
+    "backend": "SCIP with redundant XOR constraints"
+  },
+  "construction": {
+    "first_search": {
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "feasible": true,
+      "full_input_syndrome_required": true,
+      "variables": 19608,
+      "constraints": 44727,
+      "candidate_checks": 1706,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 528,
+        "checks": 526,
+        "encoded_qubits": 2,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 144,
+        "added_checks": 115,
+        "candidate_pool": 1708,
+        "pool_rank_upper_bound": 641,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      }
+    },
+    "rank_constrained_search": {
+      "solver_status": 1,
+      "solver_message": "time limit reached before an independent full-rank witness",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 19448,
+      "constraints": 44685,
+      "candidate_checks": 1674,
+      "single_logical_required": true,
+      "dependency_cuts": 85,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 271.87802201882005
+}

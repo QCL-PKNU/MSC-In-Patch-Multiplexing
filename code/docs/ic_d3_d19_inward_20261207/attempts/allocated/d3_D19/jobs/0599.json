@@ -1,0 +1,19 @@
+{
+  "job": 599,
+  "d": 3,
+  "D": 19,
+  "origin_xy": [
+    4.0,
+    2.0
+  ],
+  "reflected_allocation": true,
+  "local_missing_xy": [],
+  "location_class": "edge",
+  "passed": false,
+  "status": "construction_or_audit_failed",
+  "protocol": "in-place Gidney graft, then boundary deformation",
+  "error": "ValueError('original local Gidney graft itself exceeds allocation')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_regular_escape_allocated_20261207.py\", line 39, in worker\n    e=make_fixed_boundary_escape(dsurface=D,dcolor=d,origin=o,quarter_turns=0,\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_allocated_boundary_escape.py\", line 69, in make_allocated_boundary_escape\n    if not ref.required_qubits<=allocation:raise ValueError('original local Gidney graft itself exceeds allocation')\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: original local Gidney graft itself exceeds allocation\n",
+  "completed": true,
+  "seconds": 0.05822891602292657
+}

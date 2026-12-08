@@ -1,0 +1,150 @@
+{
+  "input": {
+    "d": 3,
+    "D": 15,
+    "job": 75,
+    "origin_xy": [
+      7.0,
+      5.0
+    ],
+    "reflected_allocation": false,
+    "location_class": "edge"
+  },
+  "attempts": [
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        1,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 158,
+        "encoded_qubits": 66,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 66,
+        "added_checks": 0,
+        "candidate_pool": 1226,
+        "pool_rank_upper_bound": 288,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 3926,
+        "constraints": 48264,
+        "candidate_checks": 1223,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        1,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 158,
+        "encoded_qubits": 66,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 66,
+        "added_checks": 0,
+        "candidate_pool": 1204,
+        "pool_rank_upper_bound": 287,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 3882,
+        "constraints": 47909,
+        "candidate_checks": 1201,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        0,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 158,
+        "encoded_qubits": 66,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 66,
+        "added_checks": 0,
+        "candidate_pool": 1146,
+        "pool_rank_upper_bound": 285,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 3766,
+        "constraints": 42668,
+        "candidate_checks": 1143,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "family": "routed_graft_geometry",
+      "logical_sides": [
+        0,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 224,
+        "checks": 158,
+        "encoded_qubits": 66,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 66,
+        "added_checks": 0,
+        "candidate_pool": 1124,
+        "pool_rank_upper_bound": 284,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "growth_search": {
+        "solver_status": 1,
+        "solver_message": "SCIP timelimit; 448 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": false,
+        "variables": 3722,
+        "constraints": 42358,
+        "candidate_checks": 1121,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    }
+  ],
+  "passed": false,
+  "seconds": 361.8526392909698,
+  "completed": true
+}

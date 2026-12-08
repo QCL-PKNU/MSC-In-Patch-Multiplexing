@@ -1,0 +1,57 @@
+{
+  "scientific_accepted": false,
+  "circuit_sha256": "3249e6884260a9130fe2d7844e75213b254504fabd015bc445e742dc55e8e7b1",
+  "collision_pairs": 1,
+  "misdecoded": 208,
+  "wrong_detector_weights": {
+    "9": 25,
+    "8": 6,
+    "7": 35,
+    "3": 29,
+    "2": 11,
+    "4": 37,
+    "6": 17,
+    "1": 6,
+    "12": 3,
+    "10": 4,
+    "14": 3,
+    "11": 2,
+    "5": 30
+  },
+  "pairs": [
+    [
+      "error(0.000326581) D292",
+      "error(0.00105894) D292 L0"
+    ]
+  ],
+  "first_wrong": [
+    "error(0.000106661) D297 D473 D485 D486 D561 D623 D637 D639 D694 L0",
+    "error(0.000586359) D297 D561 D639 D658 D694 D705 D713 D715 L0",
+    "error(0.0015909) D473 D485 D561 D623 D637 D639 D694 L0",
+    "error(1.33339e-05) D474 D617 D621",
+    "error(6.66698e-06) D474 D621",
+    "error(6.66698e-06) D474 D621 D625",
+    "error(6.66698e-06) D525 D542 D552 D906",
+    "error(6.66698e-06) D525 D552 D906 D914",
+    "error(4.66674e-05) D537 D889 D908 D909",
+    "error(0.000113327) D538 D546 D908 D917",
+    "error(0.000253289) D538 D908",
+    "error(1.33339e-05) D542 D552 D906 D914"
+  ],
+  "explanations": [
+    "ExplainedError {\n    dem_error_terms: D292[coords 7,2,12,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X70[coords 7,2]\n        Circuit location stack trace:\n            (after 284 TICKs)\n            at instruction #1763 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 70[coords 7,2] 69[coords 7,1]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D292[coords 7,2,12,3,7] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: X129[coords 10,2]\n        Circuit location stack trace:\n            (after 96 TICKs)\n            at instruction #933 (X_ERROR) in the circuit\n            at target #31 of the instruction\n            resolving to X_ERROR(0.0001) 129[coords 10,2]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D297[coords 9,-1,11,0,6] D473[coords 5,-3,14,0,6] D485[coords 7,-5,14,0,6] D486[coords 7,-1,14,0,6] D561[coords 17,-3,14,0,6] D623[coords 7,-3,14,0,6] D637[coords 9,-3,14,0,6] D639[coords 9,-1,14,0,6] D694[coords 16,-2,14,0,6] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Z84[coords 8,-2]\n        Circuit location stack trace:\n            (after 1877 TICKs)\n            at instruction #8476 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 66[coords 7,-2] 84[coords 8,-2]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D297[coords 9,-1,11,0,6] D561[coords 17,-3,14,0,6] D639[coords 9,-1,14,0,6] D658[coords 11,5,14,0,6] D694[coords 16,-2,14,0,6] D705[coords 18,1,14,0,6] D713[coords 19,-1,14,0,6] D715[coords 19,0,15,0,6] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Z153[coords 11,3]\n        Circuit location stack trace:\n            (after 2029 TICKs)\n            at instruction #9084 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 179[coords 12,3] 153[coords 11,3]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D473[coords 5,-3,14,0,6] D485[coords 7,-5,14,0,6] D561[coords 17,-3,14,0,6] D623[coords 7,-3,14,0,6] D637[coords 9,-3,14,0,6] D639[coords 9,-1,14,0,6] D694[coords 16,-2,14,0,6] L0\n    CircuitErrorLocation {\n        flipped_pauli_product: Z103[coords 9,-1]\n        Circuit location stack trace:\n            (after 1879 TICKs)\n            at instruction #8484 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 85[coords 8,-1] 103[coords 9,-1]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D474[coords 5,-1,14,0,6] D617[coords 5,1,14,0,6] D621[coords 6,1,15,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X55[coords 6,1]*Z54[coords 6,0]\n        Circuit location stack trace:\n            (after 1155 TICKs)\n            at instruction #5436 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 55[coords 6,1] 54[coords 6,0]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D474[coords 5,-1,14,0,6] D621[coords 6,1,15,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: X55[coords 6,1]*Y54[coords 6,0]\n        Circuit location stack trace:\n            (after 1171 TICKs)\n            at instruction #5500 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 55[coords 6,1] 54[coords 6,0]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D474[coords 5,-1,14,0,6] D621[coords 6,1,15,3,7] D625[coords 7,0,15,0,6]\n    CircuitErrorLocation {\n        flipped_pauli_product: Y55[coords 6,1]*Z54[coords 6,0]\n        Circuit location stack trace:\n            (after 1155 TICKs)\n            at instruction #5436 (DEPOLARIZE2) in the circuit\n            at targets #1 to #2 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 55[coords 6,1] 54[coords 6,0]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D525[coords 13,-9,14,0,6] D542[coords 15,-9,14,0,6] D552[coords 16,-8,14,3,7] D906[coords 14,-8,19,3,7]\n    CircuitErrorLocation {\n        flipped_pauli_product: Y278[coords 16,-8]*Z252[coords 15,-8]\n        Circuit location stack trace:\n            (after 5671 TICKs)\n            at instruction #23864 (DEPOLARIZE2) in the circuit\n            at targets #147 to #148 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 278[coords 16,-8] 252[coords 15,-8]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D525[coords 13,-9,14,0,6] D552[coords 16,-8,14,3,7] D906[coords 14,-8,19,3,7] D914[coords 15,-7,19,0,6]\n    CircuitErrorLocation {\n        flipped_pauli_product: X278[coords 16,-8]*Z252[coords 15,-8]\n        Circuit location stack trace:\n            (after 5671 TICKs)\n            at instruction #23864 (DEPOLARIZE2) in the circuit\n            at targets #147 to #148 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 278[coords 16,-8] 252[coords 15,-8]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D537[coords 14,1,14,1,1] D889[coords 12,0,19,2,2] D908[coords 14,1,19,1,1] D909[coords 14,3,19,2,2]\n    CircuitErrorLocation {\n        flipped_pauli_product: Z261[coords 15,1]\n        Circuit location stack trace:\n            (after 5672 TICKs)\n            at instruction #23868 (DEPOLARIZE2) in the circuit\n            at targets #145 to #146 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 262[coords 15,2] 261[coords 15,1]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D538[coords 14,3,14,2,2] D546[coords 14,3,15,5,5] D908[coords 14,1,19,1,1] D917[coords 14,3,20,5,5]\n    CircuitErrorLocation {\n        flipped_pauli_product: Y263[coords 15,3]\n        Circuit location stack trace:\n            (after 5674 TICKs)\n            at instruction #23874 (DEPOLARIZE2) in the circuit\n            at targets #19 to #20 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 262[coords 15,2] 263[coords 15,3]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D538[coords 14,3,14,2,2] D908[coords 14,1,19,1,1]\n    CircuitErrorLocation {\n        flipped_measurement.measurement_record_index: 509\n        flipped_measurement.measured_observable: X263[coords 15,3]\n        Circuit location stack trace:\n            (after 5677 TICKs)\n            at instruction #23883 (MX) in the circuit\n            at target #46 of the instruction\n            resolving to MX(0.0001) 263[coords 15,3]\n    }\n}",
+    "ExplainedError {\n    dem_error_terms: D542[coords 15,-9,14,0,6] D552[coords 16,-8,14,3,7] D906[coords 14,-8,19,3,7] D914[coords 15,-7,19,0,6]\n    CircuitErrorLocation {\n        flipped_pauli_product: Y278[coords 16,-8]\n        Circuit location stack trace:\n            (after 5671 TICKs)\n            at instruction #23864 (DEPOLARIZE2) in the circuit\n            at targets #147 to #148 of the instruction\n            resolving to DEPOLARIZE2(0.0001) 278[coords 16,-8] 252[coords 15,-8]\n    }\n}"
+  ]
+}

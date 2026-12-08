@@ -1,0 +1,584 @@
+{
+  "source_snapshot": "a82a37256bcc3ad53fd7b846156a590a58cb786566db910a7b8da7c10bee3643",
+  "passed": false,
+  "ablation_method": "new full-D surface cellulation on the same data coordinates",
+  "distances": {
+    "X": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          -14.0
+        ],
+        [
+          15.0,
+          -13.0
+        ],
+        [
+          16.0,
+          -12.0
+        ],
+        [
+          17.0,
+          -11.0
+        ],
+        [
+          18.0,
+          -10.0
+        ],
+        [
+          19.0,
+          -9.0
+        ],
+        [
+          20.0,
+          -8.0
+        ],
+        [
+          21.0,
+          -7.0
+        ],
+        [
+          22.0,
+          -6.0
+        ],
+        [
+          23.0,
+          -5.0
+        ],
+        [
+          24.0,
+          -4.0
+        ],
+        [
+          25.0,
+          -3.0
+        ],
+        [
+          26.0,
+          -2.0
+        ],
+        [
+          27.0,
+          -1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    },
+    "Z": {
+      "distance": 15,
+      "exact": true,
+      "witness_xy": [
+        [
+          14.0,
+          14.0
+        ],
+        [
+          15.0,
+          13.0
+        ],
+        [
+          16.0,
+          12.0
+        ],
+        [
+          17.0,
+          11.0
+        ],
+        [
+          18.0,
+          10.0
+        ],
+        [
+          19.0,
+          9.0
+        ],
+        [
+          20.0,
+          8.0
+        ],
+        [
+          21.0,
+          7.0
+        ],
+        [
+          22.0,
+          6.0
+        ],
+        [
+          23.0,
+          5.0
+        ],
+        [
+          24.0,
+          4.0
+        ],
+        [
+          25.0,
+          3.0
+        ],
+        [
+          26.0,
+          2.0
+        ],
+        [
+          27.0,
+          1.0
+        ],
+        [
+          28.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "padding": [
+    {
+      "parent_xy": [
+        12.0,
+        0.0
+      ],
+      "extra_xy": [
+        11.0,
+        0.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        13.0,
+        1.0
+      ],
+      "extra_xy": [
+        12.0,
+        1.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        14.0,
+        2.0
+      ],
+      "extra_xy": [
+        13.0,
+        2.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        15.0,
+        3.0
+      ],
+      "extra_xy": [
+        14.0,
+        3.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        15.0,
+        5.0
+      ],
+      "extra_xy": [
+        14.0,
+        5.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        8.0,
+        0.0
+      ],
+      "extra_xy": [
+        7.0,
+        0.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        9.0,
+        1.0
+      ],
+      "extra_xy": [
+        8.0,
+        1.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        10.0,
+        2.0
+      ],
+      "extra_xy": [
+        9.0,
+        2.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        12.0,
+        0.0
+      ],
+      "extra_xy": [
+        12.0,
+        -1.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        13.0,
+        1.0
+      ],
+      "extra_xy": [
+        13.0,
+        0.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        14.0,
+        2.0
+      ],
+      "extra_xy": [
+        14.0,
+        1.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        15.0,
+        3.0
+      ],
+      "extra_xy": [
+        15.0,
+        2.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        15.0,
+        5.0
+      ],
+      "extra_xy": [
+        15.0,
+        4.0
+      ],
+      "lengthened_error_basis": "Z"
+    },
+    {
+      "parent_xy": [
+        13.0,
+        7.0
+      ],
+      "extra_xy": [
+        12.0,
+        7.0
+      ],
+      "lengthened_error_basis": "Z"
+    }
+  ],
+  "grown": {
+    "data": 238,
+    "rank_X": 127,
+    "rank_Z": 110,
+    "k": 1
+  },
+  "final": {
+    "data": 238,
+    "rank_X": 126,
+    "rank_Z": 111,
+    "k": 1
+  },
+  "seconds": 7.9079327750368975,
+  "round_ticks": [
+    6086,
+    5797
+  ],
+  "stage": "channel",
+  "growth_channel": {
+    "initialization": "solved_product_bases",
+    "harness_only": true,
+    "X": {
+      "preserved": true,
+      "measurement_indices": [
+        4,
+        16,
+        17,
+        18,
+        19,
+        26,
+        29,
+        40,
+        41,
+        47,
+        57,
+        65,
+        72,
+        73,
+        74,
+        75,
+        82,
+        85,
+        87,
+        101,
+        104,
+        105,
+        112,
+        113,
+        114,
+        129,
+        133,
+        142,
+        145,
+        153,
+        170,
+        171,
+        172,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        183,
+        200,
+        207,
+        216,
+        221,
+        227,
+        241,
+        242,
+        245,
+        252,
+        253,
+        257,
+        258,
+        259,
+        263,
+        271,
+        275,
+        280,
+        289,
+        291,
+        294,
+        295,
+        299,
+        301,
+        303,
+        309,
+        310,
+        311,
+        313,
+        317,
+        327,
+        329,
+        341,
+        345,
+        349,
+        354,
+        357,
+        360,
+        363,
+        367,
+        377,
+        385,
+        387,
+        389,
+        395,
+        399,
+        401,
+        403,
+        407,
+        409,
+        411,
+        413,
+        415,
+        417,
+        419,
+        427,
+        431,
+        433,
+        435,
+        437,
+        439,
+        445,
+        449,
+        453,
+        455,
+        457,
+        459,
+        461,
+        469,
+        471,
+        473,
+        475
+      ],
+      "negative_sign": false
+    },
+    "Y": {
+      "preserved": true,
+      "measurement_indices": [
+        4,
+        16,
+        17,
+        18,
+        19,
+        26,
+        27,
+        29,
+        33,
+        40,
+        41,
+        47,
+        57,
+        61,
+        63,
+        65,
+        72,
+        73,
+        74,
+        75,
+        82,
+        85,
+        87,
+        101,
+        104,
+        105,
+        112,
+        113,
+        114,
+        129,
+        133,
+        137,
+        142,
+        145,
+        153,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        183,
+        198,
+        200,
+        207,
+        216,
+        221,
+        227,
+        233,
+        241,
+        242,
+        245,
+        252,
+        253,
+        257,
+        258,
+        259,
+        263,
+        271,
+        275,
+        280,
+        289,
+        291,
+        294,
+        295,
+        299,
+        301,
+        303,
+        305,
+        309,
+        310,
+        311,
+        313,
+        317,
+        321,
+        327,
+        329,
+        341,
+        345,
+        349,
+        351,
+        354,
+        357,
+        360,
+        363,
+        367,
+        377,
+        385,
+        387,
+        389,
+        393,
+        395,
+        399,
+        401,
+        403,
+        407,
+        409,
+        411,
+        413,
+        415,
+        417,
+        419,
+        427,
+        431,
+        433,
+        435,
+        437,
+        439,
+        445,
+        449,
+        453,
+        455,
+        457,
+        459,
+        461,
+        469,
+        471,
+        473,
+        475
+      ],
+      "negative_sign": true
+    },
+    "Z": {
+      "preserved": true,
+      "measurement_indices": [
+        27,
+        33,
+        61,
+        63,
+        137,
+        173,
+        198,
+        233,
+        305,
+        321,
+        351,
+        393
+      ],
+      "negative_sign": false
+    },
+    "quantum_channel_preserved": true
+  },
+  "error": "ValueError('no RGB coloring found, solver status 2')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_inplace_projected_physical_20261208.py\", line 38, in test_projected_d3_physical\n    colors,info=assign_seam_colors(first,time_limit=30);row['coloring']=info\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_anchored_matchable.py\", line 138, in assign_seam_colors\n    if result.x is None: raise ValueError(f'no RGB coloring found, solver status {result.status}')\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: no RGB coloring found, solver status 2\n"
+}

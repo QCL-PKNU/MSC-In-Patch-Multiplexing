@@ -1,0 +1,108 @@
+{
+  "shard": 0,
+  "seed": 20261131230000,
+  "contract_sha256": "b190f8d3c493fe1bb8f8ed3d8659fbcea6191b2063e3302bd036b088d59b55fb",
+  "completed": true,
+  "d": 5,
+  "D": 23,
+  "planned_shots": 50000,
+  "shots": 50000,
+  "parallel_ICs": 9,
+  "at_least_one_IC_passed": 50000,
+  "IC_supply_probability": 1.0,
+  "IC_supply_wilson95": [
+    0.9999231767258548,
+    0.9999999999999999
+  ],
+  "individual_IC_passes": 378610,
+  "individual_IC_attempts": 450000,
+  "individual_IC_acceptance": 0.8413555555555555,
+  "all_IC_failed": 0,
+  "escape_postselection_failed": 14586,
+  "gap_below_20": 0,
+  "escape_postselection_accepted": 35414,
+  "final_accepted": 35414,
+  "final_errors": 0,
+  "final_acceptance": 0.70828,
+  "final_acceptance_wilson95": [
+    0.7042798509041127,
+    0.7122481475928094
+  ],
+  "escape_acceptance_given_IC_supply": 0.70828,
+  "conditional_escape_wilson95": [
+    0.7042798509041127,
+    0.7122481475928094
+  ],
+  "accepted_logical_error_rate": 0.0,
+  "accepted_logical_error_wilson95": [
+    0.0,
+    0.0001084611219224209
+  ],
+  "by_site": [
+    {
+      "site": 0,
+      "IC_passed": 42099,
+      "chosen": 5553,
+      "accepted": 3941,
+      "accepted_errors": 0
+    },
+    {
+      "site": 1,
+      "IC_passed": 42004,
+      "chosen": 5526,
+      "accepted": 4139,
+      "accepted_errors": 0
+    },
+    {
+      "site": 2,
+      "IC_passed": 41936,
+      "chosen": 5381,
+      "accepted": 4011,
+      "accepted_errors": 0
+    },
+    {
+      "site": 3,
+      "IC_passed": 42078,
+      "chosen": 5622,
+      "accepted": 4013,
+      "accepted_errors": 0
+    },
+    {
+      "site": 4,
+      "IC_passed": 42130,
+      "chosen": 5467,
+      "accepted": 3691,
+      "accepted_errors": 0
+    },
+    {
+      "site": 5,
+      "IC_passed": 42052,
+      "chosen": 5610,
+      "accepted": 3761,
+      "accepted_errors": 0
+    },
+    {
+      "site": 6,
+      "IC_passed": 42088,
+      "chosen": 5551,
+      "accepted": 3868,
+      "accepted_errors": 0
+    },
+    {
+      "site": 7,
+      "IC_passed": 42200,
+      "chosen": 5725,
+      "accepted": 4102,
+      "accepted_errors": 0
+    },
+    {
+      "site": 8,
+      "IC_passed": 42023,
+      "chosen": 5565,
+      "accepted": 3888,
+      "accepted_errors": 0
+    }
+  ],
+  "seconds": 30.958403395488858,
+  "shots_sha256": "b1f5c0ba9100bd64bfd4717e306fbadfd772789c56d1c587ca07b103228dfbca"
+}

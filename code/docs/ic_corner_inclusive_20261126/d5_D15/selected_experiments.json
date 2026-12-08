@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "experiments": [
+    {
+      "experiment": "code/docs/ic_corner_inclusive_20261126/experiments/d5_D15/maximum_N6_0aeef50371",
+      "manifest_sha256": "82eae872258d740c27fc04e26581d5f785fe4de04004e48eadc9191b47765240",
+      "result_sha256": "efe2ce9fbd48f6d903f53c5702c3ff3ce74b497e461f5bf9e4b7ef072dc8228a",
+      "variant": "maximum",
+      "parallel_ICs": 6,
+      "original_corners": 3
+    },
+    {
+      "experiment": "code/docs/ic_corner_inclusive_20261126/experiments/d5_D15/four_corners_N5_2842eefbea",
+      "manifest_sha256": "deb34cca106582c66f0605eccdb9a83c4781a0b3a6dfef21b0b8f160a63c2a3c",
+      "result_sha256": "f7019803dcf4066afae27e58b27a40d76c59e419f046fec3ce0799fcf7e60355",
+      "variant": "four_corners",
+      "parallel_ICs": 5,
+      "original_corners": 4
+    }
+  ],
+  "packing_sha256": "8cf96eea7e02a503698cae1c2eb63d2e9770d96fc54833d68cf2b112cdb82eda",
+  "all_original_corners_actually_sampled": true
+}

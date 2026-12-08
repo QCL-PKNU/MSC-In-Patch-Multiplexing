@@ -1,0 +1,1770 @@
+{
+  "d": 3,
+  "D": 15,
+  "job": -1,
+  "origin_xy": [
+    0,
+    0
+  ],
+  "reflected_allocation": false,
+  "location_class": "corner",
+  "passed": false,
+  "attempts": [
+    {
+      "logical_sides": [
+        1,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 226,
+        "checks": 211,
+        "encoded_qubits": 15,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 29,
+        "added_checks": 0,
+        "candidate_pool": 231,
+        "pool_rank_upper_bound": 239,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 0,
+        "solver_message": "SCIP optimal; 1808 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": true,
+        "full_input_syndrome_required": true,
+        "variables": 5917,
+        "constraints": 9013,
+        "candidate_checks": 215,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true,
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 226,
+          "checks": 225,
+          "encoded_qubits": 1,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 29,
+          "added_checks": 14,
+          "candidate_pool": 231,
+          "pool_rank_upper_bound": 239,
+          "target_distance": 15,
+          "initial_data_unchanged": true
+        }
+      },
+      "first_recipe": {
+        "selected": [
+          {
+            "basis": "X",
+            "data": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                -1.0
+              ]
+            ],
+            "ancillas": [
+              [
+                0.0,
+                -1.0
+              ]
+            ]
+          },
+          {
+            "basis": "X",
+            "data": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                3.0,
+                -3.0
+              ]
+            ],
+            "ancillas": [
+              [
+                2.0,
+                -3.0
+              ]
+            ]
+          },
+          {
+            "basis": "Z",
+            "data": [
+              [
+                5.0,
+                5.0
+              ],
+              [
+                6.0,
+                6.0
+              ]
+            ],
+            "ancillas": [
+              [
+                5.0,
+                6.0
+              ]
+            ]
+          }
+        ],
+        "initialization": [
+          {
+            "xy": [
+              1.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              2.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              3.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              3.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              3.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              4.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              4.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              4.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              4.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              5.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              5.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              5.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              5.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              5.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              5.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              6.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              6.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              6.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              6.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              6.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              6.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              6.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              7.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              7.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              7.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              7.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              7.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              7.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              7.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              7.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              8.0,
+              -8.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              8.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              8.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              8.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              8.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              8.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              8.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              8.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              8.0,
+              8.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              9.0,
+              -9.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              9.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              9.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              9.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              9.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              9.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              9.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              9.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              9.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              9.0,
+              9.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              10.0,
+              -10.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              10.0,
+              -8.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              10.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              10.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              10.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              10.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              10.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              10.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              10.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              10.0,
+              8.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              10.0,
+              10.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              11.0,
+              -11.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              11.0,
+              -9.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              11.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              11.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              11.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              11.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              11.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              11.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              11.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              11.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              11.0,
+              9.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              11.0,
+              11.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              12.0,
+              -12.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              12.0,
+              -10.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              12.0,
+              -8.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              12.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              12.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              12.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              12.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              12.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              12.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              12.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              12.0,
+              8.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              12.0,
+              10.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              12.0,
+              12.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              13.0,
+              -13.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              13.0,
+              -11.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              13.0,
+              -9.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              13.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              13.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              13.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              13.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              13.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              13.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              13.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              13.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              13.0,
+              9.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              13.0,
+              11.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              13.0,
+              13.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              -14.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              14.0,
+              -12.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              14.0,
+              -10.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              14.0,
+              -8.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              14.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              14.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              14.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              14.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              8.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              10.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              12.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              14.0,
+              14.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              15.0,
+              -13.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              15.0,
+              -11.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              15.0,
+              -9.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              15.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              15.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              15.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              15.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              15.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              15.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              15.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              15.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              15.0,
+              9.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              15.0,
+              11.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              15.0,
+              13.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              16.0,
+              -12.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              16.0,
+              -10.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              16.0,
+              -8.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              16.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              16.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              16.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              16.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              16.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              16.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              16.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              16.0,
+              8.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              16.0,
+              10.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              16.0,
+              12.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              17.0,
+              -11.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              17.0,
+              -9.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              17.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              17.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              17.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              17.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              17.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              17.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              17.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              17.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              17.0,
+              9.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              17.0,
+              11.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              18.0,
+              -10.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              18.0,
+              -8.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              18.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              18.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              18.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              18.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              18.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              18.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              18.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              18.0,
+              8.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              18.0,
+              10.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              19.0,
+              -9.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              19.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              19.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              19.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              19.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              19.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              19.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              19.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              19.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              19.0,
+              9.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              20.0,
+              -8.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              20.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              20.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              20.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              20.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              20.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              20.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              20.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              20.0,
+              8.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              21.0,
+              -7.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              21.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              21.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              21.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              21.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              21.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              21.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              21.0,
+              7.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              22.0,
+              -6.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              22.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              22.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              22.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              22.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              22.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              22.0,
+              6.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              23.0,
+              -5.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              23.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              23.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              23.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              23.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              23.0,
+              5.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              24.0,
+              -4.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              24.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              24.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              24.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              24.0,
+              4.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              25.0,
+              -3.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              25.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              25.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              25.0,
+              3.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              26.0,
+              -2.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              26.0,
+              0.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              26.0,
+              2.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              27.0,
+              -1.0
+            ],
+            "basis": "Z"
+          },
+          {
+            "xy": [
+              27.0,
+              1.0
+            ],
+            "basis": "X"
+          },
+          {
+            "xy": [
+              28.0,
+              0.0
+            ],
+            "basis": "X"
+          }
+        ]
+      },
+      "colors": {
+        "colored_checks": 8,
+        "solver_status": 0
+      },
+      "final_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 0 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 510,
+        "constraints": 1026,
+        "candidate_checks": 72,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": false
+      }
+    },
+    {
+      "logical_sides": [
+        1,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 226,
+        "checks": 211,
+        "encoded_qubits": 15,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 29,
+        "added_checks": 0,
+        "candidate_pool": 211,
+        "pool_rank_upper_bound": 238,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 1808 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 5817,
+        "constraints": 7914,
+        "candidate_checks": 195,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        1
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 226,
+        "checks": 211,
+        "encoded_qubits": 15,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 29,
+        "added_checks": 0,
+        "candidate_pool": 192,
+        "pool_rank_upper_bound": 237,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 1808 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 5722,
+        "constraints": 7879,
+        "candidate_checks": 176,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    },
+    {
+      "logical_sides": [
+        0,
+        0
+      ],
+      "base": {
+        "status": "candidate_only",
+        "data_qubits": 226,
+        "checks": 211,
+        "encoded_qubits": 15,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 29,
+        "added_checks": 0,
+        "candidate_pool": 172,
+        "pool_rank_upper_bound": 236,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "first_search": {
+        "solver_status": 2,
+        "solver_message": "SCIP infeasible; 1808 redundant native XOR constraints; independently checked original linear constraints",
+        "feasible": false,
+        "full_input_syndrome_required": true,
+        "variables": 5622,
+        "constraints": 6993,
+        "candidate_checks": 156,
+        "single_logical_required": true,
+        "dependency_cuts": 0,
+        "final_degree_two_required": false,
+        "input_channel_constraints": true
+      }
+    }
+  ],
+  "completed": true,
+  "seconds": 5.246473902021535
+}

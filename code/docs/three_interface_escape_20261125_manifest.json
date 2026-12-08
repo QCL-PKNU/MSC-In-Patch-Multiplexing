@@ -1,0 +1,9008 @@
+{
+  "status": "staged_three_interface_interior_verified_for_listed_templates",
+  "date": "2026-11-25",
+  "scope": {
+    "dcolor": 3,
+    "target_sizes": [
+      15,
+      19,
+      23
+    ],
+    "canonical_origin": [
+      8,
+      0
+    ],
+    "quarter_turns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "seed_moved": false,
+    "common_domain_preserved": true,
+    "local_corner_escape": false,
+    "simultaneous_third_attachment": false,
+    "post_escape_contraction_regrowth": false,
+    "rounds": {
+      "first_common_graft": 3,
+      "third_attachment": 3,
+      "matchable": 2
+    },
+    "arbitrary_coordinates_verified": false,
+    "dcolor5_verified": false,
+    "exact_circuit_distance_verified": false,
+    "T_state_infidelity_verified": false,
+    "published_results_changed": false,
+    "production_sampler_changed": false
+  },
+  "validation": {
+    "checks": {
+      "main": "20261125-151359-990796/pytest-outer-diagnostic",
+      "regression": "20261125-151437-012552/pytest",
+      "physical_negative_control": "20261125-151617-258558/pytest"
+    },
+    "main_passed": 24,
+    "regression_passed": 16,
+    "negative_control_passed": 5,
+    "note": "Each check includes the same four common tests; counts are not distinct-test totals.",
+    "geometry_cases": 12,
+    "fault_audit_circuits": 3,
+    "single_dem_terms": 166791,
+    "surviving_single_dem_terms": 153818,
+    "misdecoded": 0,
+    "undetected_logicals": 0,
+    "opposite_logical_syndrome_collisions": 0
+  },
+  "geometry": [
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 269,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 270,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            205,
+            208,
+            216,
+            217
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            205,
+            208,
+            215,
+            216,
+            217,
+            221,
+            222
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            215,
+            221,
+            222
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 191,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 223,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 15,
+      "quarter_turns": 0,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 444,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 269,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 270,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            205,
+            208,
+            216,
+            217
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            205,
+            208,
+            215,
+            216,
+            217,
+            221,
+            222
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            215,
+            221,
+            222
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 191,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 223,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 15,
+      "quarter_turns": 1,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 444,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 269,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 270,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            205,
+            208,
+            216,
+            217
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            205,
+            208,
+            215,
+            216,
+            217,
+            221,
+            222
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            215,
+            221,
+            222
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 191,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 223,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 15,
+      "quarter_turns": 2,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 444,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 269,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 225,
+        "checks": 224,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 270,
+        "target_distance": 15,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            205,
+            208,
+            216,
+            217
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            62,
+            63,
+            70,
+            71,
+            72,
+            73,
+            79,
+            80,
+            81,
+            86,
+            87,
+            91,
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            205,
+            208,
+            215,
+            216,
+            217,
+            221,
+            222
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            103,
+            104,
+            110,
+            111,
+            113,
+            114,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            159,
+            160,
+            161,
+            162,
+            163,
+            168,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            180,
+            181,
+            183,
+            215,
+            221,
+            222
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 191,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 223,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 15,
+      "quarter_turns": 3,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 444,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 405,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 406,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            341,
+            344,
+            352,
+            353
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            341,
+            344,
+            351,
+            352,
+            353,
+            357,
+            358
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            351,
+            357,
+            358
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 327,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 359,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 19,
+      "quarter_turns": 0,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 716,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 405,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 406,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            341,
+            344,
+            352,
+            353
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            341,
+            344,
+            351,
+            352,
+            353,
+            357,
+            358
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            351,
+            357,
+            358
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 327,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 359,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 19,
+      "quarter_turns": 1,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 716,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 405,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 406,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            341,
+            344,
+            352,
+            353
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            341,
+            344,
+            351,
+            352,
+            353,
+            357,
+            358
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            351,
+            357,
+            358
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 327,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 359,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 19,
+      "quarter_turns": 2,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 716,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 405,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 361,
+        "checks": 360,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 406,
+        "target_distance": 19,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            341,
+            344,
+            352,
+            353
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            130,
+            131,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            154,
+            155,
+            159,
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            341,
+            344,
+            351,
+            352,
+            353,
+            357,
+            358
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            171,
+            172,
+            178,
+            179,
+            181,
+            182,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            295,
+            296,
+            297,
+            298,
+            299,
+            304,
+            305,
+            306,
+            307,
+            311,
+            312,
+            313,
+            316,
+            317,
+            319,
+            351,
+            357,
+            358
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 327,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 359,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 19,
+      "quarter_turns": 3,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 716,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 573,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 574,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            509,
+            512,
+            520,
+            521
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            509,
+            512,
+            519,
+            520,
+            521,
+            525,
+            526
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            519,
+            525,
+            526
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 495,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 527,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 23,
+      "quarter_turns": 0,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 1052,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 573,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 574,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            509,
+            512,
+            520,
+            521
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            509,
+            512,
+            519,
+            520,
+            521,
+            525,
+            526
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            519,
+            525,
+            526
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 495,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 527,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 23,
+      "quarter_turns": 1,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 1052,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 573,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 574,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            509,
+            512,
+            520,
+            521
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            509,
+            512,
+            519,
+            520,
+            521,
+            525,
+            526
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            519,
+            525,
+            526
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 495,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 527,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 23,
+      "quarter_turns": 2,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 1052,
+      "ticks": 362
+    },
+    {
+      "grown": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 47,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 573,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "final": {
+        "status": "candidate_only",
+        "data_qubits": 529,
+        "checks": 528,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 48,
+        "candidate_pool": 600,
+        "pool_rank_upper_bound": 574,
+        "target_distance": 23,
+        "initial_data_unchanged": true
+      },
+      "coloring": {
+        "colored_checks": 10,
+        "solver_status": 0
+      },
+      "input_channel": {
+        "initialization": "solved_product_bases",
+        "harness_only": true,
+        "X": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            509,
+            512,
+            520,
+            521
+          ],
+          "negative_sign": false
+        },
+        "Y": {
+          "preserved": true,
+          "measurement_indices": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            211,
+            212,
+            213,
+            214,
+            215,
+            222,
+            223,
+            224,
+            225,
+            231,
+            232,
+            233,
+            238,
+            239,
+            243,
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            509,
+            512,
+            519,
+            520,
+            521,
+            525,
+            526
+          ],
+          "negative_sign": true
+        },
+        "Z": {
+          "preserved": true,
+          "measurement_indices": [
+            255,
+            256,
+            262,
+            263,
+            265,
+            266,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429,
+            430,
+            431,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            463,
+            464,
+            465,
+            466,
+            467,
+            472,
+            473,
+            474,
+            475,
+            479,
+            480,
+            481,
+            484,
+            485,
+            487,
+            519,
+            525,
+            526
+          ],
+          "negative_sign": false
+        },
+        "quantum_channel_preserved": true
+      },
+      "origin_xy": [
+        8.0,
+        0.0
+      ],
+      "interfaces_in_canonical_frame": {
+        "crossing_checks": {
+          "top": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  11.0,
+                  -1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  -2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  9.0,
+                  -1.0
+                ]
+              ]
+            }
+          ],
+          "right": [
+            {
+              "basis": "X",
+              "data": [
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  0.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ],
+                [
+                  11.0,
+                  4.0
+                ],
+                [
+                  12.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  12.0,
+                  0.0
+                ],
+                [
+                  13.0,
+                  -1.0
+                ],
+                [
+                  13.0,
+                  1.0
+                ],
+                [
+                  14.0,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "left": [
+            {
+              "basis": "Z",
+              "data": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ],
+                [
+                  11.0,
+                  2.0
+                ]
+              ]
+            },
+            {
+              "basis": "X",
+              "data": [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        "third_added_data": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "third_added_data_local_stabilizer_rank": 0,
+        "third_added_data_is_pure_tensor_factor": false,
+        "extension_parities": {
+          "Z": {
+            "exterior_parity_is_stabilizer": false,
+            "anticommuting_checks": [
+              {
+                "basis": "X",
+                "data": [
+                  [
+                    7.0,
+                    1.0
+                  ],
+                  [
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    9.0,
+                    1.0
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "third_exterior_path": [
+          [
+            8.0,
+            2.0
+          ],
+          [
+            7.0,
+            3.0
+          ],
+          [
+            6.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0
+          ],
+          [
+            3.0,
+            3.0
+          ],
+          [
+            3.0,
+            1.0
+          ],
+          [
+            4.0,
+            0.0
+          ],
+          [
+            3.0,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "third_exterior_reached_data": 24,
+        "three_interface_witness_passed": true
+      },
+      "third_interface_complete": true,
+      "third_attachment_channel": {
+        "added_data": [
+          [
+            9.0,
+            3.0
+          ]
+        ],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 495,
+        "initialization_relations": 0
+      },
+      "ablation_channel": {
+        "added_data": [],
+        "removed_data": [],
+        "quantum_channel_preserved": true,
+        "measured_input_products": 527,
+        "initialization_relations": 0
+      },
+      "rounds_by_stage": {
+        "first_common_graft": 3,
+        "three_interface_graft": 3,
+        "matchable": 2
+      },
+      "simultaneous_three_interface_attachment": false,
+      "kind": "interior",
+      "dcolor": 3,
+      "target_size": 23,
+      "quarter_turns": 3,
+      "variant": "three-sided",
+      "direct_to_common_domain": true,
+      "seed_moved": false,
+      "post_escape_boundary_deformation": false,
+      "claimed_circuit_distance": null,
+      "arbitrary_T_fidelity_verified": false,
+      "production_ready": false,
+      "ideal_shots": 128,
+      "nearest_neighbor": true,
+      "seed_data_not_reset": true,
+      "physical_qubits": 1052,
+      "ticks": 362
+    }
+  ],
+  "fault_audits": [
+    {
+      "distance": 15,
+      "single_terms": 30757,
+      "surviving": 27726,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 146
+    },
+    {
+      "distance": 19,
+      "single_terms": 53709,
+      "surviving": 49486,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 146
+    },
+    {
+      "distance": 23,
+      "single_terms": 82325,
+      "surviving": 76606,
+      "misdecoded": 0,
+      "undetected_logicals": 0,
+      "single_error_syndrome_collisions": 0,
+      "doublets": 146
+    }
+  ],
+  "multiplexing": [
+    {
+      "shots": 2048,
+      "seed": 20261125,
+      "noise": 0.0001,
+      "selected": [
+        641,
+        700,
+        707
+      ],
+      "ic_passed": [
+        1972,
+        1988,
+        1984
+      ],
+      "kept": 1609,
+      "errors": 0,
+      "gap20_kept": 1608,
+      "gap20_errors": 0,
+      "qubits": 459,
+      "all_ic_failed": 0,
+      "scope": "functional smoke; not a precision logical error-rate estimate"
+    },
+    {
+      "shots": 2048,
+      "seed": 20261125,
+      "noise": 0,
+      "selected": [
+        652,
+        688,
+        708
+      ],
+      "ic_passed": [
+        2048,
+        2048,
+        2048
+      ],
+      "kept": 2048,
+      "errors": 0,
+      "gap20_kept": 2048,
+      "gap20_errors": 0,
+      "qubits": 459,
+      "all_ic_failed": 0,
+      "scope": "functional smoke; not a precision logical error-rate estimate"
+    }
+  ],
+  "physical_negative_control": {
+    "simultaneous_schedule_accepted": false,
+    "shots": 128,
+    "detector_flips": 0,
+    "logical_flips": 128,
+    "syndrome_collisions": 1,
+    "fault_locations": [
+      "CircuitErrorLocation {\n    flipped_pauli_product: X76[coords 8,2]*X60[coords 7,2]\n    Circuit location stack trace:\n        (after 54 TICKs)\n        at instruction #699 (DEPOLARIZE2) in the circuit\n        at targets #19 to #20 of the instruction\n        resolving to DEPOLARIZE2(0.0001) 76[coords 8,2] 60[coords 7,2]\n}",
+      "CircuitErrorLocation {\n    flipped_pauli_product: X114[coords 10,3]*X134[coords 11,3]\n    Circuit location stack trace:\n        (after 82 TICKs)\n        at instruction #808 (DEPOLARIZE2) in the circuit\n        at targets #25 to #26 of the instruction\n        resolving to DEPOLARIZE2(0.0001) 114[coords 10,3] 134[coords 11,3]\n}"
+    ]
+  },
+  "superseded_interpretations": {
+    "old_halo": "Two actual local interfaces; not evidence of complete three-interface grafting.",
+    "early_three_boundary": "Bell decorations and cancellable exterior parities are explicitly rejected by the final certificate.",
+    "simultaneous_opening": "A physical undetected two-fault logical is reproduced; not used by the default API."
+  },
+  "source_sha256": {
+    "code/src/cultiv/direct_graft_escape.py": "dccfac9ce8868c3725d37ef46f94c608fec6079e570aa4d7cbd90b1f06b10a94",
+    "code/src/cultiv/fixed_boundary_escape.py": "4d3abb672d8f7ab92390297a110b835100c522429e527584a84f8ca98d006896",
+    "code/src/cultiv/positioned_escape.py": "72b7480825aa99ac28546c224f7f54198fc89af67ec4b00f088c53d1d4d8c3ec",
+    "code/src/cultiv/_construction/_staged_three_boundary.py": "56d6595e860d49372248b27822ab2c2b0dcbb76959fae2648a5ec8212cbd993b",
+    "code/src/cultiv/_construction/_interior_three_boundary.py": "e65544c04b41ea25554d7bf5398993f1dc04c08616c2eaef8dc3fbcf359e52cf",
+    "code/src/cultiv/_construction/_three_boundary_certificate.py": "b0688a9514c3d90b789e23543dd1d6e4c9d40da32135710d49b9676586462b89",
+    "code/src/cultiv/_construction/_three_boundary_recipe.json": "352ed243dff44f578e09519df307ca392ce6376588eae6886ee0aa6ea262942c",
+    "code/src/cultiv/_construction/_direct_graft.py": "ffc3c2bc4fc5d8cace64efc172e145a791fbc283e5c01b9afc9f147ca5165c5d",
+    "code/src/cultiv/_construction/_direct_graft_halo_recipes.json": "c7a0e72b08f080048b8108e5095eac97fb4cb290ab34c831d13e9e030dcb9571",
+    "code/src/cultiv/_construction/_anchored_graft.py": "0231729f0a25bc6ada4521c81bea28ca1e40fcc8d012e8a056c212e50e461b29",
+    "code/src/cultiv/_construction/_anchored_matchable.py": "bc9356e5be1e13dfebf562551fab733540fb5923d30592e964387217c744c5fe",
+    "code/src/cultiv/_construction/_positioned_escape.py": "00283c69ed39685f906bd9e2e21e88e407b331435afcc435710c4771886b9309",
+    "code/src/cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+    "code/src/cultiv/_construction/_integration.py": "7a818577262f13d1e8855bc9018342ba375dea55e7eb03971ab044945fcc677e",
+    "code/src/cultiv/_construction/_cultivation_stage.py": "bed70c09d74ed0125a01e904b25b527c7984ec2512d18218a8d909fd9fee31f3",
+    "code/src/cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+    "code/src/cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+    "code/src/cultiv/_decoding/_anchored_desaturation.py": "213027d6b3fad5730e38949a73c3ad82ec11a55bd0a7e3b5b15d96d46ea67805",
+    "code/src/cultiv/_decoding/_desaturation_sampler.py": "6bcaf30da7afe1576e9b752a1d4ac76ddebe9f0587693d7c48b833fb57d79dd0",
+    "code/src/cultiv/_decoding/_shared_qubit_sampler.py": "b466feae854be26f6f96071d4cbfd4256a9f0ffd48ca349ecfff3713c1484d8c",
+    "code/requirements-lock.txt": "2e184a34744dbf3252f66f9ff5502b7ee0368533f041b92d1c1982400ba4cc15",
+    "tests/test_three_boundary_public_contract.py": "d5ab47a776d06f00d57493d31cdb7e4994320410b6279866a69a6c320b557635",
+    "tests/test_three_boundary_certificate.py": "3edcc0b6d068e368ba77905516a266607ea884653ee3f0951496501a3c405f97",
+    "tests/test_three_boundary_staging_counterexample.py": "ead122bb3b648ee3cf9fb3a0aa8983dffdf1214c12c9a53fa694fec180d3be60",
+    "tests/test_direct_graft_multiplexing.py": "2a112014a868df2afc758a60378bfb28605b798dfb355989168b05da8522b8ed"
+  },
+  "evidence_sha256": {
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/command.json": "145bf2dd0567c352ea774f7f23b8e3c6e69471dc5cf032965efa8ed1b30a9f46",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/multiplexing_p0.0001.json": "00d6178128688d83f8fdabd13edde7ec21f81bc5748c5b18e14e10fff36ed3c2",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/multiplexing_p0.json": "9f3809a3ce4249623a4194794390e7bdd3f26975e42254ef09c56277e1795302",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/stdout.log": "ab67fe2b92c55f1236e0fbcd995d2fc127a23e2f1531605a1dcec5b4b5726189",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_audit_D15.json": "de0b71fe50fc6592f72938034caa447997ccf06f6597f30b65ea970deba5b0b1",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_audit_D15.stim": "1dcad6f2f23c09c15841aa80181545ece98951b2709e3958d46fffe50954db4c",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_audit_D19.json": "c040af1f52c3979a7ae01f6b4920db78edfed5f0e76e75a6b283383068df3020",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_audit_D19.stim": "e06b45b5871b8e9515e13b5344d456762abe43ec76f18dc273f158530d4e07f5",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_audit_D23.json": "c7de73c5495ec9f2f84b268fa6a5540fb3cbdb6660eec6a3bd0b3192915d33eb",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_audit_D23.stim": "39ec64bc89377d73aeb9f6d6a16b442654328abde0fff96f4d319cba519b0983",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D15_r0.json": "97f6110716ec2f6587d950dafd390864382398d802f28d4c90ce7382409dd491",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D15_r1.json": "445d421d6c59b36c77955b688660da4084d14284c416cba3f38bf63935d8b188",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D15_r2.json": "c671efa40591fb7ff0899173148c15e76addcf49436403a2b1da7bd54a41c8cd",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D15_r3.json": "0568f5fa3df194a64a4cb295f6fdfbf1d948226e3e3c5c7628090ddfd09e062f",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D19_r0.json": "9764d46059f1a5f6d0b5700a1c9097bb15d7907a5e7b77fc7384c65f1b1552d1",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D19_r1.json": "08cbd5334f94add959e80e4a5461dfd61ec8838c23a629a5fa1a95961d9ed12f",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D19_r2.json": "1c56a0d2258a03233ae77d8f3c7beaf652b584ba4188ec78c227304ed99b650c",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D19_r3.json": "2e8a6d0c801ff261005c6feb65d07df6bbb3fa2135f1c95f25f4b72f3e5173a1",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D23_r0.json": "3fb9ade8ff4a88d5c2722a6b3f12309bd599d6d031401c542ba1cdf5dd2705b9",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D23_r1.json": "c3656758d0bd47ecffceb7542054e8fbde40af152664255135a507b489a2b2a3",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D23_r2.json": "e77e7c3290a2c784c6bed048c0628b1e970b9f5ef40096ebfd2230049cc35ef2",
+    ".collab/checks/20261125-151359-990796/pytest-outer-diagnostic/three_contract_D23_r3.json": "853aa8b92c95657d6e58999c7b0b6aa105827953c8aaac439e9e83f114b10a35",
+    ".collab/checks/20261125-151437-012552/pytest/command.json": "9db9555463cad07519346305ba3653f1ef215abed6a58ed4a970d1f10b4f0ebe",
+    ".collab/checks/20261125-151437-012552/pytest/fault_audit_corner.json": "a20f2d45d2b6733ad6ddf0816da95375c545154686b684b65a8eb3c122df92d0",
+    ".collab/checks/20261125-151437-012552/pytest/fault_audit_edge.json": "04e80415d39d4a8ef16e807a1aa26cea6627e904cb8568933a5e7c024639a449",
+    ".collab/checks/20261125-151437-012552/pytest/fault_audit_interior.json": "f7c712a8d615413fe7f42c00beb29e4b4255734eda9843088a5cbd9305d10945",
+    ".collab/checks/20261125-151437-012552/pytest/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".collab/checks/20261125-151437-012552/pytest/stdout.log": "07088b1c1a89e46b9c43c39bafce2782c69d733c0e4593a0af3d8c8387649506",
+    ".collab/checks/20261125-151437-012552/pytest/undetected_growth_Z_edge.json": "9a24fed1da7bfdeb013ddfa5e0c94dea36499f969b921b5aa00b5b515429da4d",
+    ".collab/checks/20261125-151437-012552/pytest/undetected_growth_Z_edge.stim": "2409e28273622f7215256868511582320916543261ef98daa7bfde759e5a8e97",
+    ".collab/checks/20261125-151437-012552/pytest/undetected_growth_Z_interior.json": "70b651f129f569df138684939b03d4972a466fe796fde23f2490ad1dc46ff869",
+    ".collab/checks/20261125-151437-012552/pytest/undetected_growth_Z_interior.stim": "e2aaed1bc94a6703ba0efe8e40594201960d733f8f302c17d5e574aae23eaac1",
+    ".collab/checks/20261125-151617-258558/pytest/command.json": "97e9d25f686b49987c77e23fae3943b379ca0af7761f284cb13d5f506666bce6",
+    ".collab/checks/20261125-151617-258558/pytest/simultaneous_three_two_fault_witness.json": "e3ae2874bb7600f03c16b70c4d433eac6285ff6c78eebd0578a173e8481df66e",
+    ".collab/checks/20261125-151617-258558/pytest/simultaneous_three_two_fault_witness.stim": "a44aab9aba2cc3af83cc375e20ebdac187b63b83ff6ba8b7eca11a628a786b84",
+    ".collab/checks/20261125-151617-258558/pytest/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".collab/checks/20261125-151617-258558/pytest/stdout.log": "de02d3c4aca2f6b388d1a4964db50d6d70e8c811bb2272a8129025d4a5d1d3bf"
+  }
+}

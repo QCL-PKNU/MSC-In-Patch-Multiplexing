@@ -1,0 +1,36 @@
+{
+ "key": {
+  "c": 2,
+  "d": 5
+ },
+ "kind": "decoder",
+ "payload": {
+  "audit": {
+   "decode_available": false,
+   "reason": "DEM: An error case in a composite error exceeded the max supported number of symptoms (<=15).\nThe 4 basis error cases (e.g. X, Z) used to form the combined error cases (e.g. Y = X*Z) are:\n0: D13903\n1: D136"
+  },
+  "decoder_available": false,
+  "decoder_available_rederived": false,
+  "dem_keys_sha256": null,
+  "frozen_mask_sha256": "d1099e966e5571b1d79e59b1fb55791fe93d9ac8e603708802e080b9344fe528",
+  "g_read_verified": false,
+  "ledger": {
+   "original_dem": {
+    "ok": false,
+    "reason": "ValueError: The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), filter_coords=['D11929', 'D11970', ])\nor the command line API like this:\n    stim diagram --in your_"
+   }
+  },
+  "ledger_recomputed": null,
+  "oracle_mismatch": null,
+  "pkeep_dem_keys_sha256": null,
+  "pkeep_ledger": null,
+  "single_mechanism": {
+   "decoded": false
+  },
+  "tool_errors": {
+   "original_dem": "ValueError: The circuit contains non-deterministic detectors.\n\nTo make an SVG picture of the problem, you can use the python API like this:\n    your_circuit.diagram('detslice-with-ops-svg', tick=range(246, 256), filter_coords=['D11929', 'D11970', ])\nor the command line API like this:\n    stim diagram --in your_"
+  }
+ },
+ "payload_sha256": "041f835744736df0067e00a257cf9c235dd02e023f41aa50964eff6671a910fc",
+ "source_fingerprint": "03ed5fb08aa55feff40973228f5e7a1fe2c5e1631775c4e472df8c2cf95b213f"
+}

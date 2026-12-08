@@ -1,0 +1,45 @@
+{
+  "job": 288,
+  "d": 5,
+  "D": 19,
+  "origin_xy": [
+    17.0,
+    0.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "revision": 2,
+  "corner_inclusive_version": 1,
+  "completed": true,
+  "passed": false,
+  "status": "no_witness_found",
+  "construction": {
+    "first_search": {
+      "solver_status": 2,
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "feasible": false,
+      "full_input_syndrome_required": true,
+      "variables": 49654,
+      "constraints": 94235,
+      "candidate_checks": 2994,
+      "single_logical_required": false,
+      "dependency_cuts": 0,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true
+    }
+  },
+  "reused_no_witness": {
+    "source": "code/docs/ic_site_atlas_20261126/d5_D19/jobs/0279.json",
+    "sha256": "19d26a23c799a00a216feb2ec68345520739e758026ba2d134bbf4471cdeb8d3",
+    "certificate": {
+      "first_pool": 2998,
+      "third_pool": null,
+      "all_fixed_and_pool_qubits_in_old_allocation": true,
+      "previous_solver_status": 2,
+      "previous_refinement_seconds": 20,
+      "meaning": "Same constructor inputs; preserves previous unknown or constructor-specific infeasibility, not a global exclusion."
+    }
+  },
+  "seconds": 0.9674125034362078
+}

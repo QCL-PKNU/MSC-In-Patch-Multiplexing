@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "job": 1,
+      "passed": true,
+      "protocol": "previous_direct_graft",
+      "source": "code/docs/ic_edge_first_validation_20261207/d5_D23/jobs/0001.json",
+      "sha256": "d1755f021ae2aa6c0b7c4643855fd9c23ee5d0bc6c60105e8e9cdf5f8fa6a15d"
+    },
+    {
+      "job": 62,
+      "passed": false,
+      "protocol": "previous_direct_graft",
+      "source": "code/docs/ic_edge_first_validation_20261207/d5_D23/jobs/0062.json",
+      "sha256": "19623ea93973e7c54a492515446af8a1960e3a07afb8b98fd6cf07d86cc8f50f"
+    },
+    {
+      "job": 151,
+      "passed": true,
+      "protocol": "previous_direct_graft",
+      "source": "code/docs/ic_edge_first_validation_20261207/d5_D23/jobs/0151.json",
+      "sha256": "9438d5a8564e53971d3cb7fb29697145e9f273b994ca3f99fb85e952af66de3f"
+    },
+    {
+      "job": 190,
+      "passed": false,
+      "protocol": "previous_direct_graft",
+      "source": "code/docs/ic_edge_first_validation_20261207/d5_D23/jobs/0190.json",
+      "sha256": "eaf897bb14f9fae176869f0c9069048a84c1ba863ae78ce1af03d02b41a192b8"
+    },
+    {
+      "job": 332,
+      "passed": true,
+      "protocol": "ic_regular_escape_transport_20261207",
+      "source": "code/docs/ic_regular_escape_transport_20261207/d5_D23/jobs/0332.json",
+      "sha256": "e72a24306cc518bebc709695943e6e3c8ab268cabdb8166826aaaa806604d044"
+    },
+    {
+      "job": 342,
+      "passed": true,
+      "protocol": "ic_regular_escape_transport_20261207",
+      "source": "code/docs/ic_regular_escape_transport_20261207/d5_D23/jobs/0342.json",
+      "sha256": "f5f1d9e80fc7ac6f2450dc34936b0cc062d1dead152c4932b8b9e994929a0b02"
+    },
+    {
+      "job": 519,
+      "passed": true,
+      "protocol": "ic_regular_escape_deformation_20261207",
+      "source": "code/docs/ic_regular_escape_deformation_20261207/d5_D23/jobs/0519.json",
+      "sha256": "ea9ad5961e432bb0490dbcb4201f26d59bf8ae3fd2396e59b83d5ddfcbbeabd8"
+    }
+  ],
+  "layout_sha256": "194475a47616419a233809f4a12c07cb4ec7a08d6b0e75e078d855674636b25a",
+  "source_wrapper_sha256": "c4107c16af139a7b96323b7b778a760be523d5c2c1c16644e0d50760de5a2dc8",
+  "new_layout_is_fixed": true,
+  "original_IC_prefix_unchanged": true,
+  "d5_endpoint_contract": "UNAPPROVED proposal: k=1 for newly added branches; original k=2 branches retained"
+}

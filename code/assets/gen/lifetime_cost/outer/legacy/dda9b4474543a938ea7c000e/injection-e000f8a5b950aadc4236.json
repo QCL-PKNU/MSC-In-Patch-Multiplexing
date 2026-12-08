@@ -1,0 +1,46 @@
+{
+ "key": {
+  "kind": "draft_fixtures"
+ },
+ "kind": "injection",
+ "payload": {
+  "draft_fixtures": {
+   "p3_fixtures": {
+    "keys": [
+     "depolarize2_one_fault",
+     "ok",
+     "p2_fake_lower_bound_detected",
+     "p2_true_lower_bound",
+     "p2_unmappable_evidence_only",
+     "p2_xor_cancellation",
+     "p2_y_is_two_mechanisms",
+     "repetition",
+     "wrong_location"
+    ],
+    "ok": true
+   },
+   "p3_p2_fixtures": {
+    "keys": [
+     "ok",
+     "p2_fake_lower_bound_detected",
+     "p2_true_lower_bound",
+     "p2_unmappable_evidence_only",
+     "p2_xor_cancellation",
+     "p2_y_is_two_mechanisms"
+    ],
+    "ok": true
+   },
+   "y_reconciliation_fixtures": {
+    "keys": [
+     "hand",
+     "ok",
+     "rows"
+    ],
+    "ok": true
+   }
+  },
+  "scope": "tool fixtures only; the per-cell all8 Y / ZZ tables and P3 bounds are not generated"
+ },
+ "payload_sha256": "f7800cbea9ce44b35b371dcd35e122ed3844f457f4d8029da156b4a90d87a335",
+ "source_fingerprint": "929c341fb61eabc7725e81e759dff7777807bf837d479a2a3a1cda2186126d69"
+}

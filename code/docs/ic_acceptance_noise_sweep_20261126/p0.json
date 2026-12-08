@@ -1,0 +1,56 @@
+{
+  "p": 0.0,
+  "shots_per_distance": 1024,
+  "seeds": {
+    "3": 202611268003,
+    "5": 202611268005
+  },
+  "d3": {
+    "accepted": 1024,
+    "acceptance": 1.0,
+    "wilson95": [
+      0.9962625959599825,
+      1.0
+    ],
+    "d3_prefix_accepted": null,
+    "subset_violations": null
+  },
+  "d5": {
+    "accepted": 1024,
+    "acceptance": 1.0,
+    "wilson95": [
+      0.9962625959599825,
+      1.0
+    ],
+    "d3_prefix_accepted": 1024,
+    "subset_violations": 0
+  },
+  "d3_prefix_in_d5_acceptance": 1.0,
+  "extra_tests_pass_given_d3_pass": 1.0,
+  "prefix_audit": {
+    "d3_detector_ids_within_d5": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "shared_physical_and_noise_traces_equal": true,
+    "absolute_measurement_parities_preserved": true,
+    "d5_marginal_DEM_equals_d3": true,
+    "max_DEM_probability_delta": 0.0
+  },
+  "circuit_sha256": {
+    "3": "fc2009a8a0bc088f7ab0f3027f07ddb839eabb61f955e5f6fd3c4d12443d323c",
+    "5": "703174b587fe48202c9e983252b11a927684cc0b619a5c27d9d7b0bc8d9587eb"
+  }
+}

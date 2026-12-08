@@ -58,6 +58,40 @@ cd code
 | `run_4corner_benchmark.py` (shot 수 축소) | 수정 후 정상 종료 (13분). 다만 Interleaved(1816q) 쪽 결과는 신뢰할 수 없음 (아래 참고) |
 | `tools/*` 10개 | `--help` 정상 |
 
+## 외곽 연결 작업 메모 (2026-11-09, collab 20261108-224755-7bd1d3, 독립 코드 검토 전)
+
+- 새 코드는 `code/src/cultiv/_outer/`에 있다.
+- 산출물은 `code/assets/gen/lifetime_cost/outer/`에 있다.
+- 상세 설명은 `code/docs/outer/README.md`, Φ 보조정리는 `phi_lemma.md`를 본다.
+- 내부 소스·기존 테스트·내부 산출물·외곽 초안 39개·snapshot은 c90e179과 바이트가 같다(`freeze_record.json`, `git diff` 빈 결과).
+- 생성 노드는 `./collab.sh check pytest-packing --target 'code/src/cultiv/_outer/_run_test.py::<node>'`로 실행한다. 독립 셀의 노드는 병렬로 돌려도 된다(노드별 잠금).
+  - 순서: freeze/audit → retry(8) → circuit(8) → conversions(8) → dimension(d3, d5; 36단위씩, 단위마다 저장·재개) → cell / selection / p2_comparison → packing → manifest.
+- 지문은 레코드 종류별이다(`_store.KIND_SOURCES`). 한 모듈을 고치면 그 모듈을 나열한 종류만 다시 만들면 된다.
+  - 실측(2026-11-09): retry d3 셀당 약 4–12분, d5 셀당 약 6–16분(단일 프로세스). conversions 셀당 약 90–110초(16 프로세스).
+- 상태 줄은 `_artifacts.status`에서 도출한다.
+  - `full_goal_complete=false`. C_full이 사용자 결정 대기 중이기 때문이다.
+  - 그 밖의 단계별 상태와 차단 사유는 manifest가 쓰는 status 레코드에 있다.
+- R2 인증은 평가 체인(`default_chain`)에서 한 Clifford·Y proxy 논리 항등·IF-3 계측기 인증이다. T 충실도 주장이 아니다.
+
+### 단계 B (2026-11-10)
+
+- 위 메모(순서·지문·실측)는 단계 A까지의 legacy 생성기 기준이다. 현재는 아래가 적용된다.
+- legacy 레코드 181개는 `outer/legacy/dda9b4474543a938ea7c000e/`에 `provenance_unverified_legacy`로 보관했다. 증거로 읽지 않는다.
+- 생성 노드는 `code/.outer_snapshots/<id>/`의 읽기 전용 snapshot 프로세스에서 돈다. 레코드는 `outer/v2/`에 snapshot id·종류별 import closure 지문·입력 digest와 함께 저장된다.
+  - 노드 실행 중에 worktree를 고쳐도 그 노드의 결과에는 영향이 없다. 고친 모듈이 어떤 종류의 closure에 들어 있으면 그 종류의 레코드만 비현재가 된다.
+  - `_store.py`, `_provenance.py`, `_nodes.py`는 거의 모든 종류의 closure에 들어 있다. 이 파일을 고치면 대부분 다시 생성해야 한다.
+- 순서는 `code/src/cultiv/_outer/_run_test.py`의 docstring을 따른다. 레거시 writer lock이 하나라도 잡혀 있으면 노드는 시작하지 않는다.
+- 노드 로그는 `code/.outer_locks/v2/logs/`, 진행 기록은 `code/.outer_locks/v2/progress.jsonl`에 남는다.
+
+### 네 방향 범위 (plan-16/19/20, 2026-11-10)
+
+- 상단 전용 v2 레코드는 historical이다. current view에서는 숨겨진다. `_store.get_historical`로만 읽는다.
+- noisy prefix 비교는 생산자 ID 정규형(`_noisy_projection`)으로 한다.
+  - 열린 조각 OBSERVABLE_INCLUDE 줄은 문자 비교에서 뺀다. 대신 기록 보존을 검사한다(사용자 답변).
+  - 기준 관계는 `ic_output_logicals`의 균일 문자가 아니다. sampler 컴파일 E2E 회로에서 역전파로 구한 경계 Pauli(`fragment_flow_provenance`)를 쓴다.
+  - ②(외곽 계약 반영)는 네 방향 생산(S7)까지 `pending_contract`다.
+- 등록된 four kind와 fork 3개, 허용 수정 모듈 5개는 `_four_status_test::test_r0_allow_list`가 확인한다.
+
 ## 연구 코드에서 확인된 사항 (수정하지 않음)
 
 - `_shared_qubit_sampler.py`: escape 회로 4개가 모두 코너 0의 큐빗에서 실행된다. 또 escape가 노이즈 없는 MPP로 시작해서, IC 단계의 오류가 escape로 전달되지 않는다.

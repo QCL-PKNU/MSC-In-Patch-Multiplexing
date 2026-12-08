@@ -1,0 +1,84 @@
+{
+  "status": "prepared_for_user_design_judgment_not_implemented",
+  "source_check": "20261118-124335-342246",
+  "program_digest": "678ea063c04b84bef09c4d9ec8c26f86bbd3669615405dfe3d2b59d4ae024397",
+  "reason": "Current post interval has P1/N2, while the unchanged approved P2 window has P2/N2. The frozen diagnostic classifies this as outside existing equal-round contract parameters.",
+  "current": {
+    "duration_layers": 12,
+    "P_round_intervals": [
+      [
+        0,
+        12
+      ]
+    ],
+    "selected_N_round_intervals": [
+      [
+        0,
+        6
+      ],
+      [
+        6,
+        12
+      ]
+    ]
+  },
+  "proposed": {
+    "duration_layers": 24,
+    "P_round_intervals": [
+      [
+        0,
+        12
+      ],
+      [
+        12,
+        24
+      ]
+    ],
+    "selected_N_round_intervals": [
+      [
+        0,
+        6
+      ],
+      [
+        12,
+        18
+      ]
+    ],
+    "selected_N_idle_intervals": [
+      [
+        6,
+        12
+      ],
+      [
+        18,
+        24
+      ]
+    ],
+    "other_three_neighbours": "continue their unchanged native six-layer memory schedule"
+  },
+  "changed_physical_policy": [
+    "one additional P post round",
+    "selected neighbour idles after each complete post round until the P stage finishes",
+    "post duration increases12 layers; BA H2 and final boundary move accordingly"
+  ],
+  "preserved": [
+    "internal IC and input prefix",
+    "neighbour positions",
+    "D4 merge primitives and15 merge rounds",
+    "static distance>=15",
+    "unchanged P2 acceptance/window two post stages"
+  ],
+  "required_before_adoption": [
+    "per-layer hardware/reset/ownership and exact spectator schedules",
+    "complete two-path actual program and split/frame checks",
+    "full production-window signed record and mechanism correspondence",
+    "unchanged P2 distance checks",
+    "recomputed cumulative activation/resource ledger"
+  ],
+  "other_remaining_items": [
+    "common layout across corners",
+    "accepted d5 candidates",
+    "complete32-case production/freeze/policy/decoder/injection/comparison and full packing acceptance"
+  ],
+  "adoption_authorized_by_this_proposal": false
+}

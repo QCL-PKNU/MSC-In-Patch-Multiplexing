@@ -1,0 +1,39 @@
+Direct Escape modifications within the existing measurement structure (2026-12-08)
+
+Incomplete: IC validated at 141/141 sites; direct Escape validated at 39/141 sites;
+102 sites remain unvalidated for direct Escape; zero newly accepted circuits.
+User constraint: modify only within the existing measurement structure.
+No cat-verification measurements were added after coupling to data.
+This decision supersedes the earlier additional-measurement proposal recorded in
+ic_direct_escape_completion_20261208.
+
+Three representative sites were tested by changing only routing start points,
+CX order, and preparation-protection locations.
+All nine physical-circuit single-fault audits rejected their candidates.
+One route avoiding counterexample qubits and three nearby-cat layouts failed
+during construction.
+Undetected errors, opposite-observable collisions, and misdecoded faults must
+all be zero. The acceptance criterion and decoder were unchanged.
+
+Candidate | Site | Undetected | Collisions | Misdecoded
+avoid_counterexample | d5_D15_j0119 | layout failed
+logical_pairs_syndrome_root | d5_D15_j0119 | 0 | 13 | 347
+reverse_bridges_syndrome_root | d3_D15_j0075 | 0 | 33 | 30
+reverse_bridges_syndrome_root | d5_D15_j0119 | 0 | 1 | 198
+reverse_bridges_syndrome_root | d5_D15_j0280 | 0 | 60 | 2221
+swap_d292_syndrome_root | d5_D15_j0119 | 0 | 20 | 292
+syndrome_root | d3_D15_j0075 | 0 | 35 | 31
+syndrome_root | d5_D15_j0119 | 0 | 1 | 208
+syndrome_root | d5_D15_j0280 | 0 | 59 | 2235
+syndrome_root_reverse | d5_D15_j0119 | 0 | 1 | 249
+
+The syndrome-root candidate at the d5 interior site still had one collision pair
+(D292 / D292 L0) and 208 misdecoded faults.
+Reversing the CX bridge order also failed, with one collision pair and 198
+misdecoded faults.
+Passing ideal preparation-error diagnostics or bridge-operation equivalence
+does not establish acceptance of the physical circuit.
+Static distance D is not a proof of distance D for the complete circuit.
+Direct Escape validation for every site and winner branch remains incomplete.
+
+English translation of REPORT_KO.txt. The original record is preserved.

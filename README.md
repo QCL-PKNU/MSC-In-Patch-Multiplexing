@@ -1,10 +1,10 @@
 # MSC In-Patch Multiplexing
 
-Magic-state cultivation의 IC 배치와, IC 위치를 유지한 직접 Escape를 연구하는 코드 및 검증 기록입니다. 기존 cultivation 구현을 바탕으로 확장했으며 원본 설명과 라이선스는 [code/README.md](code/README.md), [code/LICENSE](code/LICENSE)에 보존되어 있습니다.
+Research code and validation records for IC placement and direct Escape with the IC kept in place during magic-state cultivation. This project extends an existing cultivation implementation; its original documentation and license are preserved in [code/README.md](code/README.md) and [code/LICENSE](code/LICENSE).
 
-**2026-12-08 현재: IC 141곳 검증, IC → 직접 Escape 39곳 검증, 나머지 102곳 미완료입니다.** 전체 위치의 직접 Escape가 완료된 구현이 아닙니다. 실험 중인 후보와 실패한 결과도 재현과 후속 연구를 위해 포함합니다.
+**As of December 8, 2026: IC is validated at 141 sites; IC → direct Escape is validated at 39 sites, with 102 sites still incomplete.** Direct Escape has not been validated at every site. Experimental candidates and failed results are included to support reproducibility and further research.
 
-| IC 거리 d | 최종 패치 D | IC 검증 | 직접 Escape 검증 | 직접 Escape 미완료 |
+| IC distance d | Final patch D | IC validated | Direct Escape validated | Direct Escape incomplete |
 |---|---:|---:|---:|---:|
 | 3 | 15 | 21 | 8 | 13 |
 | 3 | 19 | 33 | 6 | 27 |
@@ -12,27 +12,27 @@ Magic-state cultivation의 IC 배치와, IC 위치를 유지한 직접 Escape를
 | 5 | 15 | 9 | 4 | 5 |
 | 5 | 19 | 12 | 5 | 7 |
 | 5 | 23 | 17 | 4 | 13 |
-| 합계 | | 141 | 39 | 102 |
+| Total | | 141 | 39 | 102 |
 
-![d3/d5, D15/19/23의 IC 및 직접 Escape 검증 위치](code/docs/ic_escape_validation_map_20261208/validation_map_all.png)
+![Validated IC and direct Escape sites for d = 3, 5 and D = 15, 19, 23](code/docs/ic_escape_validation_map_20261208/en/validation_map_all.png)
 
-초록색은 IC와 직접 Escape 검증 범위, 파란색은 IC만 검증된 위치입니다. 번호는 0부터 시작합니다. [위치별 CSV](code/docs/ic_escape_validation_map_20261208/sites.csv), [확대 가능한 PDF](code/docs/ic_escape_validation_map_20261208/validation_map_all.pdf), [그림의 근거](code/docs/ic_escape_validation_map_20261208/manifest.json)를 함께 제공합니다.
+Green marks sites with both IC and direct Escape validation; blue marks sites with IC validation only. Site IDs start at zero. See the [site-level CSV](code/docs/ic_escape_validation_map_20261208/en/sites.csv), [scalable PDF](code/docs/ic_escape_validation_map_20261208/en/validation_map_all.pdf), and [figure provenance](code/docs/ic_escape_validation_map_20261208/en/manifest.json).
 
-여기서 직접 Escape는 IC를 이동하지 않고 첫 graft부터 고정된 최종 D 영역에 연결하는 경로입니다. 작은 패치에서 Escape한 뒤 확장하거나 상태를 이동한 결과는 이 집계에 포함하지 않습니다. 저장된 상태 보존·단일 오류·승자 분기 검증 범위이며, 전체 물리 회로 거리 D를 증명한 결과는 아닙니다.
+Here, direct Escape keeps the IC at its original position and connects to the fixed final D region from the first graft. Routes that Escape through a smaller patch and then expand, or that transfer the state, are excluded from these counts. Validation refers to the saved state-preservation, single-fault, and winner-branch checks; it does not establish distance D for the complete physical circuit.
 
-## 현재 연구 상태
+## Current research status
 
-- [최신 결과와 사용자 제약](code/docs/ic_direct_escape_existing_structure_20261208/REPORT_KO.txt), [기계 판독용 상태](code/docs/ic_direct_escape_existing_structure_20261208/STATUS.json)
-- [기존 직접 Escape 검증 계약](code/docs/ic_inplace_direct_escape_20261208/contract.json), [위치별 근거 경로](code/docs/ic_inplace_direct_escape_20261208/direct_only_routes.json)
-- [최신 후보의 실제 체크 로그](code/docs/ic_direct_escape_existing_structure_20261208/check_evidence/manifest.json)
+- [Latest results and research constraints](code/docs/ic_direct_escape_existing_structure_20261208/REPORT_EN.txt), [machine-readable status](code/docs/ic_direct_escape_existing_structure_20261208/STATUS.json)
+- [Direct Escape validation contract](code/docs/ic_inplace_direct_escape_20261208/contract.json), [evidence routes by site](code/docs/ic_inplace_direct_escape_20261208/direct_only_routes.json)
+- [Recorded check logs for the latest candidates](code/docs/ic_direct_escape_existing_structure_20261208/check_evidence/manifest.json)
 
-현재 허용 범위는 **기존 측정 구조 안에서의 수정**입니다. 데이터 결합 후 cat 검증 측정을 추가하는 과거 제안은 채택되지 않았고 구현하지 않았습니다. 이전 날짜의 `complete` 이름이나 제안 문서는 당시 범위의 기록이며, 위 최신 상태를 대체하지 않습니다.
+The current constraint is to **modify only within the existing measurement structure**. The earlier proposal to add cat-verification measurements after coupling to data was not adopted or implemented. Historical files named `complete`, and earlier proposal documents, describe their scope at that time and do not supersede the current status above.
 
-최신 대표 3개 위치의 경로·게이트 순서·준비 보호 위치 수정에서도 새로 수용한 회로는 0개입니다. 실제 회로 단일 오류 감사 9개 모두 실패했고, 다른 회피 경로 1개 및 nearby-cat 배치 3개는 생성에 실패했습니다. 수용 기준은 `misdecoded == undetected == opposite_observable_collisions == 0`으로 유지합니다. 준비 단계의 이상적 진단이나 정적 거리 증명만으로 물리 회로를 수용하지 않습니다.
+The latest changes to routes, gate order, and preparation-protection locations at three representative sites produced zero newly accepted circuits. All nine physical-circuit single-fault audits failed. One additional route avoiding counterexample qubits and three nearby-cat layouts failed during construction. The acceptance criterion remains `misdecoded == undetected == opposite_observable_collisions == 0`. Ideal preparation diagnostics or static-distance certificates alone do not qualify a physical circuit for acceptance.
 
-## 실행과 검증
+## Setup and validation
 
-Linux에서 Python 가상환경을 준비합니다. 기존 환경에 관한 상세 설명은 [SETUP_NOTES.md](SETUP_NOTES.md), 버전 기록은 [code/requirements-lock.txt](code/requirements-lock.txt)를 참고하세요. [연구용 의존성](code/requirements-research.txt)은 배치 연구에서 사용한 PySCIPOpt 6.3.0을 추가합니다.
+Create a Python virtual environment on Linux. Historical environment notes are available in [SETUP_NOTES.md](SETUP_NOTES.md), and recorded package versions in [code/requirements-lock.txt](code/requirements-lock.txt). The [research dependencies](code/requirements-research.txt) add PySCIPOpt 6.3.0, the version used for the layout diagnostics. Some historical notes and raw records remain in Korean.
 
 ```bash
 python3 -m venv code/.venv
@@ -40,23 +40,31 @@ code/.venv/bin/python -m pip install -r code/requirements-research.txt
 ./collab.sh check pytest --target tests/test_ic_direct_escape_existing_bridge_order_20261208.py::test_reverse_bridge_restores_all_borrowed_qubits
 ```
 
-위 명령은 기본 회귀 검사와 bridge의 이상적 연산 일치를 확인합니다. 저장된 실행에서 5개 검사가 통과했으며, [로그](publication/checks/20261208-180048-075279/pytest/stdout.log)를 보존했습니다. 이는 전체 Escape 수용 검사가 아닙니다.
+This command runs the baseline regression checks and verifies the ideal bridge operation. Five checks passed in the recorded run; the [log](publication/checks/20261208-180048-075279/pytest/stdout.log) is preserved. This is not a full Escape acceptance check.
 
-연구 후보의 물리 검사는 다음처럼 실행합니다. 이 후보는 현재 수용 기준을 만족하지 않으므로 실패가 예상됩니다. 실행 시간과 메모리 사용량이 크고, 실행 시 해당 결과 파일을 다시 기록합니다.
+Regenerate the English figures from the saved evidence with:
+
+```bash
+IC_ESCAPE_MAP_LANGUAGE=en ./collab.sh check pytest --target tests/test_ic_escape_validation_map_20261208.py
+```
+
+This checks the saved site and evidence records and writes the English figures to `code/docs/ic_escape_validation_map_20261208/en/`. Five checks passed in the [recorded English rendering run](publication/checks/20261208-220536-494876/pytest/stdout.log); no new circuit simulations were run.
+
+Run the physical checks for the research candidates as follows. These candidates currently fail the acceptance criterion, so failures are expected. These checks can take substantial time and memory, and rerunning them rewrites their result files.
 
 ```bash
 ./collab.sh check pytest-outer-diagnostic --target tests/test_ic_direct_escape_existing_bridge_order_20261208.py::test_reverse_bridge_physical
 ```
 
-`tests/`에는 성공한 회귀 검사와 미해결 후보를 기각하는 연구 검사가 함께 있습니다. 전체 테스트를 실행했을 때 모두 통과하는 상태라고 주장하지 않습니다. 검증은 기존 `collab.sh check`로 수행하며, 모델 협업 실행은 시작하지 않습니다.
+The `tests/` directory contains both passing regression checks and research checks that reject unresolved candidates. The full test suite is not claimed to pass. Use the existing `collab.sh check` runner for validation; these commands do not start model collaboration runs.
 
-## 저장소 구성과 재현 기록
+## Repository layout and reproducibility
 
-- `code/src/`: 회로 생성, 검증, 디코딩 구현
-- `tests/`: 연구 검사 및 결과 생성 코드
-- `code/docs/`: 날짜별 결과, 위치 그림, 감사 보고서와 당시 소스 스냅샷
-- `circuits/`, `stats.csv`, `code/assets/`: 기존 회로와 통계 자료
-- `code/.outer_snapshots/`, `code/.outer_locks/`: 외부 패치 연구의 소스 스냅샷 및 증거 기록. 이름에 `locks`가 있어도 검증에 필요한 자료가 포함됩니다.
-- `publication/source_manifest.json`: 업로드 준비 당시 연구 작업트리 파일들의 SHA-256, 기준 커밋, 이식한 링크 목록
+- `code/src/`: circuit construction, validation, and decoding implementations
+- `tests/`: research checks and artifact generators
+- `code/docs/`: dated results, site maps, audit reports, and source snapshots from those runs
+- `circuits/`, `stats.csv`, `code/assets/`: existing circuits and statistical data
+- `code/.outer_snapshots/`, `code/.outer_locks/`: source snapshots and evidence for the outer-patch research. Despite the `locks` name, these directories contain records needed for validation.
+- `publication/source_manifest.json`: SHA-256 hashes of the research files at initial publication preparation, the base commit, and relocated symlinks
 
-기존 연구 이력과 증거 파일을 보존했습니다. 가상환경, 일반 Python 캐시, 로컬 모델 실행 대화 기록과 별도 다운로드 논문 PDF는 포함하지 않습니다. 소스 스냅샷의 3종 디렉터리 링크는 다른 checkout에서도 열리도록 상대 경로로 바꾸었으며, 해시 대상 소스 바이트는 유지했습니다. 과거 로그의 절대 경로는 당시 실행 위치를 기록한 값입니다. 일부 과거 연구 스크립트에도 로컬 임시 경로가 남아 있으므로, 전체 연구 기록을 새 환경에서 재실행하려면 해당 경로와 선택 의존성을 조정해야 합니다.
+The existing research history and evidence files are preserved. Virtual environments, ordinary Python caches, local model-session transcripts, and separately downloaded paper PDFs are excluded. The three types of directory symlinks in the source snapshots were converted to relative paths for use in another checkout; the hashed source bytes were preserved. Absolute paths in historical logs record the original execution locations. Some older research scripts also retain local temporary paths, so reproducing the full archive in a new environment requires adapting those paths and optional dependencies.

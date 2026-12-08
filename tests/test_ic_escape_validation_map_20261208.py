@@ -6,6 +6,7 @@ run new circuit simulations or extend any scientific validation claim.
 import csv
 import hashlib
 import json
+import os
 from collections import Counter
 from pathlib import Path
 
@@ -14,6 +15,9 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'code/docs'
 OUT = DOCS / 'ic_escape_validation_map_20261208'
+ENGLISH = os.environ.get('IC_ESCAPE_MAP_LANGUAGE') == 'en'
+if ENGLISH:
+    OUT = OUT / 'en'
 IC = '#3478bd'
 ESCAPE = '#16815d'
 
@@ -49,7 +53,7 @@ def render(cases, name, row_count):
     from matplotlib.patches import Polygon
 
     korean_font = Path('/tmp/NanumGothic-Regular.ttf')
-    ko = korean_font.is_file()
+    ko = not ENGLISH and korean_font.is_file()
     if ko:
         font_manager.fontManager.addfont(korean_font)
     family = font_manager.FontProperties(fname=korean_font).get_name() if ko else 'DejaVu Sans'

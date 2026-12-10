@@ -1,0 +1,85 @@
+d3 D15: spaced IC layouts with freshly checked direct Escape
+2026-12-09
+
+Main result
+-----------
+comparison_mixed.png/pdf/svg compares the historical 21-site layout
+(8 direct-Escape witnesses, 13 unresolved direct branches) with a new
+12-site layout (4 corners, 4 edges, 4 interiors). All 12 new branches pass
+the existing signed-channel, single-fault and parallel-winner checks.
+N0..N11 are NEW layout labels, not the historical 0..20 site numbers.
+
+In particular, historical site 11 has origin (7,5), orientation 0, and
+the new N4 has origin (8,6), orientation 0. This is one surface lattice
+cell along the edge. Relative to historical site 15 at (4,2), N4 is four
+surface cells along the edge, retaining its X/Z checkerboard phase.
+The IC starts at the new position; no prepared state is transported.
+N4 uses its own existing audited direct-graft recipe, not a literal
+translation of site 15's finite seam or boundary checks.
+
+comparison_edges.png/pdf/svg shows another freshly checked 12-site
+alternative with 4 corners and 8 edges. The two alternatives are separate
+simultaneous IC layouts; their counts must not be added together.
+
+Construction and selection conditions
+------------------------------------
+- Keep the same final D15 data rectangle and frozen 513-site allocation.
+- Retain the four original corners and their explicitly allowed extensions.
+- Use only existing measurement structures and direct-to-fixed-D witnesses.
+- Noncorner IC/Escape circuits use only the standard surface-code physical
+  sites, including ordinary boundary measurement ancillas. The corner
+  extension exception is not applied to new noncorner positions.
+- Require Manhattan distance >= 2 between the full data+ancilla supports
+  of different ICs: no adjacent occupied sites from different ICs.
+- Retain fourfold rotational symmetry. Each selected orbit has four ICs.
+- Select from the saved direct-Escape witness inventory (96 frames), not
+  from the full set of all conceivable circuits. Solve the finite orbit
+  packing exactly, then freshly audit the selected layouts.
+
+The maximum is 12 only under these restricted candidate, clearance,
+containment and symmetry conditions. It is not a universal D15 capacity
+bound or an exhaustive map of all feasible starting positions. Unoccupied
+space in the figure is unselected space, not an impossibility claim.
+The historical frozen 21-site layout and its 8 verified direct branches
+are unchanged; no historical orange site was silently recolored green.
+
+Fresh validation
+----------------
+Main mixed layout: canonical jobs 1, 94, 88, four rotations each.
+Alternative edge layout: canonical jobs 1, 22, 80, four rotations each.
+All canonical signed X/Y/Z channels pass. For every selected canonical
+circuit, misdecoded single-fault terms, undetected logical terms and
+opposite-observable collisions are all zero. The saved first/final seam
+recipes for jobs 22, 80 and 94 were reconstructed and commute, with k=1.
+Jobs 1 and 88 use the existing corner and three-interface interior
+reference circuits; their actual circuits were freshly channel/fault
+audited. No new quantum measurement structure is introduced.
+
+Each layout has a new 1,000,000-shot parallel IC run at p=0.0001 and
+fresh checks of all 12 winner branches. Every branch preserves the actual
+IC prefix, never resets winner IC data, uses the frozen allocation and
+has the same projected full DEM as its single-site direct circuit, with
+no fault term coupling another IC to the winner. Each branch also passes
+256 ideal shots. Loser reset retains the existing ideal zero-duration
+convention, after which only the selected winner performs Escape.
+
+Each layout additionally has 10,000 adaptive noisy trials with uniform
+selection among passing ICs and gap >= 20:
+- Mixed layout: 9,091 accepted trials; 1 accepted logical error.
+- Edge layout: 9,371 accepted trials; 0 accepted logical errors.
+These finite stochastic observations are not zero-error guarantees or
+precise logical-error-rate estimates. The exhaustive single-fault audit
+criterion is unchanged and passes. All simulations use the Clifford/Y
+proxy; actual T-state fidelity and full circuit distance D are not certified.
+
+Checks
+------
+20261209-121044-442717/pytest: spaced layout calculation, 5 passed, 2.00 s.
+20261209-121100-449889/pytest-outer-diagnostic: fresh edge-layout circuit,
+IC million-shot and all-winner branch checks, 7 passed, 61.04 s.
+20261209-121214-244083/pytest: equal-size alternatives, 5 passed, 1.95 s.
+20261209-121306-692738/pytest-outer-diagnostic: mixed-layout calculation
+and fresh circuit/IC/branch checks, 6 passed, 70.60 s.
+Final figure check and immutable copies of the relevant logs/sources are
+recorded in check_evidence/manifest.json. All work is local; no commit or
+push was performed.

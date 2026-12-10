@@ -1,0 +1,2515 @@
+{
+  "scope": "Frozen IC support and current reference-code geometry; no new circuit or fault validation.",
+  "no_impossibility_claim": true,
+  "no_design_changed": true,
+  "summaries": [
+    {
+      "location": "corner",
+      "IC_sites": 24,
+      "IC_sites_with_data_outside": 12,
+      "IC_sites_with_ancillas_outside": 24,
+      "retained_direct_sites": 24,
+      "retained_direct_with_Escape_outside": 24
+    },
+    {
+      "location": "edge",
+      "IC_sites": 64,
+      "IC_sites_with_data_outside": 4,
+      "IC_sites_with_ancillas_outside": 4,
+      "retained_direct_sites": 12,
+      "retained_direct_with_Escape_outside": 0
+    },
+    {
+      "location": "interior",
+      "IC_sites": 53,
+      "IC_sites_with_data_outside": 0,
+      "IC_sites_with_ancillas_outside": 0,
+      "retained_direct_sites": 3,
+      "retained_direct_with_Escape_outside": 0
+    }
+  ],
+  "canonical_corner_codes": [
+    {
+      "case": "d3_D15",
+      "orientation": "canonical corner",
+      "hybrid_data_outside_standard_hull": [],
+      "hybrid_ancillas_outside_standard_hull": [
+        [
+          3.0,
+          5.0
+        ]
+      ],
+      "final_data_outside_standard_hull": [],
+      "final_ancillas_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D19",
+      "orientation": "canonical corner",
+      "hybrid_data_outside_standard_hull": [],
+      "hybrid_ancillas_outside_standard_hull": [
+        [
+          3.0,
+          5.0
+        ]
+      ],
+      "final_data_outside_standard_hull": [],
+      "final_ancillas_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D23",
+      "orientation": "canonical corner",
+      "hybrid_data_outside_standard_hull": [],
+      "hybrid_ancillas_outside_standard_hull": [
+        [
+          3.0,
+          5.0
+        ]
+      ],
+      "final_data_outside_standard_hull": [],
+      "final_ancillas_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D15",
+      "orientation": "canonical corner",
+      "hybrid_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ]
+      ],
+      "hybrid_ancillas_outside_standard_hull": [
+        [
+          3.0,
+          5.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ],
+      "final_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ]
+      ],
+      "final_ancillas_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D19",
+      "orientation": "canonical corner",
+      "hybrid_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ]
+      ],
+      "hybrid_ancillas_outside_standard_hull": [
+        [
+          3.0,
+          5.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ],
+      "final_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ]
+      ],
+      "final_ancillas_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D23",
+      "orientation": "canonical corner",
+      "hybrid_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ]
+      ],
+      "hybrid_ancillas_outside_standard_hull": [
+        [
+          3.0,
+          5.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ],
+      "final_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ]
+      ],
+      "final_ancillas_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "case": "d3_D15",
+      "site_index": 1,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 499,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          11.0,
+          -13.0
+        ],
+        [
+          13.0,
+          -14.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          9.0,
+          -11.0
+        ],
+        [
+          11.0,
+          -13.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1063,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          27.0,
+          -3.0
+        ],
+        [
+          28.0,
+          -1.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          25.0,
+          -5.0
+        ],
+        [
+          27.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1275,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          15.0,
+          14.0
+        ],
+        [
+          17.0,
+          13.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          17.0,
+          13.0
+        ],
+        [
+          19.0,
+          11.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 370,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 927,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1404,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 137,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 406,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 989,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1368,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 75,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 458,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1036,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1316,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 28,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1490,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1591,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1595,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1599,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D15",
+      "site_index": 1702,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 1,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 827,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          15.0,
+          -17.0
+        ],
+        [
+          17.0,
+          -18.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          13.0,
+          -15.0
+        ],
+        [
+          15.0,
+          -17.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 1741,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          35.0,
+          -3.0
+        ],
+        [
+          36.0,
+          -1.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          33.0,
+          -5.0
+        ],
+        [
+          35.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 2077,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          19.0,
+          18.0
+        ],
+        [
+          21.0,
+          17.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          21.0,
+          17.0
+        ],
+        [
+          23.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 2342,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 3269,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 4048,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 4283,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 2380,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 3349,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 4010,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 4203,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 2437,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 3413,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 3953,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 4139,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 2509,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 3458,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 3881,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 4094,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 647,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 730,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 779,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 787,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 835,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 843,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 851,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 902,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 910,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 964,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 1011,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 1019,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D19",
+      "site_index": 1060,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 1,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 1251,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          19.0,
+          -21.0
+        ],
+        [
+          21.0,
+          -22.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          17.0,
+          -19.0
+        ],
+        [
+          19.0,
+          -21.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 2611,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          43.0,
+          -3.0
+        ],
+        [
+          44.0,
+          -1.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          41.0,
+          -5.0
+        ],
+        [
+          43.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 3103,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          23.0,
+          22.0
+        ],
+        [
+          25.0,
+          21.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          25.0,
+          21.0
+        ],
+        [
+          27.0,
+          19.0
+        ]
+      ]
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 893,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 2280,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 3461,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 332,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 929,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 2382,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 3425,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 230,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 982,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 2464,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 3372,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 148,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 1053,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 2528,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 3301,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 84,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 1145,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 2574,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 3209,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 38,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4430,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4474,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4516,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4568,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4576,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4628,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4636,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4644,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4703,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4711,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4719,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4775,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4783,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4791,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4857,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4865,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4873,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4925,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4933,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4941,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 4994,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 5002,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 5055,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 5107,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d3_D23",
+      "site_index": 5143,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 1,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ],
+        [
+          2.0,
+          4.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 318,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          8.0,
+          -10.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          9.0,
+          -11.0
+        ],
+        [
+          10.0,
+          -12.0
+        ],
+        [
+          11.0,
+          -13.0
+        ],
+        [
+          13.0,
+          -14.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          5.0,
+          -7.0
+        ],
+        [
+          6.0,
+          -9.0
+        ],
+        [
+          6.0,
+          -8.0
+        ],
+        [
+          7.0,
+          -9.0
+        ],
+        [
+          8.0,
+          -11.0
+        ],
+        [
+          8.0,
+          -10.0
+        ],
+        [
+          9.0,
+          -11.0
+        ],
+        [
+          11.0,
+          -13.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 709,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          24.0,
+          -6.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          25.0,
+          -5.0
+        ],
+        [
+          26.0,
+          -4.0
+        ],
+        [
+          27.0,
+          -3.0
+        ],
+        [
+          28.0,
+          -1.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          21.0,
+          -9.0
+        ],
+        [
+          22.0,
+          -8.0
+        ],
+        [
+          23.0,
+          -8.0
+        ],
+        [
+          23.0,
+          -7.0
+        ],
+        [
+          24.0,
+          -6.0
+        ],
+        [
+          25.0,
+          -6.0
+        ],
+        [
+          25.0,
+          -5.0
+        ],
+        [
+          27.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 866,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          20.0,
+          10.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          15.0,
+          14.0
+        ],
+        [
+          17.0,
+          13.0
+        ],
+        [
+          18.0,
+          12.0
+        ],
+        [
+          19.0,
+          11.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          17.0,
+          13.0
+        ],
+        [
+          19.0,
+          11.0
+        ],
+        [
+          20.0,
+          10.0
+        ],
+        [
+          20.0,
+          11.0
+        ],
+        [
+          21.0,
+          9.0
+        ],
+        [
+          22.0,
+          8.0
+        ],
+        [
+          22.0,
+          9.0
+        ],
+        [
+          23.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 1201,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [
+        [
+          6.0,
+          -9.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          6.0,
+          -8.0
+        ],
+        [
+          7.0,
+          -9.0
+        ]
+      ],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 1615,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [
+        [
+          23.0,
+          -8.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          22.0,
+          -8.0
+        ],
+        [
+          23.0,
+          -7.0
+        ]
+      ],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 1879,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [
+        [
+          22.0,
+          9.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          21.0,
+          9.0
+        ],
+        [
+          22.0,
+          8.0
+        ]
+      ],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 991,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [
+        [
+          5.0,
+          8.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          5.0,
+          7.0
+        ],
+        [
+          6.0,
+          8.0
+        ]
+      ],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D15",
+      "site_index": 347,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 1,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ],
+        [
+          2.0,
+          4.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 585,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          12.0,
+          -14.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          13.0,
+          -15.0
+        ],
+        [
+          14.0,
+          -16.0
+        ],
+        [
+          15.0,
+          -17.0
+        ],
+        [
+          17.0,
+          -18.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          9.0,
+          -11.0
+        ],
+        [
+          10.0,
+          -13.0
+        ],
+        [
+          10.0,
+          -12.0
+        ],
+        [
+          11.0,
+          -13.0
+        ],
+        [
+          12.0,
+          -15.0
+        ],
+        [
+          12.0,
+          -14.0
+        ],
+        [
+          13.0,
+          -15.0
+        ],
+        [
+          15.0,
+          -17.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 1270,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          32.0,
+          -6.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          33.0,
+          -5.0
+        ],
+        [
+          34.0,
+          -4.0
+        ],
+        [
+          35.0,
+          -3.0
+        ],
+        [
+          36.0,
+          -1.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          29.0,
+          -9.0
+        ],
+        [
+          30.0,
+          -8.0
+        ],
+        [
+          31.0,
+          -8.0
+        ],
+        [
+          31.0,
+          -7.0
+        ],
+        [
+          32.0,
+          -6.0
+        ],
+        [
+          33.0,
+          -6.0
+        ],
+        [
+          33.0,
+          -5.0
+        ],
+        [
+          35.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 1534,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          24.0,
+          14.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          19.0,
+          18.0
+        ],
+        [
+          21.0,
+          17.0
+        ],
+        [
+          22.0,
+          16.0
+        ],
+        [
+          23.0,
+          15.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          21.0,
+          17.0
+        ],
+        [
+          23.0,
+          15.0
+        ],
+        [
+          24.0,
+          14.0
+        ],
+        [
+          24.0,
+          15.0
+        ],
+        [
+          25.0,
+          13.0
+        ],
+        [
+          26.0,
+          12.0
+        ],
+        [
+          26.0,
+          13.0
+        ],
+        [
+          27.0,
+          11.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 1734,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 2468,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 2926,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 3038,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 549,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": []
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 671,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 683,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D19",
+      "site_index": 781,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 1,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          4.0,
+          6.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ],
+        [
+          2.0,
+          4.0
+        ],
+        [
+          3.0,
+          5.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          1.0,
+          3.0
+        ],
+        [
+          3.0,
+          5.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          4.0,
+          6.0
+        ],
+        [
+          5.0,
+          7.0
+        ],
+        [
+          5.0,
+          8.0
+        ],
+        [
+          6.0,
+          8.0
+        ],
+        [
+          7.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 945,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          16.0,
+          -18.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          17.0,
+          -19.0
+        ],
+        [
+          18.0,
+          -20.0
+        ],
+        [
+          19.0,
+          -21.0
+        ],
+        [
+          21.0,
+          -22.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          13.0,
+          -15.0
+        ],
+        [
+          14.0,
+          -17.0
+        ],
+        [
+          14.0,
+          -16.0
+        ],
+        [
+          15.0,
+          -17.0
+        ],
+        [
+          16.0,
+          -19.0
+        ],
+        [
+          16.0,
+          -18.0
+        ],
+        [
+          17.0,
+          -19.0
+        ],
+        [
+          19.0,
+          -21.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 2020,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          40.0,
+          -6.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          41.0,
+          -5.0
+        ],
+        [
+          42.0,
+          -4.0
+        ],
+        [
+          43.0,
+          -3.0
+        ],
+        [
+          44.0,
+          -1.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          37.0,
+          -9.0
+        ],
+        [
+          38.0,
+          -8.0
+        ],
+        [
+          39.0,
+          -8.0
+        ],
+        [
+          39.0,
+          -7.0
+        ],
+        [
+          40.0,
+          -6.0
+        ],
+        [
+          41.0,
+          -6.0
+        ],
+        [
+          41.0,
+          -5.0
+        ],
+        [
+          43.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 2424,
+      "location": "corner",
+      "IC_data_outside_standard_hull": [
+        [
+          28.0,
+          18.0
+        ]
+      ],
+      "IC_ancillas_outside_standard_hull": [
+        [
+          23.0,
+          22.0
+        ],
+        [
+          25.0,
+          21.0
+        ],
+        [
+          26.0,
+          20.0
+        ],
+        [
+          27.0,
+          19.0
+        ]
+      ],
+      "retained_direct": true,
+      "direct_Escape_outside_standard_hull": [
+        [
+          25.0,
+          21.0
+        ],
+        [
+          27.0,
+          19.0
+        ],
+        [
+          28.0,
+          18.0
+        ],
+        [
+          28.0,
+          19.0
+        ],
+        [
+          29.0,
+          17.0
+        ],
+        [
+          30.0,
+          16.0
+        ],
+        [
+          30.0,
+          17.0
+        ],
+        [
+          31.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 2712,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 3805,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 4698,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 4951,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 2843,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 3986,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 4567,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 4770,
+      "location": "edge",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 99,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 206,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 344,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 365,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    },
+    {
+      "case": "d5_D23",
+      "site_index": 493,
+      "location": "interior",
+      "IC_data_outside_standard_hull": [],
+      "IC_ancillas_outside_standard_hull": [],
+      "retained_direct": false,
+      "direct_Escape_outside_standard_hull": null
+    }
+  ],
+  "source_sha256": {
+    "tests/test_ic_direct_escape_boundary_causes_20261209.py": "0db0d224cc35abd7a237776c86a6ece650bfbc4e5a19a09c9915aba5b0d9fb2a",
+    "code/docs/ic_inplace_direct_escape_20261208/contract.json": "cdccf4f72d158aca9afcc93325210ecdbfa22711368b603998cf0867a156bde3",
+    "code/docs/ic_direct_escape_footprint_audit_20261209/audit.json": "a655e14ebf415eac80e4aee5e27a950a558344f1d2daa8dd1b45541c0352bbb5",
+    "code/src/cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+    "code/src/cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+    "code/src/cultiv/_construction/_inplace_existing_structure_search.py": "a6ccb1a47bc7bb3373174b02c89df0e80465b0864cf949524764d24f91eb0aac",
+    "tests/ic_corner_inclusive_20261126.py": "997b76713670507376356b2aad5d3fb4b9db0919078889e31241cf44f399301b"
+  }
+}

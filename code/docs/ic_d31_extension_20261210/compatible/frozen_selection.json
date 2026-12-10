@@ -1,0 +1,25 @@
+{
+  "completed": true,
+  "d": 5,
+  "D": 31,
+  "N": 28,
+  "canonical_jobs": [
+    1,
+    159,
+    419,
+    399,
+    468,
+    945,
+    1097
+  ],
+  "source_layout": "code/docs/ic_d31_extension_20261210/filtered_geometry/proposals/d5_D31.json",
+  "source_sha256": "e51323dd54450f18be27eff881a89f907fef82fd24bfdb35d2cf857867f6e736",
+  "frozen_layout": "code/docs/ic_d31_extension_20261210/compatible/layouts/d5_D31.json",
+  "frozen_layout_sha256": "e51323dd54450f18be27eff881a89f907fef82fd24bfdb35d2cf857867f6e736",
+  "selection_file": "code/docs/ic_d31_extension_20261210/compatible/selection.json",
+  "selection_sha256": "18dc09a0917b07a14c646d8ee77c07654c8cc1dd40f79ad3cc6c04a0eb6805b3",
+  "selection_reason": "Retain all original physical and fixed-logical criteria; reselect the 28-site geometry with identical MILP objectives after detecting the original job1169 logical-data versus flag-ancilla conflict. Circuit validation follows separately.",
+  "exact_source_bytes_preserved": true,
+  "layout_selected_by_this_driver": false,
+  "source_script_sha256": "d403a610abdc78f1c7f7e693dc857e04ac8854315771a9eff7f9ee3d3916705e"
+}

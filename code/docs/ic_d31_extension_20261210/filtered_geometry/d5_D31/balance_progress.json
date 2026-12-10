@@ -1,0 +1,22 @@
+{
+  "attempts": [
+    {
+      "edge_orbits": 3,
+      "status": 2,
+      "feasible": false,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "edge_orbits": 4,
+      "status": 2,
+      "feasible": false,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "edge_orbits": 2,
+      "status": 0,
+      "feasible": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    }
+  ]
+}

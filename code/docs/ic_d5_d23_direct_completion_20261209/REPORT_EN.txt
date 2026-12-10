@@ -1,0 +1,26 @@
+D5 D23: completion of the four previously orange positions
+
+All 16 sites of the previously proposed 16-site layout now pass in-place direct Escape.
+The four added acceptance results are canonical job519, origin [24,-2], turns 0/1/2/3, labels N12-N15.
+No IC positions or hardware were changed. Corners4 + edges4 + interiors8; C4 symmetry and support gap>=2 remain.
+
+Search: extend exact-constraint solver budgets; try independent subpools and equivalent cardinality-network encodings.
+Searching all already-allowed product initializations immediately produced commuting grown k1 / final k2 seams.
+Those free-initialization physical circuits failed the unchanged single-fault audit (25 misdecoded, 1 undetected, 13 collisions).
+For the same seam, the original reference product preparation also preserves all input syndromes and logical channels.
+Restore that reference preparation (201 new-data basis choices differ from the failed free solution).
+No additional measurement stage is needed. The existing [5,2] schedule and one/two-ancilla measurement family remain.
+The accepted circuit passes the actual signed X/Y/Z channel and all three exhaustive single-fault failure metrics are zero.
+Finding a static seam alone was not treated as physical acceptance. All intermediate failures remain recorded.
+
+Selected witness: code/docs/ic_d5_d23_direct_completion_20261209/attempts/reference_prep_free_init_t151_900.json
+Single faults: {'terms': 49089, 'kept': 42336, 'misdecoded': 0, 'undetected': 0, 'opposite_observable_collisions': 0}
+Parallel all-winner branches: 16/16; unresolved winner trials: 0.
+Fresh adaptive trials: 10000; accepted: 7353; accepted logical errors: 0.
+The unchanged 1,000,000-shot parallel IC evidence is reused byte-for-byte, not counted as another independent sample.
+Every branch: exact projected full DEM vs continuous single circuit, original IC prefix, no winner-data reset,
+no cross-IC noise terms, ideal256, and all noncorner physical sites confined to standard surface hardware.
+p=1e-4, gap>=20, uniform actual passing-winner selection, existing ideal zero-duration loser resets.
+Scope: Clifford/Y proxy and original d5 final static k2; not actual T fidelity or full circuit-distance certification.
+Earlier 12-site and 16-site incomplete evidence remains untouched. Updated d5 representative counts: 5/8/16.
+All changes are local; no commit or push.

@@ -1,0 +1,52 @@
+{
+  "job": 1353,
+  "d": 3,
+  "D": 31,
+  "origin_xy": [
+    40.0,
+    -4.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "tag": "j1353_t5000_free",
+  "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+  "target_size": 31,
+  "construction": {
+    "first_search": {
+      "solver_status": 0,
+      "feasible": true,
+      "method": "Full frozen seam replay and independent full-D constraints",
+      "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1353_t5000.json",
+      "template_sha256": "6ad304f7848764c2a16abc227e9726939e6e64deeaa7ac5d201c94fb1b3a18be",
+      "required_template_checks": 28,
+      "free_initialization_search": true,
+      "local_first_template": true,
+      "reference_initialization": true,
+      "changed_preparation_choices": 0
+    },
+    "third_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 627875,
+      "clauses": 1106116,
+      "candidate_checks": 3437,
+      "dependency_cuts": 220,
+      "solver_message": "SAT time limit; unknown, not UNSAT",
+      "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1353_t5000.json",
+      "template_sha256": "6ad304f7848764c2a16abc227e9726939e6e64deeaa7ac5d201c94fb1b3a18be",
+      "required_template_checks": 62,
+      "free_initialization_search": true,
+      "local_first_template": true
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 1860.7987445930485
+}

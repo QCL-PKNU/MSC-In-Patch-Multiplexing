@@ -1,0 +1,31 @@
+....F                                                                    [100%]
+=================================== FAILURES ===================================
+______________ test_reference_initialization_is_controlled_change ______________
+
+    def test_reference_initialization_is_controlled_change():
+        selected=c.main.read(c.OUT/'validation_inputs.json')['selected_witness'];row=c.main.read(c.ROOT/selected)
+        source_stage=c.ROOT/row['construction']['first_search']['stage_source']
+        stage=c.main.read(source_stage);old=c.OUT/'attempts'/source_stage.with_suffix('.stim').name
+        new=(c.ROOT/selected).with_suffix('.stim')
+        a=physical_layers(stim.Circuit(old.read_text()));b=physical_layers(stim.Circuit(new.read_text()))
+        assert len(a)==len(b)
+        changes=[]
+        for tick,(left,right) in enumerate(zip(a,b)):
+            if left==right:continue
+            unchanged_left=[x for x in left if x[0] not in ('RX','R','RZ')]
+            unchanged_right=[x for x in right if x[0] not in ('RX','R','RZ')]
+            assert unchanged_left==unchanged_right
+            resets_a={x[2]:x[0] for x in left if x[0] in ('RX','R','RZ')}
+            resets_b={x[2]:x[0] for x in right if x[0] in ('RX','R','RZ')}
+            assert resets_a.keys()==resets_b.keys()
+            for q in resets_a:
+                if resets_a[q]!=resets_b[q]:changes.append(dict(tick=tick,xy=list(q[0][1:]),before=resets_a[q],after=resets_b[q]))
+        assert len(changes)==201 and len({r['tick'] for r in changes})==1
+>       initial=c.study.atlas.make_color_code(5,obs_location='all').with_transformed_coords(c.study.atlas.SiteFrame(origin=24-2j))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ic_site_atlas_20261126' has no attribute 'make_color_code'
+
+../tests/test_ic_d5_d23_completion_control_20261209.py:39: AttributeError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_d5_d23_completion_control_20261209.py::test_reference_initialization_is_controlled_change
+1 failed, 4 passed in 2.17s

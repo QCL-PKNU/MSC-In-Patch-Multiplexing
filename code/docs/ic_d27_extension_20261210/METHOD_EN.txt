@@ -1,0 +1,78 @@
+D27 extension of the existing in-patch multiplexing construction
+
+Geometry and selection
+  Use the entire IC data-and-measurement-ancilla support: 15 sites for d3,
+  42 for d5. Keep the original four corners. Enumerate even-even translations,
+  no reflection, and complete fourfold rotation orbits about (26,0).
+  Require Manhattan separation at least 2 between every two IC supports.
+  This is the adopted conservative design family, not a necessary condition
+  for every possible implementation.
+  Noncorner IC supports must lie in make_surface_code(27,27).used_set.
+  A conflict graph excludes orbit pairs violating the support separation.
+  Binary optimization first maximizes orbit count with the corner orbit fixed.
+  Among maximum-cardinality solutions, seek balanced edge/interior counts;
+  then minimize the sum of 1000/(minimum inter-orbit distance)^2, with a small
+  deterministic candidate-index tie cost. This selects a representative layout.
+  There are 261 eligible d3 orbits and 179 eligible d5 orbits in this family.
+  The geometry-only optima are 52 and 20 sites, respectively. Geometry alone
+  does not certify any direct Escape, and is not an unrestricted capacity bound.
+
+Hardware and direct Escape
+  The D27 hardware set is the standard surface data/ancilla set plus the
+  original four rotated d5 corner circuit footprints (1513 sites in total).
+  Legacy D15/19/23 nominal sets additionally contain eight unused edge-padding
+  sites. A separate check confirms that every actual rotated circuit in all
+  six previous representative layouts fits the standard-plus-corners set.
+  The D27 extension does not admit noncorner use of that legacy padding.
+  Every noncorner rotated FULL circuit, not only its IC triangle, is checked
+  within the standard D27 used_set. Permitted original corner protrusions
+  are distinct from the final surface DATA boundary.
+  Existing one/two-ancilla measurement families are retained. Noncorner stage
+  rounds are [3,2] for d3 edges, [3,3,2] for d3 interiors, and [5,2] for d5.
+  The original corner circuits are retained at the new final size.
+  Seam templates guide a full-D27 solve. Translation of a design template is
+  done before execution; it is not physical movement of the cultivated state.
+  SAT searches may vary already permitted product-basis initializations of
+  newly introduced data. The original reference pattern is restored whenever
+  independently compatible. Existing IC data are never reinitialized.
+  No post-data cat verification measurements, extra hardware, smaller-size
+  Escape followed by growth, or ideal repreparation at the IC boundary is used.
+
+Acceptance gates
+  Check stabilizer commutation, input syndrome recovery and logical transfer,
+  grown k=1, final static k=1 for d3 and original final static k=2 for d5.
+  Verify signed X/Y/Z transfer independently by exact backward propagation.
+  On each canonical physical circuit, check the noiseless run and all single
+  DEM error terms for accepted misdecoding, undetected errors, and opposite-
+  observable collisions. All three failure counts must be zero.
+  Run one million noisy parallel-IC trials for each final selected layout.
+  Confirm exact per-wire traces, projected detector error models, disjoint
+  support, nearest-neighbor gates, no simultaneous-CX collisions and no
+  cross-IC noise mechanisms.
+  Exercise every rotated winner branch in the full parallel IC layout:
+  identical frozen IC prefix, actual passing winner, no winner-data reset,
+  noiseless checks, and projected full DEM equal to its continuous single-site
+  counterpart. Losers are reset under the existing ideal zero-duration model.
+  Run 10000 adaptive trials with p=1e-4, gap>=20, and uniform choice among
+  actual passing ICs. A trial with no passing IC correctly executes no Escape.
+
+Interpretation
+  A template-constrained UNSAT result rejects that search choice only. A time
+  limit is unknown. Neither establishes physical impossibility of the site.
+  The d3 geometry proposal includes an orbit whose fixed output logical
+  anticommutes with a local stabilizer in the current constructor (job1189).
+  Its four positions are omitted from the 48-site compatible subset; they
+  are not silently counted as validated Escape sites.
+  The D27 search expands the seam search beyond previously solved candidates.
+  Comparing its counts with the previous D23 representatives does not isolate
+  patch size as the only capacity-related variable, and is not a scaling law.
+  Report only final layouts backed by completed all-winner evidence. A green
+  site means the stated gates passed, not zero physical stochastic error rate.
+  Scope remains the Clifford/Y proxy and specified depolarizing noise model;
+  actual T-state fidelity and full circuit distance D are not certified.
+
+Evidence lifecycle
+  Layout JSON files are frozen geometry inputs. Their geometry_only and
+  pre-validation status flags deliberately retain their value at freeze time:
+  editing them would invalidate the layout hashes bound to the experiments.
+  Completed validation JSON files and summary.json establish the final status.

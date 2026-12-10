@@ -1,0 +1,33 @@
+Interior IC and graft geometry — 2026-12-09
+
+All 53 frozen interior IC sites across d=3,5 and D=15,19,23 have both
+IC data and IC measurement support inside the drawn surface-code data rectangle.
+This verifies IC geometry only, not direct-Escape fault acceptance for all sites.
+
+Three interior sites have retained direct-Escape evidence: d3_D19 sites 22,24
+and d5_D19 site 8, using the existing figure numbering. The saved footprint
+audit found that all actual Escape operation targets belong to the standard
+surface-code qubit set, including its ordinary syndrome ancillas. Each uses
+36 ordinary boundary-ancilla sites outside the drawn DATA rectangle; none
+extends beyond the standard physical patch hull. These ordinary syndrome
+sites must not be mistaken for a new graft-specific extension.
+
+The recent, fault-rejected d5_D15_j0119 candidates are different constructions.
+Their IC is interior. The encoded-site constructor embeds that fixed color
+code in the full-D surface domain, while protection and distance padding
+restrict extra data to the data rectangle. Measurement routing searches the
+larger frozen allocation. Its cover_111 saved circuit uses five qubits beyond
+the standard physical hull. This is a routing/construction observation, not
+a proof that exterior resources are necessary for interior grafting.
+
+Unlike the accepted original corner protrusions, interior IC geometry does
+not itself supply a reason for those extra exterior measurement resources.
+Connecting the internal color-code region to the surrounding surface code
+requires modified checks and physical measurement paths. Whether each chosen
+circuit preserves the channel and corrects the required faults is a separate
+question from the shape of its footprint. No new circuit was adopted.
+
+Evidence: audit.json, plus the earlier footprint and position-causes audits.
+Check 20261209-104600-481374: 5 passed in 1.66 seconds (four fixed baseline tests
+and this geometry audit). No new fault simulation, circuit change, commit,
+or push was performed.

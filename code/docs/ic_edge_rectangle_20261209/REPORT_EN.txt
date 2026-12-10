@@ -1,0 +1,34 @@
+Edge IC geometry relative to the surface-code rectangle — 2026-12-09
+
+User clarification: the existing corner color-code IC protrusions are expected
+and accepted. A protrusion is a geometric observation, not by itself a defect.
+This report answers only whether the frozen EDGE ICs also protrude. It does
+not evaluate Escape routing or infer permission for new exterior resources.
+
+Boundary: the drawn surface-code DATA rectangle, expressed in lattice
+coordinates as 0 <= (x-y)/2, (x+y)/2 <= D-1. This is distinct from the larger
+convex hull including the standard syndrome ancillas used in the preceding
+footprint audit.
+
+IC d   Final D   Edge IC sites   Protruding sites   Outside per protruding IC
+3      15       12              0                  0 data, 0 ancillas
+3      19       16              0                  0 data, 0 ancillas
+3      23       20              0                  0 data, 0 ancillas
+5      15        4              4                  2 data, 3 IC ancillas
+5      19        4              4                  1 data, 3 IC ancillas
+5      23        8              0                  0 data, 0 ancillas
+
+The protruding sites are IDs 4,5,6,7 in both d5_D15 and d5_D19, using the site
+numbering in the existing validation figures. Counts refer to the frozen
+placements, not every possible edge placement.
+
+Example, d5_D15 site 4: outside data at (6,-9),(7,-8); outside IC ancillas at
+(6,-8),(6,-7),(7,-9). These are IC qubits already present before Escape.
+Example, d5_D19 site 4: outside data at (10,-11); outside IC ancillas at
+(7,-8),(8,-9),(9,-10). These sites are outside the data rectangle but inside
+the hull that includes ordinary surface-code boundary syndrome ancillas.
+
+Evidence: audit.json records all 64 edge ICs, coordinates, figure site IDs and
+source hashes. Check 20261209-095838-109055: 5 passed in 1.54 seconds including
+four fixed baseline tests. No circuit, IC position or research acceptance
+criterion was changed. Changes remain local; no commit or push was performed.

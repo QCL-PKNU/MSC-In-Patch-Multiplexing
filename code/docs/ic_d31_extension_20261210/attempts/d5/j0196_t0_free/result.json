@@ -1,0 +1,40 @@
+{
+  "job": 196,
+  "d": 5,
+  "D": 31,
+  "origin_xy": [
+    14.0,
+    -4.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "tag": "j0196_t0_free",
+  "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+  "target_size": 31,
+  "construction": {
+    "first_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 2,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 387550,
+      "clauses": 800869,
+      "candidate_checks": 1998,
+      "dependency_cuts": 0,
+      "solver_message": "UNSAT in the stated one-logical graft constraints",
+      "template_source": "code/docs/ic_d27_extension_20261210/validation/d5_D27/jobs/0257.json",
+      "template_sha256": "6affc21b9cb11cd2459fa755e7245eed314c3aabb6f3c4d81d9d6169fa5ef558",
+      "required_template_checks": 133,
+      "free_initialization_search": true,
+      "local_first_template": false
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 108.54543771001045
+}

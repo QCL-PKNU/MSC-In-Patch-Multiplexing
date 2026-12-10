@@ -1,0 +1,65 @@
+Direct Escape research resumed — 2026-12-09
+
+Scope: d5, final D=15, canonical interior job d5_D15_j0119.
+Tested the five remaining minimum preparation covers, completing all eight
+covers for this preparation pattern and routing heuristic. This is a finite
+search, not an impossibility result for direct Escape.
+
+The IC location, full-D first graft, hardware allocation, decoder, noise model
+(p=0.0001), and acceptance criterion were retained. Each candidate uses the
+existing two-ancilla flagged parity family and four length-5 preparation
+protection blocks (16 added protection data qubits within the fixed allocation).
+No post-data verification stage was added. Layout-dependent measurement counts
+and gate costs are included in each physical audit.
+
+Cover   Prior/new   Misdecoded   Undetected   Opposite-observable collisions
+000     prior      208          0            1
+001     new        358          0            9
+010     new        219          0            1
+011     new        305          0            3
+100     prior      292          0            20
+101     prior      347          0            13
+110     new        197          0            2
+111     new        194          0            0
+
+Cover 111 protects roots (10,0), (10,2), (12,-2), and (13,-3). Its full physical
+DEM contains 116,787 single-fault terms, with 79,281 retained by hard
+postselection. Opposite-observable collisions are absent, but 194 retained
+terms are misdecoded. These are deterministic fault-term counts, not shots or
+measured logical error rates. Therefore this circuit is REJECTED.
+
+All five new candidates pass the preparation-only screen, exact static X/Z
+distance-15 checks, signed channel checks, and noiseless checks. None passes
+the unchanged full acceptance criterion. Static code distance is not physical
+circuit fault-distance evidence.
+
+Verified scope remains: IC 141/141 sites, direct Escape 39/141 sites;
+102 sites still require direct Escape validation. No new circuit was adopted,
+and no new parallel winner-branch or million-shot validation was performed.
+
+Evidence: CONSTRAINTS.json, STATUS.json, preparation/, physical/, sources/,
+fault_witness.json, and check_evidence/. The witness samples actual misdecodes
+of cover 111 to guide further changes within the existing measurement family.
+Previous audit and circuit hashes are checked by the report generator.
+
+The diagnostic reproduced 12 actual misdecoded terms. One representative is
+Y on (11,-5) after the CX on (11,-4)--(11,-5), at tick 1126. It produces an
+11-detector syndrome with a logical flip, which the unchanged decoder handles
+incorrectly. Distinct single-fault syndromes do not guarantee that this decoder
+correctly uses their correlations. The next investigation is the existing
+measurement paths and gate order around these fault locations; decoder and
+acceptance rules remain unchanged.
+
+Checks use ./collab.sh check with these targets:
+  tests/test_ic_direct_escape_resume_20261209.py::test_search_inventory
+  tests/test_ic_direct_escape_resume_20261209.py::test_remaining_cover[001]
+  tests/test_ic_direct_escape_resume_20261209.py::test_remaining_cover[010]
+  tests/test_ic_direct_escape_resume_20261209.py::test_remaining_cover[011]
+  tests/test_ic_direct_escape_resume_20261209.py::test_remaining_cover[110]
+  tests/test_ic_direct_escape_resume_20261209.py::test_remaining_cover[111]
+  tests/test_ic_direct_escape_resume_report_20261209.py
+The five physical acceptance tests fail because their candidates are rejected.
+Their fixed baseline tests pass. Report checks do not confer circuit acceptance.
+Inventory check: 5 passed. Evidence and fault-witness check: 6 passed.
+
+Changes remain local. Commit and push only when the user requests a GitHub upload.

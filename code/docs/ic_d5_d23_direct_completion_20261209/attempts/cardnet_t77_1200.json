@@ -1,0 +1,55 @@
+{
+  "job": 519,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    24.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "tag": "cardnet_t77_1200",
+  "completed": true,
+  "passed": false,
+  "selected_protocol": "previous_direct_graft",
+  "seconds_per_solve": 1200,
+  "source_sha256": "5aefa18437069e70f2b23490d23847860e79bde17826ab5712ffa1b9d4af34ab",
+  "previous_evidence_sha256": "b4d239c57f612902f0fa9f25756d862e5b2a15c2e22276e38749fc41c602a4a1",
+  "same_IC_position": true,
+  "same_allocation": true,
+  "same_measurement_family": true,
+  "construction": {
+    "first_search": {
+      "engine": "Existing native XOR constraints, persistent solver in 30s slices",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 699500,
+      "clauses": 1347228,
+      "candidate_checks": 3678,
+      "dependency_cuts": 63,
+      "solver_message": "SAT time limit; unknown, not UNSAT",
+      "progress": {
+        "tag": "cardnet_t77_1200",
+        "started": true,
+        "sat_calls": 19,
+        "models": 2,
+        "added_cuts": 63,
+        "seconds": 571.9068353060284,
+        "last_sat_result": null,
+        "stopped_after_other_validated_witness": true
+      },
+      "template_job": 77,
+      "template_source_sha256": "82e1baeb1a49027685ffe7e7d0f93e7b14c78cbceba240b34665b71d2181fe11",
+      "compatible_required_checks": 65,
+      "cardinality_encoding": "cardnetwrk, mathematically same atmost/atleast bounds",
+      "encoding_adapter_sha256": "2b8a0e3f80210469ade06fccde1ecf1e85a38041b76ff321b3e4441f3e67e03c"
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 591.531059128989
+}

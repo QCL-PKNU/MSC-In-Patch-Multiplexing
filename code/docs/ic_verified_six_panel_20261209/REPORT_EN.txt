@@ -1,0 +1,23 @@
+Latest representative IC + in-place direct Escape layouts (2026-12-09)
+
+Rows: d3,d5. Columns: D15,D19,D23. All panels use the same physical coordinate scale.
+Green marks the full IC data/ancilla support with both IC and its own in-place Escape validated.
+Grey outlines mark the final surface DATA boundary; corner IC protrusions are the previously permitted ones.
+This is a map of six compatible representative layouts, not a union of mutually overlapping alternatives.
+Unshaded regions are not proved impossible. Counts are not unrestricted capacity bounds.
+Exactly one passing IC is selected to Escape in each trial. No circuits or measurements changed here.
+
+d  D  total  corners  edges  interiors  accepted/10000  accepted_errors
+3 15 12 4 4 4 9091 1
+3 19 20 4 8 8 8988 0
+3 23 24 4 8 12 8734 0
+5 15 5 4 0 1 7862 0
+5 19 8 4 4 0 7882 0
+5 23 16 4 4 8 7353 0
+
+Source layout/job/circuit/trial hashes and all winner branch flags were checked before plotting.
+Existing evidence only; no additional samples. In particular, d3 D15 observed one accepted logical error
+in its stochastic 10000-shot run; green does not mean zero stochastic error rate.
+Scope: Clifford/Y proxy, specified depolarizing model, ideal zero-duration loser reset,
+original d5 final static k2. Actual T fidelity and full circuit distanceD are not certified.
+All output is local; no commit or push.

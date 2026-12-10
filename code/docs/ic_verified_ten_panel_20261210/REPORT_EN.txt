@@ -1,0 +1,48 @@
+Representative IC + in-place direct Escape layouts at five sizes (2026-12-10)
+
+Rows: d3,d5. Columns: D15,D19,D23,D27,D31. Common physical coordinate limits [-33,33].
+Green marks full IC data/ancilla support with both IC and its same-state in-place Escape validated.
+Grey outlines mark final surface DATA boundaries. Original permitted corner protrusions remain.
+Each panel is one jointly compatible layout, not a union of overlapping alternatives.
+One actual passing IC is selected uniformly as the winner and Escapes to final D in each trial.
+Unshaded regions are not proved impossible. Representative counts are not unrestricted maxima.
+All panels retain the established physical families and acceptance criteria; search coverage and
+selection histories differ across sizes, so these counts alone are not a controlled capacity law.
+
+d  D  total  corners  edges  interiors  accepted/10000  accepted_errors
+3 15 12 4 4 4 9091 1
+3 19 20 4 8 8 8988 0
+3 23 24 4 8 12 8734 0
+3 27 48 4 16 28 8629 0
+3 31 72 4 24 44 8368 0
+5 15 5 4 0 1 7862 0
+5 19 8 4 4 0 7882 0
+5 23 16 4 4 8 7353 0
+5 27 20 4 8 8 7299 0
+5 31 28 4 8 16 7081 0
+
+Every layout/job/circuit/trial hash and every winner branch flag was checked before plotting.
+The D27/D31 exact signed XYZ source manifests, accepted source jobs and copied circuits were cross-checked.
+Each displayed layout has 1000000 IC samples and 10000 adaptive trials in its underlying evidence.
+This plotting check adds no circuit experiments or samples and does not merge samples across layouts.
+d3 D15 observed one accepted logical error in its stochastic run. Green does not mean zero error rate.
+All canonical accepted single-DEM-fault misdecoding/undetected/opposite-observable collision counts are zero.
+The full IC prefix, winner-data preservation, noiseless 256-shot behavior, projected full DEM equality,
+and absence of cross-IC fault terms were required for every displayed winner.
+Scope: Clifford/Y proxy, specified depolarizing model p=1e-4, decoder gap>=20,
+ideal zero-duration loser reset, original d5 final static k2. Actual T fidelity and full circuit
+distance D are not certified. Zero observed errors are not proof of zero stochastic error probability.
+d5 D15 includes one central site, an exception to the four-site C4 orbit layout family.
+D27 d3 retains the validated 48-site subset of the earlier 52-site geometric proposal.
+Old D15/19/23 allocation includes eight unused padding sites; all previous representative full
+circuits fit the standard surface plus original corner hardware construction used at larger D.
+No state transport, smaller-L Escape followed by growth, or ideal IC repreparation is implied.
+All output is local; no commit or push.
+
+d5 D31 initially proposed 28 sites; job 1169 encountered a
+fixed-right-Z/local flag measurement-ancilla role conflict in the current constructor.
+The fixed-logical compatibility filter retained 251/267 finite candidate orbits. Reapplying the same
+count, edge/interior balance and separation objectives selected 28 geometric sites
+with canonical jobs [1, 159, 419, 399, 468, 945, 1097]. This geometry alone did not certify Escape.
+The displayed 28-site panel is the fully validated filtered proposal.
+The rejected orbit is a current-constructor compatibility failure, not a location impossibility proof.

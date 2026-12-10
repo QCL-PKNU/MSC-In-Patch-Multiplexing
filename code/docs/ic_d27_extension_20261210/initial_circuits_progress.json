@@ -1,0 +1,83 @@
+{
+  "completed": 7,
+  "total": 7,
+  "rows": [
+    {
+      "d": 3,
+      "job": 54,
+      "origin": [
+        6.0,
+        6.0
+      ],
+      "passed": false,
+      "status": "construction_or_audit_failed",
+      "error": "ValueError('required fixed graft qubits outside allocation: [[9.0, 11.0], [10.0, 11.0]]')"
+    },
+    {
+      "d": 3,
+      "job": 78,
+      "origin": [
+        8.0,
+        0.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "d": 5,
+      "job": 65,
+      "origin": [
+        8.0,
+        -6.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "d": 3,
+      "job": 1,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "d": 5,
+      "job": 1,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "d": 5,
+      "job": 574,
+      "origin": [
+        24.0,
+        -2.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "d": 5,
+      "job": 38,
+      "origin": [
+        6.0,
+        -6.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "completed": true,
+  "d": 5,
+  "D": 31,
+  "replaced_job": 1169,
+  "retained_canonical_jobs": [
+    1,
+    114,
+    419,
+    196,
+    957,
+    1249
+  ],
+  "retained_sites": 24,
+  "eligible_candidate_count": 0,
+  "candidates": [],
+  "shortlist": [],
+  "rejected_by_current_fixed_logicals": [],
+  "candidate_order": "Larger support gap to retained sites, then smaller origin shift, then job ID; ranking only, not a selected replacement.",
+  "original_physical_constraints_unchanged": true,
+  "complete_local_reference_kept": true,
+  "fixed_right_XZ_supports_unchanged": true,
+  "full_IC_support_Manhattan_gap_at_least": 2,
+  "full_C4_orbits": true,
+  "layout_selected": false,
+  "layouts_modified": false,
+  "circuit_validation_performed": false,
+  "candidate_sites_proved_possible": false,
+  "source_sha256": {
+    "code/docs/ic_d31_extension_20261210/proposals/d5_D31.json": "eaec5c891ad8ceda853a126a288a2460d4f8688cb71e091153969e4e40d7d991",
+    "code/docs/ic_d31_extension_20261210/d5_D31/inventory.json": "edf32fccb18e0c1aceb65542b41067bef2cc5e2becd7694d2455fd7102f44542",
+    "code/docs/ic_d31_extension_20261210/d5_D31/geometry.json": "fb0ffd1884783339a4870d7e0b067f5accaac9a3a187723bb9e58fb73e06b5f4",
+    "code/docs/ic_d31_extension_20261210/attempts/d5/j1169_t0_free/result.json": "49149aff5f61e26e4ec5e483e99fd04281ceed948c4cb6e6c8a4e9ef3f7fcf60",
+    "tests/test_ic_d31_d5_replacement_geometry_20261210.py": "26615c9a891f7ca325f8bbf1bbcb0ebcc0dd71f1d9a5a52f63201f718655cf99",
+    "code/src/cultiv/_construction/_anchored_graft.py": "e42f9d9655f22318271734c3af110a3497763e14f8acc18eaa8179c49e0158db",
+    "code/src/cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+    "code/src/cultiv/_construction/_direct_graft.py": "ffc3c2bc4fc5d8cace64efc172e145a791fbc283e5c01b9afc9f147ca5165c5d"
+  }
+}

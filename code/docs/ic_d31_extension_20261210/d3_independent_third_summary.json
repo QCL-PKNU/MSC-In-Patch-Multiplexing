@@ -1,0 +1,995 @@
+{
+  "completed": true,
+  "rows": [
+    {
+      "job": 332,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        18.0,
+        -6.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j0332_t4000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j0332_t4000.json",
+          "template_sha256": "a81ae78d16dd960a86ae35c6b5674becab70715c0b8d3f6318da771fea58e679",
+          "required_template_checks": 20,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "glucose42 SAT",
+          "solver_status": 2,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 45230,
+          "clauses": 105259,
+          "candidate_checks": 228,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "independent_subpool_attempts": [
+            {
+              "seed": 0,
+              "pool": 228,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 47743,
+                "clauses": 109998,
+                "candidate_checks": 228,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 1,
+              "pool": 228,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 47249,
+                "clauses": 109285,
+                "candidate_checks": 228,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 2,
+              "pool": 228,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 47597,
+                "clauses": 109798,
+                "candidate_checks": 228,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 3,
+              "pool": 228,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 45895,
+                "clauses": 106363,
+                "candidate_checks": 228,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 4,
+              "pool": 228,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 45633,
+                "clauses": 105905,
+                "candidate_checks": 228,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 5,
+              "pool": 228,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 45230,
+                "clauses": 105259,
+                "candidate_checks": 228,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            }
+          ],
+          "heuristic_source_sha256": "f931184b47600cce4ba34df27fee60bfedc52140cf470751beca44aa204626bd",
+          "bounded_subpools_only": true,
+          "interpretation": "No accepted witness in these six restricted pools; not full-pool UNSAT or a no-go proof.",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j0332_t4000.json",
+          "template_sha256": "a81ae78d16dd960a86ae35c6b5674becab70715c0b8d3f6318da771fea58e679",
+          "required_template_checks": 53,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 205.43865471205208
+    },
+    {
+      "job": 922,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        30.0,
+        2.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j0922_t4000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j0922_t4000.json",
+          "template_sha256": "e6e1cbdd86ec78da71acb0c737a6848f797accd7fbb45c9ddde00f8436b6f0df",
+          "required_template_checks": 28,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "glucose42 SAT",
+          "solver_status": 2,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 69834,
+          "clauses": 144670,
+          "candidate_checks": 376,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "independent_subpool_attempts": [
+            {
+              "seed": 0,
+              "pool": 376,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 73565,
+                "clauses": 151877,
+                "candidate_checks": 376,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 1,
+              "pool": 376,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 73107,
+                "clauses": 151212,
+                "candidate_checks": 376,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 2,
+              "pool": 376,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 73500,
+                "clauses": 151781,
+                "candidate_checks": 376,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 3,
+              "pool": 376,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 69866,
+                "clauses": 144629,
+                "candidate_checks": 376,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 4,
+              "pool": 376,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 69404,
+                "clauses": 143959,
+                "candidate_checks": 376,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 5,
+              "pool": 376,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 69834,
+                "clauses": 144670,
+                "candidate_checks": 376,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            }
+          ],
+          "heuristic_source_sha256": "f931184b47600cce4ba34df27fee60bfedc52140cf470751beca44aa204626bd",
+          "bounded_subpools_only": true,
+          "interpretation": "No accepted witness in these six restricted pools; not full-pool UNSAT or a no-go proof.",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j0922_t4000.json",
+          "template_sha256": "e6e1cbdd86ec78da71acb0c737a6848f797accd7fbb45c9ddde00f8436b6f0df",
+          "required_template_checks": 109,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 208.5694578200346
+    },
+    {
+      "job": 1475,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        44.0,
+        4.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j1475_t4000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1475_t4000.json",
+          "template_sha256": "23a8c682a2a242a44ab6118aae427469feb92136e7c9913806895486a8be16f7",
+          "required_template_checks": 28,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "glucose42 SAT",
+          "solver_status": 2,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 126062,
+          "clauses": 231929,
+          "candidate_checks": 556,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "independent_subpool_attempts": [
+            {
+              "seed": 0,
+              "pool": 556,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 129445,
+                "clauses": 238910,
+                "candidate_checks": 556,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 1,
+              "pool": 556,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 128963,
+                "clauses": 238191,
+                "candidate_checks": 556,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 2,
+              "pool": 556,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 128901,
+                "clauses": 238089,
+                "candidate_checks": 556,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 3,
+              "pool": 556,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 125487,
+                "clauses": 231011,
+                "candidate_checks": 556,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 4,
+              "pool": 556,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 124904,
+                "clauses": 230107,
+                "candidate_checks": 556,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 5,
+              "pool": 556,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 126062,
+                "clauses": 231929,
+                "candidate_checks": 556,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            }
+          ],
+          "heuristic_source_sha256": "f931184b47600cce4ba34df27fee60bfedc52140cf470751beca44aa204626bd",
+          "bounded_subpools_only": true,
+          "interpretation": "No accepted witness in these six restricted pools; not full-pool UNSAT or a no-go proof.",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1475_t4000.json",
+          "template_sha256": "23a8c682a2a242a44ab6118aae427469feb92136e7c9913806895486a8be16f7",
+          "required_template_checks": 210,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 27.678474242100492
+    },
+    {
+      "job": 1210,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        36.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j1210_t4000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1210_t4000.json",
+          "template_sha256": "e41e91ec5cce32a079784649e9e8967dc48d4bd33c2545301fed064802f8182e",
+          "required_template_checks": 28,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "glucose42 SAT",
+          "solver_status": 2,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 72010,
+          "clauses": 149360,
+          "candidate_checks": 456,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "independent_subpool_attempts": [
+            {
+              "seed": 0,
+              "pool": 456,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 76415,
+                "clauses": 158008,
+                "candidate_checks": 456,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 1,
+              "pool": 456,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 76004,
+                "clauses": 157405,
+                "candidate_checks": 456,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 2,
+              "pool": 456,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 75870,
+                "clauses": 157206,
+                "candidate_checks": 456,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 3,
+              "pool": 456,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 71989,
+                "clauses": 149394,
+                "candidate_checks": 456,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 4,
+              "pool": 456,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 70761,
+                "clauses": 147215,
+                "candidate_checks": 456,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 5,
+              "pool": 456,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 72010,
+                "clauses": 149360,
+                "candidate_checks": 456,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            }
+          ],
+          "heuristic_source_sha256": "f931184b47600cce4ba34df27fee60bfedc52140cf470751beca44aa204626bd",
+          "bounded_subpools_only": true,
+          "interpretation": "No accepted witness in these six restricted pools; not full-pool UNSAT or a no-go proof.",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1210_t4000.json",
+          "template_sha256": "e41e91ec5cce32a079784649e9e8967dc48d4bd33c2545301fed064802f8182e",
+          "required_template_checks": 113,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 254.57428241707385
+    },
+    {
+      "job": 1554,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        48.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j1554_t4000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1554_t4000.json",
+          "template_sha256": "cffac020b1b53a55c24c89854e1b2ec5aa6165622208ce5826f03acfa72c10c1",
+          "required_template_checks": 28,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "glucose42 SAT",
+          "solver_status": 2,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 127256,
+          "clauses": 234718,
+          "candidate_checks": 612,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "independent_subpool_attempts": [
+            {
+              "seed": 0,
+              "pool": 612,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 1,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 131569,
+                "clauses": 243427,
+                "candidate_checks": 612,
+                "dependency_cuts": 0,
+                "solver_message": "SAT time limit; unknown, not UNSAT"
+              }
+            },
+            {
+              "seed": 1,
+              "pool": 612,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 1,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 131033,
+                "clauses": 242621,
+                "candidate_checks": 612,
+                "dependency_cuts": 0,
+                "solver_message": "SAT time limit; unknown, not UNSAT"
+              }
+            },
+            {
+              "seed": 2,
+              "pool": 612,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 1,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 130970,
+                "clauses": 242524,
+                "candidate_checks": 612,
+                "dependency_cuts": 0,
+                "solver_message": "SAT time limit; unknown, not UNSAT"
+              }
+            },
+            {
+              "seed": 3,
+              "pool": 612,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 126758,
+                "clauses": 233942,
+                "candidate_checks": 612,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 4,
+              "pool": 612,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 126955,
+                "clauses": 234240,
+                "candidate_checks": 612,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 5,
+              "pool": 612,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 127256,
+                "clauses": 234718,
+                "candidate_checks": 612,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            }
+          ],
+          "heuristic_source_sha256": "f931184b47600cce4ba34df27fee60bfedc52140cf470751beca44aa204626bd",
+          "bounded_subpools_only": true,
+          "interpretation": "No accepted witness in these six restricted pools; not full-pool UNSAT or a no-go proof.",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1554_t4000.json",
+          "template_sha256": "cffac020b1b53a55c24c89854e1b2ec5aa6165622208ce5826f03acfa72c10c1",
+          "required_template_checks": 214,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 107.11958278506063
+    },
+    {
+      "job": 1353,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        40.0,
+        -4.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j1353_t4000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1353_t4000.json",
+          "template_sha256": "90735b83229506e0e429c685efc064d7780e7e5a51fec3fc2f1d833d56b2bead",
+          "required_template_checks": 28,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "glucose42 SAT",
+          "solver_status": 2,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 73963,
+          "clauses": 153327,
+          "candidate_checks": 512,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "independent_subpool_attempts": [
+            {
+              "seed": 0,
+              "pool": 512,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 1,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 80089,
+                "clauses": 164816,
+                "candidate_checks": 512,
+                "dependency_cuts": 0,
+                "solver_message": "SAT time limit; unknown, not UNSAT"
+              }
+            },
+            {
+              "seed": 1,
+              "pool": 512,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 1,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 79300,
+                "clauses": 163643,
+                "candidate_checks": 512,
+                "dependency_cuts": 0,
+                "solver_message": "SAT time limit; unknown, not UNSAT"
+              }
+            },
+            {
+              "seed": 2,
+              "pool": 512,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 1,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 79246,
+                "clauses": 163565,
+                "candidate_checks": 512,
+                "dependency_cuts": 0,
+                "solver_message": "SAT time limit; unknown, not UNSAT"
+              }
+            },
+            {
+              "seed": 3,
+              "pool": 512,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 74536,
+                "clauses": 154157,
+                "candidate_checks": 512,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            },
+            {
+              "seed": 4,
+              "pool": 512,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 1,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 73716,
+                "clauses": 152756,
+                "candidate_checks": 512,
+                "dependency_cuts": 0,
+                "solver_message": "SAT time limit; unknown, not UNSAT"
+              }
+            },
+            {
+              "seed": 5,
+              "pool": 512,
+              "solver": {
+                "engine": "glucose42 SAT",
+                "solver_status": 2,
+                "feasible": false,
+                "single_logical_required": true,
+                "full_input_syndrome_required": true,
+                "final_degree_two_required": true,
+                "input_channel_constraints": true,
+                "variables": 73963,
+                "clauses": 153327,
+                "candidate_checks": 512,
+                "dependency_cuts": 0,
+                "solver_message": "UNSAT in the stated one-logical graft constraints"
+              }
+            }
+          ],
+          "heuristic_source_sha256": "f931184b47600cce4ba34df27fee60bfedc52140cf470751beca44aa204626bd",
+          "bounded_subpools_only": true,
+          "interpretation": "No accepted witness in these six restricted pools; not full-pool UNSAT or a no-go proof.",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1353_t4000.json",
+          "template_sha256": "90735b83229506e0e429c685efc064d7780e7e5a51fec3fc2f1d833d56b2bead",
+          "required_template_checks": 116,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 338.8710509389639
+    }
+  ]
+}

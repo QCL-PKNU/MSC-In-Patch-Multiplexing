@@ -1,0 +1,39 @@
+{
+  "job": 871,
+  "d": 5,
+  "D": 27,
+  "origin_xy": [
+    34.0,
+    -6.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "tag": "j0871_t0_ref",
+  "source_sha256": "f0608f8ac678aad9093352492cc4172c4dae021f7eb8b7e40ebc295d82f790c5",
+  "target_size": 27,
+  "construction": {
+    "first_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 1328471,
+      "clauses": 2437750,
+      "candidate_checks": 5497,
+      "dependency_cuts": 27,
+      "solver_message": "SAT time limit; unknown, not UNSAT",
+      "template_source": "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0519.json",
+      "template_sha256": "2804873525defb8a16e2ab23c07343986b635fde7abd2cc054e91b8d3d79cdad",
+      "required_template_checks": 229,
+      "free_initialization_search": false
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 214.66206565394532
+}

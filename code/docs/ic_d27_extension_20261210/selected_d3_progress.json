@@ -1,0 +1,126 @@
+{
+  "completed": 12,
+  "total": 12,
+  "rows": [
+    {
+      "job": 284,
+      "origin": [
+        16.0,
+        14.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "job": 1189,
+      "origin": [
+        44.0,
+        -4.0
+      ],
+      "passed": false,
+      "status": "construction_or_audit_failed",
+      "error": "ValueError(\"Tile stabilizer tile=gen.Tile(\\n        data_qubits=((44-4j), (45-3j), (46-3j), (47-4j), (47-5j), (45-5j)),\\n        measure_qubit=(46-4j),\\n        bases='Z',\\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\\n    ) anticommutes with obs=gen.PauliMap({(26-26j): 'X', (27-25j): 'X', (28-24j): 'X', (29-23j): 'X', (30-22j): 'X', (31-21j): 'X', (32-20j): 'X', (33-19j): 'X', (34-18j): 'X', (35-17j): 'X', (36-16j): 'X', (37-15j): 'X', (38-14j): 'X', (39-13j): 'X', (40-12j): 'X', (41-11j): 'X', (42-10j): 'X', (43-9j): 'X', (44-8j): 'X', (45-7j): 'X', (46-6j): 'X', (47-5j): 'X', (48-4j): 'X', (49-3j): 'X', (50-2j): 'X', (51-1j): 'X', (52+0j): 'X'}).\")"
+    },
+    {
+      "job": 168,
+      "origin": [
+        12.0,
+        10.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "job": 84,
+      "origin": [
+        8.0,
+        6.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "job": 440,
+      "origin": [
+        20.0,
+        18.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "job": 330,
+      "origin": [
+        18.0,
+        -12.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "job": 268,
+      "origin": [
+        16.0,
+        -2.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "job": 493,
+      "origin": [
+        22.0,
+        -16.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "job": 350,
+      "origin": [
+        18.0,
+        8.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "job": 521,
+      "origin": [
+        22.0,
+        12.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "job": 692,
+      "origin": [
+        26.0,
+        -4.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "job": 790,
+      "origin": [
+        28.0,
+        6.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "job": 268,
+  "d": 3,
+  "D": 27,
+  "origin_xy": [
+    16.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "tag": "j0268_t0_ref",
+  "source_sha256": "f0608f8ac678aad9093352492cc4172c4dae021f7eb8b7e40ebc295d82f790c5",
+  "target_size": 27,
+  "construction": {
+    "first_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 0,
+      "feasible": true,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 240723,
+      "clauses": 434898,
+      "candidate_checks": 1391,
+      "dependency_cuts": 28,
+      "solver_message": "independently verified SAT witness",
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 728,
+        "checks": 727,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 127,
+        "added_checks": 99,
+        "candidate_pool": 1424,
+        "pool_rank_upper_bound": 824,
+        "target_distance": 27,
+        "initial_data_unchanged": true
+      },
+      "reference_initialization": true,
+      "template_source": "code/docs/ic_d3_d23_central_escape_20261209/validation/d3_D23/jobs/0282.json",
+      "template_sha256": "c1f8a083e39d01d43413ef068469794fb76bde650b837c4e5d5d79325ec0d08c",
+      "required_template_checks": 91,
+      "free_initialization_search": false,
+      "changed_preparation_choices": 0
+    },
+    "third_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 2,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 231302,
+      "clauses": 417634,
+      "candidate_checks": 1238,
+      "dependency_cuts": 0,
+      "solver_message": "UNSAT in the stated one-logical graft constraints",
+      "template_source": "code/docs/ic_d3_d23_central_escape_20261209/validation/d3_D23/jobs/0282.json",
+      "template_sha256": "c1f8a083e39d01d43413ef068469794fb76bde650b837c4e5d5d79325ec0d08c",
+      "required_template_checks": 95,
+      "free_initialization_search": false
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 7.206229557981715
+}

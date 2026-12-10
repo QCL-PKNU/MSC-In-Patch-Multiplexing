@@ -1,0 +1,51 @@
+D3 / D23: verified central additions (2026-12-09)
+
+The central gap can be used. Keep all previous 20 IC sites and add four
+central sites (N20-N23, canonical job 282, origin [16,0] and rotations).
+All 24 sites pass IC and in-place direct Escape under the existing gates.
+The 90-degree symmetry and full IC-support Manhattan gap >=2 remain.
+
+A separate 21-site alternative adds job 430 at [20,0], close to the
+patch center. It also passes every winner branch. It overlaps central
+sites of the 24-site layout and is not a simultaneous 25th site.
+
+What changed: select new stabilizer connections within the existing
+one/two-ancilla measurement family. Translate compatible connections
+from validated job 118, solve the rest at full D23, and audit actual
+physical circuits. The local-template search solved the first graft;
+using all compatible template checks also solved the third interface.
+The old SAT adapter had a 15-second per-call cutoff; the research
+adapter uses the requested remaining deadline. No hardware, IC data
+reset, transport, post-data cat-verification stage or smaller-L Escape
+was added. The existing [3,3,2] measurement-stage schedule remains.
+
+Validation: signed X/Y/Z channel, commuting k=1 stages, physical NN
+gates, no internal ideal MPP, no winner IC data reset, exhaustive
+single-fault misdecoded/undetected/opposite-observable collisions all 0.
+Each new layout has 1,000,000 parallel IC trials, every winner branch
+with exact projected full-DEM agreement, and 10,000 adaptive trials.
+
+Layout  IC sites  Accepted adaptive trials  Accepted logical errors
+previous        20     8903/10000      0
+central_four    24     8734/10000      0
+center_single   21     8856/10000      0
+
+Noise: independent depolarizing p=1e-4, gap >=20, existing ideal
+zero-duration loser reset convention. These are Clifford/Y proxy
+results, not actual T-state fidelity or full circuit-distance-D
+certification. Finite stochastic errors are distinct from the
+exhaustive single-fault acceptance condition. No maximum capacity
+claim is made. Earlier evidence and layouts remain untouched.
+All work is local; no commit or push.
+
+Check evidence
+--------------
+20261209-141748-673177: 6 passed in 47.29s
+20261209-141943-606806: 5 passed in 139.19s (0:02:19)
+20261209-142032-950002: 5 passed in 199.56s (0:03:19)
+20261209-142239-111341: 6 passed in 22.75s
+20261209-142450-636055: 5 passed in 439.07s (0:07:19)
+20261209-142735-388475: 5 passed in 107.20s (0:01:47)
+20261209-142934-359658: 6 passed in 261.45s (0:04:21)
+20261209-143025-667436: 7 passed in 225.89s (0:03:45)
+20261209-143423-049710: 5 passed in 3.98s

@@ -1,0 +1,68 @@
+Direct Escape footprint audit — 2026-12-09
+
+Finding: confinement to the frozen hardware allocation is verified for the
+saved circuits inspected here. Confinement to the standard final D patch is
+NOT true for all of these circuits. These are different spatial requirements.
+
+                     D=15     D=19     D=23
+Standard data         225      361      529
+Standard ancillas     224      360      528
+Standard total        449      721     1057
+Frozen allocation     513      785     1121
+Additional sites       64       64       64
+
+The standard patch is make_surface_code(D,D): data and syndrome ancillas.
+The frozen allocation includes additional sites from rotated earlier
+corner/edge/interior circuits and d5 corner reference circuits. Of the 64
+additional sites, 44 lie outside the convex hull of the standard patch;
+20 are additional sites within that hull. Therefore “64 additional sites”
+does not mean “64 sites outside the geometric boundary.”
+
+Saved direct circuits were transformed to all 39 retained physical sites.
+The audit also inspected all five new d5_D15_j0119 preparation-cover circuits.
+It checked actual Escape gate, reset and measurement targets after the IC
+boundary. Coordinate annotations and ideal MPP analysis boundaries were
+excluded from active-operation counts. All declared coordinates were checked
+against the frozen allocation as a separate test.
+
+Case       Retained sites   Escape extends beyond standard patch hull
+d3_D15          8                         4
+d3_D19          6                         4
+d3_D23         12                         4
+d5_D15          4                         4
+d5_D19          5                         4
+d5_D23          4                         4
+Total          39                        24
+
+All 24 cases in the last column are corner sites. Each d3 corner uses two
+Escape qubits beyond the standard physical patch hull (four outside its exact
+standard qubit set); each d5 corner uses eight beyond the hull (12 outside its
+standard qubit set). The other 15 retained branches use only standard-patch
+qubit sites during their Escape operations.
+
+All five new, fault-rejected d5_D15_j0119 candidates also use qubits beyond the
+standard hull: covers 001,010,011,110,111 use 3,4,4,4,5 respectively.
+Cover 111 uses nine sites outside the exact standard qubit set, five of them
+beyond its geometric hull. An explicit witness is RX at coordinate (5,-7),
+tick 128, in the saved circuit. Its first-graft target is still D=15 and its
+terminal analysis support is within the D=15 data outline; this does not make
+its intermediate measurement operations spatially confined to that patch.
+
+No inspected circuit uses a declared qubit outside the frozen allocation.
+This audit changes no circuit, decoder, fault acceptance rule, or saved result.
+The earlier 39-site fault/channel evidence remains evidence under the larger
+allocation. It must not be presented as 39-site validation under a stricter
+standard-patch-only hardware constraint. No geometry criterion was silently
+changed, and no new candidate was accepted.
+
+The earlier figures' diamond is the final DATA outline. Ordinary boundary
+syndrome ancillas can lie beyond that outline. This audit additionally uses
+the hull including those ordinary ancillas, so the reported protrusions are
+not merely that plotting convention.
+
+Evidence: audit.json contains all coordinates, per-circuit witnesses, input
+hashes, boundary definitions and counts. Validation:
+  ./collab.sh check pytest --target tests/test_ic_direct_escape_footprint_audit_20261209.py
+  5 passed in 35.55 seconds, including the four fixed baseline tests.
+Check ID: 20261209-094358-514627.
+These are geometry/evidence checks, not new fault or Monte Carlo validation.

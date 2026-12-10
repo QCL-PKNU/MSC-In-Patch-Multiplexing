@@ -1,0 +1,21 @@
+{
+  "job": 1189,
+  "d": 3,
+  "D": 27,
+  "origin_xy": [
+    44.0,
+    -4.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "edge",
+  "completed": true,
+  "passed": false,
+  "tag": "j1189_t0_ref",
+  "source_sha256": "f0608f8ac678aad9093352492cc4172c4dae021f7eb8b7e40ebc295d82f790c5",
+  "target_size": 27,
+  "status": "construction_or_audit_failed",
+  "error": "ValueError(\"Tile stabilizer tile=gen.Tile(\\n        data_qubits=((44-4j), (45-3j), (46-3j), (47-4j), (47-5j), (45-5j)),\\n        measure_qubit=(46-4j),\\n        bases='Z',\\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\\n    ) anticommutes with obs=gen.PauliMap({(26-26j): 'X', (27-25j): 'X', (28-24j): 'X', (29-23j): 'X', (30-22j): 'X', (31-21j): 'X', (32-20j): 'X', (33-19j): 'X', (34-18j): 'X', (35-17j): 'X', (36-16j): 'X', (37-15j): 'X', (38-14j): 'X', (39-13j): 'X', (40-12j): 'X', (41-11j): 'X', (42-10j): 'X', (43-9j): 'X', (44-8j): 'X', (45-7j): 'X', (46-6j): 'X', (47-5j): 'X', (48-4j): 'X', (49-3j): 'X', (50-2j): 'X', (51-1j): 'X', (52+0j): 'X'}).\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_d27_circuits_20261210.py\", line 189, in worker\n    e,initial,final,ev=construct_generic(job,seconds);row['construction']=ev\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_d27_circuits_20261210.py\", line 19, in construct_generic\n    base=a.make_base(d,27,o,A)\n         ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 31, in cached_base\n    return BASE_BUILDER(d,D,o,A)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 128, in make_base\n    base=make_anchored_graft_candidate(dcolor=d,dsurface=D,frame=SiteFrame(origin=o),\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/_construction/_anchored_graft.py\", line 153, in make_anchored_graft_candidate\n    fixed_code.verify()\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/gen/_chunk/_stabilizer_code.py\", line 638, in verify\n    raise ValueError(\nValueError: Tile stabilizer tile=gen.Tile(\n        data_qubits=((44-4j), (45-3j), (46-3j), (47-4j), (47-5j), (45-5j)),\n        measure_qubit=(46-4j),\n        bases='Z',\n    flags=['basis=Z', 'color=r', 'cycle=superdense'],\n    ) anticommutes with obs=gen.PauliMap({(26-26j): 'X', (27-25j): 'X', (28-24j): 'X', (29-23j): 'X', (30-22j): 'X', (31-21j): 'X', (32-20j): 'X', (33-19j): 'X', (34-18j): 'X', (35-17j): 'X', (36-16j): 'X', (37-15j): 'X', (38-14j): 'X', (39-13j): 'X', (40-12j): 'X', (41-11j): 'X', (42-10j): 'X', (43-9j): 'X', (44-8j): 'X', (45-7j): 'X', (46-6j): 'X', (47-5j): 'X', (48-4j): 'X', (49-3j): 'X', (50-2j): 'X', (51-1j): 'X', (52+0j): 'X'}).\n",
+  "seconds": 0.25910110294353217
+}

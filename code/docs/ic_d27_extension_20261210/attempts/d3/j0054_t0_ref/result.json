@@ -1,0 +1,30 @@
+{
+  "job": 54,
+  "d": 3,
+  "D": 27,
+  "origin_xy": [
+    6.0,
+    6.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [
+    [
+      9.0,
+      11.0
+    ],
+    [
+      10.0,
+      11.0
+    ]
+  ],
+  "location_class": "edge",
+  "completed": true,
+  "passed": false,
+  "tag": "j0054_t0_ref",
+  "source_sha256": "f0608f8ac678aad9093352492cc4172c4dae021f7eb8b7e40ebc295d82f790c5",
+  "target_size": 27,
+  "status": "construction_or_audit_failed",
+  "error": "ValueError('required fixed graft qubits outside allocation: [[9.0, 11.0], [10.0, 11.0]]')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_d27_circuits_20261210.py\", line 189, in worker\n    e,initial,final,ev=construct_generic(job,seconds);row['construction']=ev\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_d27_circuits_20261210.py\", line 19, in construct_generic\n    base=a.make_base(d,27,o,A)\n         ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py\", line 31, in cached_base\n    return BASE_BUILDER(d,D,o,A)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py\", line 134, in make_base\n    raise ValueError('required fixed graft qubits outside allocation: '+str(cmp.xy(required-A)))\nValueError: required fixed graft qubits outside allocation: [[9.0, 11.0], [10.0, 11.0]]\n",
+  "seconds": 30.708743856055662
+}

@@ -1,0 +1,87 @@
+{
+  "completed": true,
+  "d": 5,
+  "D": 31,
+  "sites": 28,
+  "canonical_jobs": [
+    1,
+    159,
+    419,
+    399,
+    468,
+    945,
+    1097
+  ],
+  "origins": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      12.0,
+      10.0
+    ],
+    [
+      20.0,
+      18.0
+    ],
+    [
+      20.0,
+      -2.0
+    ],
+    [
+      22.0,
+      -20.0
+    ],
+    [
+      32.0,
+      -16.0
+    ],
+    [
+      36.0,
+      -8.0
+    ]
+  ],
+  "counts": {
+    "corner": 4,
+    "edge": 8,
+    "interior": 16
+  },
+  "original_eligible_orbits": 267,
+  "filtered_eligible_orbits": 251,
+  "excluded_orbits": 16,
+  "optimal": true,
+  "comparison_to_original": {
+    "original_proposed_sites": 28,
+    "original_rejected_job": 1169,
+    "original_remaining_jobs": [
+      1,
+      114,
+      419,
+      196,
+      957,
+      1249
+    ],
+    "original_remaining_sites": 24,
+    "original_remaining_orbits_satisfy_filter": true,
+    "original_remaining_support_gap": 2.0,
+    "original_remaining_layout_feasible_under_filter": true,
+    "original_remaining_24_is_finite_filtered_optimum": false,
+    "filtered_28_site_construction_found": true,
+    "optimum_not_proved": false
+  },
+  "circuit_validation_performed": false,
+  "original_artifacts_modified": false,
+  "unrestricted_capacity_claimed": false,
+  "source_sha256": {
+    "tests/test_ic_d31_d5_filtered_geometry_20261210.py": "29af71e9cac862d8769ffa0ae0c130ae30576b0c9b7a052f862f3f1c66e690ae",
+    "tests/ic_d31_extension_20261210.py": "244c08c1ceac3bceb0a6b51ba8740b05651a43d797d84f43791de74c70131983",
+    "tests/test_ic_d31_d5_replacement_geometry_20261210.py": "26615c9a891f7ca325f8bbf1bbcb0ebcc0dd71f1d9a5a52f63201f718655cf99",
+    "code/docs/ic_d31_extension_20261210/d5_D31/inventory.json": "edf32fccb18e0c1aceb65542b41067bef2cc5e2becd7694d2455fd7102f44542",
+    "code/docs/ic_d31_extension_20261210/d5_D31/geometry.json": "fb0ffd1884783339a4870d7e0b067f5accaac9a3a187723bb9e58fb73e06b5f4",
+    "code/docs/ic_d31_extension_20261210/proposals/d5_D31.json": "eaec5c891ad8ceda853a126a288a2460d4f8688cb71e091153969e4e40d7d991",
+    "code/src/cultiv/_construction/_anchored_graft.py": "e42f9d9655f22318271734c3af110a3497763e14f8acc18eaa8179c49e0158db",
+    "code/src/cultiv/_construction/_escape_stage.py": "8ba9605da18a7d7d4d9487af27c2f1e9ed64a9332ebf21d2e87ac46be8a2b7dd",
+    "code/src/cultiv/_construction/_direct_graft.py": "ffc3c2bc4fc5d8cace64efc172e145a791fbc283e5c01b9afc9f147ca5165c5d"
+  }
+}

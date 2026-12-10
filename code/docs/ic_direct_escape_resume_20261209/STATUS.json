@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-09",
+  "case": "d5_D15_j0119",
+  "scientific_task_complete": false,
+  "IC_verified_sites": 141,
+  "retained_direct_sites": 39,
+  "missing_validated_direct_sites": 102,
+  "new_circuits_adopted": 0,
+  "new_physical_audits": 5,
+  "all_eight_minimum_covers_audited": true,
+  "single_site_passes": [],
+  "scope": "Eight minimum covers for one preparation pattern and one routing heuristic; not a general impossibility search.",
+  "acceptance_criterion": "misdecoded == undetected == opposite_observable_collisions == 0",
+  "results": [
+    {
+      "cover": "000",
+      "previous": true,
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/syndrome_root/d5_D15_j0119/audit.json",
+      "sha256": "144c6a0e7f3412159db1617cca0debfa2cb7518201fa3c10f6e42f3ebd2a6320",
+      "circuit_sha256": "3249e6884260a9130fe2d7844e75213b254504fabd015bc445e742dc55e8e7b1",
+      "passed": false,
+      "single_faults": {
+        "terms": 144418,
+        "kept": 84658,
+        "misdecoded": 208,
+        "undetected": 0,
+        "opposite_observable_collisions": 1
+      },
+      "ticks": 38212,
+      "round_measurements": [
+        371,
+        373
+      ]
+    },
+    {
+      "cover": "001",
+      "previous": false,
+      "path": "code/docs/ic_direct_escape_resume_20261209/physical/cover_001/d5_D15_j0119/audit.json",
+      "sha256": "e240a3c9cfba74bc818d85407305435124da742c00e00fd0beb924438676ecbb",
+      "circuit_sha256": "b56f62818b4f61140789bf6c5d3f0a40b857a3d68c28061f48604910e3057397",
+      "passed": false,
+      "single_faults": {
+        "terms": 132514,
+        "kept": 77310,
+        "misdecoded": 358,
+        "undetected": 0,
+        "opposite_observable_collisions": 9
+      },
+      "ticks": 39703,
+      "round_measurements": [
+        347,
+        349
+      ]
+    },
+    {
+      "cover": "010",
+      "previous": false,
+      "path": "code/docs/ic_direct_escape_resume_20261209/physical/cover_010/d5_D15_j0119/audit.json",
+      "sha256": "c5d82f85f7778c3f5fa4066aed4ac5bfb5ba46e9f3676c0f9934713319760558",
+      "circuit_sha256": "51095f30209b6a4d60284a1440155304ee8ff2ff0716f9086fc0d0ee15da9190",
+      "passed": false,
+      "single_faults": {
+        "terms": 135285,
+        "kept": 85855,
+        "misdecoded": 219,
+        "undetected": 0,
+        "opposite_observable_collisions": 1
+      },
+      "ticks": 36646,
+      "round_measurements": [
+        355,
+        357
+      ]
+    },
+    {
+      "cover": "011",
+      "previous": false,
+      "path": "code/docs/ic_direct_escape_resume_20261209/physical/cover_011/d5_D15_j0119/audit.json",
+      "sha256": "c64fe498653dfac8a76b92a590c59d0d5eb35e271d2cefe682bcb1efa2850fa2",
+      "circuit_sha256": "d056a37e27843bcc7dd307f7257d1b21dea3a1f63e0910a6a2ad2cd15e668781",
+      "passed": false,
+      "single_faults": {
+        "terms": 129064,
+        "kept": 80218,
+        "misdecoded": 305,
+        "undetected": 0,
+        "opposite_observable_collisions": 3
+      },
+      "ticks": 31773,
+      "round_measurements": [
+        354,
+        356
+      ]
+    },
+    {
+      "cover": "100",
+      "previous": true,
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/swap_d292_syndrome_root/d5_D15_j0119/audit.json",
+      "sha256": "b5f2720760a8733182b3b2984b26fcda1660eed5e03e28ac58bce1335eb934ec",
+      "circuit_sha256": "abb672dfbf39dad1a7f6028e5d4ca5ba8d4988b4b2277f976e89317d21f9b70f",
+      "passed": false,
+      "single_faults": {
+        "terms": 127393,
+        "kept": 79316,
+        "misdecoded": 292,
+        "undetected": 0,
+        "opposite_observable_collisions": 20
+      },
+      "ticks": 34657,
+      "round_measurements": [
+        350,
+        352
+      ]
+    },
+    {
+      "cover": "101",
+      "previous": true,
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/logical_pairs_syndrome_root/d5_D15_j0119/audit.json",
+      "sha256": "aba100b7e64990598f5acc28d7e9020e168c432187c8b6b4a6d0c69695282097",
+      "circuit_sha256": "a7d88d1e0061d9ba97fdbed057e8caf3f646610b5235c9bf05db9d001ab9e8e0",
+      "passed": false,
+      "single_faults": {
+        "terms": 116252,
+        "kept": 72810,
+        "misdecoded": 347,
+        "undetected": 0,
+        "opposite_observable_collisions": 13
+      },
+      "ticks": 32252,
+      "round_measurements": [
+        334,
+        336
+      ]
+    },
+    {
+      "cover": "110",
+      "previous": false,
+      "path": "code/docs/ic_direct_escape_resume_20261209/physical/cover_110/d5_D15_j0119/audit.json",
+      "sha256": "165fa89b51c05916043e9123d202ff781796ddc4eba54892c73dbfe485289562",
+      "circuit_sha256": "de13e871f4144b7646e488ce63aff5f2b6c85bc499712eee8f3f4a76896c43b3",
+      "passed": false,
+      "single_faults": {
+        "terms": 124384,
+        "kept": 81238,
+        "misdecoded": 197,
+        "undetected": 0,
+        "opposite_observable_collisions": 2
+      },
+      "ticks": 35615,
+      "round_measurements": [
+        347,
+        349
+      ]
+    },
+    {
+      "cover": "111",
+      "previous": false,
+      "path": "code/docs/ic_direct_escape_resume_20261209/physical/cover_111/d5_D15_j0119/audit.json",
+      "sha256": "5225b4d39d8f77af9e05300f414aede32fa0b7468be37335a4f30a3286f595ce",
+      "circuit_sha256": "aa0c259051af0b18ffba445694b881d6d5586eaf16b23f91f4905f62b0ecc617",
+      "passed": false,
+      "single_faults": {
+        "terms": 116787,
+        "kept": 79281,
+        "misdecoded": 194,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      },
+      "ticks": 35503,
+      "round_measurements": [
+        332,
+        334
+      ]
+    }
+  ],
+  "new_parallel_branches_verified": false,
+  "new_million_shots": false
+}

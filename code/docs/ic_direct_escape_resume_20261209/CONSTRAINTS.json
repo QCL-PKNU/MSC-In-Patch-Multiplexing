@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-09",
+  "case": "d5_D15_j0119",
+  "source_snapshot": "10831ace3401dc7573e05f2d15a5ea6640af17929f8cbfc1cd997dc22283293f",
+  "user_constraint": "existing measurement structure only",
+  "post_data_cat_verification_added": false,
+  "frozen_contract": "code/docs/ic_inplace_direct_escape_20261208/contract.json",
+  "measurement_family": "unchanged two-ancilla flagged parity",
+  "protected_blocks": 4,
+  "repetition_distance": 5,
+  "added_protection_data": 16,
+  "routing_options": {
+    "syndrome_root_only": true
+  },
+  "round_options": {},
+  "acceptance_criterion": "misdecoded == undetected == opposite_observable_collisions == 0",
+  "decoder_and_noise_unchanged": true,
+  "noise_probability": 0.0001,
+  "covers": {
+    "000": [
+      [
+        9.0,
+        1.0
+      ],
+      [
+        10.0,
+        -2.0
+      ],
+      [
+        12.0,
+        -4.0
+      ]
+    ],
+    "001": [
+      [
+        9.0,
+        1.0
+      ],
+      [
+        10.0,
+        -2.0
+      ],
+      [
+        13.0,
+        -3.0
+      ]
+    ],
+    "010": [
+      [
+        9.0,
+        1.0
+      ],
+      [
+        10.0,
+        0.0
+      ],
+      [
+        12.0,
+        -4.0
+      ]
+    ],
+    "011": [
+      [
+        9.0,
+        1.0
+      ],
+      [
+        10.0,
+        0.0
+      ],
+      [
+        13.0,
+        -3.0
+      ]
+    ],
+    "100": [
+      [
+        10.0,
+        -2.0
+      ],
+      [
+        10.0,
+        2.0
+      ],
+      [
+        12.0,
+        -4.0
+      ]
+    ],
+    "101": [
+      [
+        10.0,
+        -2.0
+      ],
+      [
+        10.0,
+        2.0
+      ],
+      [
+        13.0,
+        -3.0
+      ]
+    ],
+    "110": [
+      [
+        10.0,
+        0.0
+      ],
+      [
+        10.0,
+        2.0
+      ],
+      [
+        12.0,
+        -4.0
+      ]
+    ],
+    "111": [
+      [
+        10.0,
+        0.0
+      ],
+      [
+        10.0,
+        2.0
+      ],
+      [
+        13.0,
+        -3.0
+      ]
+    ]
+  },
+  "previous_audits": [
+    {
+      "cover": "000",
+      "variant": "syndrome_root",
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/syndrome_root/d5_D15_j0119/audit.json",
+      "sha256": "144c6a0e7f3412159db1617cca0debfa2cb7518201fa3c10f6e42f3ebd2a6320",
+      "single_faults": {
+        "terms": 144418,
+        "kept": 84658,
+        "misdecoded": 208,
+        "undetected": 0,
+        "opposite_observable_collisions": 1
+      }
+    },
+    {
+      "cover": "100",
+      "variant": "swap_d292_syndrome_root",
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/swap_d292_syndrome_root/d5_D15_j0119/audit.json",
+      "sha256": "b5f2720760a8733182b3b2984b26fcda1660eed5e03e28ac58bce1335eb934ec",
+      "single_faults": {
+        "terms": 127393,
+        "kept": 79316,
+        "misdecoded": 292,
+        "undetected": 0,
+        "opposite_observable_collisions": 20
+      }
+    },
+    {
+      "cover": "101",
+      "variant": "logical_pairs_syndrome_root",
+      "path": "code/docs/ic_direct_escape_existing_structure_20261208/logical_pairs_syndrome_root/d5_D15_j0119/audit.json",
+      "sha256": "aba100b7e64990598f5acc28d7e9020e168c432187c8b6b4a6d0c69695282097",
+      "single_faults": {
+        "terms": 116252,
+        "kept": 72810,
+        "misdecoded": 347,
+        "undetected": 0,
+        "opposite_observable_collisions": 13
+      }
+    }
+  ],
+  "remaining_covers": [
+    "001",
+    "010",
+    "011",
+    "110",
+    "111"
+  ],
+  "scope": "Eight minimum covers for one preparation pattern and one routing heuristic; not a general impossibility search.",
+  "new_sites_adopted": 0
+}

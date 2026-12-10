@@ -1,0 +1,117 @@
+{
+  "attempts": [
+    {
+      "method": "independent_subpool",
+      "seed": 0,
+      "original_pool": 1251,
+      "pool": 196,
+      "solver": {
+        "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+        "solver_status": 2,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 36854,
+        "clauses": 87796,
+        "candidate_checks": 196,
+        "dependency_cuts": 0,
+        "solver_message": "UNSAT in the stated one-logical graft constraints"
+      }
+    },
+    {
+      "method": "independent_subpool",
+      "seed": 1,
+      "original_pool": 1251,
+      "pool": 196,
+      "solver": {
+        "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+        "solver_status": 2,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 36856,
+        "clauses": 87806,
+        "candidate_checks": 196,
+        "dependency_cuts": 0,
+        "solver_message": "UNSAT in the stated one-logical graft constraints"
+      }
+    },
+    {
+      "method": "independent_subpool",
+      "seed": 2,
+      "original_pool": 1251,
+      "pool": 196,
+      "solver": {
+        "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+        "solver_status": 2,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 36081,
+        "clauses": 85456,
+        "candidate_checks": 196,
+        "dependency_cuts": 0,
+        "solver_message": "UNSAT in the stated one-logical graft constraints"
+      }
+    },
+    {
+      "method": "independent_subpool",
+      "seed": 3,
+      "original_pool": 1251,
+      "pool": 196,
+      "solver": {
+        "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+        "solver_status": 2,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 36092,
+        "clauses": 85469,
+        "candidate_checks": 196,
+        "dependency_cuts": 0,
+        "solver_message": "UNSAT in the stated one-logical graft constraints"
+      }
+    },
+    {
+      "method": "full_pool_with_local_template",
+      "seconds": 360,
+      "solver": {
+        "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+        "solver_status": 0,
+        "feasible": true,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 266398,
+        "clauses": 583434,
+        "candidate_checks": 1217,
+        "dependency_cuts": 874,
+        "solver_message": "independently verified SAT witness",
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 529,
+          "checks": 528,
+          "encoded_qubits": 1,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 126,
+          "added_checks": 99,
+          "candidate_pool": 1251,
+          "pool_rank_upper_bound": 625,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        },
+        "reference_initialization": false
+      }
+    }
+  ],
+  "solved": true
+}

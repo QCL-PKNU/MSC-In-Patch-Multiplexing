@@ -1,0 +1,83 @@
+....F                                                                    [100%]
+=================================== FAILURES ===================================
+__________________________ test_render_scale_results ___________________________
+
+    def test_render_scale_results():
+        sources={}
+        def record(p):
+            sources[str(p.relative_to(ROOT))]=experiment.study.sha(p)
+            return p
+        def read(p):
+            return experiment.read(record(p))
+        cases=[];summaries=[];site_rows=[]
+        for D in (15,19,23):
+            folder=ROOT/'code/docs/ic_d3_d15_spaced_escape_20261209/mixed' if D==15 else OUT
+            lp=folder/f'layouts/d3_D{D}.json';layout=read(lp)
+            vp=folder/f'validation/d3_D{D}'
+            ic=read(vp/'ic_million.json');branch=read(vp/'branch_validation.json')
+            assert ic['completed'] and branch['completed'] and ic['shots']==1_000_000
+            assert branch['layout_sha256']==ic['layout_sha256']==experiment.study.sha(lp)
+            for key in ('noisy_per_wire_trace_equal','projected_detector_DEM_equal','no_cross_IC_noise_mechanisms',
+                        'nearest_neighbor_CX','no_simultaneous_CX_collisions'):
+                assert ic[key]
+            selected=layout['layout']['selected']
+            assert len(selected)==len(branch['sites'])==layout['layout']['N']
+            assert min(experiment.previous.distance(a,b) for a,b in combinations(selected,2))>=2
+            A={complex(*q) for q in layout['allocation_xy']}
+            assert A==experiment.study.allocation(D)
+            center=D-1
+            supports={frozenset(experiment.previous.support(s)) for s in selected}
+            assert {frozenset(center+1j*(q-center) for q in support) for support in supports}==supports
+            sites=[];canonical={}
+            for n,(site,b) in enumerate(zip(selected,branch['sites'])):
+                assert b['site']==n and b['index']==site['index']
+                jp=vp/'jobs'/f"{site['job']:04d}.json";j=read(jp)
+                assert experiment.study.sha(jp)==branch['job_evidence_sha256'][str(jp.relative_to(ROOT))]
+                verified=b['passed'] and j['passed']
+                if verified:
+                    assert j['audit']['complete_channel']['quantum_channel_preserved']
+                    assert all(j['audit']['single_faults'][k]==0 for k in ('misdecoded','undetected','opposite_observable_collisions'))
+                    for key in ('projected_full_DEM_equals_single','winner_IC_data_never_reset','no_cross_IC_fault_terms',
+                                'full_prefix_matches_frozen_IC_run','ideal_256_shots'):
+                        assert b[key]
+                    assert experiment.study.sha(record(jp.with_suffix('.stim')))==b['canonical_circuit_evidence_sha256']
+                    assert b['escape_tested_trials']>0
+                canonical[site['job']]=dict(passed=j['passed'],single_faults=j['audit']['single_faults'],
+                                          static_stages=j['fresh_static_stages'])
+                sites.append(dict(site,label=f'N{n}',verified=verified))
+                site_rows.append(dict(d=3,D=D,label=f'N{n}',index=site['index'],job=site['job'],
+                                      origin_xy=str(site['origin_xy']),turn=site['turn'],
+                                      location=site['location_class'],IC_verified=True,direct_Escape_verified=verified))
+            n_verified=sum(s['verified'] for s in sites)
+            assert n_verified==branch['validated_branches']
+            counts={k:layout['layout'].get(k,0) for k in ('corner','edge','interior')}
+            summary=dict(d=3,D=D,total=len(sites),verified=n_verified,pending=len(sites)-n_verified,**counts,
+                new_IC_shots=0 if D==15 else ic['shots'],IC_shots_in_evidence=ic['shots'],
+                branch_trials=branch['adaptive_trials'],
+                accepted_trials=sum(s['accepted_trials'] for s in branch['sites']),
+                accepted_errors=sum(s['accepted_errors'] for s in branch['sites']),
+                minimum_support_distance=layout['minimum_support_manhattan_distance'],canonical=canonical)
+            summaries.append(summary)
+            cases.append(dict(D=D,sites=sites,allocation_xy=layout['allocation_xy'],counts=counts,
+                              title=f'd = 3  |  D = {D}',
+                              subtitle=f"{len(sites)}자리 · 검증 {n_verified} · 미검증 {len(sites)-n_verified}",
+                              note=f"코너 {counts['corner']} · 변 {counts['edge']} · 내부 {counts['interior']}"))
+    
+        old_cases={}
+        scope=read(ROOT/'code/docs/ic_escape_scope_audit_20261208/manifest.json')
+        with record(ROOT/'code/docs/ic_escape_scope_audit_20261208/sites.csv').open() as f:
+            rows=list(csv.DictReader(f))
+        for D in (19,23):
+            old=read(ROOT/f'code/docs/ic_edge_first_layout_20261207/d3_D{D}.json')
+            source_rows=[r for r in rows if r['d']=='3' and r['D']==str(D)]
+            sites=[]
+            for n,(site,r) in enumerate(zip(old['layout']['selected'],source_rows)):
+>               assert int(r['site'])==n and int(r['index'])==site['index']
+E               AssertionError: assert (4 == 4 and 2342 == 1762)
+E                +  where 4 = int('4')
+E                +  and   2342 = int('2342')
+
+../tests/test_ic_d3_spaced_scale_figures_20261209.py:87: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_d3_spaced_scale_figures_20261209.py::test_render_scale_results
+1 failed, 4 passed in 27.59s

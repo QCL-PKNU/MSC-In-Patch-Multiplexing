@@ -1,0 +1,113 @@
+{
+  "attempts": [
+    {
+      "seed": 0,
+      "pool": 512,
+      "solver": {
+        "engine": "glucose42 SAT",
+        "solver_status": 1,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 80089,
+        "clauses": 164816,
+        "candidate_checks": 512,
+        "dependency_cuts": 0,
+        "solver_message": "SAT time limit; unknown, not UNSAT"
+      }
+    },
+    {
+      "seed": 1,
+      "pool": 512,
+      "solver": {
+        "engine": "glucose42 SAT",
+        "solver_status": 1,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 79300,
+        "clauses": 163643,
+        "candidate_checks": 512,
+        "dependency_cuts": 0,
+        "solver_message": "SAT time limit; unknown, not UNSAT"
+      }
+    },
+    {
+      "seed": 2,
+      "pool": 512,
+      "solver": {
+        "engine": "glucose42 SAT",
+        "solver_status": 1,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 79246,
+        "clauses": 163565,
+        "candidate_checks": 512,
+        "dependency_cuts": 0,
+        "solver_message": "SAT time limit; unknown, not UNSAT"
+      }
+    },
+    {
+      "seed": 3,
+      "pool": 512,
+      "solver": {
+        "engine": "glucose42 SAT",
+        "solver_status": 2,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 74536,
+        "clauses": 154157,
+        "candidate_checks": 512,
+        "dependency_cuts": 0,
+        "solver_message": "UNSAT in the stated one-logical graft constraints"
+      }
+    },
+    {
+      "seed": 4,
+      "pool": 512,
+      "solver": {
+        "engine": "glucose42 SAT",
+        "solver_status": 1,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 73716,
+        "clauses": 152756,
+        "candidate_checks": 512,
+        "dependency_cuts": 0,
+        "solver_message": "SAT time limit; unknown, not UNSAT"
+      }
+    },
+    {
+      "seed": 5,
+      "pool": 512,
+      "solver": {
+        "engine": "glucose42 SAT",
+        "solver_status": 2,
+        "feasible": false,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 73963,
+        "clauses": 153327,
+        "candidate_checks": 512,
+        "dependency_cuts": 0,
+        "solver_message": "UNSAT in the stated one-logical graft constraints"
+      }
+    }
+  ],
+  "heuristic_source_sha256": "f931184b47600cce4ba34df27fee60bfedc52140cf470751beca44aa204626bd"
+}

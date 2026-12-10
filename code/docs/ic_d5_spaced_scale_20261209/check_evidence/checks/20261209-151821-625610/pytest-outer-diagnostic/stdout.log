@@ -1,0 +1,63 @@
+....F                                                                    [100%]
+=================================== FAILURES ===================================
+______________________________ test_new_interiors ______________________________
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/test_ic_d5_spaced_probes_20261209.py", line 17, in worker
+    search_adapter_sha256=study.sha(Path('tests/test_ic_d3_d23_central_refine_20261209.py')),
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py", line 40, in sha
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'tests/test_ic_d3_d23_central_refine_20261209.py'
+"""
+
+The above exception was the direct cause of the following exception:
+
+    def test_new_interiors():
+>       with multiprocessing.get_context('spawn').Pool(2) as pool:rows=list(pool.imap_unordered(worker,[(15,118),(23,519)]))
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+../tests/test_ic_d5_spaced_probes_20261209.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <multiprocessing.pool.IMapUnorderedIterator object at 0x7f1469a42870>
+timeout = None
+
+    def next(self, timeout=None):
+        with self._cond:
+            try:
+                item = self._items.popleft()
+            except IndexError:
+                if self._index == self._length:
+                    self._pool = None
+                    raise StopIteration from None
+                self._cond.wait(timeout)
+                try:
+                    item = self._items.popleft()
+                except IndexError:
+                    if self._index == self._length:
+                        self._pool = None
+                        raise StopIteration from None
+                    raise TimeoutError from None
+    
+        success, value = item
+        if success:
+            return value
+>       raise value
+E       FileNotFoundError: [Errno 2] No such file or directory: 'tests/test_ic_d3_d23_central_refine_20261209.py'
+
+/usr/lib/python3.12/multiprocessing/pool.py:873: FileNotFoundError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_d5_spaced_probes_20261209.py::test_new_interiors - Fi...
+1 failed, 4 passed in 2.47s

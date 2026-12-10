@@ -1,6 +1,6 @@
 # Reproducing the research records
 
-Run the commands below from the repository root. For the current validation scope, see the [project overview](../README.md) and [latest report](../code/docs/ic_direct_escape_existing_structure_20261208/REPORT_EN.txt).
+Run the commands below from the repository root. For the current validation scope, see the [project overview](../README.md), [ten-panel report](../code/docs/ic_verified_ten_panel_20261210/REPORT_EN.txt), and [D31 report](../code/docs/ic_d31_extension_20261210/REPORT_EN.txt).
 
 ## Setup and validation
 
@@ -14,15 +14,36 @@ code/.venv/bin/python -m pip install -r code/requirements-research.txt
 
 This command runs the baseline regression checks and verifies the ideal bridge operation. Five checks passed in the recorded run; the [log](../publication/checks/20261208-180048-075279/pytest/stdout.log) is preserved. This is not a full Escape acceptance check.
 
-Regenerate the English figures from the saved evidence with:
+Check the latest saved evidence and regenerate the English ten-panel figure with:
+
+```bash
+./collab.sh check pytest-outer-diagnostic --target tests/test_publication_d31_release_20261210.py
+```
+
+This publication check verifies the saved completion records and source/layout/circuit/trial hashes, then writes the English figures to `code/docs/ic_verified_ten_panel_20261210/en/`. It consumes the existing scientific evidence; rerunning IC sampling, exact-channel proofs, single-fault audits, or adaptive trials is not required. Rendering adds no samples.
+
+The ten panels contain completed representative layouts: d3 counts **12, 20, 24, 48, 72** and d5 counts **5, 8, 16, 20, 28** at D = 15, 19, 23, 27, 31. Each panel is a single compatible layout, not a union of overlapping alternatives or partially resolved historical layouts. These counts are not unrestricted maxima or a capacity scaling law.
+
+For D31, all **72 d3** and **28 d5** winner locations are validated. Each final layout has **1,000,000 IC samples** and **10,000 adaptive trials**, yielding **8,368** and **7,081** accepted trials respectively, with **zero observed accepted logical errors**. The frozen evidence is organized as follows:
+
+| Result | Frozen layout | Circuit and winner evidence |
+| --- | --- | --- |
+| d3 D31, 72 sites | `code/docs/ic_d31_extension_20261210/layouts/d3_D31.json` | `code/docs/ic_d31_extension_20261210/validation/d3_D31/` |
+| d5 D31, 28 sites | `code/docs/ic_d31_extension_20261210/compatible/layouts/d5_D31.json` | `code/docs/ic_d31_extension_20261210/compatible/validation/d5_D31/` |
+
+Each evidence directory contains `ic_million.json`, `canonical_acceptance.json`, `jobs/` with accepted JSON/Stim pairs, `branch_validation.json`, and `branch_trials.npz`. Source manifests and check logs are preserved under `code/docs/ic_d31_extension_20261210/check_evidence/`. The original d5 28-site proposal exposed a fixed-logical/local-ancilla conflict; the final 28-site layout was reselected at design time and received a separate IC run. Keep these runs separate. Frozen layout JSON retains its original geometry-stage flags; completed validation records establish the final status.
+
+The scope remains the Clifford/Y proxy at p = 10⁻⁴ with decoder gap ≥ 20 and ideal zero-duration loser resets. The original d5 final static k = 2 criterion is retained. Actual T-state fidelity and full physical circuit distance D are not certified, and zero observed errors do not establish zero error probability. The earlier d3 D15 record includes one accepted logical error; it is preserved in the comparison.
+
+Historical figures and experiments remain available. To regenerate the older December 8 English map:
 
 ```bash
 IC_ESCAPE_MAP_LANGUAGE=en ./collab.sh check pytest --target tests/test_ic_escape_validation_map_20261208.py
 ```
 
-This checks the saved site and evidence records and writes the English figures to `code/docs/ic_escape_validation_map_20261208/en/`. Five checks passed in the [recorded English rendering run](../publication/checks/20261208-220536-494876/pytest/stdout.log); no new circuit simulations were run.
+That map's 141 IC / 39 direct-Escape / 102 incomplete counts describe the earlier six layouts. They are not the current ten-panel totals. Its [recorded rendering log](../publication/checks/20261208-220536-494876/pytest/stdout.log) is preserved.
 
-Run the physical checks for the research candidates as follows. These candidates currently fail the acceptance criterion, so failures are expected. These checks can take substantial time and memory, and rerunning them rewrites their result files.
+The following optional command reruns the physical audit of an earlier rejected bridge candidate. A failure is expected for that historical candidate and does not invalidate the completed layouts above. Scientific reruns can take substantial time and memory and overwrite their experiment output files.
 
 ```bash
 ./collab.sh check pytest-outer-diagnostic --target tests/test_ic_direct_escape_existing_bridge_order_20261208.py::test_reverse_bridge_physical

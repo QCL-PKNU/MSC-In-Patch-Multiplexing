@@ -1,0 +1,56 @@
+{
+  "job": 519,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    24.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "tag": "basis_t77_s2",
+  "completed": true,
+  "passed": false,
+  "selected_protocol": "previous_direct_graft",
+  "seconds_per_solve": 120,
+  "source_sha256": "5aefa18437069e70f2b23490d23847860e79bde17826ab5712ffa1b9d4af34ab",
+  "previous_evidence_sha256": "b4d239c57f612902f0fa9f25756d862e5b2a15c2e22276e38749fc41c602a4a1",
+  "same_IC_position": true,
+  "same_allocation": true,
+  "same_measurement_family": true,
+  "construction": {
+    "first_search": {
+      "engine": "Existing native XOR constraints, persistent solver in 30s slices",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 148204,
+      "clauses": 334939,
+      "candidate_checks": 456,
+      "dependency_cuts": 0,
+      "solver_message": "SAT time limit; unknown, not UNSAT",
+      "progress": {
+        "tag": "basis_t77_s2",
+        "started": true,
+        "sat_calls": 5,
+        "models": 0,
+        "added_cuts": 0,
+        "seconds": 120.05538346298272,
+        "last_sat_result": null
+      },
+      "heuristic": "independent subpool; no-witness is not a full-pool exclusion",
+      "original_pool": 3755,
+      "reduced_pool": 456,
+      "template": 77,
+      "seed": 2,
+      "template_sha256": "82e1baeb1a49027685ffe7e7d0f93e7b14c78cbceba240b34665b71d2181fe11",
+      "adapter_sha256": "260b871009b8407d770e7b9e5e1a76ac6ad1a7e642fec999b7879d3d41860005"
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 120.30209982796805
+}

@@ -1,0 +1,47 @@
+D5 spaced in-place direct Escape: experiment report (2026-12-09)
+
+Representative fully verified layouts: D15=5, D19=8, D23=12.
+D15 keeps four original corners and adds one central triangular IC; its full footprint is not C4 symmetric.
+D19 and D23 representatives retain C4 symmetry. The D19 interior-only orbit is a separate verified alternative.
+Do not sum overlapping alternatives. Empty regions are not impossibility certificates.
+For these selected sites, full-IC atlas boundary-contact labels and initial injection-seed labels agree.
+
+Rules and reasons:
+1. Preserve original four corners and the unchanged common per-D allocation. Original corner protrusions are permitted.
+   Every noncorner direct circuit uses only the standard full surface-code physical hardware, including ordinary ancillas.
+2. Separate complete IC data+ancilla supports (42 sites each), not just triangular data patches.
+   Minimum Manhattan distance 2 is a conservative selected clearance rule; it is not a universal physical necessity.
+   It prevents shared or nearest-neighbor occupied support across simultaneous ICs. Actual circuits still require audits.
+3. Use unreflected even-even canonical translations and exact rotations about D-1. This preserves the selected lattice phase.
+   Commutation, protected input syndrome and logical rank must still be solved at each location; parity alone is insufficient.
+4. Maximize a finite conflict-graph independent set of C4 candidate orbits with corners fixed.
+   Among ties prefer balanced edge/interior counts and low inverse-square proximity. These are design choices, not universal laws.
+5. Initial saved-witness C4 results are 4/8/12. The broader even-phase geometry-only C4 bounds are 4/8/16.
+   Geometry bounds are confined to that enumerated family and do not certify any Escape circuit.
+6. Build newly selected seams from the existing one/two-ancilla family; no additional post-data cat verification stage.
+   D15 near-center job118 is a new solved direct circuit. D23 job519 attempts are recorded independently.
+7. All ICs run in parallel. Choose uniformly among actual passes, reset losers with the existing ideal zero-duration convention,
+   and execute only the chosen in-place direct-to-D Escape. Escape footprints need not be mutually disjoint.
+
+Validation: continuous physical IC prefix, signed X/Y/Z channel, no winner-data reset, no internal ideal MPP,
+nearest-neighbor CX and no simultaneous CX collisions, commuting grown k=1 / original d5 final static k=2,
+all single-fault misdecoded/undetected/opposite-observable collisions zero for every green canonical circuit.
+For every green rotated winner: ideal256, exact projected full-DEM agreement with its continuous single circuit,
+and no cross-IC fault terms. Each layout has 1M parallel IC trials and 10k adaptive trials at p=1e-4, gap>=20.
+Clifford/Y proxy only; actual T fidelity and full circuit-distance-D certification remain separate.
+The original final static k=2 is retained and must not be described as a d3-like static k=1 surface code.
+
+Harness correction: permit winner=-1 exactly when all ICs reject. Preserve every actual winner branch, gate, noise and decoder.
+No-passing-IC trials execute no Escape and count as unaccepted attempts. Prior d3 evidence remains unchanged.
+
+Layout | sites | verified | any IC pass / 1M | no IC pass / 10k | accepted / 10k | logical errors | unresolved winners
+C4_D15 | 4 | 4 | 999384 | 8 | 8286 | 0 | 0
+C4_edge_D19 | 8 | 8 | 1000000 | 0 | 7882 | 0 | 0
+C4_mixed_D23 | 12 | 12 | 1000000 | 0 | 7585 | 0 | 0
+off_center_D15 | 5 | 5 | 999904 | 1 | 8030 | 0 | 0
+C4_inner_D19 | 8 | 8 | 999999 | 0 | 7657 | 0 | 0
+center_D15 | 5 | 5 | 999897 | 0 | 7862 | 0 | 0
+sixteen_D23 | 16 | 12 | 1000000 | 0 | 5583 | 0 | 2504
+
+Accepted counts of incomplete layouts cover only tested winners; they are not complete-layout yield estimates.
+Zero observed stochastic errors do not imply zero error probability. All work remains local; no commit or push.

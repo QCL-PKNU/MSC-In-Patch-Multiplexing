@@ -1,0 +1,18 @@
+D5 D23 verification recheck, 2026-12-09
+
+Result: all specified checks passed again. No original circuit, scientific acceptance rule, or earlier evidence was changed.
+
+Recomputed from saved Stim circuits:
+- Four canonical circuits (jobs1,38,77,519): channel, ideal256, nearest-neighbor CX, hardware and single-fault audits pass; fault counts match the original records.
+- For each circuit, independent exact backward Pauli propagation confirms the signed X/Y/Z flows, including their actual measurement-record corrections.
+- Rejected free-initialization t151 control is rejected again: 25 misdecoded, 1 undetected, 13 opposite-observable collisions.
+- All16 parallel winner branches pass again. Projected full DEM probabilities equal their continuous single-site reference exactly (maximum delta0).
+- Same-seed adaptive replay reproduces all per-site counts: 10000 trials,7353 accepted,0 accepted logical errors. This is not an additional independent sample.
+- All74 source hashes of the original report match.
+
+The single-fault audit enumerates detector-error-model terms under the specified physical noise model. Equal-symptom physical faults can share a DEM term; term counts are not counts of distinct gate fault locations. Misdecoded=0 applies to retained outcomes; detected/rejected faults are legitimate protocol discards. No arbitrary multi-fault-distance certificate is implied.
+
+Scope: existing independent depolarizing p=1e-4, adaptive gap>=20, Clifford/Y proxy, ideal zero-duration loser reset, original d5 final static k2. Actual T fidelity, full circuit distanceD, and additional physical noise models are not certified.
+
+Check launcher: ./collab.sh check pytest-outer-diagnostic --target tests/test_ic_d5_d23_recheck_20261209.py
+Result:6 passed in363.67s (four baseline tests plus two recheck tests).

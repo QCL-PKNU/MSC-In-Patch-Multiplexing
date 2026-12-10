@@ -1,0 +1,63 @@
+....F                                                                    [100%]
+=================================== FAILURES ===================================
+_____________________________ test_geometry_d3_d5 ______________________________
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_d27_extension_20261210.py", line 25, in geometry
+    inv=study.atlas.inventory(d,D);write(folder/'inventory.json',inv)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_site_atlas_20261126.py", line 96, in inventory
+    A=cmp.existing_allocation(D)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/tests/ic_corner_inclusive_20261126.py", line 51, in allocation
+    old = OLD_ALLOCATION(D)
+          ^^^^^^^^^^^^^^^^^
+  File "/root/document/MagicStateCultivation_CodexvsClaudeCode_v2/.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3/code/src/cultiv/ic_capacity.py", line 38, in existing_allocation
+    raise ValueError('only the previously audited finite D family')
+ValueError: only the previously audited finite D family
+"""
+
+The above exception was the direct cause of the following exception:
+
+    def test_geometry_d3_d5():
+        with multiprocessing.get_context('spawn').Pool(2) as pool:
+>           rows=list(pool.imap_unordered(ex.geometry,[3,5]))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+../tests/test_ic_d27_geometry_20261210.py:6: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <multiprocessing.pool.IMapUnorderedIterator object at 0x7f74d36c2a80>
+timeout = None
+
+    def next(self, timeout=None):
+        with self._cond:
+            try:
+                item = self._items.popleft()
+            except IndexError:
+                if self._index == self._length:
+                    self._pool = None
+                    raise StopIteration from None
+                self._cond.wait(timeout)
+                try:
+                    item = self._items.popleft()
+                except IndexError:
+                    if self._index == self._length:
+                        self._pool = None
+                        raise StopIteration from None
+                    raise TimeoutError from None
+    
+        success, value = item
+        if success:
+            return value
+>       raise value
+E       ValueError: only the previously audited finite D family
+
+/usr/lib/python3.12/multiprocessing/pool.py:873: ValueError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_d27_geometry_20261210.py::test_geometry_d3_d5 - Value...
+1 failed, 4 passed in 2.30s

@@ -1,0 +1,110 @@
+{
+  "completed": true,
+  "rows": [
+    {
+      "job": 519,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        24.0,
+        -2.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "tag": "template151_1800",
+      "completed": true,
+      "passed": false,
+      "selected_protocol": "previous_direct_graft",
+      "seconds_per_solve": 1800,
+      "source_sha256": "5aefa18437069e70f2b23490d23847860e79bde17826ab5712ffa1b9d4af34ab",
+      "previous_evidence_sha256": "b4d239c57f612902f0fa9f25756d862e5b2a15c2e22276e38749fc41c602a4a1",
+      "same_IC_position": true,
+      "same_allocation": true,
+      "same_measurement_family": true,
+      "construction": {
+        "first_search": {
+          "engine": "Existing native XOR constraints, persistent solver in 30s slices",
+          "solver_status": 1,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 1774670,
+          "clauses": 3781990,
+          "candidate_checks": 3678,
+          "dependency_cuts": 311,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "progress": {
+            "tag": "template151_1800",
+            "started": true,
+            "sat_calls": 46,
+            "models": 25,
+            "added_cuts": 311,
+            "seconds": 746.611122686998,
+            "last_sat_result": null,
+            "stopped_after_other_validated_witness": true
+          },
+          "template_job": 151,
+          "template_source_sha256": "719f3061647518d44935d1f4bbd30d065d2f8d2b87b17006997b4e132b330795",
+          "compatible_required_checks": 109
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 765.6120025660493
+    },
+    {
+      "job": 519,
+      "d": 5,
+      "D": 23,
+      "origin_xy": [
+        24.0,
+        -2.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "tag": "native_1800",
+      "completed": true,
+      "passed": false,
+      "selected_protocol": "previous_direct_graft",
+      "seconds_per_solve": 1800,
+      "source_sha256": "5aefa18437069e70f2b23490d23847860e79bde17826ab5712ffa1b9d4af34ab",
+      "previous_evidence_sha256": "b4d239c57f612902f0fa9f25756d862e5b2a15c2e22276e38749fc41c602a4a1",
+      "same_IC_position": true,
+      "same_allocation": true,
+      "same_measurement_family": true,
+      "construction": {
+        "first_search": {
+          "engine": "Existing native XOR constraints, persistent solver in 30s slices",
+          "solver_status": 1,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 1774670,
+          "clauses": 3781881,
+          "candidate_checks": 3678,
+          "dependency_cuts": 205,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "progress": {
+            "tag": "native_1800",
+            "started": true,
+            "sat_calls": 32,
+            "models": 10,
+            "added_cuts": 205,
+            "seconds": 754.0191834589932,
+            "last_sat_result": null,
+            "stopped_after_other_validated_witness": true
+          }
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 772.2451267319848
+    }
+  ],
+  "passed": 0,
+  "scope": "Individual passed flags decide physical acceptance."
+}

@@ -1,0 +1,177 @@
+..........F..                                                            [100%]
+=================================== FAILURES ===================================
+___________________________ test_04_every_winner[15] ___________________________
+
+D = 15, monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fe15dec26c0>
+
+    @pytest.mark.parametrize('D',CASES)
+    def test_04_every_winner(D,monkeypatch):
+        monkeypatch.setattr(validation,'LAYOUTS',OUT/'layouts')
+        monkeypatch.setattr(validation,'OUT',OUT/'validation')
+>       branches.test_all_winners_in_full_parallel_layout(5,D)
+
+../tests/test_ic_d5_spaced_scale_20261209.py:199: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+d = 5, D = 15
+
+    @pytest.mark.parametrize('d,D',v.CASES,ids=[f'd{d}_D{D}' for d,D in v.CASES])
+    def test_all_winners_in_full_parallel_layout(d,D):
+        v.study.configure()
+        layout_path = v.LAYOUTS/f'd{d}_D{D}.json';r = v.read(layout_path)
+        folder = v.OUT/f'd{d}_D{D}'
+        source = v.snapshot()
+        branch_sha = v.study.sha(Path(__file__))
+        branch_snapshot = v.OUT/'source_snapshots'/f'{branch_sha}.py'
+        branch_snapshot.write_bytes(Path(__file__).read_bytes())
+        source.update(branch_source_sha256=branch_sha,branch_source_snapshot=str(branch_snapshot.relative_to(v.ROOT)))
+        ideal,records,master,supports,prefix_parts = parallel_with_records(r)
+        n = len(supports);occupied = set().union(*supports)
+        noise = gen.NoiseModel.uniform_depolarizing(v.P)
+        noisy = noise.noisy_circuit_skipping_mpp_boundaries(ideal)
+        ic_evidence = v.read(folder/'ic_million.json')
+        assert v.study.atlas.cmp.digest(ideal)==ic_evidence['ideal_sha256']
+        assert v.study.atlas.cmp.digest(noisy)==ic_evidence['noisy_sha256']
+        grouped = [[] for _ in supports]
+        for i,xy in ideal.get_detector_coordinates().items():grouped[int(xy[5])].append(i)
+        groups = [np.array(ids,dtype=np.int64) for ids in grouped]
+        suffixes = {};resets = {};decoders = {};audit_rows = []
+        job_evidence = {}
+        for i,s in enumerate(r['layout']['selected']):
+            jp = folder/'jobs'/f"{s['job']:04d}.json";job = v.read(jp)
+            assert job['completed']
+            job_evidence[str(jp.relative_to(v.ROOT))] = v.study.sha(jp)
+            row = dict(site=i,index=s['index'],job=s['job'],origin_xy=s['origin_xy'],
+                       turn=s['turn'],reflected=s['reflected'],canonical_status=job['status'],passed=False)
+            if not job['passed']:
+                row['status'] = 'escape_unresolved';audit_rows.append(row);continue
+            cp = jp.with_suffix('.stim');canonical_circuit = stim.Circuit(cp.read_text())
+            assert v.study.atlas.cmp.digest(canonical_circuit)==job['circuit_sha256']
+            e,_,_ = v.saved_example(job,canonical_circuit)
+            e = candidate_isometry(e,turn=s['turn'],reflected=s['reflected'])
+            assert e.required_qubits<=v.study.allocation(D)
+            assert v.study.atlas._chunk_qubits(e.ic_chunks)=={complex(*q) for q in s['support_xy']}
+            full = e.connected_circuit().flattened()
+            mapping = {j:master[complex(*xy[:2])] for j,xy in full.get_final_qubit_coordinates().items()}
+            nm = _ic_measurement_count(e.ic_chunks);split = _split_tick_index(full,nm)
+            placed_prefix = _as_circuit(_to_physical_frame(full[:split+1],mapping,0,i))
+            common_prefix = _as_circuit(prefix_parts[i])
+            actual_prefix = without_coords(placed_prefix,drop_observables=True)
+            expected_prefix = without_coords(common_prefix,drop_observables=True)
+            # Saved Stim text rounds centroid coordinates. Require identical
+            # gates, targets, measurement records, time/color/site labels; only
+            # allow the documented text roundoff in detector spatial centroids.
+            prefix_spatial_delta = 0.0
+            assert len(actual_prefix)==len(expected_prefix)
+            for a,b in zip(actual_prefix,expected_prefix):
+                assert a.name==b.name and a.targets_copy()==b.targets_copy()
+                aa,bb = a.gate_args_copy(),b.gate_args_copy()
+                if a.name=='DETECTOR':
+                    assert aa[2:]==bb[2:]
+                    delta_xy = max(abs(x-y) for x,y in zip(aa[:2],bb[:2]))
+                    assert delta_xy<1e-4
+                    prefix_spatial_delta = max(prefix_spatial_delta,delta_xy)
+                else:assert aa==bb
+            reset = stim.Circuit();reset.append('R',sorted(occupied-supports[i]))
+            reset_q = {t.value for op in reset for t in op.targets_copy()}
+            assert reset_q==occupied-supports[i] and not reset_q&supports[i]
+            # The IC-only prefix's unfinished observable uses the corner output
+            # frame. A graft can choose a different measurement-record frame.
+            # Reconcile these ANNOTATIONS only: no gate, reset, measurement, or
+            # preparation is added. The full projected DEM below must exactly
+            # equal the branch's original continuous single-site circuit.
+            difference = observable_records(placed_prefix)^observable_records(common_prefix)
+            correction = stim.Circuit()
+            if difference:
+                correction.append('OBSERVABLE_INCLUDE',[
+                    stim.target_rec(records[i][k]-ideal.num_measurements) for k in sorted(difference)],i)
+            ideal_tail = correction+_as_circuit(_remap_suffix_records(
+                _to_physical_frame(full[split+1:],mapping,0,i),records[i],ideal.num_measurements))
+            noisy_single = noise.noisy_circuit_skipping_mpp_boundaries(full).flattened()
+            ns = _split_tick_index(noisy_single,nm)
+            noisy_tail = correction+_as_circuit(_remap_suffix_records(
+                _to_physical_frame(noisy_single[ns+1:],mapping,0,i),records[i],noisy.num_measurements))
+            initial_data = {master[q] for q in make_color_code(d,obs_location='all').with_transformed_coords(e.frame).data_set}
+            for op in ideal_tail:
+                if op.name in ('R','RX','RY','RZ'):
+                    assert not initial_data & {t.value for t in op.targets_copy()}
+            branch = selected_observable(ideal+reset+ideal_tail,i)
+            det,obs = branch.compile_detector_sampler(seed=202612071000+i).sample(256,separate_observables=True)
+            assert not det.any() and not obs.any()
+            noisy_branch = selected_observable(noisy+reset+noisy_tail,i)
+            dem = noisy_branch.detector_error_model(allow_gauge_detectors=False).flattened()
+            projected = {g:j for j,g in enumerate(groups[i])}
+            projected.update({noisy.num_detectors+k:len(groups[i])+k for k in range(noisy_tail.num_detectors)})
+            assert len(projected)==noisy_single.num_detectors
+            reference = v.study.atlas.cmp.dem_entries(noisy_single.detector_error_model().flattened(),
+                                                   {j:j for j in range(noisy_single.num_detectors)})
+            actual = v.study.atlas.cmp.dem_entries(dem,projected)
+            assert reference.keys()==actual.keys()
+            delta = max(abs(reference[k]-actual[k]) for k in reference)
+            assert delta<1e-12
+            # Any physical fault affecting the winner must not also affect another
+            # IC. Loser Reset cancels pre-Reset loser Pauli errors before reuse.
+            others = set(range(noisy.num_detectors))-set(groups[i])
+            for op in dem:
+                if op.type!='error':continue
+                ds = {t.val for t in op.targets_copy() if t.is_relative_detector_id()}
+                obs_fault = any(t.is_logical_observable_id() for t in op.targets_copy())
+                assert not (ds&others and (ds&projected.keys() or obs_fault))
+            targets = {t.value for op in ideal_tail if op.name not in
+                       ('QUBIT_COORDS','DETECTOR','OBSERVABLE_INCLUDE','MPP')
+                       for t in op.targets_copy() if t.is_qubit_target}
+            decoders[i] = AnchoredDesaturationDecoder(noisy_single)
+            suffixes[i] = noisy_tail;resets[i] = reset
+            row.update(status='validated_with_all_ICs_present',passed=True,
+                       ideal_256_shots=True,full_prefix_matches_frozen_IC_run=True,
+                       max_saved_detector_spatial_roundoff=prefix_spatial_delta,
+                       observable_frame_correction_local_records=sorted(difference),
+                       projected_full_DEM_equals_single=True,max_probability_delta=delta,
+                       loser_reset_qubits=len(reset_q),loser_qubits_reused_by_Escape=len(reset_q&targets),
+                       winner_IC_data_never_reset=True,no_cross_IC_fault_terms=True,
+                       circuit_sha256=v.study.atlas.cmp.digest(noisy_branch),
+                       canonical_circuit_evidence_sha256=v.study.sha(cp))
+            audit_rows.append(row)
+            v.write(folder/'branch_progress.json',dict(completed_sites=len(audit_rows),total_sites=n,
+                                                      passed=sum(x['passed'] for x in audit_rows)))
+        # Actual uniform selection from all passing ICs. Unimplemented winner
+        # suffixes remain explicit unresolved trials and are never counted as
+        # discards or replaced with a more convenient winner.
+        shots = 10000;batch_size = 512
+        rng = np.random.default_rng(202612072000+d*100+D)
+        data = dict(winners=np.full(shots,-1,dtype=np.int16),tested=np.zeros(shots,dtype=bool),
+                    kept=np.zeros(shots,dtype=bool),errors=np.zeros(shots,dtype=bool),
+                    gaps=np.full(shots,np.nan),passes=np.zeros((n,shots),dtype=bool))
+        for begin in range(0,shots,batch_size):
+            end = min(begin+batch_size,shots);m = end-begin
+            sim = stim.FlipSimulator(batch_size=m,num_qubits=len(master),seed=int(rng.integers(0,2**63)))
+            sim.do(noisy)
+            dets = sim.get_detector_flips()
+            passed = np.array([~dets[ids].any(axis=0) for ids in groups])
+            winners = select_passing_site(passed,rng)
+            data['winners'][begin:end]=winners;data['passes'][:,begin:end]=passed
+            for i in sorted(decoders):
+                mask = winners==i
+                if not mask.any():continue
+                escaped = sim.copy(seed=int(rng.integers(0,2**63)))
+                escaped.do(resets[i]);escaped.do(suffixes[i])
+                all_det = escaped.get_detector_flips()
+                own = np.concatenate([all_det[groups[i]][:,mask],all_det[noisy.num_detectors:,mask]],axis=0).T
+                assert not own[:,:len(groups[i])].any()
+                keep,pred,gap = decoders[i].decode(own)
+                keep &= gap>=20
+                actual = escaped.get_observable_flips()[i,mask]
+                ids = begin+np.flatnonzero(mask)
+                data['tested'][ids]=True;data['kept'][ids]=keep
+                data['errors'][ids]=keep&(pred^actual);data['gaps'][ids]=gap
+>       assert set(data['winners'])==set(range(n))
+E       assert {-1, 0, 1, 2, 3} == {0, 1, 2, 3}
+E         
+E         Extra items in the left set:
+E         -1
+E         Use -v to get more diff
+
+../tests/test_ic_edge_first_branches_20261207.py:228: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_d5_spaced_scale_20261209.py::test_04_every_winner[15]
+1 failed, 12 passed in 462.41s (0:07:42)

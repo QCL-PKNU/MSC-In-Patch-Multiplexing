@@ -1,0 +1,1893 @@
+{
+  "scope": "Newly audited alternative spaced layouts; historical 21-site contract remains unchanged.",
+  "old_layout": {
+    "N": 21,
+    "verified": 8,
+    "pending": 13
+  },
+  "variants": [
+    {
+      "variant": "N",
+      "positions": 12,
+      "verified": 12,
+      "pending": 0,
+      "IC_shots": 1000000,
+      "branch_trials": 10000,
+      "minimum_IC_support_distance": 2.0,
+      "counts": {
+        "corner": 4,
+        "edge": 4,
+        "interior": 4
+      },
+      "selected": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0
+            ],
+            [
+              1.0,
+              3.0
+            ],
+            [
+              2.0,
+              0.0
+            ],
+            [
+              2.0,
+              1.0
+            ],
+            [
+              2.0,
+              2.0
+            ],
+            [
+              2.0,
+              3.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              3.0,
+              1.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              4.0,
+              0.0
+            ],
+            [
+              4.0,
+              1.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "N0",
+          "verified": true
+        },
+        {
+          "index": 499,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            -14.0
+          ],
+          "support_xy": [
+            [
+              11.0,
+              -13.0
+            ],
+            [
+              11.0,
+              -12.0
+            ],
+            [
+              12.0,
+              -13.0
+            ],
+            [
+              12.0,
+              -12.0
+            ],
+            [
+              12.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -14.0
+            ],
+            [
+              13.0,
+              -13.0
+            ],
+            [
+              13.0,
+              -12.0
+            ],
+            [
+              13.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -10.0
+            ],
+            [
+              14.0,
+              -14.0
+            ],
+            [
+              14.0,
+              -13.0
+            ],
+            [
+              14.0,
+              -12.0
+            ],
+            [
+              14.0,
+              -11.0
+            ],
+            [
+              14.0,
+              -10.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "N1",
+          "verified": true
+        },
+        {
+          "index": 1063,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            28.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              24.0,
+              -1.0
+            ],
+            [
+              24.0,
+              0.0
+            ],
+            [
+              25.0,
+              -2.0
+            ],
+            [
+              25.0,
+              -1.0
+            ],
+            [
+              25.0,
+              0.0
+            ],
+            [
+              26.0,
+              -3.0
+            ],
+            [
+              26.0,
+              -2.0
+            ],
+            [
+              26.0,
+              -1.0
+            ],
+            [
+              26.0,
+              0.0
+            ],
+            [
+              27.0,
+              -3.0
+            ],
+            [
+              27.0,
+              -2.0
+            ],
+            [
+              27.0,
+              -1.0
+            ],
+            [
+              27.0,
+              0.0
+            ],
+            [
+              28.0,
+              -1.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "N2",
+          "verified": true
+        },
+        {
+          "index": 1275,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            14.0
+          ],
+          "support_xy": [
+            [
+              14.0,
+              10.0
+            ],
+            [
+              14.0,
+              11.0
+            ],
+            [
+              14.0,
+              12.0
+            ],
+            [
+              14.0,
+              13.0
+            ],
+            [
+              14.0,
+              14.0
+            ],
+            [
+              15.0,
+              10.0
+            ],
+            [
+              15.0,
+              11.0
+            ],
+            [
+              15.0,
+              12.0
+            ],
+            [
+              15.0,
+              13.0
+            ],
+            [
+              15.0,
+              14.0
+            ],
+            [
+              16.0,
+              11.0
+            ],
+            [
+              16.0,
+              12.0
+            ],
+            [
+              16.0,
+              13.0
+            ],
+            [
+              17.0,
+              12.0
+            ],
+            [
+              17.0,
+              13.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "N3",
+          "verified": true
+        },
+        {
+          "index": 94,
+          "job": 94,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            8.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              8.0,
+              6.0
+            ],
+            [
+              8.0,
+              7.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              9.0,
+              7.0
+            ],
+            [
+              9.0,
+              8.0
+            ],
+            [
+              9.0,
+              9.0
+            ],
+            [
+              10.0,
+              6.0
+            ],
+            [
+              10.0,
+              7.0
+            ],
+            [
+              10.0,
+              8.0
+            ],
+            [
+              10.0,
+              9.0
+            ],
+            [
+              11.0,
+              6.0
+            ],
+            [
+              11.0,
+              7.0
+            ],
+            [
+              11.0,
+              8.0
+            ],
+            [
+              12.0,
+              6.0
+            ],
+            [
+              12.0,
+              7.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "N4",
+          "verified": true
+        },
+        {
+          "index": 391,
+          "job": 94,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            8.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              5.0,
+              -5.0
+            ],
+            [
+              5.0,
+              -4.0
+            ],
+            [
+              6.0,
+              -5.0
+            ],
+            [
+              6.0,
+              -4.0
+            ],
+            [
+              6.0,
+              -3.0
+            ],
+            [
+              7.0,
+              -6.0
+            ],
+            [
+              7.0,
+              -5.0
+            ],
+            [
+              7.0,
+              -4.0
+            ],
+            [
+              7.0,
+              -3.0
+            ],
+            [
+              7.0,
+              -2.0
+            ],
+            [
+              8.0,
+              -6.0
+            ],
+            [
+              8.0,
+              -5.0
+            ],
+            [
+              8.0,
+              -4.0
+            ],
+            [
+              8.0,
+              -3.0
+            ],
+            [
+              8.0,
+              -2.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "N5",
+          "verified": true
+        },
+        {
+          "index": 970,
+          "job": 94,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            20.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              -7.0
+            ],
+            [
+              16.0,
+              -6.0
+            ],
+            [
+              17.0,
+              -8.0
+            ],
+            [
+              17.0,
+              -7.0
+            ],
+            [
+              17.0,
+              -6.0
+            ],
+            [
+              18.0,
+              -9.0
+            ],
+            [
+              18.0,
+              -8.0
+            ],
+            [
+              18.0,
+              -7.0
+            ],
+            [
+              18.0,
+              -6.0
+            ],
+            [
+              19.0,
+              -9.0
+            ],
+            [
+              19.0,
+              -8.0
+            ],
+            [
+              19.0,
+              -7.0
+            ],
+            [
+              19.0,
+              -6.0
+            ],
+            [
+              20.0,
+              -7.0
+            ],
+            [
+              20.0,
+              -6.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "N6",
+          "verified": true
+        },
+        {
+          "index": 1383,
+          "job": 94,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            20.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              20.0,
+              2.0
+            ],
+            [
+              20.0,
+              3.0
+            ],
+            [
+              20.0,
+              4.0
+            ],
+            [
+              20.0,
+              5.0
+            ],
+            [
+              20.0,
+              6.0
+            ],
+            [
+              21.0,
+              2.0
+            ],
+            [
+              21.0,
+              3.0
+            ],
+            [
+              21.0,
+              4.0
+            ],
+            [
+              21.0,
+              5.0
+            ],
+            [
+              21.0,
+              6.0
+            ],
+            [
+              22.0,
+              3.0
+            ],
+            [
+              22.0,
+              4.0
+            ],
+            [
+              22.0,
+              5.0
+            ],
+            [
+              23.0,
+              4.0
+            ],
+            [
+              23.0,
+              5.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "N7",
+          "verified": true
+        },
+        {
+          "index": 88,
+          "job": 88,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            8.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              1.0
+            ],
+            [
+              9.0,
+              0.0
+            ],
+            [
+              9.0,
+              1.0
+            ],
+            [
+              9.0,
+              2.0
+            ],
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              0.0
+            ],
+            [
+              10.0,
+              1.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              3.0
+            ],
+            [
+              11.0,
+              0.0
+            ],
+            [
+              11.0,
+              1.0
+            ],
+            [
+              11.0,
+              2.0
+            ],
+            [
+              12.0,
+              0.0
+            ],
+            [
+              12.0,
+              1.0
+            ]
+          ],
+          "location_class": "interior",
+          "label": "N8",
+          "verified": true
+        },
+        {
+          "index": 507,
+          "job": 88,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              11.0,
+              -5.0
+            ],
+            [
+              11.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -5.0
+            ],
+            [
+              12.0,
+              -4.0
+            ],
+            [
+              12.0,
+              -3.0
+            ],
+            [
+              13.0,
+              -6.0
+            ],
+            [
+              13.0,
+              -5.0
+            ],
+            [
+              13.0,
+              -4.0
+            ],
+            [
+              13.0,
+              -3.0
+            ],
+            [
+              13.0,
+              -2.0
+            ],
+            [
+              14.0,
+              -6.0
+            ],
+            [
+              14.0,
+              -5.0
+            ],
+            [
+              14.0,
+              -4.0
+            ],
+            [
+              14.0,
+              -3.0
+            ],
+            [
+              14.0,
+              -2.0
+            ]
+          ],
+          "location_class": "interior",
+          "label": "N9",
+          "verified": true
+        },
+        {
+          "index": 976,
+          "job": 88,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            20.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              -1.0
+            ],
+            [
+              16.0,
+              0.0
+            ],
+            [
+              17.0,
+              -2.0
+            ],
+            [
+              17.0,
+              -1.0
+            ],
+            [
+              17.0,
+              0.0
+            ],
+            [
+              18.0,
+              -3.0
+            ],
+            [
+              18.0,
+              -2.0
+            ],
+            [
+              18.0,
+              -1.0
+            ],
+            [
+              18.0,
+              0.0
+            ],
+            [
+              19.0,
+              -3.0
+            ],
+            [
+              19.0,
+              -2.0
+            ],
+            [
+              19.0,
+              -1.0
+            ],
+            [
+              19.0,
+              0.0
+            ],
+            [
+              20.0,
+              -1.0
+            ],
+            [
+              20.0,
+              0.0
+            ]
+          ],
+          "location_class": "interior",
+          "label": "N10",
+          "verified": true
+        },
+        {
+          "index": 1267,
+          "job": 88,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              14.0,
+              2.0
+            ],
+            [
+              14.0,
+              3.0
+            ],
+            [
+              14.0,
+              4.0
+            ],
+            [
+              14.0,
+              5.0
+            ],
+            [
+              14.0,
+              6.0
+            ],
+            [
+              15.0,
+              2.0
+            ],
+            [
+              15.0,
+              3.0
+            ],
+            [
+              15.0,
+              4.0
+            ],
+            [
+              15.0,
+              5.0
+            ],
+            [
+              15.0,
+              6.0
+            ],
+            [
+              16.0,
+              3.0
+            ],
+            [
+              16.0,
+              4.0
+            ],
+            [
+              16.0,
+              5.0
+            ],
+            [
+              17.0,
+              4.0
+            ],
+            [
+              17.0,
+              5.0
+            ]
+          ],
+          "location_class": "interior",
+          "label": "N11",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "variant": "E",
+      "positions": 12,
+      "verified": 12,
+      "pending": 0,
+      "IC_shots": 1000000,
+      "branch_trials": 10000,
+      "minimum_IC_support_distance": 2.0,
+      "counts": {
+        "corner": 4,
+        "edge": 8,
+        "interior": 0
+      },
+      "selected": [
+        {
+          "index": 1,
+          "job": 1,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            0.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0
+            ],
+            [
+              1.0,
+              3.0
+            ],
+            [
+              2.0,
+              0.0
+            ],
+            [
+              2.0,
+              1.0
+            ],
+            [
+              2.0,
+              2.0
+            ],
+            [
+              2.0,
+              3.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              3.0,
+              1.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              4.0,
+              0.0
+            ],
+            [
+              4.0,
+              1.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "E0",
+          "verified": true
+        },
+        {
+          "index": 499,
+          "job": 1,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            -14.0
+          ],
+          "support_xy": [
+            [
+              11.0,
+              -13.0
+            ],
+            [
+              11.0,
+              -12.0
+            ],
+            [
+              12.0,
+              -13.0
+            ],
+            [
+              12.0,
+              -12.0
+            ],
+            [
+              12.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -14.0
+            ],
+            [
+              13.0,
+              -13.0
+            ],
+            [
+              13.0,
+              -12.0
+            ],
+            [
+              13.0,
+              -11.0
+            ],
+            [
+              13.0,
+              -10.0
+            ],
+            [
+              14.0,
+              -14.0
+            ],
+            [
+              14.0,
+              -13.0
+            ],
+            [
+              14.0,
+              -12.0
+            ],
+            [
+              14.0,
+              -11.0
+            ],
+            [
+              14.0,
+              -10.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "E1",
+          "verified": true
+        },
+        {
+          "index": 1063,
+          "job": 1,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            28.0,
+            0.0
+          ],
+          "support_xy": [
+            [
+              24.0,
+              -1.0
+            ],
+            [
+              24.0,
+              0.0
+            ],
+            [
+              25.0,
+              -2.0
+            ],
+            [
+              25.0,
+              -1.0
+            ],
+            [
+              25.0,
+              0.0
+            ],
+            [
+              26.0,
+              -3.0
+            ],
+            [
+              26.0,
+              -2.0
+            ],
+            [
+              26.0,
+              -1.0
+            ],
+            [
+              26.0,
+              0.0
+            ],
+            [
+              27.0,
+              -3.0
+            ],
+            [
+              27.0,
+              -2.0
+            ],
+            [
+              27.0,
+              -1.0
+            ],
+            [
+              27.0,
+              0.0
+            ],
+            [
+              28.0,
+              -1.0
+            ],
+            [
+              28.0,
+              0.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "E2",
+          "verified": true
+        },
+        {
+          "index": 1275,
+          "job": 1,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            14.0,
+            14.0
+          ],
+          "support_xy": [
+            [
+              14.0,
+              10.0
+            ],
+            [
+              14.0,
+              11.0
+            ],
+            [
+              14.0,
+              12.0
+            ],
+            [
+              14.0,
+              13.0
+            ],
+            [
+              14.0,
+              14.0
+            ],
+            [
+              15.0,
+              10.0
+            ],
+            [
+              15.0,
+              11.0
+            ],
+            [
+              15.0,
+              12.0
+            ],
+            [
+              15.0,
+              13.0
+            ],
+            [
+              15.0,
+              14.0
+            ],
+            [
+              16.0,
+              11.0
+            ],
+            [
+              16.0,
+              12.0
+            ],
+            [
+              16.0,
+              13.0
+            ],
+            [
+              17.0,
+              12.0
+            ],
+            [
+              17.0,
+              13.0
+            ]
+          ],
+          "location_class": "corner",
+          "label": "E3",
+          "verified": true
+        },
+        {
+          "index": 22,
+          "job": 22,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            4.0,
+            -4.0
+          ],
+          "support_xy": [
+            [
+              4.0,
+              -4.0
+            ],
+            [
+              4.0,
+              -3.0
+            ],
+            [
+              5.0,
+              -4.0
+            ],
+            [
+              5.0,
+              -3.0
+            ],
+            [
+              5.0,
+              -2.0
+            ],
+            [
+              5.0,
+              -1.0
+            ],
+            [
+              6.0,
+              -4.0
+            ],
+            [
+              6.0,
+              -3.0
+            ],
+            [
+              6.0,
+              -2.0
+            ],
+            [
+              6.0,
+              -1.0
+            ],
+            [
+              7.0,
+              -4.0
+            ],
+            [
+              7.0,
+              -3.0
+            ],
+            [
+              7.0,
+              -2.0
+            ],
+            [
+              8.0,
+              -4.0
+            ],
+            [
+              8.0,
+              -3.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E4",
+          "verified": true
+        },
+        {
+          "index": 593,
+          "job": 22,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            18.0,
+            -10.0
+          ],
+          "support_xy": [
+            [
+              15.0,
+              -9.0
+            ],
+            [
+              15.0,
+              -8.0
+            ],
+            [
+              16.0,
+              -9.0
+            ],
+            [
+              16.0,
+              -8.0
+            ],
+            [
+              16.0,
+              -7.0
+            ],
+            [
+              17.0,
+              -10.0
+            ],
+            [
+              17.0,
+              -9.0
+            ],
+            [
+              17.0,
+              -8.0
+            ],
+            [
+              17.0,
+              -7.0
+            ],
+            [
+              17.0,
+              -6.0
+            ],
+            [
+              18.0,
+              -10.0
+            ],
+            [
+              18.0,
+              -9.0
+            ],
+            [
+              18.0,
+              -8.0
+            ],
+            [
+              18.0,
+              -7.0
+            ],
+            [
+              18.0,
+              -6.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E5",
+          "verified": true
+        },
+        {
+          "index": 1042,
+          "job": 22,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            24.0,
+            4.0
+          ],
+          "support_xy": [
+            [
+              20.0,
+              3.0
+            ],
+            [
+              20.0,
+              4.0
+            ],
+            [
+              21.0,
+              2.0
+            ],
+            [
+              21.0,
+              3.0
+            ],
+            [
+              21.0,
+              4.0
+            ],
+            [
+              22.0,
+              1.0
+            ],
+            [
+              22.0,
+              2.0
+            ],
+            [
+              22.0,
+              3.0
+            ],
+            [
+              22.0,
+              4.0
+            ],
+            [
+              23.0,
+              1.0
+            ],
+            [
+              23.0,
+              2.0
+            ],
+            [
+              23.0,
+              3.0
+            ],
+            [
+              23.0,
+              4.0
+            ],
+            [
+              24.0,
+              3.0
+            ],
+            [
+              24.0,
+              4.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E6",
+          "verified": true
+        },
+        {
+          "index": 1181,
+          "job": 22,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            10.0,
+            10.0
+          ],
+          "support_xy": [
+            [
+              10.0,
+              6.0
+            ],
+            [
+              10.0,
+              7.0
+            ],
+            [
+              10.0,
+              8.0
+            ],
+            [
+              10.0,
+              9.0
+            ],
+            [
+              10.0,
+              10.0
+            ],
+            [
+              11.0,
+              6.0
+            ],
+            [
+              11.0,
+              7.0
+            ],
+            [
+              11.0,
+              8.0
+            ],
+            [
+              11.0,
+              9.0
+            ],
+            [
+              11.0,
+              10.0
+            ],
+            [
+              12.0,
+              7.0
+            ],
+            [
+              12.0,
+              8.0
+            ],
+            [
+              12.0,
+              9.0
+            ],
+            [
+              13.0,
+              8.0
+            ],
+            [
+              13.0,
+              9.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E7",
+          "verified": true
+        },
+        {
+          "index": 80,
+          "job": 80,
+          "turn": 0,
+          "reflected": false,
+          "origin_xy": [
+            8.0,
+            -8.0
+          ],
+          "support_xy": [
+            [
+              8.0,
+              -8.0
+            ],
+            [
+              8.0,
+              -7.0
+            ],
+            [
+              9.0,
+              -8.0
+            ],
+            [
+              9.0,
+              -7.0
+            ],
+            [
+              9.0,
+              -6.0
+            ],
+            [
+              9.0,
+              -5.0
+            ],
+            [
+              10.0,
+              -8.0
+            ],
+            [
+              10.0,
+              -7.0
+            ],
+            [
+              10.0,
+              -6.0
+            ],
+            [
+              10.0,
+              -5.0
+            ],
+            [
+              11.0,
+              -8.0
+            ],
+            [
+              11.0,
+              -7.0
+            ],
+            [
+              11.0,
+              -6.0
+            ],
+            [
+              12.0,
+              -8.0
+            ],
+            [
+              12.0,
+              -7.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E8",
+          "verified": true
+        },
+        {
+          "index": 665,
+          "job": 80,
+          "turn": 1,
+          "reflected": false,
+          "origin_xy": [
+            22.0,
+            -6.0
+          ],
+          "support_xy": [
+            [
+              19.0,
+              -5.0
+            ],
+            [
+              19.0,
+              -4.0
+            ],
+            [
+              20.0,
+              -5.0
+            ],
+            [
+              20.0,
+              -4.0
+            ],
+            [
+              20.0,
+              -3.0
+            ],
+            [
+              21.0,
+              -6.0
+            ],
+            [
+              21.0,
+              -5.0
+            ],
+            [
+              21.0,
+              -4.0
+            ],
+            [
+              21.0,
+              -3.0
+            ],
+            [
+              21.0,
+              -2.0
+            ],
+            [
+              22.0,
+              -6.0
+            ],
+            [
+              22.0,
+              -5.0
+            ],
+            [
+              22.0,
+              -4.0
+            ],
+            [
+              22.0,
+              -3.0
+            ],
+            [
+              22.0,
+              -2.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E9",
+          "verified": true
+        },
+        {
+          "index": 984,
+          "job": 80,
+          "turn": 2,
+          "reflected": false,
+          "origin_xy": [
+            20.0,
+            8.0
+          ],
+          "support_xy": [
+            [
+              16.0,
+              7.0
+            ],
+            [
+              16.0,
+              8.0
+            ],
+            [
+              17.0,
+              6.0
+            ],
+            [
+              17.0,
+              7.0
+            ],
+            [
+              17.0,
+              8.0
+            ],
+            [
+              18.0,
+              5.0
+            ],
+            [
+              18.0,
+              6.0
+            ],
+            [
+              18.0,
+              7.0
+            ],
+            [
+              18.0,
+              8.0
+            ],
+            [
+              19.0,
+              5.0
+            ],
+            [
+              19.0,
+              6.0
+            ],
+            [
+              19.0,
+              7.0
+            ],
+            [
+              19.0,
+              8.0
+            ],
+            [
+              20.0,
+              7.0
+            ],
+            [
+              20.0,
+              8.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E10",
+          "verified": true
+        },
+        {
+          "index": 1109,
+          "job": 80,
+          "turn": 3,
+          "reflected": false,
+          "origin_xy": [
+            6.0,
+            6.0
+          ],
+          "support_xy": [
+            [
+              6.0,
+              2.0
+            ],
+            [
+              6.0,
+              3.0
+            ],
+            [
+              6.0,
+              4.0
+            ],
+            [
+              6.0,
+              5.0
+            ],
+            [
+              6.0,
+              6.0
+            ],
+            [
+              7.0,
+              2.0
+            ],
+            [
+              7.0,
+              3.0
+            ],
+            [
+              7.0,
+              4.0
+            ],
+            [
+              7.0,
+              5.0
+            ],
+            [
+              7.0,
+              6.0
+            ],
+            [
+              8.0,
+              3.0
+            ],
+            [
+              8.0,
+              4.0
+            ],
+            [
+              8.0,
+              5.0
+            ],
+            [
+              9.0,
+              4.0
+            ],
+            [
+              9.0,
+              5.0
+            ]
+          ],
+          "location_class": "edge",
+          "label": "E11",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "old_site_11_origin": [
+    7,
+    5
+  ],
+  "new_N4_origin": [
+    8,
+    6
+  ],
+  "old_layout_coverage_changed": false,
+  "new_hardware": false,
+  "new_measurement_structure": false,
+  "arbitrary_T_or_full_circuit_distance_claim": false,
+  "source_sha256": {
+    "code/docs/ic_edge_first_layout_20261207/d3_D15.json": "48bd4238feb6670e33a7a01e86df909e9e2e3ce5054ac1cdbc67e6f7b3e6216b",
+    "code/docs/ic_escape_scope_audit_20261208/manifest.json": "15cb5696f5069204572f16c254d0d4c05b93dd2dd30e31352e6de78e7231e5fd",
+    "code/docs/ic_escape_scope_audit_20261208/sites.csv": "c0b103af840129d0d655c2f32cf258cc9eebb96370a9a1832ab9cbdc119ec5ff",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0001.json": "9956c0c65ce9e3fa848afe9ab3d95c592811cd663c0376be9156a6db43a2a836",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0001.stim": "110f9933cb49727020f8848ca345e40c0c8335410b3eb754eb1e508fcc0df5b2",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0028.json": "21b49d3ca93d00db0c36a0817cdce7e8c0cd22b142cdec06cacd8297ab6a2440",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0028.stim": "8370f64744b6d9d0d13671a9e62e626cf3f33d4ecb6924c28418e2aa651fca5f",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/layouts/d3_D15.json": "1208fc04405212594259c44b0c3b339b4b2c238a1992e254a450d53971ff8c76",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/branch_validation.json": "4ae8b523567c03501548534b417f536ff89d1a2e8a0065e77c890778e2a8c7d2",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/ic_million.json": "48dcc39e1e11e744213e77c3d6e4ab631eef450f1895f5d3b5dcb645e0fe30c1",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/jobs/0001.json": "685db1d27b62fd26f796d0dcdaa0169eca7ab8e8aef0416284b675b816728f44",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/jobs/0001.stim": "110f9933cb49727020f8848ca345e40c0c8335410b3eb754eb1e508fcc0df5b2",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/jobs/0094.json": "489d1edc393b4050f57ae01b2db8d6e56fc2b5566bdb94be643e08db5593a6f8",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/jobs/0094.stim": "3097195a08a7192b4ddbd9931d1cf6daa849602ea1a581c54ee8acc7610e7e76",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/jobs/0088.json": "6270213fd7e03a7f330f90baa5a8646e36c5e26a49e05626a70047a066ef440d",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/mixed/validation/d3_D15/jobs/0088.stim": "ef2bc3669fdf435e2d4e64651febd43e267d04240f205b4ecb1b7d5c91c878c3",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/layouts/d3_D15.json": "c398bcbeabbe15b415f9f4a6f6ee8435c9b3dc3c25048ba2e4eef89f8b9197a7",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/branch_validation.json": "439c8565bcab471f6df8e010420fad3461a79497d544403d6486b62ed16a8d4e",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/ic_million.json": "f3cf09812f742742c27a6588b6d797beca55139afbd171fbe91296bce5c492a7",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/jobs/0001.json": "685db1d27b62fd26f796d0dcdaa0169eca7ab8e8aef0416284b675b816728f44",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/jobs/0001.stim": "110f9933cb49727020f8848ca345e40c0c8335410b3eb754eb1e508fcc0df5b2",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/jobs/0022.json": "6bdc68c04996aaaf952518d3c098526068d56d6449525d7c012ba26e6db2307f",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/jobs/0022.stim": "88ef0980679bfb9ed22bcc877a072ff378d7dae716c5095c75bfdd45b70b54e7",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/jobs/0080.json": "acf5bb14ac6603f33aa6444ecd8a41ce65175092cdf64cee4b8466895d95a6ee",
+    "code/docs/ic_d3_d15_spaced_escape_20261209/validation/d3_D15/jobs/0080.stim": "f8678841b5ad3905103ca8f1e6974b897c734ca43d341771a692917e83af77c6",
+    "tests/test_ic_d3_d15_spaced_figure_20261209.py": "6918726ebf6e558ee9db0fbfa09313629ffe12721c5296ae793aee0ed8aac67f"
+  },
+  "figures_sha256": {
+    "comparison_all.pdf": "8fd3ebc867342fa7bfb830f6e3b1e43c047446728cae49195e16ad758a8d1bfd",
+    "comparison_all.png": "85310e2982e2ad077ff3b7bca15e73376e06ed104d6e3594e60ace311635cb40",
+    "comparison_all.svg": "b50b47a6611dc3747d800c0f198263756474fb783581e8086bed9a07e890f6c0",
+    "comparison_edges.pdf": "42521d48ae0eadaa95a8fc518138ef1901099edf27c73f38535f428471482e43",
+    "comparison_edges.png": "25c11ca26e1170e55532c80431165689462a41405a79f25637e75a6a19e45182",
+    "comparison_edges.svg": "f9d40edba1454c701e6a88a8ea5528dc60ffdf64494e7783e048c69b95bb2e55",
+    "comparison_mixed.pdf": "97fe407c7dcd307ece1584a99bacd6e4e25e4852787e84882a532eaaea4e0eca",
+    "comparison_mixed.png": "f8d1236389180073dc5495bb230d04f2f2d054e7cb46a97adc12b399e7dfaa4b",
+    "comparison_mixed.svg": "60904265ee4ba9208bf52b265ea2a388c219a871aaf7c794d541a8d1cbc17ca7"
+  }
+}

@@ -1,0 +1,1875 @@
+{
+  "attempts": [
+    {
+      "path": "attempts/d3/j0001_t0_free/result.json",
+      "sha256": "f75a0a42e0a5fa5dc4d34231963eae32a9e73654f8781e77581cb5229fe5efc7",
+      "d": 3,
+      "job": 1,
+      "tag": "j0001_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {},
+      "single_faults": {
+        "terms": 120720,
+        "kept": 119683,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0020_t0_free/result.json",
+      "sha256": "b3a3ba7f5166e8df44e70cf4b2b9a4472bcc98c54490fbd419aa608d7fcac341",
+      "d": 3,
+      "job": 20,
+      "tag": "j0020_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 76,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 7
+        }
+      },
+      "single_faults": {
+        "terms": 97263,
+        "kept": 96194,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0070_t0_free/result.json",
+      "sha256": "95db203f61674f2292ea493fb07025c3ad904f3df94d3bd94845c0e30a5fc616",
+      "d": 3,
+      "job": 70,
+      "tag": "j0070_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 103,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 47
+        }
+      },
+      "single_faults": {
+        "terms": 94929,
+        "kept": 93860,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0146_t0_free/result.json",
+      "sha256": "0611b7585af62c376ef3ce4902d08055142e8f6d12fae0ee7910dbd83d1d68af",
+      "d": 3,
+      "job": 146,
+      "tag": "j0146_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 76,
+          "reference_initialization": true
+        }
+      },
+      "single_faults": {
+        "terms": 92589,
+        "kept": 91520,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0208_t0_free/result.json",
+      "sha256": "94726c782dc9695d1f090a094c7f5f3b837df8932c79e8c6a200e69cd8f5e046",
+      "d": 3,
+      "job": 208,
+      "tag": "j0208_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 3,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 84
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0208_t1000_free/result.json",
+      "sha256": "fb7ee210c809c440dd3f566659d8e8d1a7d4dcf6e8e19deccac0f3c4d39eef59",
+      "d": 3,
+      "job": 208,
+      "tag": "j0208_t1000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 325,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 20
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 85
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0208_t2000_free/result.json",
+      "sha256": "c8a48a238fa1a3ef1ac04df4b445f9c3da344199356e0d6b1f16c4e6b9b79621",
+      "d": 3,
+      "job": 208,
+      "tag": "j0208_t2000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 20,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 63
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0208_t3000_free/result.json",
+      "sha256": "b320cbc2d4f55214c6f0de7fb7d8c4e4f1713f7ba93b2efb26244ba951b3b49a",
+      "d": 3,
+      "job": 208,
+      "tag": "j0208_t3000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 20,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 181,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 52
+        }
+      },
+      "single_faults": {
+        "terms": 151126,
+        "kept": 149263,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0254_t0_free/result.json",
+      "sha256": "d1b11879059bcc375b597f26298951d52736c5ef9d56724769b56cae646cc8fc",
+      "d": 3,
+      "job": 254,
+      "tag": "j0254_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 102,
+          "reference_initialization": true
+        }
+      },
+      "single_faults": {
+        "terms": 90253,
+        "kept": 89184,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0276_t0_free/result.json",
+      "sha256": "af88ff115753f5ff58121c18732a54b6def2819748385d952c32bc8c053d06ff",
+      "d": 3,
+      "job": 276,
+      "tag": "j0276_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 97
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0276_t1000_free/result.json",
+      "sha256": "987462e126854c018d960d1fbb5063cfe60c0ade4c6c46b14178afd940ad5998",
+      "d": 3,
+      "job": 276,
+      "tag": "j0276_t1000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 283,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 26
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 95
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0276_t2000_free/result.json",
+      "sha256": "03abe12bdf8e7884d2f4e45553cc09ceadd438f6a488910088c564c0427e8feb",
+      "d": 3,
+      "job": 276,
+      "tag": "j0276_t2000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 26,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 14,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 61
+        }
+      },
+      "single_faults": {
+        "terms": 150421,
+        "kept": 148601,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0332_t0_free/result.json",
+      "sha256": "ee64e20c87215238a2cab0322888b3c553cc177292dff6335e22da1c4256cf64",
+      "d": 3,
+      "job": 332,
+      "tag": "j0332_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 8,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 95
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0332_t1000_free/result.json",
+      "sha256": "de9979fb3d52c5fc6d68a9e62bb2ef8ae4825efa6c823151cfed00f8fc2e4b2a",
+      "d": 3,
+      "job": 332,
+      "tag": "j0332_t1000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 509,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 20
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 96
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0332_t2000_free/result.json",
+      "sha256": "3021ed9776acf61188b87e74983e1d8269a27adea0a580c8dca153ac37b75724",
+      "d": 3,
+      "job": 332,
+      "tag": "j0332_t2000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 20,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 64
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0332_t3000_free/result.json",
+      "sha256": "998361d558185f15b2efd72275b2f2cdbc6a0fcdfb454c2d23a8a3b84e6f115c",
+      "d": 3,
+      "job": 332,
+      "tag": "j0332_t3000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 20,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 550,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 53
+        }
+      },
+      "single_faults": {
+        "terms": 147639,
+        "kept": 145776,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0332_t4000_free/result.json",
+      "sha256": "2aed7aa275493c15624def9187388cfd450ec3d6ea8ca672880ba27c284d76cc",
+      "d": 3,
+      "job": 332,
+      "tag": "j0332_t4000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 20,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 53
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0394_t0_free/result.json",
+      "sha256": "321c049ee8909f95ba430628620a26737bf5118e6ee36a370b448a08070ceb52",
+      "d": 3,
+      "job": 394,
+      "tag": "j0394_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 188,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 102
+        }
+      },
+      "single_faults": {
+        "terms": 87913,
+        "kept": 86844,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0574_t0_free/result.json",
+      "sha256": "f0b27d8280883037fd93667d2be5cf7301a0f8f00ea48bfadaa0b2984d6bcf6b",
+      "d": 3,
+      "job": 574,
+      "tag": "j0574_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 372,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 102
+        }
+      },
+      "single_faults": {
+        "terms": 85579,
+        "kept": 84510,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0590_t0_free/result.json",
+      "sha256": "9102a16f3243406260e44497af68d2cb3552d3be9fc93b9c150c06ccd5e9b4b3",
+      "d": 3,
+      "job": 590,
+      "tag": "j0590_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 4,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 149
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0590_t1000_free/result.json",
+      "sha256": "73ca575fe097c98f697b311e88ab475a672c27224e0b22cfa85518f2aa96f27d",
+      "d": 3,
+      "job": 590,
+      "tag": "j0590_t1000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 686,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 28
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 156
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0590_t2000_free/result.json",
+      "sha256": "6486c65164e7ff572ddfdaac7ae4c23e22b12cd5d36e43181319726b2fffe547",
+      "d": 3,
+      "job": 590,
+      "tag": "j0590_t2000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 200,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 70
+        }
+      },
+      "single_faults": {
+        "terms": 142728,
+        "kept": 140733,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0922_t0_free/result.json",
+      "sha256": "054589a17833db40c5e047dfa52ccfea3d8c2df6a8c59f3a6d6d456ff2c8e45c",
+      "d": 3,
+      "job": 922,
+      "tag": "j0922_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 14,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 169
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0922_t1000_free/result.json",
+      "sha256": "cb2e7077162ba806355eaa32dba8479d2c66f2593c6b8780e026b0e7424c3359",
+      "d": 3,
+      "job": 922,
+      "tag": "j0922_t1000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 890,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 28
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 176
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0922_t2000_free/result.json",
+      "sha256": "81ed52fd8cbe62029832933aedfca59c764c407dd87f85debfe7119cd0fd62ba",
+      "d": 3,
+      "job": 922,
+      "tag": "j0922_t2000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 345,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 73
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j0922_t3000_free/result.json",
+      "sha256": "341f57ce72ff880114847c2c5e63317f34741375fe1a51b2158c8ac802cfd3fa",
+      "d": 3,
+      "job": 922,
+      "tag": "j0922_t3000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 731,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 109
+        }
+      },
+      "single_faults": {
+        "terms": 139144,
+        "kept": 137306,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j0922_t4000_free/result.json",
+      "sha256": "67fdc721788fb4881535b7b9fd70308e945bcba6e705662ffb39ee17358c765b",
+      "d": 3,
+      "job": 922,
+      "tag": "j0922_t4000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 109
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1040_t0_free/result.json",
+      "sha256": "6ce53b3dc751dda68060c77d8154aa38431ab8f484d80484ca34fcd9961e06b7",
+      "d": 3,
+      "job": 1040,
+      "tag": "j1040_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 814,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 131
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 180,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 136
+        }
+      },
+      "single_faults": {
+        "terms": 137659,
+        "kept": 135689,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j1210_t0_free/result.json",
+      "sha256": "f9fb059e5d07093d59ecbe300f66ac68bbd5207b98c30e69fb04b2ddfa10a91d",
+      "d": 3,
+      "job": 1210,
+      "tag": "j1210_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 690,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 173
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 188
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1210_t2000_free/result.json",
+      "sha256": "07d721b930163ae9d37f5576251c2ee74d6ff3326440ded5dfab8ed6aee0fcdc",
+      "d": 3,
+      "job": 1210,
+      "tag": "j1210_t2000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 165,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 77
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1210_t3000_free/result.json",
+      "sha256": "4c2cb18d5bb1aa703dcbf7a4ba593fc62bb7e78059795684e7ee166614b22218",
+      "d": 3,
+      "job": 1210,
+      "tag": "j1210_t3000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 443,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 113
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1210_t4000_free/result.json",
+      "sha256": "136581a93f9fd38426577399220cc3263ee7d2b794b9d827e4577f205ef37040",
+      "d": 3,
+      "job": 1210,
+      "tag": "j1210_t4000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 113
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1210_t5000_free/result.json",
+      "sha256": "836b4a3b53e854d62ee40cf63416461e8d83e16fb0504aced6e7ebbd3b653b9f",
+      "d": 3,
+      "job": 1210,
+      "tag": "j1210_t5000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 477,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 78
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1210_t7000_free/result.json",
+      "sha256": "325be56ed867c14a08b0531f57c6a1c7d47c02475fb99c7293d628eadd6867e7",
+      "d": 3,
+      "job": 1210,
+      "tag": "j1210_t7000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 149,
+          "preparation_guidance_restricted": true,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 78
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1210_t9000_free/result.json",
+      "sha256": "c25a13c92230900c190c64ea3cb130e15d2bef4b90346558c2abdcbe985b653e",
+      "d": 3,
+      "job": 1210,
+      "tag": "j1210_t9000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 41,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 203
+        }
+      },
+      "single_faults": {
+        "terms": 134228,
+        "kept": 131403,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j1353_t0_free/result.json",
+      "sha256": "42fe2e8a60a70d14f620b1316391760f94221ed32ae614e3198a5a946131b0f1",
+      "d": 3,
+      "job": 1353,
+      "tag": "j1353_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 703,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 165
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 331,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 183
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1353_t11000_free/result.json",
+      "sha256": "d60c84ad61dec0c6efa4e1aaabe0c1f5131d60c757bd27cf7af2195857ad8068",
+      "d": 3,
+      "job": 1353,
+      "tag": "j1353_t11000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 384,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 88
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1353_t3000_free/result.json",
+      "sha256": "6aca9235838378f99f9a5f3567a56f438a5116e8819288816ae374f2bf0e9bc9",
+      "d": 3,
+      "job": 1353,
+      "tag": "j1353_t3000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 171,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 116
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1353_t4000_free/result.json",
+      "sha256": "227ada0a9faf27467f4838015a2cded5dfe4b75290edc037f1c7848e5a501338",
+      "d": 3,
+      "job": 1353,
+      "tag": "j1353_t4000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 116
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1353_t5000_free/result.json",
+      "sha256": "7ae4490506059a7192ad057fbea55a31e83478b5b1faa5e7b68b66655a1454d4",
+      "d": 3,
+      "job": 1353,
+      "tag": "j1353_t5000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 220,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 62
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1353_t7000_free/result.json",
+      "sha256": "5f11ecb618b161400f2c899972ea9211b34e5712af8d859a8c6dbda6b835992b",
+      "d": 3,
+      "job": 1353,
+      "tag": "j1353_t7000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 86,
+          "preparation_guidance_restricted": true,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 81
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1353_t9000_free/result.json",
+      "sha256": "cc44b1b37da75c165194d0a4b178663f274c951de56dee7eb3ac9aabe7bb98c0",
+      "d": 3,
+      "job": 1353,
+      "tag": "j1353_t9000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 176,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 206
+        }
+      },
+      "single_faults": {
+        "terms": 130670,
+        "kept": 127845,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j1365_t0_free/result.json",
+      "sha256": "f5e6bc2de2afb153c99e406229f7f37b843cf0e87e6c57d35110d22409964097",
+      "d": 3,
+      "job": 1365,
+      "tag": "j1365_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 824,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 173
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 304,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 186
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1365_t3000_free/result.json",
+      "sha256": "ba693a3125fd142c9ba7aceacd0700b11ca3fca3a0cfd2088d2aa0a41c1cb274",
+      "d": 3,
+      "job": 1365,
+      "tag": "j1365_t3000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 67,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 206
+        }
+      },
+      "single_faults": {
+        "terms": 130331,
+        "kept": 128369,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j1475_t0_free/result.json",
+      "sha256": "8f891d61c47aeba1d06cef78d1a66206251a79b3f66deed0e2bde15b3b3526f7",
+      "d": 3,
+      "job": 1475,
+      "tag": "j1475_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 1014,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 173
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 246,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 190
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1475_t3000_free/result.json",
+      "sha256": "3d5a03db0b874af996aa328e6f2457a8611152e7082b50be40681f507f3233b0",
+      "d": 3,
+      "job": 1475,
+      "tag": "j1475_t3000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 155,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 210
+        }
+      },
+      "single_faults": {
+        "terms": 126190,
+        "kept": 124228,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d3/j1475_t4000_free/result.json",
+      "sha256": "24adf295dc5a1670da64917844dbbf69b6f3e8206e19326d5683fc011b07c850",
+      "d": 3,
+      "job": 1475,
+      "tag": "j1475_t4000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 210
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1554_t0_free/result.json",
+      "sha256": "e3cf885eeec25c442dbbc7413868eb376f6fd1b536ece7b175d3dcdb6a444fc5",
+      "d": 3,
+      "job": 1554,
+      "tag": "j1554_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 1204,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 173
+        },
+        "third_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 39,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 194
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1554_t3000_free/result.json",
+      "sha256": "e8093f3278f8b4335c561700e843533fd97df776c6a3f375132e8f7acb67c291",
+      "d": 3,
+      "job": 1554,
+      "tag": "j1554_t3000_free",
+      "completed": true,
+      "passed": false,
+      "status": "fault_audit_failed",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 136,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 214
+        }
+      },
+      "single_faults": {
+        "terms": 122807,
+        "kept": 118762,
+        "misdecoded": 16,
+        "undetected": 1,
+        "opposite_observable_collisions": 15
+      }
+    },
+    {
+      "path": "attempts/d3/j1554_t4000_free/result.json",
+      "sha256": "cd68eb02bb4e87de1ad13912f4b09b35f2d935483ed371f5d2e89a610fe1b7a7",
+      "d": 3,
+      "job": 1554,
+      "tag": "j1554_t4000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 214
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d3/j1554_t5000_free/result.json",
+      "sha256": "0cc9583ec81789a626fc89dfc8ea1f8a171e6515e601e9110fc4abd7659ed202",
+      "d": 3,
+      "job": 1554,
+      "tag": "j1554_t5000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 28,
+          "reference_initialization": true
+        },
+        "third_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 45,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": false,
+          "required_template_checks": 298
+        }
+      },
+      "single_faults": {
+        "terms": 122786,
+        "kept": 119003,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0001_t0_free/result.json",
+      "sha256": "2e9011699d9352728299a4c6241eae880e8e70292d2401f73a92db6527bd630a",
+      "d": 5,
+      "job": 1,
+      "tag": "j0001_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {},
+      "single_faults": {
+        "terms": 168346,
+        "kept": 161921,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0114_t0_free/result.json",
+      "sha256": "3647095aa93befa27df9d5e4bea4d87660b8edbd9f52da83cafc0db599914f98",
+      "d": 5,
+      "job": 114,
+      "tag": "j0114_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "required_template_checks": 72,
+          "reference_initialization": true
+        }
+      },
+      "single_faults": {
+        "terms": 136883,
+        "kept": 130395,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0159_t6000_free/result.json",
+      "sha256": "33b9afff6cc94020e07f8ba98e611015aa2d8b1e0decdf02ad52f42c7521f914",
+      "d": 5,
+      "job": 159,
+      "tag": "j0159_t6000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 468,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 15
+        }
+      },
+      "single_faults": {
+        "terms": 134660,
+        "kept": 128172,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0196_t0_free/result.json",
+      "sha256": "172f032b75f4927e50a4130c98845fc0b24a454f454006f804d5c88fe1e67d31",
+      "d": 5,
+      "job": 196,
+      "tag": "j0196_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 133
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d5/j0196_t1000_free/result.json",
+      "sha256": "f6b490bf6b69cb3d6b9cf75c289f5507cfc2cd4ec20007b770fccb4c244ddd63",
+      "d": 5,
+      "job": 196,
+      "tag": "j0196_t1000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 578,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 31
+        }
+      },
+      "single_faults": {
+        "terms": 127147,
+        "kept": 120638,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0399_t6000_free/result.json",
+      "sha256": "1de676667933f5911a5466dcb9bc4cc241729784a3893d6f457390f5d8dcac62",
+      "d": 5,
+      "job": 399,
+      "tag": "j0399_t6000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 998,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 31
+        }
+      },
+      "single_faults": {
+        "terms": 119017,
+        "kept": 112372,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0419_t0_free/result.json",
+      "sha256": "609f41aba17af1bf2f170e1105b27854be889e01097ce14bbfffc1fb55ef9d53",
+      "d": 5,
+      "job": 419,
+      "tag": "j0419_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 485,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 72
+        }
+      },
+      "single_faults": {
+        "terms": 126940,
+        "kept": 120452,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0468_t-1_free/result.json",
+      "sha256": "8237902bce7ec68c89b24665e844bf74835b33853631bdc3fe0800ec17241a67",
+      "d": 5,
+      "job": 468,
+      "tag": "j0468_t-1_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 0,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 0
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d5/j0468_t-1_ref/result.json",
+      "sha256": "8a6e5da01c3da0b5c53b56a562266a764f0da06c9e0180e50478266e638ba913",
+      "d": 5,
+      "job": 468,
+      "tag": "j0468_t-1_ref",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 9,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 0
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d5/j0468_t6000_free/result.json",
+      "sha256": "b82512d16b9af48e83cc94f9e6dd17cf65f343e2a3924c8fccc5aeec81347694",
+      "d": 5,
+      "job": 468,
+      "tag": "j0468_t6000_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 2,
+          "feasible": false,
+          "dependency_cuts": 71,
+          "solver_message": "UNSAT in the stated one-logical graft constraints",
+          "required_template_checks": 23
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d5/j0468_t8000_free/result.json",
+      "sha256": "5bba424f3985b42738a2a19c7a6524e8668a5b382d672eeb0f5607b7e0e1957b",
+      "d": 5,
+      "job": 468,
+      "tag": "j0468_t8000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 1408,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 21
+        }
+      },
+      "single_faults": {
+        "terms": 114056,
+        "kept": 107554,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0945_t6000_free/result.json",
+      "sha256": "89c061336ad5432756e7f9ca6a70b45d09e72e4ff00ba56dfea56fe75a8d23b2",
+      "d": 5,
+      "job": 945,
+      "tag": "j0945_t6000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 2015,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 31
+        }
+      },
+      "single_faults": {
+        "terms": 100492,
+        "kept": 93890,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j0957_t0_free/result.json",
+      "sha256": "7b330aacbe5dd5b56b86a52a4f73032ebf3fc6400e00d3ef4339816f299b02ba",
+      "d": 5,
+      "job": 957,
+      "tag": "j0957_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 1,
+          "feasible": false,
+          "dependency_cuts": 338,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "required_template_checks": 305
+        }
+      },
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d5/j0957_t1000_free/result.json",
+      "sha256": "93ceeb4ccedabedf0bb46c05f8792e38dc3f92ea98ceec46ffd230ecf2313478",
+      "d": 5,
+      "job": 957,
+      "tag": "j0957_t1000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 1895,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 31
+        }
+      },
+      "single_faults": {
+        "terms": 101998,
+        "kept": 95024,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j1097_t6000_free/result.json",
+      "sha256": "6cc76518c3ebea804d09891f26b6ebf04691c97d537d43d440fb7fff5b92cbb7",
+      "d": 5,
+      "job": 1097,
+      "tag": "j1097_t6000_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 2223,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 31
+        }
+      },
+      "single_faults": {
+        "terms": 95892,
+        "kept": 88918,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    },
+    {
+      "path": "attempts/d5/j1169_t0_free/result.json",
+      "sha256": "49149aff5f61e26e4ec5e483e99fd04281ceed948c4cb6e6c8a4e9ef3f7fcf60",
+      "d": 5,
+      "job": 1169,
+      "tag": "j1169_t0_free",
+      "completed": true,
+      "passed": false,
+      "status": "construction_or_audit_failed",
+      "error": "KeyError((45+15j))",
+      "search_stages": {},
+      "single_faults": null
+    },
+    {
+      "path": "attempts/d5/j1249_t0_free/result.json",
+      "sha256": "9d28a34a498b0bae0ac211f7d8205ecc99409306d2655f47d8c3265eaa117688",
+      "d": 5,
+      "job": 1249,
+      "tag": "j1249_t0_free",
+      "completed": true,
+      "passed": true,
+      "status": "validated",
+      "error": null,
+      "search_stages": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "dependency_cuts": 887,
+          "solver_message": "independently verified SAT witness",
+          "reference_initialization": true,
+          "required_template_checks": 333
+        }
+      },
+      "single_faults": {
+        "terms": 88078,
+        "kept": 80718,
+        "misdecoded": 0,
+        "undetected": 0,
+        "opposite_observable_collisions": 0
+      }
+    }
+  ],
+  "statuses": {
+    "validated": 29,
+    "no_witness_found": 37,
+    "fault_audit_failed": 1,
+    "construction_or_audit_failed": 1
+  },
+  "interpretation": "Search failures and timeouts are not general no-go proofs. Intermediate SAT assignments are not final witnesses."
+}

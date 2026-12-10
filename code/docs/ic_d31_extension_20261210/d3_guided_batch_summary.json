@@ -1,0 +1,909 @@
+{
+  "completed": true,
+  "rows": [
+    {
+      "job": 1210,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        36.0,
+        0.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j1210_t7000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1210_t7000.json",
+          "template_sha256": "36b78241a23f35b4b11b9ca879c7174037c6a510892741c2bfbc12a88ee1abed",
+          "required_template_checks": 28,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "CryptoMiniSat native XOR with optional fixed-preparation unit clauses",
+          "solver_status": 1,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 560345,
+          "clauses": 989246,
+          "candidate_checks": 3037,
+          "dependency_cuts": 149,
+          "fixed_initialization_count": 54,
+          "fixed_initialization": [
+            {
+              "xy": [
+                30.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                31.0,
+                -3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                31.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                31.0,
+                1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                31.0,
+                3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                32.0,
+                -4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                32.0,
+                -2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                32.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                32.0,
+                2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                32.0,
+                4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                33.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                33.0,
+                -3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                33.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                33.0,
+                1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                33.0,
+                3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                33.0,
+                5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                34.0,
+                -4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                34.0,
+                -2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                34.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                34.0,
+                2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                34.0,
+                4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                -3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                -6.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                -4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                -2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                6.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                38.0,
+                -4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                38.0,
+                -2.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                38.0,
+                4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                -3.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                39.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                40.0,
+                -4.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                40.0,
+                -2.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                40.0,
+                2.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                40.0,
+                4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                41.0,
+                -3.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                41.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                41.0,
+                1.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                41.0,
+                3.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                42.0,
+                0.0
+              ],
+              "basis": "Z"
+            }
+          ],
+          "preparation_guidance_restricted": true,
+          "all_original_constraints_and_independent_checks_retained": true,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "returned_witness_original_and_guidance_CNF_clauses_rechecked": false,
+          "physical_acceptance_gates_unchanged": true,
+          "preparation_guidance_evidence": "code/docs/ic_d31_extension_20261210/attempts/d3/j1210_t7000_free/preparation_guidance.json",
+          "preparation_guidance_evidence_sha256": "8e301cf5f452d47956e08c2554c44eb0043bf8218c72e4a3a70887caaba55c3b",
+          "guidance_spec_sha256": "ee2c1c8270bb8de61b7946ac09974d5103d64a67a4ec3dd889cebd1749b098d3",
+          "guidance_source_sha256": {
+            "code/docs/ic_d31_extension_20261210/attempts/d3/j1210_t0_free/first_recipe.json": "5dc79e573a09a3e7989dc7222714949c32ab19fd7e02cdd7384b71afc3a23fdb",
+            "code/docs/ic_d31_extension_20261210/attempts/d3/j1475_t3000_free/result.json": "3d5a03db0b874af996aa328e6f2457a8611152e7082b50be40681f507f3233b0",
+            "tests/test_ic_d31_d3_preparation_guided_20261210.py": "c6c788514cdb1a20067e8ff5bcfaa0b5764d6a66dfc340c8f1d15ba288728366",
+            "tests/ic_d31_fixed_initialization_sat_20261210.py": "6109a511a1ab973ff9ad00f9992fc220757d0a1f612dd847a458941ee703b38b",
+            "tests/ic_d31_reuse_seams_20261210.py": "e553cd0846c18fdf5cf7c440cb868098c175387d800510d22e7d7421dd13d236",
+            "tests/ic_d31_circuits_20261210.py": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+            "tests/ic_site_atlas_cryptosat_20261126.py": "cc8fbd41d4e41f76ac4b89c981bb9e1419c9422532792e9da5f4dfdd34b73558",
+            "tests/ic_d5_d23_free_initialization_sat_20261209.py": "3560e3760120bfaf6d131e320a203c1d02163b52669509bdcf2ed19972652ac7"
+          },
+          "fixed_subset_independently_checked_before_optional_reference_restoration": false,
+          "physical_initialization_after_reference_restoration_is_recorded_in_recipe": true,
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1210_t7000.json",
+          "template_sha256": "36b78241a23f35b4b11b9ca879c7174037c6a510892741c2bfbc12a88ee1abed",
+          "required_template_checks": 78,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 977.9737442879705
+    },
+    {
+      "job": 1353,
+      "d": 3,
+      "D": 31,
+      "origin_xy": [
+        40.0,
+        -4.0
+      ],
+      "reflected_allocation": false,
+      "local_missing_xy": [],
+      "location_class": "interior",
+      "completed": true,
+      "passed": false,
+      "tag": "j1353_t7000_free",
+      "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+      "target_size": 31,
+      "construction": {
+        "first_search": {
+          "solver_status": 0,
+          "feasible": true,
+          "method": "Full frozen seam replay and independent full-D constraints",
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1353_t7000.json",
+          "template_sha256": "7f8798087a161de5f75062d0a7512679bb2f539ada8dc4848879f0e834f25a29",
+          "required_template_checks": 28,
+          "free_initialization_search": true,
+          "local_first_template": true,
+          "reference_initialization": true,
+          "changed_preparation_choices": 0
+        },
+        "third_search": {
+          "engine": "CryptoMiniSat native XOR with optional fixed-preparation unit clauses",
+          "solver_status": 1,
+          "feasible": false,
+          "single_logical_required": true,
+          "full_input_syndrome_required": true,
+          "final_degree_two_required": true,
+          "input_channel_constraints": true,
+          "variables": 627875,
+          "clauses": 1106189,
+          "candidate_checks": 3437,
+          "dependency_cuts": 86,
+          "fixed_initialization_count": 54,
+          "fixed_initialization": [
+            {
+              "xy": [
+                34.0,
+                -4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                -7.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                -3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                35.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                -8.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                -6.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                -4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                -2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                36.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -9.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -7.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                37.0,
+                1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                38.0,
+                -8.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                38.0,
+                -6.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                38.0,
+                -4.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                38.0,
+                -2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                38.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                -9.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                -7.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                -3.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                39.0,
+                1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                40.0,
+                -10.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                40.0,
+                -8.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                40.0,
+                -6.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                40.0,
+                -2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                40.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                40.0,
+                2.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                41.0,
+                -9.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                41.0,
+                -7.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                41.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                41.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                41.0,
+                1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                42.0,
+                -8.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                42.0,
+                -6.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                42.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                43.0,
+                -9.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                43.0,
+                -7.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                43.0,
+                -5.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                43.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                44.0,
+                -8.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                44.0,
+                -6.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                44.0,
+                -2.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                44.0,
+                0.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                45.0,
+                -7.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                45.0,
+                -5.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                45.0,
+                -3.0
+              ],
+              "basis": "X"
+            },
+            {
+              "xy": [
+                45.0,
+                -1.0
+              ],
+              "basis": "Z"
+            },
+            {
+              "xy": [
+                46.0,
+                -4.0
+              ],
+              "basis": "Z"
+            }
+          ],
+          "preparation_guidance_restricted": true,
+          "all_original_constraints_and_independent_checks_retained": true,
+          "solver_message": "SAT time limit; unknown, not UNSAT",
+          "returned_witness_original_and_guidance_CNF_clauses_rechecked": false,
+          "physical_acceptance_gates_unchanged": true,
+          "preparation_guidance_evidence": "code/docs/ic_d31_extension_20261210/attempts/d3/j1353_t7000_free/preparation_guidance.json",
+          "preparation_guidance_evidence_sha256": "77a1924ccf74841fbf20b6e1a97f3efd14520688a7b0434b5c2b223caf78e4d9",
+          "guidance_spec_sha256": "1925544972b593fcebdab16eb659d326091d1d7344b3329c8d9edb08a5fb624b",
+          "guidance_source_sha256": {
+            "code/docs/ic_d31_extension_20261210/attempts/d3/j1353_t0_free/first_recipe.json": "b7d32dca487a99e9a2233fdecd2abb4d288d9aaf22e6b682166852841b3c81cf",
+            "code/docs/ic_d31_extension_20261210/attempts/d3/j0590_t2000_free/result.json": "6486c65164e7ff572ddfdaac7ae4c23e22b12cd5d36e43181319726b2fffe547",
+            "tests/test_ic_d31_d3_preparation_guided_20261210.py": "c6c788514cdb1a20067e8ff5bcfaa0b5764d6a66dfc340c8f1d15ba288728366",
+            "tests/ic_d31_fixed_initialization_sat_20261210.py": "6109a511a1ab973ff9ad00f9992fc220757d0a1f612dd847a458941ee703b38b",
+            "tests/ic_d31_reuse_seams_20261210.py": "e553cd0846c18fdf5cf7c440cb868098c175387d800510d22e7d7421dd13d236",
+            "tests/ic_d31_circuits_20261210.py": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+            "tests/ic_site_atlas_cryptosat_20261126.py": "cc8fbd41d4e41f76ac4b89c981bb9e1419c9422532792e9da5f4dfdd34b73558",
+            "tests/ic_d5_d23_free_initialization_sat_20261209.py": "3560e3760120bfaf6d131e320a203c1d02163b52669509bdcf2ed19972652ac7"
+          },
+          "fixed_subset_independently_checked_before_optional_reference_restoration": false,
+          "physical_initialization_after_reference_restoration_is_recorded_in_recipe": true,
+          "template_source": "code/docs/ic_d31_extension_20261210/reuse_seam_templates/j1353_t7000.json",
+          "template_sha256": "7f8798087a161de5f75062d0a7512679bb2f539ada8dc4848879f0e834f25a29",
+          "required_template_checks": 81,
+          "free_initialization_search": true,
+          "local_first_template": true
+        }
+      },
+      "status": "no_witness_found",
+      "seconds": 980.8172157349763
+    }
+  ]
+}

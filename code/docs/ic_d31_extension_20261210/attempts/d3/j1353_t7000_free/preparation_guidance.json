@@ -1,0 +1,422 @@
+{
+  "job": 1353,
+  "d": 3,
+  "D": 31,
+  "origin_xy": [
+    40.0,
+    -4.0
+  ],
+  "rank": 7000,
+  "first_recipe_source": "code/docs/ic_d31_extension_20261210/attempts/d3/j1353_t0_free/first_recipe.json",
+  "third_recipe_source": "code/docs/ic_d31_extension_20261210/attempts/d3/j0590_t2000_free/result.json",
+  "preparation_radius": 6,
+  "optional_seam_radius": 8,
+  "radius_metric": "Euclidean distance to the target IC origin",
+  "per_stage_search_seconds": 900,
+  "source_sha256": {
+    "code/docs/ic_d31_extension_20261210/attempts/d3/j1353_t0_free/first_recipe.json": "b7d32dca487a99e9a2233fdecd2abb4d288d9aaf22e6b682166852841b3c81cf",
+    "code/docs/ic_d31_extension_20261210/attempts/d3/j0590_t2000_free/result.json": "6486c65164e7ff572ddfdaac7ae4c23e22b12cd5d36e43181319726b2fffe547",
+    "tests/test_ic_d31_d3_preparation_guided_20261210.py": "c6c788514cdb1a20067e8ff5bcfaa0b5764d6a66dfc340c8f1d15ba288728366",
+    "tests/ic_d31_fixed_initialization_sat_20261210.py": "6109a511a1ab973ff9ad00f9992fc220757d0a1f612dd847a458941ee703b38b",
+    "tests/ic_d31_reuse_seams_20261210.py": "e553cd0846c18fdf5cf7c440cb868098c175387d800510d22e7d7421dd13d236",
+    "tests/ic_d31_circuits_20261210.py": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+    "tests/ic_site_atlas_cryptosat_20261126.py": "cc8fbd41d4e41f76ac4b89c981bb9e1419c9422532792e9da5f4dfdd34b73558",
+    "tests/ic_d5_d23_free_initialization_sat_20261209.py": "3560e3760120bfaf6d131e320a203c1d02163b52669509bdcf2ed19972652ac7"
+  },
+  "original_first_seam_frozen": true,
+  "initial_IC_data_never_in_preparation_subset": true,
+  "restriction_is_search_heuristic_only": true,
+  "reference_initialization_restoration_allowed_if_independently_compatible": true,
+  "all_existing_acceptance_criteria_unchanged": true,
+  "preparation_guidance": [
+    {
+      "xy": [
+        34.0,
+        -4.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        35.0,
+        -7.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        35.0,
+        -5.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        35.0,
+        -3.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        35.0,
+        -1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        36.0,
+        -8.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        36.0,
+        -6.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        36.0,
+        -4.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        36.0,
+        -2.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        36.0,
+        0.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        37.0,
+        -9.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        37.0,
+        -7.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        37.0,
+        -5.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        37.0,
+        -3.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        37.0,
+        -1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        37.0,
+        1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        38.0,
+        -8.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        38.0,
+        -6.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        38.0,
+        -4.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        38.0,
+        -2.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        38.0,
+        0.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        39.0,
+        -9.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        39.0,
+        -7.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        39.0,
+        -5.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        39.0,
+        -3.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        39.0,
+        -1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        39.0,
+        1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        40.0,
+        -10.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        40.0,
+        -8.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        40.0,
+        -6.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        40.0,
+        -2.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        40.0,
+        0.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        40.0,
+        2.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        41.0,
+        -9.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        41.0,
+        -7.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        41.0,
+        -5.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        41.0,
+        -1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        41.0,
+        1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        42.0,
+        -8.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        42.0,
+        -6.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        42.0,
+        0.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        43.0,
+        -9.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        43.0,
+        -7.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        43.0,
+        -5.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        43.0,
+        0.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        44.0,
+        -8.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        44.0,
+        -6.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        44.0,
+        -2.0
+      ],
+      "basis": "X"
+    },
+    {
+      "xy": [
+        44.0,
+        0.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        45.0,
+        -7.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        45.0,
+        -5.0
+      ],
+      "basis": "X"
+    },
+    {
+      "xy": [
+        45.0,
+        -3.0
+      ],
+      "basis": "X"
+    },
+    {
+      "xy": [
+        45.0,
+        -1.0
+      ],
+      "basis": "Z"
+    },
+    {
+      "xy": [
+        46.0,
+        -4.0
+      ],
+      "basis": "Z"
+    }
+  ],
+  "fixed_initialization_count": 54,
+  "candidate_new_data_count": 954,
+  "mandatory_third_constraints_preserved": true,
+  "subset_restriction_mechanism": "Hard unit clauses on existing preparation variables",
+  "restricted_UNSAT_is_not_unrestricted_graft_UNSAT": true,
+  "source_initialization_translation_xy": [
+    16.0,
+    4.0
+  ],
+  "guidance_spec": "code/docs/ic_d31_extension_20261210/preparation_guidance_specs/j1353_t7000.json",
+  "guidance_spec_sha256": "1925544972b593fcebdab16eb659d326091d1d7344b3329c8d9edb08a5fb624b"
+}

@@ -1,0 +1,38 @@
+{
+  "job": 282,
+  "d": 3,
+  "D": 23,
+  "origin_xy": [
+    16.0,
+    0.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "previous_evidence": "code/docs/ic_corner_inclusive_20261126/d3_D23/jobs/0282.json",
+  "previous_sha256": "84fb615bd1941dbdaddc58ffeafb32cec7242653f2893aed618140ac1076c1f0",
+  "search": "native XOR, existing physical seam pool",
+  "source_sha256": "6a0de5fa5078bb56df5aee77e4cb2deebbc2d98aab759da78bf58a06189a8226",
+  "time_limit_per_solve": 120,
+  "construction": {
+    "first_search": {
+      "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 296261,
+      "clauses": 645906,
+      "candidate_checks": 1370,
+      "dependency_cuts": 464,
+      "solver_message": "SAT time limit; unknown, not UNSAT"
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 136.14132119598798,
+  "adapter_sha256": "d9e9df2e698493e93f3d0c2c95d0d1ebfad38a03eb76bce3efa71adc6bfd11ff"
+}

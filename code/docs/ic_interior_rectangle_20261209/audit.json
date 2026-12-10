@@ -1,0 +1,666 @@
+{
+  "scope": "All 53 frozen interior ICs and existing geometry evidence for three retained direct Escapes.",
+  "data_rectangle": "0 <= (x-y)/2, (x+y)/2 <= D-1",
+  "standard_patch": "make_surface_code(D,D).used_set, including ordinary syndrome ancillas",
+  "no_design_changed": true,
+  "new_fault_validation": false,
+  "summaries": [
+    {
+      "case": "d3_D15",
+      "interior_IC_sites": 5,
+      "retained_direct_sites": []
+    },
+    {
+      "case": "d3_D19",
+      "interior_IC_sites": 13,
+      "retained_direct_sites": [
+        22,
+        24
+      ]
+    },
+    {
+      "case": "d3_D23",
+      "interior_IC_sites": 25,
+      "retained_direct_sites": []
+    },
+    {
+      "case": "d5_D15",
+      "interior_IC_sites": 1,
+      "retained_direct_sites": []
+    },
+    {
+      "case": "d5_D19",
+      "interior_IC_sites": 4,
+      "retained_direct_sites": [
+        8
+      ]
+    },
+    {
+      "case": "d5_D23",
+      "interior_IC_sites": 5,
+      "retained_direct_sites": []
+    }
+  ],
+  "interior_IC": [
+    {
+      "case": "d3_D15",
+      "site": 16,
+      "index": 1490,
+      "origin_xy": [
+        7.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D15",
+      "site": 17,
+      "index": 1591,
+      "origin_xy": [
+        12.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D15",
+      "site": 18,
+      "index": 1595,
+      "origin_xy": [
+        12.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D15",
+      "site": 19,
+      "index": 1599,
+      "origin_xy": [
+        12.0,
+        5.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D15",
+      "site": 20,
+      "index": 1702,
+      "origin_xy": [
+        17.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 20,
+      "index": 647,
+      "origin_xy": [
+        10.0,
+        -2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 21,
+      "index": 730,
+      "origin_xy": [
+        14.0,
+        -2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 22,
+      "index": 779,
+      "origin_xy": [
+        16.0,
+        -6.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 23,
+      "index": 787,
+      "origin_xy": [
+        16.0,
+        2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 24,
+      "index": 835,
+      "origin_xy": [
+        18.0,
+        -10.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 25,
+      "index": 843,
+      "origin_xy": [
+        18.0,
+        -2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 26,
+      "index": 851,
+      "origin_xy": [
+        18.0,
+        6.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 27,
+      "index": 902,
+      "origin_xy": [
+        20.0,
+        -6.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 28,
+      "index": 910,
+      "origin_xy": [
+        20.0,
+        2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 29,
+      "index": 964,
+      "origin_xy": [
+        22.0,
+        -2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 30,
+      "index": 1011,
+      "origin_xy": [
+        24.0,
+        -6.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 31,
+      "index": 1019,
+      "origin_xy": [
+        24.0,
+        2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D19",
+      "site": 32,
+      "index": 1060,
+      "origin_xy": [
+        26.0,
+        -2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 24,
+      "index": 4430,
+      "origin_xy": [
+        9.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 25,
+      "index": 4474,
+      "origin_xy": [
+        11.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 26,
+      "index": 4516,
+      "origin_xy": [
+        13.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 27,
+      "index": 4568,
+      "origin_xy": [
+        15.0,
+        -7.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 28,
+      "index": 4576,
+      "origin_xy": [
+        15.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 29,
+      "index": 4628,
+      "origin_xy": [
+        17.0,
+        -11.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 30,
+      "index": 4636,
+      "origin_xy": [
+        17.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 31,
+      "index": 4644,
+      "origin_xy": [
+        17.0,
+        5.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 32,
+      "index": 4703,
+      "origin_xy": [
+        19.0,
+        -7.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 33,
+      "index": 4711,
+      "origin_xy": [
+        19.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 34,
+      "index": 4719,
+      "origin_xy": [
+        19.0,
+        9.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 35,
+      "index": 4775,
+      "origin_xy": [
+        21.0,
+        -11.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 36,
+      "index": 4783,
+      "origin_xy": [
+        21.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 37,
+      "index": 4791,
+      "origin_xy": [
+        21.0,
+        5.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 38,
+      "index": 4857,
+      "origin_xy": [
+        23.0,
+        -7.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 39,
+      "index": 4865,
+      "origin_xy": [
+        23.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 40,
+      "index": 4873,
+      "origin_xy": [
+        23.0,
+        9.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 41,
+      "index": 4925,
+      "origin_xy": [
+        25.0,
+        -11.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 42,
+      "index": 4933,
+      "origin_xy": [
+        25.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 43,
+      "index": 4941,
+      "origin_xy": [
+        25.0,
+        5.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 44,
+      "index": 4994,
+      "origin_xy": [
+        27.0,
+        -7.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 45,
+      "index": 5002,
+      "origin_xy": [
+        27.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 46,
+      "index": 5055,
+      "origin_xy": [
+        29.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 47,
+      "index": 5107,
+      "origin_xy": [
+        31.0,
+        1.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d3_D23",
+      "site": 48,
+      "index": 5143,
+      "origin_xy": [
+        33.0,
+        -3.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D15",
+      "site": 8,
+      "index": 347,
+      "origin_xy": [
+        15.0,
+        -4.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D19",
+      "site": 8,
+      "index": 549,
+      "origin_xy": [
+        16.0,
+        -4.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D19",
+      "site": 9,
+      "index": 671,
+      "origin_xy": [
+        21.0,
+        -10.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D19",
+      "site": 10,
+      "index": 683,
+      "origin_xy": [
+        21.0,
+        2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D19",
+      "site": 11,
+      "index": 781,
+      "origin_xy": [
+        26.0,
+        -4.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D23",
+      "site": 12,
+      "index": 99,
+      "origin_xy": [
+        10.0,
+        -9.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D23",
+      "site": 13,
+      "index": 206,
+      "origin_xy": [
+        14.0,
+        -2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D23",
+      "site": 14,
+      "index": 344,
+      "origin_xy": [
+        18.0,
+        5.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D23",
+      "site": 15,
+      "index": 365,
+      "origin_xy": [
+        19.0,
+        -9.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    },
+    {
+      "case": "d5_D23",
+      "site": 16,
+      "index": 493,
+      "origin_xy": [
+        23.0,
+        -2.0
+      ],
+      "data_outside_rectangle": [],
+      "ancillas_outside_rectangle": []
+    }
+  ],
+  "retained_direct": [
+    {
+      "case": "d3_D19",
+      "site": 22,
+      "source": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0172.stim",
+      "outside_standard_sites": 0,
+      "outside_standard_hull": 0,
+      "used_standard_boundary_ancilla_sites_outside_data_rectangle": 36
+    },
+    {
+      "case": "d3_D19",
+      "site": 24,
+      "source": "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0080.stim",
+      "outside_standard_sites": 0,
+      "outside_standard_hull": 0,
+      "used_standard_boundary_ancilla_sites_outside_data_rectangle": 36
+    },
+    {
+      "case": "d5_D19",
+      "site": 8,
+      "source": "code/docs/ic_d5_transport_complete_20261207/d5_D19/jobs/0215.stim",
+      "outside_standard_sites": 0,
+      "outside_standard_hull": 0,
+      "used_standard_boundary_ancilla_sites_outside_data_rectangle": 36
+    }
+  ],
+  "source_sha256": {
+    "tests/test_ic_interior_rectangle_20261209.py": "f7cc7d01643f04e04e4973dca0d43d8890b1ed31c04a9cb51c09be8f99b5d38e",
+    "code/docs/ic_inplace_direct_escape_20261208/contract.json": "cdccf4f72d158aca9afcc93325210ecdbfa22711368b603998cf0867a156bde3",
+    "code/docs/ic_direct_escape_footprint_audit_20261209/audit.json": "a655e14ebf415eac80e4aee5e27a950a558344f1d2daa8dd1b45541c0352bbb5",
+    "code/docs/ic_escape_validation_map_20261208/sites.csv": "a9a29150ca0f6ca2a0a7e80783840c388b29bb1e07fc3f2dfff3d8b436d1c160",
+    "code/src/cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+    "code/src/cultiv/_construction/_surface_code.py": "f316ed3f6a9f2a9fc63c7c25a32ac1dadf57bd8a37395b9da28a35cab5498cd1",
+    "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0172.stim": "d88b14d4e334fb993b56d601289182f303a1969c35ef559068f24757089e8d55",
+    "code/docs/ic_d3_d19_inward_20261207/d3_D19/jobs/0080.stim": "d6af43477f48543c873dbe086a5a8c588751f65da862d0b2155ed4508241343b",
+    "code/docs/ic_d5_transport_complete_20261207/d5_D19/jobs/0215.stim": "32cc0908fd31489b12ac06f5d98beb7ee6997b33aef8278328753738ea5d09fd"
+  }
+}

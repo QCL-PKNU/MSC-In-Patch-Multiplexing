@@ -1,0 +1,40 @@
+{
+  "job": 468,
+  "d": 5,
+  "D": 31,
+  "origin_xy": [
+    22.0,
+    -20.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "tag": "j0468_t-1_free",
+  "source_sha256": "680dcd064c71be8a5d13b09f934822fc817d1407254f65e167300d5101f18e00",
+  "target_size": 31,
+  "construction": {
+    "first_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 753456,
+      "clauses": 1482553,
+      "candidate_checks": 3852,
+      "dependency_cuts": 0,
+      "solver_message": "SAT time limit; unknown, not UNSAT",
+      "template_source": null,
+      "template_sha256": null,
+      "required_template_checks": 0,
+      "free_initialization_search": true,
+      "local_first_template": false
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 976.6805654440541
+}

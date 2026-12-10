@@ -1,0 +1,203 @@
+{
+  "completed": true,
+  "all_summary_sources_verified": true,
+  "checks": [
+    {
+      "run": "20261209-154854-828379",
+      "check": "pytest-outer-diagnostic",
+      "status": "passed",
+      "sha256": {
+        "command.json": "131d6bd88f5a0dbc01543abcc0ed3e1f823ac9e7790b8134917d29600ea8008f",
+        "stdout.log": "e07473d0357393754705c5b87010b5f472c56e6823f1547066d2effd108315c0",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-155002-791125",
+      "check": "pytest-outer-diagnostic",
+      "status": "passed",
+      "sha256": {
+        "command.json": "bbb26f3b03f66d08d3e1ff218d5262c8f2c7d23f7bc85dc586ff776373a90f33",
+        "stdout.log": "6cdaa155a1c5d4e8ed2e606232b8410e80a2e462932b61ac2c1bb34e482a24a0",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-155201-311176",
+      "check": "pytest-outer-diagnostic",
+      "status": "passed",
+      "sha256": {
+        "command.json": "b2b1c193f6cc8da13551d828cbeabaaca5d9b559641e6cc0f7673e7c06b3a105",
+        "stdout.log": "c6753687bc361d3d259d508bb7499cf5e943f3d426690f52a0b8794efbde6c4d",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-155526-893193",
+      "check": "pytest-outer-diagnostic",
+      "status": "passed",
+      "sha256": {
+        "command.json": "2c1870940ed531456f71027b1792712f58f7691941026f9daa9c7f5e7cd23de6",
+        "stdout.log": "777217964fb5cf89acf8088a0a45c604bae989e88aed5f0386caa878f48bcd95",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-155645-079256",
+      "check": "pytest-outer-diagnostic",
+      "status": "passed",
+      "sha256": {
+        "command.json": "29c5c9425837a4b96b98d0c2c6cbb98b523822ec0e6151939cc0c5c5241e5bc2",
+        "stdout.log": "d9385037b2f354b4de1e98b084790f031a4216b5e86df80e080b085b589a9fdd",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-155952-079968",
+      "check": "pytest-outer-diagnostic",
+      "status": "passed",
+      "sha256": {
+        "command.json": "3af2926fe5ed25e841cf6c1e2d79be88d0773d8163a2bb96e581236fff229b80",
+        "stdout.log": "c4bcfc9024fde0b6ee5b4a279b746215f5ea115fd9cf9d253d9c6e1f59a5ba1b",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-160327-250392",
+      "check": "pytest-outer-diagnostic",
+      "status": "passed",
+      "sha256": {
+        "command.json": "7c6e28ea0de9a1460006a79bb40247a64982498d2e66c3ca4edeb0402ccb0b39",
+        "stdout.log": "5d793f962017d7eb122949c90ed054a3ff366f8712618ad5fce01ec21d067ab8",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-160454-599407",
+      "check": "pytest",
+      "status": "failed_import_then_fixed",
+      "sha256": {
+        "command.json": "74370b04dba0645b6274e33b2163013ef26879a56648037d626242f4ddc9141a",
+        "stdout.log": "5ae7f5789ebf4de04db59ba1a64825e817b60049096ae1eabfcbf490bea870c7",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "run": "20261209-160522-788655",
+      "check": "pytest",
+      "status": "passed",
+      "sha256": {
+        "command.json": "74370b04dba0645b6274e33b2163013ef26879a56648037d626242f4ddc9141a",
+        "stdout.log": "960aa492b612a41b332b9dc030ac8554bf4f6c68d035fb7dba7f195076f3d359",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "artifacts_sha256": {
+    "code/docs/ic_d5_d23_direct_completion_20261209/REPORT_EN.txt": "ecff68be77b847011f447929bb1fef4f38493086a31ce2fd079615887399322b",
+    "code/docs/ic_d5_d23_direct_completion_20261209/accepted_witness.json": "6e2eda464f7a5f03369153dee538687fd84401c169df6658f865d6fa67f70016",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t151_s0.json": "801d04a5a359c5ac3b868c818636b0e6844b0d6d0c4a6ad8730f45da69f09506",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t151_s1.json": "aa0d1e3c8a182f9cc595337e0ed2da76598c3a214dbd3b409a9350705d702188",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t151_s2.json": "e05e62c7945e11fb844ad83542a71e7aabf7bea29f64fc58df42865dbe249665",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t151_s3.json": "3e21100b476fe90cf981000ecbd0f65c50d74d0ac6db999b27d7e95d5e9e9701",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t77_s0.json": "a202002324479c42931d1ccd6c309c56d152802137d8c3a31b2aa923df521007",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t77_s1.json": "59469f5db288bb00a254a662e214086ce069852e37b8aa5e9b047658bf3ed6bc",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t77_s2.json": "23d77ecfc807b8b72a6b8bf87824cdc19b8def5273627c96624a1502490dc10d",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/basis_t77_s3.json": "aade0bf4fd97b249c07957dc8d136921a9c879d09bcfcda45a4016922376f909",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/cardnet_t339_1200.json": "95bfbbe10ccbf337b693e6e597af8508f65b7c2df1776eb2afd9772bda517f11",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/cardnet_t77_1200.json": "b662c80fcfeaecc537d4080127cf18a44635892c75d85731067ad9a1defc5ac7",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/free_init_t0_900.json": "66fb27be364d947f092eb74a57c003b66aa4e94fe80492341de34b7228596c6e",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/free_init_t0_900.stim": "f9b1cda46833b88b2e07252623f099215a84019fd4e06e410e4e652ca0f49a39",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/free_init_t151_900.json": "33ad55bbdc50861cc3f0e883570aba1ecd2ddaab40b81e2996a543955dbbc1c9",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/free_init_t151_900.stim": "724cbb5e65f09d5f95f8d42c36d075f5151dddf11175ede9916f3b44f8c3b3e5",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/free_init_t339_900.json": "e837c90c751a7723c48a3ef8e22d7a5ed1c38d5c9f4b58816a3233ed574a9536",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/free_init_t339_900.stim": "69dd7f4417f28cec8fc704ca108dc7c8e1c336aa46139ee10030a9e733cddfab",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/native_1800.json": "2a42c01ca56f9fbc4952e1f6f8309c655516dc968796fd593d4290768e7b4d53",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/rank_cut_t0_600.json": "80f29a7527936d870fc69d8deff8fd5e355e68645961102e51350d73d41edb79",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/rank_cut_t151_600.json": "ab5d685532304bba29420534dc985a6332f1773803f9453ac7bd7955670c0884",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/rank_cut_t339_600.json": "4830688f9f51b47b9970b5016c7ebc3d97392ccebff8e35250204ec3e88c7155",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/reference_prep_free_init_t0_900.json": "5bfa82119b08cb74097c69e8bac9b4bc852b9fd00df92081318b77d9bfcb7570",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/reference_prep_free_init_t0_900.stim": "1687dec7863f37e15790b960f7f6c6ec332bec25218ec4cb92529833b2cd7e27",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/reference_prep_free_init_t151_900.json": "7d6062e02380816cdb5f63a6f945e2863f963f61715a58363e98b4b8b7d84bab",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/reference_prep_free_init_t151_900.stim": "3af6bbe4060855cf813654aad0790809ec6c4a8bb4ffa8cf06b67dbd7e6e8202",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/reference_prep_free_init_t339_900.json": "1bd8e72b3e8ffcaabca92dc114bc1872b7c02bafd1040c231cb7352c18168f98",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/reference_prep_free_init_t339_900.stim": "78a2f764587932c1a35100c1ea1a80e003443e34fdc336f09ce334e1b0baa987",
+    "code/docs/ic_d5_d23_direct_completion_20261209/attempts/template151_1800.json": "1db6441765eb3f5f470921a98b5a8b1479e9060c2e62ef9bd85abf5b83dc643e",
+    "code/docs/ic_d5_d23_direct_completion_20261209/bad_preparation_fault_locations.json": "1bcbc1d2f9516725fbaefa9f9e1d039f544ebf5e712629843b2a4312c5f388a6",
+    "code/docs/ic_d5_d23_direct_completion_20261209/basis_summary.json": "82a3eeffe4d2270f7fd77baad54e80c66a134813a7c1228dfb6965e468832c34",
+    "code/docs/ic_d5_d23_direct_completion_20261209/controlled_physical_comparison.json": "55ee907c7ef82ca8947f3679b657a5a02f88f17323bfd5d1ceb6e3acfb350366",
+    "code/docs/ic_d5_d23_direct_completion_20261209/d5_D23_before_after.pdf": "9ce5522d486910a431baf70d894b4a66c5f4dc6f862457274ae7e09433aea17f",
+    "code/docs/ic_d5_d23_direct_completion_20261209/d5_D23_before_after.png": "f35df7362ae668aa3a1a6ed727be2e73d7d664e1a9c58e5b2ad2a00dd92047f2",
+    "code/docs/ic_d5_d23_direct_completion_20261209/d5_D23_before_after.svg": "16bad0f60ea16920a560438665de372b540dafe79344aa1b1501ca200ba41798",
+    "code/docs/ic_d5_d23_direct_completion_20261209/d5_completed_layouts.pdf": "489e42f20a49d3a17e7b4974e77689a94a82b09e02922f78ecb1fb2282c79bff",
+    "code/docs/ic_d5_d23_direct_completion_20261209/d5_completed_layouts.png": "3a1506683675840e071a8a0c53f1be92c327f7efdecfc96c7e859d44d337d5a4",
+    "code/docs/ic_d5_d23_direct_completion_20261209/d5_completed_layouts.svg": "f1990634676d990b189b95d0992bc0baf7457512ea041b496623450e3aabf454",
+    "code/docs/ic_d5_d23_direct_completion_20261209/encoding_summary.json": "2a016b0509f4d5d777d9c67dd033d5fc2ce175696803bf09afd8036a7b058dab",
+    "code/docs/ic_d5_d23_direct_completion_20261209/initialization_summary.json": "f56fbd2183cb832eeb49b143a81cfb9663a84534d284fa16da2808f8e5376c35",
+    "code/docs/ic_d5_d23_direct_completion_20261209/layouts/d5_D23.json": "212759c9aa9dea3f61bddc4b642247085a1492773eb0c75e8dc569ce7b966503",
+    "code/docs/ic_d5_d23_direct_completion_20261209/long_summary.json": "dedb5b606380800fb71ffdf8a692455efe1e8e8b245f2e494624a95622bc9c74",
+    "code/docs/ic_d5_d23_direct_completion_20261209/preparation_controls/free_init_t0_900.json": "e7223f2db7b71d0f45b0df031491edb2b76efe1d087a6f27f732448e3a387aac",
+    "code/docs/ic_d5_d23_direct_completion_20261209/preparation_controls/free_init_t151_900.json": "3ba2dce3457d2d1e79c98a620d40cf90475d9ea68b2519952dd51379ec2f996a",
+    "code/docs/ic_d5_d23_direct_completion_20261209/preparation_controls/free_init_t339_900.json": "c2ad6420c8b007a30d55dfd87a8c9278af14fb3e40237f68b4beec6c1235757a",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t151_s0.json": "8001d401fd09d5d45f2ba5a523c28773e7cd30239cab58122181b9b634afa333",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t151_s1.json": "f53776f8b56d24f7fd6a13d7c8f8d5e4f2abc61cce60f508885167949a005467",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t151_s2.json": "29650ba61244217855dfe3c85f7dfe601cfe3628a92acbc84aeb9b724d76d2a7",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t151_s3.json": "4f9de8626cb4c38210240964ed646402aa645f940a23a3df52fdcbc7040983b0",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t77_s0.json": "1669afd0c03c4973c7f25a67a18c725ccd50b670324bae297d9f8ab19ecc8715",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t77_s1.json": "029ad2824e5b69e8d95f93aba75c4557325fd12608871e6e35821dbdacf48b00",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t77_s2.json": "83ec0a072c858041adb3cc457eca6d76294bf7ff4951a248cb3958f0a18731d4",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/basis_t77_s3.json": "bde31d8eadfb12560562d609f9f8dfc69399a9d1ac27dc4a5e43d982dfb7948e",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/cardnet_t339_1200.json": "2f2355809a830e9409a36e899e812e9ea172d94457405f7e054f77339001b1db",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/cardnet_t77_1200.json": "1d7ba84c9374e3520a04842018ac0ce4b842a50c4bdd05836d3443d9e162e4bc",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/free_init_t0_900.json": "62028dd1b5be1916a459ccb59f3bae95e4787dbb3248e3c186f3be19ebf4b1a8",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/free_init_t151_900.json": "c4b6c0a8fd79643813256e49d0c4a47c4ba503bf3ff111a2cf6934d1771e580d",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/free_init_t339_900.json": "25aa1459495f5cf1a55eba454c7f2c8966f44e9d713c890c680e276bfd3e341d",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/native_1800.json": "d40fe96e03cfeae3b79442d536c28904bb19279c20c64528e7ae4e121f06cfb3",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/rank_cut_t0_600.json": "216baba82a8c23c1f06091c880aa04130e190ef3365cc514bbb046fb4f04780a",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/rank_cut_t151_600.json": "45331ef1a9439e64f1db8a11269beec2f6fc9c1bc6d94d6fda9ae329c286a3ba",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/rank_cut_t339_600.json": "b6450374e1a25ef318ea63e57fd8696dbac5db72c1549a4ab88f2bec64afb1ec",
+    "code/docs/ic_d5_d23_direct_completion_20261209/progress/template151_1800.json": "3612a401547f89eebe0fbc73fa6cd0ec6b214795374f5fca0f2400a35757c08d",
+    "code/docs/ic_d5_d23_direct_completion_20261209/rank_cut_summary.json": "565b22ac02a0c8ea74d7ac6ac4b4f0890c00fce42f08c34342756cb2e4d0e87d",
+    "code/docs/ic_d5_d23_direct_completion_20261209/reference_preparation_summary.json": "a35a8af00b50dd5eb50e61d35016d1886943ce356616f81694f927d0de8f5aeb",
+    "code/docs/ic_d5_d23_direct_completion_20261209/stages/free_init_t0_900.json": "f757c1303412f4fe2979332d84dc2d5f26bf472c935a3b2088989e06675d45f6",
+    "code/docs/ic_d5_d23_direct_completion_20261209/stages/free_init_t151_900.json": "ee5df44969860183b1d888fff5fc302c60b5cfd7f300c76520985205381182b2",
+    "code/docs/ic_d5_d23_direct_completion_20261209/stages/free_init_t339_900.json": "c6d6c87dc589deee04e1828bed251818217a759f741db7d43baadc02cf4f94dd",
+    "code/docs/ic_d5_d23_direct_completion_20261209/stages/reference_prep_free_init_t0_900.json": "4f7d5b3dcea1e7354b863ac179f012e47173699aeb459a43aaaca44525dfea83",
+    "code/docs/ic_d5_d23_direct_completion_20261209/stages/reference_prep_free_init_t151_900.json": "7702d7b0988a39e152e22748d026869950a571f4a058c81db4f962c40facc3d1",
+    "code/docs/ic_d5_d23_direct_completion_20261209/stages/reference_prep_free_init_t339_900.json": "2a121766919d2877b2d22de28a91d33caecd5a97d940e1f6d35b462a26f9491d",
+    "code/docs/ic_d5_d23_direct_completion_20261209/summary.json": "8dda57d84f226220055c8f482580fa19bf23c0327bd5b02d66360d0dd821e795",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/branch_progress.json": "6e7a8e85f8b23700310eb332445f1aedbed369804c6d7b80f559b94bc33104e8",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/branch_trials.npz": "5d2392fbc7e36cde4fe7078542727a040a970fc10aad067ee5316c6f28986216",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/branch_validation.json": "d0e93c71879605ccac0491de3b6c666e682f2070334297dd03a8957a3ab70e7f",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/ic_ideal.stim": "deba306c779d68820a31ad1a031af052e3d57d1ed8f4edc9af99ba8de4b86b31",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/ic_million.json": "5a84d26cde7cd689bab58eb9ce68397240a8003ae26720028818cb9ce504a5aa",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/ic_noisy.stim": "a2b070a9a657215bdb3d5dcc47b270f51e3523620205ea17e25dbb68404a6a21",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0001.json": "9cff5c823ed3128db471427eb1e7d3472303fd9f03b39c4c841c42a307af876f",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0001.stim": "9e1951f9c3215aef1da700950a4cf4c8d753b031f26c95ce08568032b0f82e0c",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0038.json": "93d2c8dfaba54f4fe6be4b65c11ae7cdd9f84a6de4ce0d0b3381f7d39e8e8910",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0038.stim": "e1932379fa7c9ac07863fdfb16b9c6cfc80e8167f76bd73d29f763ba52864bd6",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0077.json": "d284705da00bc6c456a0d6a9958fe1f5464d740f37e13731353cc90580c561a5",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0077.stim": "35a55c17e902461cc1d4dbb069401a6aa285057841f163f03774d2d161dfb684",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0519.json": "2804873525defb8a16e2ab23c07343986b635fde7abd2cc054e91b8d3d79cdad",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/d5_D23/jobs/0519.stim": "3af6bbe4060855cf813654aad0790809ec6c4a8bb4ffa8cf06b67dbd7e6e8202",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/source_snapshots/8bf57e242d8f29b3135ee7d6834685509b74e308be8c74f61ee03d852799be38.py": "8bf57e242d8f29b3135ee7d6834685509b74e308be8c74f61ee03d852799be38",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/source_snapshots/9ea27855974c096fb2561740a8a3649d4553e1d5237abb92eeb700943763d93f/hashes.json": "7936222c580de718e4645b0725bed145e43ccc7b935ce84e2990a7f91369ad78",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation/source_snapshots/9ea27855974c096fb2561740a8a3649d4553e1d5237abb92eeb700943763d93f/test_ic_edge_first_validation_20261207.py": "d684f5f0224ee44f1c51d3ea6d10520e986712ae8ed78d9e9b0c76b2f066e78c",
+    "code/docs/ic_d5_d23_direct_completion_20261209/validation_inputs.json": "a03f6a163f69a595d13034eccd22fe66cf9566bf705e96f8b90d72514f315cd9"
+  },
+  "script_snapshots_sha256": {
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/ic_d5_d23_completion_20261209.py": "5aefa18437069e70f2b23490d23847860e79bde17826ab5712ffa1b9d4af34ab",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/ic_d5_d23_free_initialization_sat_20261209.py": "3560e3760120bfaf6d131e320a203c1d02163b52669509bdcf2ed19972652ac7",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/ic_d5_d23_rank_cut_sat_20261209.py": "44b1568bfcbfb86dd1c32c5ae221a2c65441348a4c82ff779f33b093dcfa17b9",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_basis_20261209.py": "260b871009b8407d770e7b9e5e1a76ac6ad1a7e642fec999b7879d3d41860005",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_control_20261209.py": "f63bbd442da1d59cbf94e0746267c5756d08b9c561cdec9691a161b8d6927eac",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_encoding_20261209.py": "2b8a0e3f80210469ade06fccde1ecf1e85a38041b76ff321b3e4441f3e67e03c",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_initialization_20261209.py": "530ef9b374bbc5a95e019044205387e9f3c73d36123a1999e8a6e2a1d549d3e3",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_long_20261209.py": "7332099be3dfc5e72744e95f854e295260cd3067937688512268d16a5cb0830b",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_preparation_20261209.py": "895f773a4296e471e5d9d6d76f0d878a6315549130d03d6da9bfc0f082ad98c5",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_rankcuts_20261209.py": "ea755ffe063cf923ec06f1452f559231a2605b3e2284a52f99b45276ebba6484",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_report_20261209.py": "24a45c6e469ea8900eee52b89acbea035f8d817bd619f81089944128b8ffb36d",
+    "code/docs/ic_d5_d23_direct_completion_20261209/check_evidence/test_ic_d5_d23_completion_validation_20261209.py": "69c942138b0ae826fd97c1141bf48f24a2cbc40035d0819a332f2f09d9e81750"
+  },
+  "notes": "Search diagnostic check completion does not itself assert physical acceptance. The all-winner validation/report and controlled-physical-comparison checks passed. IC one-million-shot evidence is reused unchanged; adaptive ten-thousand-shot evidence is newly generated."
+}

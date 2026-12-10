@@ -1,0 +1,37 @@
+{
+  "attempts": [
+    {
+      "method": "full_pool_with_local_template",
+      "seconds": 120,
+      "solver": {
+        "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+        "solver_status": 0,
+        "feasible": true,
+        "single_logical_required": true,
+        "full_input_syndrome_required": true,
+        "final_degree_two_required": true,
+        "input_channel_constraints": true,
+        "variables": 296261,
+        "clauses": 645932,
+        "candidate_checks": 1370,
+        "dependency_cuts": 277,
+        "solver_message": "independently verified SAT witness",
+        "diagnosis": {
+          "status": "candidate_only",
+          "data_qubits": 528,
+          "checks": 527,
+          "encoded_qubits": 1,
+          "anticommuting_pairs": 0,
+          "removed_surface_checks": 126,
+          "added_checks": 98,
+          "candidate_pool": 1404,
+          "pool_rank_upper_bound": 623,
+          "target_distance": 23,
+          "initial_data_unchanged": true
+        },
+        "reference_initialization": true
+      }
+    }
+  ],
+  "solved": true
+}

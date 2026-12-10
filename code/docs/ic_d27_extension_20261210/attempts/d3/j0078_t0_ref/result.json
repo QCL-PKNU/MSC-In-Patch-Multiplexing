@@ -1,0 +1,72 @@
+{
+  "job": 78,
+  "d": 3,
+  "D": 27,
+  "origin_xy": [
+    8.0,
+    0.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "tag": "j0078_t0_ref",
+  "source_sha256": "f0608f8ac678aad9093352492cc4172c4dae021f7eb8b7e40ebc295d82f790c5",
+  "target_size": 27,
+  "construction": {
+    "first_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 0,
+      "feasible": true,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 101336,
+      "clauses": 194334,
+      "candidate_checks": 554,
+      "dependency_cuts": 1,
+      "solver_message": "independently verified SAT witness",
+      "diagnosis": {
+        "status": "candidate_only",
+        "data_qubits": 728,
+        "checks": 727,
+        "encoded_qubits": 1,
+        "anticommuting_pairs": 0,
+        "removed_surface_checks": 74,
+        "added_checks": 46,
+        "candidate_pool": 588,
+        "pool_rank_upper_bound": 771,
+        "target_distance": 27,
+        "initial_data_unchanged": true
+      },
+      "reference_initialization": true,
+      "template_source": "code/docs/ic_d3_spaced_scale_20261209/validation/d3_D19/jobs/0078.json",
+      "template_sha256": "a99a94a47fa3a071e1bda170ec55b388051390bd76075e12c38ff420c735b342",
+      "required_template_checks": 38,
+      "free_initialization_search": false,
+      "changed_preparation_choices": 0
+    },
+    "third_search": {
+      "engine": "glucose42 SAT",
+      "solver_status": 2,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 73103,
+      "clauses": 151146,
+      "candidate_checks": 489,
+      "dependency_cuts": 0,
+      "solver_message": "UNSAT in the stated one-logical graft constraints",
+      "template_source": "code/docs/ic_d3_spaced_scale_20261209/validation/d3_D19/jobs/0078.json",
+      "template_sha256": "a99a94a47fa3a071e1bda170ec55b388051390bd76075e12c38ff420c735b342",
+      "required_template_checks": 41,
+      "free_initialization_search": false
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 33.5124273779802
+}

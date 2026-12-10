@@ -1,0 +1,33 @@
+D27 extension: IC + in-place direct Escape layouts (2026-12-10)
+
+Left: d3. Right: d5. Both panels use the same physical coordinate scale.
+Green marks the full IC data/ancilla support with both IC and its own in-place Escape validated.
+Grey outlines mark the final surface DATA boundary; corner IC protrusions are the previously permitted ones.
+This is a map of two compatible representative layouts, not a union of mutually overlapping alternatives.
+Unshaded regions are not proved impossible. Counts are not unrestricted capacity bounds.
+Exactly one actual passing IC is uniformly selected to Escape in each trial. Existing measurement families are retained.
+
+d  D  total  corners  edges  interiors  accepted/10000  accepted_errors
+3 27 48 4 16 28 8629 0
+5 27 20 4 8 8 7299 0
+
+Source layout/job/circuit/trial hashes and all winner branch flags were checked before plotting.
+Each final layout has a fresh 1000000-shot IC run and 10000 adaptive trials.
+Green indicates passing the stated acceptance gates, not zero stochastic error probability.
+Scope: Clifford/Y proxy, specified depolarizing model, ideal zero-duration loser reset,
+original d5 final static k2. Actual T fidelity and full circuit distanceD are not certified.
+D3 proposal had 52 IC sites; orbit job1189 failed the current fixed-logical constructor.
+The 48-site subset excludes only that orbit; this is not a global impossibility proof.
+D5 finite geometry optimum is 20 under the chosen even-even nonreflected C4 and gap>=2 family.
+D3 finite geometry optimum is 52 before Escape constraints, not a 52-site Escape result.
+D27 allocation is standard surface hardware plus the four original d5 corner circuit footprints.
+Legacy D15/19/23 allocations have eight additional unused edge padding sites; all six prior
+representative layouts fit the standard-plus-corners set. No noncorner circuit uses the padding.
+All noncorner rotated full circuits were checked within standard D27 used_set.
+D3 rounds: edge [3,2], interior [3,3,2]; d5 rounds [5,2]. Original corner circuits retained.
+Grown k=1; final static k=1 for d3 and original k=2 for d5.
+Fixed logical supports, input syndrome, signed XYZ, physical single-fault decoding and every winner branch checked.
+No new post-data cat measurements, hardware, state transport, smaller-L Escape/growth or IC repreparation.
+Counts are validated constructions, not universal maxima or a scaling theorem; the D27 search is broader
+than selecting only previously solved seams, so comparison with D23 is not an isolated size-only capacity study.
+All output is local; no commit or push.

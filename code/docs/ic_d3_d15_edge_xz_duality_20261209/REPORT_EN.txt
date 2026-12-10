@@ -1,0 +1,36 @@
+d3 D15: X/Z phase does not establish a barrier to the grafting principle
+2026-12-09
+
+The fixed surface checkerboard at sites 15 and 11 has opposite X/Z phase:
+the IC frames differ by (3,3), or three surface cells along the edge.
+This is a difference to accommodate, not evidence that the same broad
+grafting principle is unavailable at site 11.
+
+Fresh static comparison, retaining site 11's existing local graft and
+fixed surface checks, using the 21 translated seam checks from site 15:
+
+                              Conflicts with surface   With local graft
+Literal translation                       3                    0
+Translation and seam-only X/Z swap         0                    3
+
+Both variants use available data sites and allocated seam ancillas.
+The seam-only swap removes all three previously reported conflicts, but
+creates three different conflicts with the unchanged local graft.
+The six nonempty d3 initial color-code stabilizers form three X/Z pairs
+on identical supports; their support/basis set is invariant under X/Z
+exchange. This static fact alone does not certify a signed logical
+channel or a physical measurement circuit for the transformed graft.
+
+Consequently, the evidence rejects literal copying and seam-only swapping.
+It does not reject a consistent adaptation of the local graft interface
+within the existing measurement structure. Such an adaptation still needs
+the unchanged channel, hardware, scheduling and physical-fault checks.
+The earlier restricted-constructor infeasibility is not a general no-go.
+
+No circuit or IC was modified or adopted. Direct-Escape coverage remains
+39/141; site 11 remains unverified for direct Escape to the fixed D15 patch.
+
+Check: ./collab.sh check pytest --target tests/test_ic_d3_d15_edge_xz_duality_20261209.py
+Run: 20261209-120045-102171/pytest
+Result: 5 passed in 1.92 seconds (including four fixed baseline tests).
+Passing this diagnostic is not passing the Escape acceptance criteria.

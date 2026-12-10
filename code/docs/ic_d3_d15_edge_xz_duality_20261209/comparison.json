@@ -1,0 +1,299 @@
+{
+  "scope": "Static diagnostic: only the 21 translated seam check bases are swapped. IC, fixed local graft, final surface target, and hardware remain unchanged. No circuit is adopted.",
+  "initial_d3_stabilizer_supports_xz_self_dual": true,
+  "initial_nonempty_checks": 6,
+  "variants": {
+    "literal_translation": {
+      "conflicts": [
+        {
+          "seam_index": 17,
+          "seam_basis": "X",
+          "seam_data_xy": [
+            [
+              9.0,
+              -1.0
+            ],
+            [
+              10.0,
+              0.0
+            ]
+          ],
+          "fixed_basis": "Z",
+          "fixed_data_xy": [
+            [
+              8.0,
+              -2.0
+            ],
+            [
+              9.0,
+              -3.0
+            ],
+            [
+              9.0,
+              -1.0
+            ],
+            [
+              10.0,
+              -2.0
+            ]
+          ],
+          "fixed_measure_xy": [
+            9.0,
+            -2.0
+          ],
+          "fixed_kind": "surface",
+          "overlap_xy": [
+            [
+              9.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "seam_index": 17,
+          "seam_basis": "X",
+          "seam_data_xy": [
+            [
+              9.0,
+              -1.0
+            ],
+            [
+              10.0,
+              0.0
+            ]
+          ],
+          "fixed_basis": "Z",
+          "fixed_data_xy": [
+            [
+              10.0,
+              0.0
+            ],
+            [
+              11.0,
+              -1.0
+            ],
+            [
+              11.0,
+              1.0
+            ],
+            [
+              12.0,
+              0.0
+            ]
+          ],
+          "fixed_measure_xy": [
+            11.0,
+            0.0
+          ],
+          "fixed_kind": "surface",
+          "overlap_xy": [
+            [
+              10.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "seam_index": 20,
+          "seam_basis": "Z",
+          "seam_data_xy": [
+            [
+              12.0,
+              10.0
+            ],
+            [
+              12.0,
+              12.0
+            ],
+            [
+              13.0,
+              11.0
+            ]
+          ],
+          "fixed_basis": "X",
+          "fixed_data_xy": [
+            [
+              13.0,
+              11.0
+            ],
+            [
+              14.0,
+              10.0
+            ],
+            [
+              14.0,
+              12.0
+            ],
+            [
+              15.0,
+              11.0
+            ]
+          ],
+          "fixed_measure_xy": [
+            14.0,
+            11.0
+          ],
+          "fixed_kind": "surface",
+          "overlap_xy": [
+            [
+              13.0,
+              11.0
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "surface": 3,
+        "local_graft": 0
+      },
+      "missing_data_xy": [],
+      "ancillas_outside_allocation_xy": []
+    },
+    "translated_seam_xz_swapped": {
+      "conflicts": [
+        {
+          "seam_index": 14,
+          "seam_basis": "Z",
+          "seam_data_xy": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              8.0,
+              4.0
+            ]
+          ],
+          "fixed_basis": "X",
+          "fixed_data_xy": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              10.0,
+              5.0
+            ]
+          ],
+          "fixed_measure_xy": [
+            8.0,
+            5.0
+          ],
+          "fixed_kind": "local_graft",
+          "overlap_xy": [
+            [
+              7.0,
+              5.0
+            ]
+          ]
+        },
+        {
+          "seam_index": 14,
+          "seam_basis": "Z",
+          "seam_data_xy": [
+            [
+              7.0,
+              5.0
+            ],
+            [
+              8.0,
+              4.0
+            ]
+          ],
+          "fixed_basis": "X",
+          "fixed_data_xy": [
+            [
+              8.0,
+              4.0
+            ],
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              4.0
+            ]
+          ],
+          "fixed_measure_xy": [
+            9.0,
+            4.0
+          ],
+          "fixed_kind": "local_graft",
+          "overlap_xy": [
+            [
+              8.0,
+              4.0
+            ]
+          ]
+        },
+        {
+          "seam_index": 18,
+          "seam_basis": "Z",
+          "seam_data_xy": [
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              2.0
+            ]
+          ],
+          "fixed_basis": "X",
+          "fixed_data_xy": [
+            [
+              8.0,
+              4.0
+            ],
+            [
+              9.0,
+              3.0
+            ],
+            [
+              10.0,
+              4.0
+            ]
+          ],
+          "fixed_measure_xy": [
+            9.0,
+            4.0
+          ],
+          "fixed_kind": "local_graft",
+          "overlap_xy": [
+            [
+              9.0,
+              3.0
+            ]
+          ]
+        }
+      ],
+      "counts": {
+        "surface": 0,
+        "local_graft": 3
+      },
+      "missing_data_xy": [],
+      "ancillas_outside_allocation_xy": []
+    }
+  },
+  "original_three_conflicts_remaining_after_swap": 0,
+  "does_not_establish_general_impossibility": true,
+  "does_not_certify_signed_logical_channel_or_fault_tolerance": true,
+  "source_sha256": {
+    "tests/test_ic_d3_d15_edge_xz_duality_20261209.py": "80deeafefe0ad8f4e891d390575a1299f2135361759b9ec2aea295bb8b5c6190",
+    "code/src/cultiv/_construction/_anchored_graft.py": "e42f9d9655f22318271734c3af110a3497763e14f8acc18eaa8179c49e0158db",
+    "code/src/cultiv/_construction/_direct_graft.py": "ffc3c2bc4fc5d8cace64efc172e145a791fbc283e5c01b9afc9f147ca5165c5d",
+    "code/src/cultiv/_construction/_color_code.py": "5ab8811f40f1c4a54c88ca11a774641ae70ae824e6e77825d26c298df3b81333",
+    "code/docs/ic_inplace_direct_escape_20261208/contract.json": "cdccf4f72d158aca9afcc93325210ecdbfa22711368b603998cf0867a156bde3",
+    "code/docs/ic_d3_d15_edge_11_vs_15_20261209/comparison.json": "b65e229949330ed7641710df21c12d3cb5f15544aa00e3a917e7956499816039",
+    "code/docs/ic_regular_escape_combined_20261207/d3_D15/jobs/0028.json": "21b49d3ca93d00db0c36a0817cdce7e8c0cd22b142cdec06cacd8297ab6a2440"
+  }
+}

@@ -1,0 +1,45 @@
+d3 D15: why site 11 is not covered by site 15's direct-Escape witness
+2026-12-09
+
+The two IC footprints are exact translations with the same orientation:
+site 15 has origin (4,2), site 11 has origin (7,5). In surface coordinates
+u=(x-y)/2, v=(x+y)/2 these are (1,3) and (1,6). The displacement is three
+cells along the edge. This odd displacement reverses the X/Z checkerboard
+phase of the fixed surrounding surface code. The final D15 boundary stays
+fixed, so this is not a symmetry of the whole graft construction.
+
+Fresh structural check:
+- Reconstructed site 15's saved 21-check seam: commuting, one encoded qubit.
+- Translated those checks by (3,3) onto the site 11 constructor: all their
+  data sites remain available, but three seam/fixed-check pairs anticommute.
+- The reference-bulk preservation step adds 16 matching inward checks at
+  site 15 and none at site 11. This is a property of this constructor's
+  matching rule, not a proof that site 11 cannot have protective checks.
+- Re-running the same first-graft constraints at site 11 returned SCIP
+  infeasible, matching the saved earlier result (7748 variables, 14782
+  constraints, 622 eligible checks). This is only infeasibility within the
+  chosen local geometry, check pool, product preparation, channel and
+  ablation constraints. It is not a no-go theorem for direct Escape.
+
+Example of a literal translated-seam conflict:
+  translated X check: X(9,-1) X(10,0)
+  fixed Z check: Z(8,-2) Z(9,-3) Z(9,-1) Z(10,-2)
+They overlap on one data qubit, (9,-1), and therefore anticommute.
+
+Existing physical evidence (not newly simulated in this comparison):
+- Site 15: 0 misdecoded, 0 undetected, 0 opposite-observable collisions.
+- Site 11, existing flagged syndrome-root candidate: 31 misdecoded,
+  0 undetected, 35 opposite-observable collisions.
+- Site 11, reverse-bridge variant: 30 misdecoded, 0 undetected, 33 collisions.
+These later candidates are different constructions; their failures must not
+be attributed solely to the checkerboard mismatch identified above.
+
+Site 11 also has a saved passing small-L=9 graft followed by boundary growth
+to D15. That route is deliberately excluded from direct-to-fixed-D evidence.
+
+The same broad grafting approach remains a possible research direction.
+Reusing site 15 requires redesigning its interface for the actual X/Z phase
+and fixed boundaries, followed by the unchanged physical/branch audits.
+No candidate was adopted; the 39/141 direct-Escape coverage is unchanged.
+Check 20261209-115417-739224: 5 passed in 3.29 seconds, including four fixed
+baseline tests. This diagnostic passing does not mean site 11 passed Escape.

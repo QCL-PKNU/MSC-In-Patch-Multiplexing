@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "run": "20261209-134910-522856",
+      "check": "pytest-outer-diagnostic",
+      "passed": true,
+      "purpose": "D19/D23 layout selection"
+    },
+    {
+      "run": "20261209-135012-498826",
+      "check": "pytest-outer-diagnostic",
+      "passed": true,
+      "purpose": "Fresh circuit, IC million-shot and every-winner audits"
+    },
+    {
+      "run": "20261209-140013-078869",
+      "check": "pytest",
+      "passed": false,
+      "purpose": "Figure source reconciliation: outdated D19 comparison path; corrected in subsequent run"
+    },
+    {
+      "run": "20261209-140124-174689",
+      "check": "pytest",
+      "passed": true,
+      "purpose": "Final figures and evidence reconciliation"
+    }
+  ],
+  "sha256": {
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-134910-522856/pytest-outer-diagnostic/command.json": "ed9ec49e06c9154c1c0165028ddd24c3a63e7d2ce45e6c1eeaded3bae47544e2",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-134910-522856/pytest-outer-diagnostic/stdout.log": "b08674532d00d7049c7f77ec9f7def44684dc5f387e43ca070db4683bafb7ac5",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-134910-522856/pytest-outer-diagnostic/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-135012-498826/pytest-outer-diagnostic/command.json": "0576d64ee7a8c8f4ec7944dab8cf76deb77b52e50da0e1b5f2f0a990372cd188",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-135012-498826/pytest-outer-diagnostic/stdout.log": "dc91012fada198b38fd3791bd897f6176f5c980c83544853dd92cbcaa68b0d71",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-135012-498826/pytest-outer-diagnostic/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-140013-078869/pytest/command.json": "28fbacc3e47f7b33cbbdaca05c24c2908a3d88cf0262c8168e0db5dae20a2a97",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-140013-078869/pytest/stdout.log": "d0cfcd55d065d3432409ca4e23c2b3a60df377b0ac335f2ad659127be3cb4fca",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-140013-078869/pytest/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-140124-174689/pytest/command.json": "28fbacc3e47f7b33cbbdaca05c24c2908a3d88cf0262c8168e0db5dae20a2a97",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-140124-174689/pytest/stdout.log": "04b7917994e91061390ddc670897fdf76815fbf42363130cd4e13593b5535396",
+    "code/docs/ic_d3_spaced_scale_20261209/check_evidence/20261209-140124-174689/pytest/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_ic_d3_spaced_scale_20261209.py": "9ef7394f1d155224e9810c1e8ab296ad7e8291707ef9364e122a4262992c9b32",
+    "tests/test_ic_d3_spaced_scale_figures_20261209.py": "03c008e2bece4535a19ccaa2f3fc0bbc9f3a70a368e9944016df0a0a378cafb6",
+    "code/docs/ic_d3_spaced_scale_20261209/spaced_d3_all.png": "e8755b6dc977daad9fb727e09666a9ee4ae71989d2f81f42b675ac1b734e20b9",
+    "code/docs/ic_d3_spaced_scale_20261209/comparison_D23.png": "babeeb9d7e436b6428502c2976fce16e7b1a8966422003fb43c4efbc0225860a",
+    "code/docs/ic_d3_spaced_scale_20261209/spaced_d3_D19_D23.png": "39150db96f12b502a0cd5b002c45610a62e80fcbc5e652b32d0d831e0ea5d189",
+    "code/docs/ic_d3_spaced_scale_20261209/comparison_D19.png": "27f7bfd0808892b0c7809370aad95eb7dd618f39fa9a5a1e01b2b17f2461d1e8",
+    "code/docs/ic_d3_spaced_scale_20261209/spaced_d3_D19_D23.pdf": "ac890e70cb78b8854fb04c51617d2d2fcf482d4bf6b8900e74407556b2f42e48",
+    "code/docs/ic_d3_spaced_scale_20261209/spaced_d3_all.pdf": "b9c931e3297add42231a488677cc13bd4068b85f8b033c07da1addc8c3cd322c",
+    "code/docs/ic_d3_spaced_scale_20261209/comparison_D19.pdf": "6e14bd778bda045b9c89ce604b3a3543736078fa0a420e8924bb25682f0f11cb",
+    "code/docs/ic_d3_spaced_scale_20261209/comparison_D23.pdf": "9805b8cf8c722d6a144251ee44377d915c906a64039c882aa6cf13e8cbcca3dc",
+    "code/docs/ic_d3_spaced_scale_20261209/spaced_d3_all.svg": "b42a738e128675061c4dcb115ac7f3b699b0e27dfd1fc47e8fab529dc48eb327",
+    "code/docs/ic_d3_spaced_scale_20261209/comparison_D23.svg": "5dda8ab5f895378cd1d69be21b923b32e4f5fd05aeebcde4e2ce000d3cff9c8c",
+    "code/docs/ic_d3_spaced_scale_20261209/spaced_d3_D19_D23.svg": "ee0883f741406aa9284fcc4e0a36df46e4de4131a2c088eeecb359d5a614ec23",
+    "code/docs/ic_d3_spaced_scale_20261209/comparison_D19.svg": "209f40ed0f00472d1999f49b5601561575ed69687bf5f50c957be7ec69c6dc0e",
+    "code/docs/ic_d3_spaced_scale_20261209/summary.json": "6bf8f715367ed432d8033c50f1a5b4d75e004af9a57e37a6778304d1035afcc6",
+    "code/docs/ic_d3_spaced_scale_20261209/sites.csv": "5f619417e4b63a88e36c9be34f1cba7231ea0d9c70148322bc60b1a6d783bdf2",
+    "code/docs/ic_d3_spaced_scale_20261209/summary.csv": "0668f6527cec3729352e84731893b66697a08010bd5e65e17c45b1e5da950676",
+    "code/docs/ic_d3_spaced_scale_20261209/REPORT_EN.txt": "ec9c0aae753f8ea26b1872f70bc19305a06be0b2bd5ad72a65db7300e1ca1933",
+    "code/docs/ic_d3_spaced_scale_20261209/layouts/d3_D19.json": "7d7b4e6eed0e104f06d1e805fa7052ce1957f26a60c3cc32c1210856643fd3af",
+    "code/docs/ic_d3_spaced_scale_20261209/layouts/d3_D23.json": "ae9e37ab9c4dfa9f3cc11312db5a777f642d74da291ad104f7cec6dd14323d00"
+  }
+}

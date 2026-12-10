@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-10",
+  "base_commit": "b65b8c162022bfdcd32d3fca2c40170a1049db98",
+  "research_snapshot": "publication/research_snapshot_20261210.json",
+  "research_snapshot_sha256": "202762fbf8e375f36ef5d5d84f9db0df83ee73c1670c9655b880da4582d6933a",
+  "figure_manifest": "code/docs/ic_verified_ten_panel_20261210/en/manifest.json",
+  "figure_manifest_sha256": "74b5b28028ba80aee0d12fd7b84f0d77cd2fd66da291a46467762a3be87b4ca0",
+  "check": "pytest-outer-diagnostic",
+  "check_target": "tests/test_publication_d31_release_20261210.py",
+  "check_result": "5 passed in 11.44s",
+  "check_logs_sha256": {
+    "publication/checks/20261210-162357-615609/pytest-outer-diagnostic/stdout.log": "be54cc794df3f927fd5f160411f523c55fb0dca5feac40e02c3cd3a3306a7ee1",
+    "publication/checks/20261210-162357-615609/pytest-outer-diagnostic/command.json": "77d0ba4dbe720b1fb532394bd6241e269610930c887ff3adf248e360f593b022",
+    "publication/checks/20261210-162357-615609/pytest-outer-diagnostic/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "distances": [
+    15,
+    19,
+    23,
+    27,
+    31
+  ],
+  "verified_counts": {
+    "d3": [
+      12,
+      20,
+      24,
+      48,
+      72
+    ],
+    "d5": [
+      5,
+      8,
+      16,
+      20,
+      28
+    ]
+  },
+  "scope": "Existing measurements and acceptance criteria; representative layouts, not maximum capacities or arbitrary-distance proofs.",
+  "historical_local_only_status_strings_preserved": true,
+  "documentation_sha256": {
+    "AGENTS.md": "fb61d8a2e3e94dfaea68bcbb73c6066f0aa7340b44465d21844fe0ecf9c5c3cd",
+    "README.md": "34b52bb52c032e33aecfc307248f9ddba0e204668704844486544e2f8368024f",
+    "publication/REPRODUCING.md": "7f12bd76201f0c96ce16e6587ea68c9a82f81b84325df687520133781a38b9df"
+  }
+}

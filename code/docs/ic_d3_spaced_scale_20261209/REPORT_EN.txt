@@ -1,0 +1,67 @@
+Spaced d3 IC and direct Escape at D=15, 19 and 23
+2026-12-09
+
+D15 is the previously verified mixed-layout reference. D19 and D23
+have fresh canonical circuit audits, one million parallel IC trials
+each, all selected winner branches and 10,000 adaptive noisy trials each.
+
+D  Total  Verified  Pending  Corner  Edge  Interior
+15    12        12        0       4     4         4
+19    20        20        0       4     8         8
+23    20        20        0       4     8         8
+
+Each IC has its full original data+ancilla support. Distinct ICs have
+Manhattan separation >= 2, and each layout has fourfold rotational
+symmetry and the original four corners. Existing corner extensions
+remain allowed; noncorner IC/Escape circuits use only the standard
+surface-code physical sites, including ordinary boundary ancillas.
+The final D and existing per-D allocation are unchanged.
+
+Packing is optimized only within saved direct-Escape witness orbits
+meeting the clearance and hardware conditions. Among maximum-count
+layouts we balance edge/interior counts and reduce close orbit pairs.
+These counts are not unrestricted capacity bounds. In particular,
+D23 having the same selected count as D19 does not establish saturation.
+Empty space is unselected space, not an impossibility claim.
+
+Every green site has verified IC placement/prefix, signed X/Y/Z
+channel preservation and zero misdecoded/undetected/colliding
+single-fault terms under the unchanged acceptance criteria. Stored
+graft recipes were reconstructed and checked for commutation/k=1.
+All selected parallel winner branches preserve the actual IC prefix,
+never reset the winner IC data, pass ideal trials, and have exactly
+the single-site projected full DEM, with no cross-IC fault terms.
+
+The protocol runs all ICs, selects uniformly from actual passing ICs,
+resets losers under the existing ideal zero-duration convention, and
+performs Escape once for the selected winner in place. There is no
+state transport, intermediate small-L Escape followed by growth,
+new allocation, or new measurement structure.
+
+Adaptive noisy trials: independent depolarizing p=0.0001, gap>=20.
+D  Trials  Accepted  Accepted logical errors
+15   10000      9091                        1
+19   10000      8988                        0
+23   10000      8903                        0
+
+These finite stochastic counts are not zero-error guarantees or
+precise logical-error-rate estimates. The exhaustive single-fault
+criterion is separate and unchanged. All simulations use the
+Clifford/Y proxy; actual T-state fidelity and full circuit distance D
+are not certified. The green footprint is the IC starting footprint,
+not the full Escape hardware footprint.
+
+N labels are local to each new panel. Historical packed layouts and
+their orange/green coverage are unchanged. No commit or push was made.
+Machine-readable evidence: summary.json, summary.csv, sites.csv,
+layouts/, validation/, and check_evidence/.
+
+Checks
+------
+20261209-134910-522856: 6 passed in 26.42 s (layout selection).
+20261209-135012-498826: 10 passed in 578.75 s (fresh quantum/parallel audits).
+20261209-140124-174689: 5 passed in 31.91 s (final figures/evidence).
+The earlier figure-only run 20261209-140013-078869 detected that D19
+must use the inward layout recorded by the frozen contract, not the
+older edge-first proposal. The lookup was corrected and checked.
+This did not change the new layouts, circuits, or successful audits.

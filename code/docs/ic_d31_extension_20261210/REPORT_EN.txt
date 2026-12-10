@@ -1,0 +1,39 @@
+D31 IC and same-state in-place direct Escape: completed results (2026-12-10)
+
+d D N corner edge interior accepted/10000 accepted_errors IC_at_least_one/1000000
+3 31 72 4 24 44 8368 0 1000000
+5 31 28 4 8 16 7081 0 1000000
+
+Geometry proposals: d3 72 sites in361 eligible C4 orbits; d5 28 sites in267 eligible C4 orbits.
+Finite-family geometric cardinality optima were proved. These are not unrestricted capacity bounds.
+For d5, original job1169 put fixed logical data at an original local flag ancilla (45,15).
+That circuit was not accepted. No single-orbit replacement preserved the other six orbits and support gap.
+Filtering both grown and ablated local roles/stabilizer compatibility removed16 of267 candidate orbits.
+The same MILP objectives then selected28 sites from251 eligible orbits; fresh IC evidence was generated.
+This is a design-time candidate reselection, not transport of an already cultivated state.
+Original and filtered proposals, rejected attempts and both IC runs remain separately archived.
+See filtered_geometry/, d5_job1169_logical_role_diagnostic.json and d5_replacement_geometry.json.
+Final counts above require completed physical and full-parallel winner evidence, not just geometry or SAT status.
+Every final layout: noisy IC1000000 and adaptive10000, p=1e-4, decoder gap>=20.
+Every canonical circuit: original physical measurement family, full signed XYZ channel, noiseless256,
+zero accepted single-DEM-fault misdecoding, undetected faults and opposite-observable collisions.
+Exact signed XYZ was independently checked by backward Pauli propagation.
+Every rotated winner: actual frozen parallel IC prefix, no winner-data reset, noiseless256,
+projected full DEM equal to the continuous single-site DEM, no cross-IC fault terms.
+Noncorner full circuits remain in standard D31 surface used_set; original corner protrusions are retained.
+Common D31 hardware:1977 sites. Full IC support:15 sites for d3,42 for d5; support Manhattan separation>=2.
+Grown k1, final static d3k1 and original d5k2. No extra post-data cat measurement, transport,
+small-L Escape followed by growth, or ideal IC repreparation. Existing ideal zero-duration loser resets.
+Optional seam templates guide search only; full-D31 constraints and all physical acceptance gates are retained.
+The actual SAT backend is NativeXorSolver/CryptoMiniSat with cardnetwrk constraints; inherited info engine labels are not the backend identity.
+A SAT intermediate assignment can still need dependency cuts. Only completed recipes establish static witnesses.
+Template UNSAT, timeouts, and constructor failures are not general physical impossibility proofs.
+Earlier D15/19/23/27 representatives retain their original evidence and search histories.
+Within the adopted four-site C4 orbit family, N is a multiple of4; the older d5D15 center is an explicit exception.
+This orbit arithmetic is a design-rule consequence, not a growth formula in D.
+Five-size counts do not establish a maximum-capacity scaling law or an arbitrary-D theorem.
+Scope is the Clifford/Y proxy and specified noise model. Actual T fidelity and full circuit distanceD are not certified.
+Zero observed accepted errors do not establish zero stochastic error probability.
+See METHOD_EN.txt, exploration_summary.json, layouts/, validation/, attempts/ and check_evidence/.
+Ten-panel PNG/PDF/SVG and source-linked comparison: ../ic_verified_ten_panel_20261210/.
+Local only; no commit or push.

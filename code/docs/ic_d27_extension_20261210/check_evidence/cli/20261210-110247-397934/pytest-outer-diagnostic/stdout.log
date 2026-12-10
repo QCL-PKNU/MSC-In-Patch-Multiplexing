@@ -1,0 +1,24 @@
+....F.                                                                   [100%]
+=================================== FAILURES ===================================
+________________ test_allocation_formula_matches_previous_sizes ________________
+
+    def test_allocation_formula_matches_previous_sizes():
+        for D in (15,19,23):
+            shape=set(ex.make_surface_code(D,D).used_set)
+            shape.update((D-1)+1j**t*(q-(D-1)) for t in range(4) for q in ex.study.reference(5,D).required_qubits)
+>           assert shape==ex.study.allocation(D)
+E           AssertionError: assert {0j, (1+0j), ..., (5+0j), ...} == frozenset({0j... (5+0j), ...})
+E             
+E             Extra items in the right set:
+E             (25+4j)
+E             (25+5j)
+E             (9+11j)
+E             (10+11j)
+E             (18-11j)...
+E             
+E             ...Full output truncated (4 lines hidden), use '-vv' to show
+
+../tests/test_ic_d27_geometry_20261210.py:8: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_ic_d27_geometry_20261210.py::test_allocation_formula_matches_previous_sizes
+1 failed, 5 passed in 168.06s (0:02:48)

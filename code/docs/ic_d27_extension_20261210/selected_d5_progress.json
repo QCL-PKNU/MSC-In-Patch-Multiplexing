@@ -1,0 +1,46 @@
+{
+  "completed": 4,
+  "total": 4,
+  "rows": [
+    {
+      "job": 114,
+      "origin": [
+        10.0,
+        8.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "job": 38,
+      "origin": [
+        6.0,
+        -6.0
+      ],
+      "passed": true,
+      "status": "validated",
+      "error": null
+    },
+    {
+      "job": 257,
+      "origin": [
+        16.0,
+        -2.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    },
+    {
+      "job": 871,
+      "origin": [
+        34.0,
+        -6.0
+      ],
+      "passed": false,
+      "status": "no_witness_found",
+      "error": null
+    }
+  ]
+}

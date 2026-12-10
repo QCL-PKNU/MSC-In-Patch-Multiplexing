@@ -1,0 +1,56 @@
+Why the boundary constraint is not satisfied — 2026-12-09
+
+There is an implementation reason, but no demonstrated physical necessity
+for using space outside a standard D patch in every possible direct Escape.
+The existing fixed allocation and the standard-patch boundary are different
+constraints. The earlier allocation-membership checks enforced only the first.
+
+1. Inherited corner geometry
+
+The reference corner construction joins the color code to a surface code using
+extended/deformed boundary checks. Its final matchable code also retains a
+modified boundary. Parameter dsurface=D does not imply that every physical
+qubit belongs to the unmodified make_surface_code(D,D) patch.
+
+The current d3 corner IC has two ancillas outside the standard physical hull.
+Its Escape uses two outside-hull qubits. The current d5 corner IC has one data
+qubit and four ancillas outside that hull. Its Escape uses eight outside-hull
+qubits; its final reference code retains two data qubits outside that hull.
+These counts hold for D=15,19,23 and rotate with the selected corner.
+
+Consequently, retaining the exact frozen d5 corner IC support while requiring
+all IC-and-Escape operations to be within the standard patch is already
+incompatible with that support. Fixing Escape routing alone cannot change
+where an existing IC data qubit is located. This is a statement about this
+frozen geometry, not a no-go theorem for other IC embeddings or circuits.
+
+2. Search choices in the new interior candidate
+
+The recent d5_D15_j0119 IC lies within the standard hull. Its generic parity
+ancillas and nearest-neighbor paths are selected from the larger allocation:
+rerouted_flag_candidate uses allocation-data for ancillary pairs and passes
+allocation to shortest_path. Its objective prefers short paths; it does not
+enforce the standard-patch boundary. The five preparation choices therefore
+produce different paths with 3,4,4,4,5 used qubits outside the standard hull.
+No search or proof has established that these protrusions are necessary.
+
+3. Position dependence and evidence limits
+
+All 24 retained corner branches use outside-hull Escape qubits. The 12 retained
+edge branches and three retained interior branches use only standard-patch
+sites during Escape. This supports dependence on placement and circuit design,
+not a universal necessity for extra space. It does not establish feasibility
+for every edge or interior position.
+
+Across all 141 frozen IC sites, all 24 corners have outside-hull IC ancillas;
+12 corners also have outside-hull IC data. Four of 64 edge sites have both
+outside-hull IC data and ancillas. None of 53 interior IC sites extends outside
+the hull. This IC-only geometry tally must not be confused with Escape coverage.
+
+No design or acceptance rule was changed in this diagnosis. A strict standard-
+patch-only design would require a separately enforced qubit set, routing tests,
+and fresh physical audits. Any change to frozen IC support must be explicit.
+
+Evidence: position_causes.json and audit.json. The boundary includes ordinary
+syndrome ancillas; these findings are not based only on the drawn data diamond.
+Check 20261209-094926-705803: 5 passed in 2.39 seconds, including four fixed tests.

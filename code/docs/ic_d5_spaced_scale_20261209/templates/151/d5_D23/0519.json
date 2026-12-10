@@ -1,0 +1,42 @@
+{
+  "job": 519,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    24.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "previous_evidence": "code/docs/ic_corner_inclusive_20261126/d5_D23/jobs/0519.json",
+  "previous_sha256": "3709705294b0421923ddbccfe6470330fedbb26bffb76f2e00518416e16b2452",
+  "source_sha256": "91ea017f63bc298ba39cc21f2865932b3bc0e4eab82264ccf497ba4783461bdb",
+  "search_adapter_sha256": "d9e9df2e698493e93f3d0c2c95d0d1ebfad38a03eb76bce3efa71adc6bfd11ff",
+  "time_limit_per_solve": 180,
+  "selected_protocol": "previous_direct_graft",
+  "construction": {
+    "first_search": {
+      "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 1774670,
+      "clauses": 3781990,
+      "candidate_checks": 3678,
+      "dependency_cuts": 0,
+      "solver_message": "SAT time limit; unknown, not UNSAT",
+      "template_job": 151,
+      "template_source_sha256": "719f3061647518d44935d1f4bbd30d065d2f8d2b87b17006997b4e132b330795",
+      "compatible_required_checks": 109
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 197.15019887697417,
+  "template_adapter_sha256": "a928077027df2b81946c8a03fd15ef939ca5845bc6abc6d5cc27eefe828bd45f"
+}

@@ -1,0 +1,60 @@
+{
+  "job": 519,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    24.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "tag": "rank_cut_t339_600",
+  "completed": true,
+  "passed": false,
+  "selected_protocol": "previous_direct_graft",
+  "seconds_per_solve": 600,
+  "source_sha256": "5aefa18437069e70f2b23490d23847860e79bde17826ab5712ffa1b9d4af34ab",
+  "previous_evidence_sha256": "b4d239c57f612902f0fa9f25756d862e5b2a15c2e22276e38749fc41c602a4a1",
+  "same_IC_position": true,
+  "same_allocation": true,
+  "same_measurement_family": true,
+  "construction": {
+    "first_search": {
+      "engine": "Existing native XOR constraints, persistent solver in 30s slices",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 699500,
+      "clauses": 1347330,
+      "candidate_checks": 3678,
+      "dependency_cuts": 54,
+      "rank_growth_cuts": 2,
+      "last_rank_deficit": 32,
+      "last_outside_span_candidates": 2870,
+      "solver_message": "SAT time limit; unknown, not UNSAT",
+      "progress": {
+        "tag": "rank_cut_t339_600",
+        "started": true,
+        "sat_calls": 10,
+        "models": 2,
+        "added_cuts": 835636,
+        "seconds": 269.0729006539914,
+        "last_sat_result": null,
+        "stopped_after_other_validated_witness": true
+      },
+      "template_job": 339,
+      "template_source_sha256": "c4e9079a1f3bfc76572db1afe6a6165657d6dbdaf875cce96b479fcfdc4cab82",
+      "compatible_required_checks": 167,
+      "reference_assumptions_not_forced": true,
+      "rank_growth_inequalities": true,
+      "solver_source_sha256": "44b1568bfcbfb86dd1c32c5ae221a2c65441348a4c82ff779f33b093dcfa17b9",
+      "adapter_sha256": "ea755ffe063cf923ec06f1452f559231a2605b3e2284a52f99b45276ebba6484"
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 289.07423252100125
+}

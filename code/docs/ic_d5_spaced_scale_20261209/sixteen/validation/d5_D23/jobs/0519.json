@@ -1,0 +1,60 @@
+{
+  "job": 519,
+  "d": 5,
+  "D": 23,
+  "origin_xy": [
+    24.0,
+    -2.0
+  ],
+  "reflected_allocation": false,
+  "local_missing_xy": [],
+  "location_class": "interior",
+  "completed": true,
+  "passed": false,
+  "previous_evidence": "code/docs/ic_corner_inclusive_20261126/d5_D23/jobs/0519.json",
+  "previous_sha256": "3709705294b0421923ddbccfe6470330fedbb26bffb76f2e00518416e16b2452",
+  "source_sha256": "91ea017f63bc298ba39cc21f2865932b3bc0e4eab82264ccf497ba4783461bdb",
+  "search_adapter_sha256": "d9e9df2e698493e93f3d0c2c95d0d1ebfad38a03eb76bce3efa71adc6bfd11ff",
+  "time_limit_per_solve": 180,
+  "selected_protocol": "previous_direct_graft",
+  "construction": {
+    "first_search": {
+      "engine": "CryptoMiniSat native XOR with total deadline; original clauses rechecked",
+      "solver_status": 1,
+      "feasible": false,
+      "single_logical_required": true,
+      "full_input_syndrome_required": true,
+      "final_degree_two_required": true,
+      "input_channel_constraints": true,
+      "variables": 1774670,
+      "clauses": 3781881,
+      "candidate_checks": 3678,
+      "dependency_cuts": 23,
+      "solver_message": "SAT time limit; unknown, not UNSAT"
+    }
+  },
+  "status": "no_witness_found",
+  "seconds": 196.8845160799683,
+  "source_job": "code/docs/ic_d5_spaced_scale_20261209/probes/d5_D23/0519.json",
+  "source_job_sha256": "b4d239c57f612902f0fa9f25756d862e5b2a15c2e22276e38749fc41c602a4a1",
+  "attempts": [
+    {
+      "path": "code/docs/ic_d5_spaced_scale_20261209/probes/d5_D23/0519.json",
+      "sha256": "b4d239c57f612902f0fa9f25756d862e5b2a15c2e22276e38749fc41c602a4a1",
+      "passed": false,
+      "status": "no_witness_found"
+    },
+    {
+      "path": "code/docs/ic_d5_spaced_scale_20261209/templates/151/d5_D23/0519.json",
+      "sha256": "3d48bda639776a3beb90ca0672a359e65d332647312006a381702dc65e5ce423",
+      "passed": false,
+      "status": "no_witness_found"
+    },
+    {
+      "path": "code/docs/ic_d5_spaced_scale_20261209/templates/77/d5_D23/0519.json",
+      "sha256": "ed686d11ed51609f146597ba38eb206a1a39a61240f3b3fa098ff2ae5f746910",
+      "passed": false,
+      "status": "no_witness_found"
+    }
+  ]
+}

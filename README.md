@@ -44,7 +44,7 @@ code/.venv/bin/python -m pip install --no-deps -e .
 ./collab.sh check publication
 ```
 
-The check command runs Python tests only; it does not call an AI service. It checks frozen circuits, decoder inputs, scientific accounting, checkpoint recovery, and final figure generation. Small validation samples are independent of the published data.
+The check command runs Python tests only; it does not call an AI service. It checks frozen circuits, decoder inputs, scientific accounting, checkpoint recovery, and final figure generation. Small validation samples are independent of the published data. See the [release validation record](publication/VALIDATION.md) for the tested environment and scope.
 
 Regenerate the final figures and the full-layout cost/completion statistics:
 

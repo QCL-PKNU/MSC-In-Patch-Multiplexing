@@ -21,4 +21,18 @@ A fresh shallow clone of candidate commit `55b5529ad518ce7c6e302132df87a45bd23e2
 - Tracked source and inputs remained unchanged after execution.
 - Check identifier: `20261230-145459-591349`.
 
-The later release additions restrict the Python version metadata to the tested 3.12 series and add the large-patch smoke regression and this validation record. They do not change the tested experiment, circuit, decoder, statistical, or rendering implementations.
+The later release additions restrict the Python version metadata to the tested 3.12 series, add the large-patch smoke regression and this validation record, and remove three unreferenced legacy illustrations. They do not change the tested experiment, circuit, decoder, statistical, or rendering implementations.
+
+## Large-patch execution and final environment
+
+The same clean clone was fast-forwarded to `6e9d24227a0c0c95e81733f69ae888325807b09c` and the editable package was reinstalled successfully. The additional check was:
+
+```bash
+./collab.sh check pytest-outer-diagnostic --target tests/test_publication_large_patch.py
+```
+
+It passed **5 checks in 131.98 seconds**: four shared checks and one new large-patch regression. The latter executed D=31, d=3 and 5, p=0.1% and 0.4%, and both methods: eight arms with four attempts each, totaling 32 attempts and 16 durable blocks. It checked interruption/resume, final raw reaccounting, and all four paired outputs. Six arms had zero accepted states; their undefined estimates and unbounded upper intervals were retained. No precision claim or pooling with the paper data was made.
+
+Check identifier: `20261230-150401-419020`. The final dependency check again found no broken requirements, and the clone had no tracked modifications. The release test suite contains 89 distinct checks; the final added check was run separately from the already passing 88-check suite.
+
+The complete multi-billion-attempt production experiments were not rerun during this source cleanup. Their stored sufficient statistics reproduce the published numerical results; the fresh runs above verify execution on independent small samples.

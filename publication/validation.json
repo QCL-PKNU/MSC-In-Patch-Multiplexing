@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-30",
+  "environment": "Linux x86_64; Python 3.12; requirements-lock.txt",
+  "clean_clone": {
+    "commit": "55b5529ad518ce7c6e302132df87a45bd23e25be",
+    "check": "publication",
+    "passed": 88,
+    "seconds": 378.27,
+    "id": "20261230-145459-591349"
+  },
+  "large_patch": {
+    "commit": "6e9d24227a0c0c95e81733f69ae888325807b09c",
+    "check": "pytest-outer-diagnostic --target tests/test_publication_large_patch.py",
+    "passed": 5,
+    "shared_checks": 4,
+    "seconds": 131.98,
+    "id": "20261230-150401-419020",
+    "D": 31,
+    "d": [
+      3,
+      5
+    ],
+    "p": [
+      0.001,
+      0.004
+    ],
+    "methods": [
+      "Gidney",
+      "Multiplexing"
+    ],
+    "arms": 8,
+    "attempts": 32,
+    "blocks": 16,
+    "zero_acceptance_arms": 6
+  },
+  "distinct_release_checks": 89,
+  "dependency_check_passed": true,
+  "fresh_production_sampling": false,
+  "pooled_with_paper_data": false,
+  "requirements_lock_sha256": "588a5682aa3c13f0be5b1fc0d6ee4bbc1e83aa1cbc7dfebf4aa28c5f8445f2b4"
+}

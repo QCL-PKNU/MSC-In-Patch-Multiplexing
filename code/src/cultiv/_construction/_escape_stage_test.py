@@ -27,6 +27,35 @@ def test_make_color_code_to_big_matchable_code_escape_chunks():
     gen.compile_chunks_into_circuit(chunks, add_mpp_boundaries=True)
 
 
+@pytest.mark.parametrize('dcolor', [3, 5])
+def test_mirrored_round_preserves_cx_schedule(dcolor: int):
+    def mirror(q: complex) -> complex:
+        return -q.conjugate()
+
+    def cx_schedule(chunk, to_left):
+        chunk.verify()
+        position = {i: to_left(q) for q, i in chunk.q2i.items()}
+        moments = [[]]
+        for op in chunk.circuit.flattened():
+            if op.name == 'TICK':
+                moments.append([])
+            elif op.name == 'CX':
+                qubits = [position[t.value] for t in op.targets_copy()]
+                moments[-1].extend(zip(qubits[::2], qubits[1::2]))
+        for pairs in moments:
+            assert len({q for pair in pairs for q in pair}) == 2 * len(pairs)
+        return [frozenset(pairs) for pairs in moments]
+
+    for code in (
+        make_hybrid_color_surface_code(dcolor=dcolor, dsurface=15, obs_location='right'),
+        make_post_escape_matchable_code(dcolor=dcolor, dsurface=15),
+    ):
+        left = make_hybrid_code_round_chunk(code=code, obs_basis='Y')
+        right = make_hybrid_code_round_chunk(
+            code=code.with_transformed_coords(mirror), obs_basis='Y', qubit_transform=mirror)
+        assert cx_schedule(left, lambda q: q) == cx_schedule(right, mirror)
+
+
 @pytest.mark.parametrize('dcolor,dsurface', [(3, 6), (3, 7), (5, 10), (7, 14)])
 @pytest.mark.parametrize('obs_location', ['left', 'right', 'transition'])
 def test_make_hybrid_color_surface_code(dcolor: int, dsurface: int, obs_location: Any):

@@ -1,0 +1,108 @@
+{
+  "format": "msc-publication-circuits-v1",
+  "reference_noise": 0.001,
+  "rates": [
+    0.0005,
+    0.001,
+    0.002,
+    0.003,
+    0.004,
+    0.005
+  ],
+  "distances": [
+    15,
+    19,
+    23,
+    27,
+    31
+  ],
+  "bundles": {
+    "d3/D15": {
+      "file": "d3_D15.json.xz",
+      "sha256": "c0506623c65f1943fe218f5484dc64e26856352ada0aac6c6bd19c47eed10b7e",
+      "bytes": 212248,
+      "uncompressed_bytes": 9823526,
+      "sites": 12
+    },
+    "d3/D19": {
+      "file": "d3_D19.json.xz",
+      "sha256": "77c69d17217268cf89550a298f2dc27b9218d4f7382d6ac6047858c5d5cbfcc8",
+      "bytes": 522524,
+      "uncompressed_bytes": 26619470,
+      "sites": 20
+    },
+    "d3/D23": {
+      "file": "d3_D23.json.xz",
+      "sha256": "99c02f55cd1bedf765e8c3d5cd3461bd05cf5894377dc10d54bcd151845fcb0f",
+      "bytes": 935840,
+      "uncompressed_bytes": 51372920,
+      "sites": 24
+    },
+    "d3/D27": {
+      "file": "d3_D27.json.xz",
+      "sha256": "fb305b40051a504dbdcc6702f0d77f1f2c60a34c446c752c88218a8f52497128",
+      "bytes": 2773088,
+      "uncompressed_bytes": 152939479,
+      "sites": 48
+    },
+    "d3/D31": {
+      "file": "d3_D31.json.xz",
+      "sha256": "1e7fc33e2a89b73722c131d6b0af26fb359127711f2334df89d545e88fe0f8ed",
+      "bytes": 5221564,
+      "uncompressed_bytes": 322713029,
+      "sites": 72
+    },
+    "d5/D15": {
+      "file": "d5_D15.json.xz",
+      "sha256": "9e510abe72d7d9f39814fa93fa5e0d1a2a43a0e79f78367384ba8fe8f70524ba",
+      "bytes": 110344,
+      "uncompressed_bytes": 6095511,
+      "sites": 5
+    },
+    "d5/D19": {
+      "file": "d5_D19.json.xz",
+      "sha256": "477027e2d2a670dc60ddc0e513babc202f7fae279af35eb8cab7bd645c3ea425",
+      "bytes": 193308,
+      "uncompressed_bytes": 12637016,
+      "sites": 8
+    },
+    "d5/D23": {
+      "file": "d5_D23.json.xz",
+      "sha256": "946c878a1703c3313b9de6611b068ae7384412343579865c0a65d931a6f9b006",
+      "bytes": 556632,
+      "uncompressed_bytes": 34355559,
+      "sites": 16
+    },
+    "d5/D27": {
+      "file": "d5_D27.json.xz",
+      "sha256": "e03253fe041a1becd88599ad230ad54c4f429819ffbaa08cf2750af1b7ad3347",
+      "bytes": 925788,
+      "uncompressed_bytes": 60537306,
+      "sites": 20
+    },
+    "d5/D31": {
+      "file": "d5_D31.json.xz",
+      "sha256": "e11db09886b189e44cfb84f635cc743e03f66a6efbd3e42e2871213615b8ebe4",
+      "bytes": 1564148,
+      "uncompressed_bytes": 111857205,
+      "sites": 28
+    }
+  },
+  "site_counts": {
+    "d3/D15": 12,
+    "d3/D19": 20,
+    "d3/D23": 24,
+    "d3/D27": 48,
+    "d3/D31": 72,
+    "d5/D15": 5,
+    "d5/D19": 8,
+    "d5/D23": 16,
+    "d5/D27": 20,
+    "d5/D31": 28
+  },
+  "archive_sha256": {
+    "3": "313ebc4a8bec5fcda874f67799feb207d9d1376fa250d27516d4da912deed6b7",
+    "5": "82f93bc4af4528cd83af26dcdc1d8bba777fb8fa938d30bbb726f45749627f47"
+  },
+  "scope": "Frozen adopted selected layouts and circuits; historical optimization searches and the unadopted December 22 candidates are not reproduced."
+}

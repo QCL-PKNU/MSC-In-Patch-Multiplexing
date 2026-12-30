@@ -18,35 +18,75 @@ Our original design places one IC site at each corner. The four sites run IC in 
 
 ## Generalizing beyond corners
 
-We now extend IC placement to **edges and the interior**, studying local IC distances **d = 3, 5** inside final patches of distance **D = 15, 19, 23, 27, 31**. Every selected location in the ten layouts below has passed IC and direct Escape validation, preserving the same state at the same location.
+The current representative layouts place IC sites at corners, edges, and in the interior. Each selected site has a validated same-state, same-position Escape branch.
 
-![Ten completed IC and same-state, same-location direct Escape layouts at a common physical scale](code/docs/ic_verified_ten_panel_20261210/en/ic_direct_escape_d3_d5_D15_D19_D23_D27_D31.png)
-
-**Green:** full IC data/ancilla support whose IC and direct Escape are validated. If any IC passes, one passing site is selected uniformly for Escape. Site IDs are local to each panel. [Full-size PDF](code/docs/ic_verified_ten_panel_20261210/en/ic_direct_escape_d3_d5_D15_D19_D23_D27_D31.pdf).
+![Placement principles and the ten verified layouts](code/docs/figures/geometry.png)
 
 | Local IC distance | D = 15 | D = 19 | D = 23 | D = 27 | D = 31 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | d = 3 | 12 | 20 | 24 | 48 | 72 |
 | d = 5 | 5 | 8 | 16 | 20 | 28 |
 
-Each panel is one completed, jointly compatible representative layout. The counts are not unions of sites from different completed or partially resolved layouts, and are not unrestricted maximum capacities. Search coverage differs across sizes, so these counts do not establish a capacity scaling law.
+These are completed representative layouts, not maximum capacities or a theorem for arbitrary D. The d5, D15 layout includes a separately added central site. Corner protrusions belong to the original permitted geometry.
 
-## Current validation status
+## Reproduce the revised paper
 
-As of **December 10, 2026**, all **72 d3 and 28 d5 D31 locations** have passed the complete winner-branch checks. Each final D31 layout has **1,000,000 noisy IC trials** and **10,000 adaptive trials**: **8,368 accepted for d3** and **7,081 for d5**, with **zero observed accepted logical errors** in both. Earlier layouts retain their original evidence; their samples are not combined with these runs.
+The December 30 release separates executable experiments, compact scientific inputs, and the final figure renderers. Historical search attempts and discarded figure versions remain in Git history; they are not needed in the current checkout. The original introduction and four-corner illustration above are preserved.
 
-Direct Escape connects the IC to the fixed final D region from the first graft, without moving the state or escaping through a smaller intermediate patch. Checks cover signed X/Y/Z state preservation, single DEM faults, and every rotated winner branch. The scope is the **Clifford/Y proxy**, depolarizing noise at **p = 10⁻⁴**, decoder gap **≥ 20**, and **ideal zero-duration loser resets**. The original d5 final static **k = 2** criterion is retained. Actual T-state fidelity and full physical circuit distance D are not certified; zero observed errors do not prove zero error probability.
-
-[Site-level results](code/docs/ic_verified_ten_panel_20261210/sites.csv) · [Ten-panel report](code/docs/ic_verified_ten_panel_20261210/REPORT_EN.txt) · [D31 report](code/docs/ic_d31_extension_20261210/REPORT_EN.txt) · [Validation contract](code/docs/ic_inplace_direct_escape_20261208/contract.json)
-
-## Run and reproduce
+Use **Python 3.12 on Linux**. A shallow clone downloads the cleaned current tree without the large historical research archive.
 
 ```bash
+git clone --depth 1 https://github.com/QCL-PKNU/MSC-In-Patch-Multiplexing.git
+cd MSC-In-Patch-Multiplexing
 python3 -m venv code/.venv
-code/.venv/bin/python -m pip install -r code/requirements-research.txt
-./collab.sh check pytest-outer-diagnostic --target tests/test_publication_d31_release_20261210.py
+code/.venv/bin/python -m pip install -r requirements-lock.txt
+code/.venv/bin/python -m pip install --no-deps -e .
+./collab.sh check publication
 ```
 
-This checks the saved evidence and regenerates the English ten-panel figure; it does not rerun the scientific experiments or add samples. For baseline checks, historical experiments, and repository structure, see the [reproduction guide](publication/REPRODUCING.md).
+The check command runs Python tests only; it does not call an AI service. It checks frozen circuits, decoder inputs, scientific accounting, checkpoint recovery, and final figure generation. Small validation samples are independent of the published data.
 
-Built on the [original cultivation implementation](code/README.md); its [license](code/LICENSE) is preserved.
+Regenerate the final figures and the full-layout cost/completion statistics:
+
+```bash
+code/.venv/bin/python -m msc_multiplexing plot --figure all --output results/figures
+code/.venv/bin/python -m msc_multiplexing experiment analyze --out results/statistics
+```
+
+| Output | Experiment represented |
+| --- | --- |
+| Figure 7 | LER versus attempts, four corners, D=15, p=0.05%, 0.1%, 0.2% |
+| Figure 11 | Accepted errors and outputs per attempt for the same four-corner data |
+| Figure 12 | Placement principles and the 253 verified sites |
+| Figure 13 | Qubit-rounds cost versus completion speedup, all ten full layouts, p=0.1%–0.4% |
+
+The compact measured aggregates reproduce the paper's results without repeating billions of samples. Figure 13's cropped publication PDF is `results/figures/tradeoff/Figure13_tight.pdf`. Extrapolated curves in Figures 7 and 11 are explicitly separated from measurements.
+
+Run a small new full-layout comparison, with an immutable plan and resumable checkpoints:
+
+```bash
+code/.venv/bin/python -m msc_multiplexing experiment run \
+  --d 3 --D 15 --p 0.001 --shots 256 --block-size 128 --out results/smoke
+code/.venv/bin/python -m msc_multiplexing experiment status --out results/smoke
+code/.venv/bin/python -m msc_multiplexing experiment run --resume --out results/smoke
+```
+
+The [reproduction guide](publication/REPRODUCING.md) covers four-corner resampling, full fixed-N runs, stopping/restarting, output files, and the scope of the validation. Large runs are explicit opt-ins and may take substantial time; smoke samples do not have the precision of the paper.
+
+## Scientific scope
+
+The published comparisons retain the verified Clifford/Y proxy, original physical-noise and decoder policies, and ideal zero-duration loser resets. Full-layout costs include failed attempts, IC, same-position Escape, and ten subsequent memory cycles, with the final gap threshold of 20 dB. Completion speedup is a ratio of mean completion rounds; it is not a wall-clock software benchmark.
+
+The frozen full-layout inputs contain the selected optimized circuits and decoder policies. Reproduction executes those circuits; it does not repeat the historical optimization search or claim optimality. Actual T-state fidelity and full physical circuit distance D are not certified by these checks. Pointwise 95% intervals are retained without clipping. The S=C line compares two factors; it is not a universal economic break-even criterion.
+
+## Source layout
+
+- `code/src/msc_multiplexing/`: portable experiment, statistics, checkpoint, and plotting entry points.
+- `code/src/cultiv/`, `code/src/gen/`, `code/src/latte/`: required circuit/decoder implementation and its dependencies.
+- `reproduction/circuits/`: compressed selected circuit inputs and manifests.
+- `reproduction/experiments/`: fixed sample plans and exact sufficient statistics.
+- `reproduction/figures/`: one renderer and compact inputs for each final figure.
+- `tests/`: runnable release regression tests, separated from historical research trials.
+- `results/`: local generated outputs, excluded from Git.
+
+The original cultivation code's [license](code/LICENSE) is preserved. [Release notes](publication/RELEASE_NOTES.md) describe the changes from the previous public snapshot.

@@ -513,8 +513,6 @@ def make_hybrid_code_round_chunk(
     # TOP  (-y escape): bell_dir = -1j
     # BOTTOM (+y escape): bell_dir = +1j
     bell_dir = _find_bell_dir(code)
-    perp1 = bell_dir * 1j    # 90° CCW from bell_dir (LEFT: +1j)
-    perp2 = -bell_dir * 1j   # 90° CW  from bell_dir (LEFT: -1j)
 
     # Shingle CX directions: south/east/west/north in the surface-code frame.
     # In the canonical LEFT geometry these are -1j/+1/-1/+1j.  Under a
@@ -529,6 +527,12 @@ def make_hybrid_code_round_chunk(
         sh_east = complex(1)
         sh_west = complex(-1)
         sh_north = 1j
+
+    # Reflection reverses handedness. Transform the canonical perpendiculars
+    # with the same map as the shingle gates instead of rotating a reflected
+    # Bell axis. Keep the inferred frame for callers without a transform.
+    perp1 = sh_north if qubit_transform is not None else bell_dir * 1j
+    perp2 = sh_south if qubit_transform is not None else -bell_dir * 1j
 
     builder = gen.Builder.for_qubits(code.used_set)
     bell_pairs = [
@@ -640,9 +644,7 @@ def make_hybrid_code_round_chunk(
                         *, num_substeps: int = 1):
         """Emit CX gates for one step, splitting into sub-steps.
 
-        Under mirror_x, some CX steps may contain pairs that share a
-        qubit (e.g. shingle + superdense gates on the same data qubit).
-        When ``num_substeps > 1``, colliding pairs are emitted in a
+        When ``num_substeps > 1``, any colliding pairs are emitted in a
         separate TICK block so that stim does not complain about
         multiple operations on the same qubit within a single moment.
 

@@ -1,58 +1,12 @@
-## 논문 설명을 위한 연구 기억 (2026-12-09 사용자 지시)
+# Working on this reproduction repository
 
-- 이후 논문 설명 작성 시 [구현·정량 결과 메모](code/docs/multiplexing_paper_notes_20261209.txt)를 먼저 읽고 연결된 검증 증거를 확인합니다.
-- 현재 d3 대표 결과는 D15=12곳, D19=20곳, D23=24곳, D27=48곳, D31=72곳입니다. 코너·변·내부의 배치 방법, 제약의 이유, 실제 선택 절차와 검증 범위를 구분해 설명합니다.
-- 현재 d5 대표 검증 배치는 D15=5곳, D19=8곳, D23=16곳, D27=20곳, D31=28곳입니다. D15 중앙1은 C4 대칭 예외이며, D23의 기존 16개 후보는 N12–N15까지 같은 자리 직접 Escape 16/16 검증을 완료했습니다. 원본 d5의 최종 정적 k=2 기준을 유지합니다.
-- D27(2026-12-10)은 d3 코너4/변16/내부28 및 d5 코너4/변8/내부8의 모든 IC·직접 Escape 승자 분기를 검증했습니다. d3 기하52개 제안 중 현재 고정논리와 충돌한4곳을 제외한48개이며, 최대용량 또는 제외위치의 불가능 증명이 아닙니다. 상세는 같은 연구 메모의 D27 절을 확인합니다.
-- D31(2026-12-10)은 d3 72곳, d5 28곳의 IC·같은 상태·같은 자리 직접 Escape 및 모든 승자 분기를 검증했습니다. D15~31 통합 그림과 크기별 탐색 범위 차이는 연구 메모의 D31 절을 확인합니다.
-- 회전대칭·간격 등 채택한 설계 조건을 보편적 필요조건으로, 검증된 구성을 전체 최대 용량이나 임의 D의 일반 정리로 과장하지 않습니다. 새 연구 결과가 생기면 메모를 갱신합니다.
-
-## 경계 해석 보완 (2026-12-09 사용자 지시)
-
-- 기존 코너 color-code IC가 표준 surface-code 직사각형 밖으로 돌출되는 것은 정상적인 기존 구조이며 사용자가 허용했습니다. 이 돌출 자체를 결함으로 판정하지 않습니다.
-- IC 단계에서 이미 사용하는 돌출과 Escape가 추가로 사용하는 영역을 구분합니다. 직사각형 데이터 경계와 측정 보조 큐빗을 포함한 외곽선을 혼동하지 않습니다.
-- 현재 사용자는 위치별 조건을 순서대로 확인 중입니다. 코너 돌출 허용을 다른 위치나 새로운 Escape 확장 전체의 허용으로 확대 해석하지 않습니다.
-
-## 연구 재개 및 GitHub 반영 규칙 (2026-12-09 사용자 지시)
-
-- Escape 연구를 재개합니다. 기존 측정 구조 안에서 수정하고, 기존 위치·하드웨어·검증 기준을 유지합니다.
-- 연구 변경은 로컬에서 진행합니다. 사용자가 GitHub 업로드를 다시 명시적으로 요청할 때만 커밋하고 push합니다.
-- 게시 작업트리의 영문 README와 논문 소개 그림은 다음 업로드에서도 보존합니다. 연구 작업트리의 과거 문서로 덮어쓰지 않습니다.
-
-## GitHub checkout 안내 (2026-12-10)
-
-- 현재 연구 상태는 README.md와 `code/docs/ic_verified_ten_panel_20261210/summary.json`을 먼저 확인합니다. D15/19/23/27/31의 검증된 대표 배치는 d3=12/20/24/48/72곳, d5=5/8/16/20/28곳입니다. 이전 141곳 atlas와는 다른 배치이며, 전체 최대용량이나 임의 D의 정리가 아닙니다.
-- 최신 사용자 제약은 “기존 측정 구조 안에서만 수정”입니다. 데이터 결합 후 cat 검증 측정을 추가하지 않습니다.
-- 아래 격리 worktree 경로는 원본 로컬 환경의 작업 위치입니다. GitHub에서 새로 clone한 환경에서는 해당 경로를 만들 필요 없이 현재 checkout에서 작업합니다.
-- 검증은 `./collab.sh check <id>`를 유지합니다. Claude 호출이나 모델 협업 run을 시작하지 않습니다.
-
-## 최신 운영 설정 (2026-11-17 사용자 지시: Codex 단독)
-
-- 사용자 지시: “codex만 쓰자. 너무 오래 걸린다.”
-- 이 설정은 아래의 과거 Claude·Codex 협업 운영 지침보다 우선합니다.
-- Claude 호출과 두 모델 간 반복 계획·검토를 중단합니다. 현재 대화의 Codex가 직접 분석·구현·검증합니다. 기존 협업 run을 재개하거나 새 협업 run을 시작하지 않습니다.
-- 외부 padding·packing 작업은 기존 격리 worktree `.worktrees/collab-20261108-184202-b81d83/.worktrees/collab-20261108-224755-7bd1d3`에서 이어갑니다(프로젝트 루트 기준).
-- 검증은 기존 `./collab.sh check <id>`를 사용합니다. 과학적 수용 기준·보호 데이터·기존 검증 증거는 유지하며, 중요한 연구 기준·물리 설계 변경은 구체적 근거를 준비한 뒤 사용자 판단을 받습니다.
-- 협업 중단은 외부 작업 완료를 뜻하지 않습니다. 외부 padding·packing은 미완료이며 기존 수정·검증 작업을 이어갑니다.
-
-<!-- BEGIN collab -->
-## Claude Code · Codex 협업 모듈
-
-이 프로젝트는 `collab/` 기반 협업 컨트롤러를 사용합니다. 역할과 절차는
-[collab/WORKFLOW.md](collab/WORKFLOW.md)를 따르세요.
-
-- 작업 시작·상태 확인은 `./collab.sh` 런처로 수행합니다.
-- 첫 모델 호출 전 역할별 모델 ID·effort·CLI 버전·시간/비용 한도를 사용자에게 보여 주고 실제 확인을 받습니다.
-- 두 모델이 합의한 계획은 사용자 승인 후 구현합니다. 중요한 판단·연구 기준·범위 변경도 질문하고 기다립니다.
-- 검증은 설정된 체크를 통해 `./collab.sh check <id>`로만 실행합니다.
-- 호출된 Claude와 검토용 Codex는 격리된 worktree 안에서만 작업합니다.
-- 접수 담당 Codex는 진행 상황·질문·의견을 사용자에게 전달하고 결과 통합을 관리합니다.
-<!-- END collab -->
-
-## 현재 운영 설정 (2026-10-13 사용자 지시)
-
-- Claude `claude-fable-5-1`, Codex `gpt-6-astra`를 유지하고 둘 다 `high`를 사용합니다.
-- 모델 호출·무출력·전체 실행 시간 제한과 보고 비용 상한은 없습니다.
-- 30분 이상 이어지는 모델 호출은 현재 상황을 사용자에게 알리고 속행 여부를 질문합니다.
-  실제 답변 전 후속 단계·모델 호출을 시작하지 않습니다. 상세 절차는 WORKFLOW의 속행 확인 절을 따릅니다.
-- 현재 연구 실행은 사용자의 중단 요청으로 멈췄습니다. 새 실행 또는 재개는 사용자의 지시를 받은 뒤 진행합니다.
+- Read README.md and publication/REPRODUCING.md before changing scientific code.
+- Validate with `./collab.sh check publication`. The check launcher does not invoke AI models.
+- Preserve the paper's noise model, decoder policies, winner selection, failed-attempt accounting, and fixed sample plans. Do not change acceptance criteria to make a test pass.
+- The representative layouts have d3 site counts 12/20/24/48/72 and d5 counts 5/8/16/20/28 for D=15/19/23/27/31. They are not optimal-capacity claims or a theorem for arbitrary D.
+- Distinguish four-corner Figure 7/11 experiments from full-layout Figure 13 experiments. Their stage counts, layouts, and reference samples differ.
+- Frozen inputs and measured aggregates are scientific evidence. New runs belong under an ignored output directory and must not overwrite or pool into the paper data.
+- The validated scope is the Clifford/Y proxy; actual T-state fidelity and full physical distance D are not certified here. The original d5 final static k=2 criterion is retained.
+- Existing corner protrusions are permitted. Do not generalize that allowance to arbitrary added Escape hardware.
+- Preserve the original English introduction, four-corner illustration attribution, and upstream license.
+- No machine-specific worktree or AI tool installation is needed to clone, test, plot, or sample.

@@ -16,3 +16,12 @@ __pycache__/
 .env.*
 !.env.example
 .venv/
+
+# Reproducible experiments: generated results and build artifacts
+/results/
+*.egg-info/
+/build/
+/dist/
+code/.outer_locks/
+code/.outer_snapshots/
+/research_archive/

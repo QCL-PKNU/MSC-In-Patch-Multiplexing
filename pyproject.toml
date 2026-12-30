@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msc-in-patch-multiplexing"
+version = "0.2.0"
+description = "Reproducible experiments for in-patch magic-state cultivation multiplexing"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+dependencies = [
+  "numpy==1.26.4",
+  "stim==1.14.0",
+  "sinter==1.14.0",
+  "pymatching==2.3.1",
+  "chromobius==1.1.1",
+  "matplotlib==3.10.8",
+  "scipy==1.17.1",
+  "networkx==3.6.1",
+  "pygltflib==1.16.5",
+  "pypdf==6.12.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[project.scripts]
+msc-multiplexing = "msc_multiplexing.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["code/src"]
+include = ["msc_multiplexing*", "cultiv*", "gen*", "latte*"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["code/src"]
+addopts = "-ra"

@@ -1,0 +1,2508 @@
+{
+  "schema": 1,
+  "scope": "published full-layout fixed-N independent data; no raw shots",
+  "sources": [
+    {
+      "study": "d3_precision_20261228",
+      "plan_sha256": "d68c6f8304c93013c3fa2e18786f36b2509dde49bdc1fcde03e154c2556ea4a3",
+      "release_provenance": {
+        "completed": true,
+        "passed": true,
+        "plan_sha256": "d68c6f8304c93013c3fa2e18786f36b2509dde49bdc1fcde03e154c2556ea4a3",
+        "released_at": "2026-12-28T04:04:41.691293+00:00",
+        "raw_reaccounting_verified": true,
+        "cells": 40,
+        "attempts": 5509120,
+        "files_sha256": {
+          "code/docs/d3_precision_20261228/release/precision_targets.json": "f3cf2e7f23300bc7e5ac5a084886dd0ea03e414b1d5f1335ff7d630dfb8aea94",
+          "code/docs/d3_precision_20261228/release/records.csv": "7a36fdd35335dd493bb9852d213c944dd2125ff0dea99ed6d9fc6b41abb78966",
+          "code/docs/d3_precision_20261228/release/absolute_metrics.csv": "7a36fdd35335dd493bb9852d213c944dd2125ff0dea99ed6d9fc6b41abb78966",
+          "code/docs/d3_precision_20261228/release/comparisons.csv": "994f1390555243405dd8167e031dcd2c4b11a1dc88c0c5427249cfb7571f578d",
+          "code/docs/d3_precision_20261228/release/checkpoint_index.json": "b0298bbab3197bd31197fb0d1142a737a6de93ff8d2bf32359543cd6635c22ca"
+        },
+        "fixed_N": true,
+        "old_samples_pooled": false,
+        "ai_calls": false,
+        "figure_redrawn": false,
+        "precision_targets_met": true,
+        "smoke_only": false
+      },
+      "software": {
+        "python": "3.12.3 (main, Apr 10 2024, 05:33:47) [GCC 13.2.0]",
+        "numpy": "1.26.4",
+        "stim": "1.14.0",
+        "pymatching": "2.3.1",
+        "scipy": "1.17.1"
+      },
+      "blocks": 88
+    },
+    {
+      "study": "d5_p001_p003_precision_20261226",
+      "plan_sha256": "279fe6f68ff1a112e49bc517132e5c3a9d8a1ffa3778f4c13f069e5e734489d1",
+      "release_provenance": {
+        "completed": true,
+        "passed": true,
+        "plan_sha256": "279fe6f68ff1a112e49bc517132e5c3a9d8a1ffa3778f4c13f069e5e734489d1",
+        "released_at": "2026-12-26T04:38:45.007613+00:00",
+        "raw_reaccounting_verified": true,
+        "cells": 30,
+        "attempts": 249825280,
+        "files_sha256": {
+          "code/docs/d5_p001_p003_precision_20261226/release/precision_targets.json": "448171249d6ff28482b496395d3cb59f6834cde941f5d4b01576bc97d310f984",
+          "code/docs/d5_p001_p003_precision_20261226/release/records.csv": "ae010d8c3f5648487c13bc2154f7429287ca77d00bbb819da22ad69598f587b8",
+          "code/docs/d5_p001_p003_precision_20261226/release/absolute_metrics.csv": "ae010d8c3f5648487c13bc2154f7429287ca77d00bbb819da22ad69598f587b8",
+          "code/docs/d5_p001_p003_precision_20261226/release/comparisons.csv": "5d156edfcf2c455240958a3704b78e1a86c7920feafee5af8fe6f503cefd765a",
+          "code/docs/d5_p001_p003_precision_20261226/release/checkpoint_index.json": "578f74871c353ac7c7a3c04620344971b413175cd774890360f98ae219457592"
+        },
+        "fixed_N": true,
+        "old_samples_pooled": false,
+        "ai_calls": false,
+        "figure_redrawn": false,
+        "precision_targets_met": false,
+        "smoke_only": false
+      },
+      "software": {
+        "python": "3.12.3 (main, Apr 10 2024, 05:33:47) [GCC 13.2.0]",
+        "numpy": "1.26.4",
+        "stim": "1.14.0",
+        "pymatching": "2.3.1",
+        "scipy": "1.17.1"
+      },
+      "blocks": 3049
+    },
+    {
+      "study": "d5_p004_precision_20261224",
+      "plan_sha256": "9749f2979178216cad78b5cd2a79975db612493674d110f7a6cb1369d04ec1b3",
+      "release_provenance": {
+        "completed": true,
+        "passed": true,
+        "plan_sha256": "9749f2979178216cad78b5cd2a79975db612493674d110f7a6cb1369d04ec1b3",
+        "released_at": "2026-12-24T17:25:29.097066+00:00",
+        "raw_reaccounting_verified": true,
+        "cells": 10,
+        "attempts": 3426007040,
+        "files_sha256": {
+          "code/docs/d5_p004_precision_20261224/release/records.csv": "0cda0480cb51727ae73873c4e657a532f3570768a6f2c4643a1fd5177ba9c5c8",
+          "code/docs/d5_p004_precision_20261224/release/absolute_metrics.csv": "0cda0480cb51727ae73873c4e657a532f3570768a6f2c4643a1fd5177ba9c5c8",
+          "code/docs/d5_p004_precision_20261224/release/comparisons.csv": "33761d742fa189bd3493832ebe78a5628f480b6f2666b89a9d00d91079585607",
+          "code/docs/d5_p004_precision_20261224/release/checkpoint_index.json": "129ed62bf9418d6b5cdfba577af31bc0a31c44b8b4d369d7d4242e75a827563d"
+        },
+        "fixed_N": true,
+        "old_samples_pooled": false,
+        "ai_calls": false,
+        "figure_redrawn": false,
+        "smoke_only": false
+      },
+      "software": {
+        "python": "3.12.3 (main, Apr 10 2024, 05:33:47) [GCC 13.2.0]",
+        "numpy": "1.26.4",
+        "stim": "1.14.0",
+        "pymatching": "2.3.1",
+        "scipy": "1.17.1"
+      },
+      "blocks": 57776
+    }
+  ],
+  "arms": [
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 74777,
+        "escape": 55204,
+        "memory": 55204
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 53971,
+        "errors": 20,
+        "sum_q": 401323320,
+        "sum_t": 1181997,
+        "sum_q2": 2640672721712,
+        "sum_t2": 18801273,
+        "sum_qA": 370618857,
+        "sum_tA": 971478,
+        "q_min": 13,
+        "q_max": 6867,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.001,
+        "N": 12,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 6836,
+        "memory": 6836
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 6683,
+        "errors": 3,
+        "sum_q": 61807943,
+        "sum_t": 150543,
+        "sum_q2": 463855620237,
+        "sum_t2": 2587065,
+        "sum_qA": 53735061,
+        "sum_tA": 125817,
+        "q_min": 156,
+        "q_max": 9123,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 75040,
+        "escape": 55232,
+        "memory": 55232
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 53972,
+        "errors": 22,
+        "sum_q": 638989776,
+        "sum_t": 1183300,
+        "sum_q2": 6710234875416,
+        "sum_t2": 18816870,
+        "sum_qA": 590831484,
+        "sum_tA": 971496,
+        "q_min": 13,
+        "q_max": 10947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.001,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 6776,
+        "memory": 6776
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 6573,
+        "errors": 4,
+        "sum_q": 98713091,
+        "sum_t": 151178,
+        "sum_q2": 1184940303555,
+        "sum_t2": 2611724,
+        "sum_qA": 85037343,
+        "sum_tA": 124740,
+        "q_min": 260,
+        "q_max": 14457,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 74864,
+        "escape": 55130,
+        "memory": 55130
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 53919,
+        "errors": 26,
+        "sum_q": 930578412,
+        "sum_t": 1181425,
+        "sum_q2": 14289282066168,
+        "sum_t2": 18780361,
+        "sum_qA": 862003053,
+        "sum_tA": 970542,
+        "q_min": 13,
+        "q_max": 15987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.001,
+        "N": 24,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 6046,
+        "memory": 6046
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 5749,
+        "errors": 3,
+        "sum_q": 131015235,
+        "sum_t": 143450,
+        "sum_q2": 2221583953775,
+        "sum_t2": 2430366,
+        "sum_qA": 107304093,
+        "sum_tA": 109926,
+        "q_min": 312,
+        "q_max": 20748,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 74925,
+        "escape": 55224,
+        "memory": 55224
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 53969,
+        "errors": 19,
+        "sum_q": 1280543578,
+        "sum_t": 1182745,
+        "sum_q2": 27051329932392,
+        "sum_t2": 18810423,
+        "sum_qA": 1186616403,
+        "sum_tA": 971442,
+        "q_min": 13,
+        "q_max": 21987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.001,
+        "N": 48,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 6022,
+        "memory": 6022
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 5728,
+        "errors": 1,
+        "sum_q": 193431829,
+        "sum_t": 145636,
+        "sum_q2": 4687387987705,
+        "sum_t2": 2499302,
+        "sum_qA": 154114533,
+        "sum_tA": 111147,
+        "q_min": 624,
+        "q_max": 29307,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 74965,
+        "escape": 55072,
+        "memory": 55072
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 53845,
+        "errors": 18,
+        "sum_q": 1682212212,
+        "sum_t": 1180854,
+        "sum_q2": 46792575412416,
+        "sum_t2": 18765198,
+        "sum_qA": 1558651215,
+        "sum_tA": 969210,
+        "q_min": 13,
+        "q_max": 28947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.001,
+        "N": 72,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 5291,
+        "memory": 4931
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 4662,
+        "errors": 3,
+        "sum_q": 241230148,
+        "sum_t": 133876,
+        "sum_q2": 7527667846884,
+        "sum_t2": 2179262,
+        "sum_qA": 165743310,
+        "sum_tA": 89694,
+        "q_min": 936,
+        "q_max": 39063,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 54906,
+        "escape": 29853,
+        "memory": 29853
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25619,
+        "errors": 55,
+        "sum_q": 229621970,
+        "sum_t": 805642,
+        "sum_q2": 1417107170008,
+        "sum_t2": 10894600,
+        "sum_qA": 175925673,
+        "sum_tA": 461142,
+        "q_min": 13,
+        "q_max": 6867,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.002,
+        "N": 12,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 4775,
+        "memory": 4775
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 3871,
+        "errors": 6,
+        "sum_q": 47567653,
+        "sum_t": 122884,
+        "sum_q2": 320789040845,
+        "sum_t2": 1897412,
+        "sum_qA": 30659829,
+        "sum_tA": 71943,
+        "q_min": 156,
+        "q_max": 9123,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 55300,
+        "escape": 29821,
+        "memory": 29821
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25622,
+        "errors": 47,
+        "sum_q": 364379664,
+        "sum_t": 806265,
+        "sum_q2": 3595246495776,
+        "sum_t2": 10894307,
+        "sum_qA": 280484034,
+        "sum_tA": 461196,
+        "q_min": 13,
+        "q_max": 10947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.002,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 4542,
+        "memory": 4542
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 3622,
+        "errors": 14,
+        "sum_q": 74427552,
+        "sum_t": 121337,
+        "sum_q2": 791034747942,
+        "sum_t2": 1857883,
+        "sum_qA": 46234011,
+        "sum_tA": 67902,
+        "q_min": 260,
+        "q_max": 14457,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 54924,
+        "escape": 29903,
+        "memory": 29903
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25751,
+        "errors": 47,
+        "sum_q": 531690606,
+        "sum_t": 806654,
+        "sum_q2": 7691040625176,
+        "sum_t2": 10912596,
+        "sum_qA": 411681237,
+        "sum_tA": 463518,
+        "q_min": 13,
+        "q_max": 15987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.002,
+        "N": 24,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 3728,
+        "memory": 3728
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 2709,
+        "errors": 9,
+        "sum_q": 93022185,
+        "sum_t": 111157,
+        "sum_q2": 1342897879409,
+        "sum_t2": 1608751,
+        "sum_qA": 49281318,
+        "sum_tA": 50634,
+        "q_min": 312,
+        "q_max": 20748,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 54962,
+        "escape": 29926,
+        "memory": 29926
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25808,
+        "errors": 44,
+        "sum_q": 730484812,
+        "sum_t": 806581,
+        "sum_q2": 14557443953408,
+        "sum_t2": 10916249,
+        "sum_qA": 567440496,
+        "sum_tA": 464544,
+        "q_min": 13,
+        "q_max": 21987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.002,
+        "N": 48,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 3859,
+        "memory": 3859
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 2811,
+        "errors": 12,
+        "sum_q": 143093839,
+        "sum_t": 115084,
+        "sum_q2": 2985569661515,
+        "sum_t2": 1718810,
+        "sum_qA": 73568568,
+        "sum_tA": 53166,
+        "q_min": 624,
+        "q_max": 29307,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 55271,
+        "escape": 29884,
+        "memory": 29884
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25723,
+        "errors": 46,
+        "sum_q": 959804994,
+        "sum_t": 806657,
+        "sum_q2": 25183340015472,
+        "sum_t2": 10907479,
+        "sum_qA": 744603681,
+        "sum_tA": 463014,
+        "q_min": 13,
+        "q_max": 28947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.002,
+        "N": 72,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 3197,
+        "memory": 2997
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 2252,
+        "errors": 10,
+        "sum_q": 178218720,
+        "sum_t": 104595,
+        "sum_q2": 4667687624730,
+        "sum_t2": 1430381,
+        "sum_qA": 77334912,
+        "sum_tA": 41946,
+        "q_min": 936,
+        "q_max": 39063,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 161601,
+        "escape": 64717,
+        "memory": 64717
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 36741,
+        "errors": 304,
+        "sum_q": 524143538,
+        "sum_t": 2345256,
+        "sum_q2": 2921025035752,
+        "sum_t2": 25986442,
+        "sum_qA": 252300447,
+        "sum_tA": 661338,
+        "q_min": 13,
+        "q_max": 6867,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.003,
+        "N": 12,
+        "pooled_with_prior": false,
+        "ic": 10195,
+        "escape": 3271,
+        "memory": 3271
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 1496,
+        "errors": 14,
+        "sum_q": 36458726,
+        "sum_t": 102157,
+        "sum_q2": 210753827994,
+        "sum_t2": 1391185,
+        "sum_qA": 11539974,
+        "sum_tA": 27183,
+        "q_min": 156,
+        "q_max": 9123,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 162087,
+        "escape": 65067,
+        "memory": 65067
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 37884,
+        "errors": 278,
+        "sum_q": 833352876,
+        "sum_t": 2351777,
+        "sum_q2": 7485271476264,
+        "sum_t2": 26107639,
+        "sum_qA": 414716148,
+        "sum_tA": 681912,
+        "q_min": 13,
+        "q_max": 10947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.003,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 3206,
+        "memory": 3206
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 1407,
+        "errors": 17,
+        "sum_q": 58363112,
+        "sum_t": 102683,
+        "sum_q2": 536077790934,
+        "sum_t2": 1403541,
+        "sum_qA": 17450388,
+        "sum_tA": 25698,
+        "q_min": 260,
+        "q_max": 14457,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 162395,
+        "escape": 65695,
+        "memory": 65695
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 38757,
+        "errors": 268,
+        "sum_q": 1221064950,
+        "sum_t": 2360744,
+        "sum_q2": 16135529182416,
+        "sum_t2": 26297958,
+        "sum_qA": 619608159,
+        "sum_tA": 697626,
+        "q_min": 13,
+        "q_max": 15987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.003,
+        "N": 24,
+        "pooled_with_prior": false,
+        "ic": 20480,
+        "escape": 5096,
+        "memory": 5096
+      },
+      "statistics": {
+        "n": 20480,
+        "k": 1984,
+        "errors": 25,
+        "sum_q": 144124605,
+        "sum_t": 187965,
+        "sum_q2": 1760622491703,
+        "sum_t2": 2381073,
+        "sum_qA": 34728978,
+        "sum_tA": 35841,
+        "q_min": 312,
+        "q_max": 20748,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 161460,
+        "escape": 65304,
+        "memory": 65304
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 38826,
+        "errors": 280,
+        "sum_q": 1663395376,
+        "sum_t": 2352056,
+        "sum_q2": 30330883001136,
+        "sum_t2": 26151786,
+        "sum_qA": 853667262,
+        "sum_tA": 698868,
+        "q_min": 13,
+        "q_max": 21987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.003,
+        "N": 48,
+        "pooled_with_prior": false,
+        "ic": 10240,
+        "escape": 2437,
+        "memory": 2437
+      },
+      "statistics": {
+        "n": 10240,
+        "k": 1004,
+        "errors": 9,
+        "sum_q": 109313251,
+        "sum_t": 94228,
+        "sum_q2": 1885706350849,
+        "sum_t2": 1198010,
+        "sum_qA": 25137798,
+        "sum_tA": 18228,
+        "q_min": 624,
+        "q_max": 29307,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 161642,
+        "escape": 64832,
+        "memory": 64832
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 38508,
+        "errors": 285,
+        "sum_q": 2177457792,
+        "sum_t": 2347227,
+        "sum_q2": 52269221416464,
+        "sum_t2": 26023871,
+        "sum_qA": 1114691076,
+        "sum_tA": 693144,
+        "q_min": 13,
+        "q_max": 28947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.003,
+        "N": 72,
+        "pooled_with_prior": false,
+        "ic": 20480,
+        "escape": 4205,
+        "memory": 3997
+      },
+      "statistics": {
+        "n": 20480,
+        "k": 1933,
+        "errors": 13,
+        "sum_q": 284295523,
+        "sum_t": 177043,
+        "sum_q2": 6283551077647,
+        "sum_t2": 2089641,
+        "sum_qA": 64166784,
+        "sum_tA": 34881,
+        "q_min": 936,
+        "q_max": 39063,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 119623,
+        "escape": 35808,
+        "memory": 35808
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 6540,
+        "errors": 197,
+        "sum_q": 308121566,
+        "sum_t": 1833321,
+        "sum_q2": 1499118495872,
+        "sum_t2": 16304253,
+        "sum_qA": 44910180,
+        "sum_tA": 117720,
+        "q_min": 13,
+        "q_max": 6867,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 15,
+        "p": 0.004,
+        "N": 12,
+        "pooled_with_prior": false,
+        "ic": 40031,
+        "escape": 9342,
+        "memory": 9342
+      },
+      "statistics": {
+        "n": 40960,
+        "k": 1346,
+        "errors": 40,
+        "sum_q": 117660717,
+        "sum_t": 354348,
+        "sum_q2": 586796183461,
+        "sum_t2": 4296690,
+        "sum_qA": 10271622,
+        "sum_tA": 24234,
+        "q_min": 156,
+        "q_max": 9123,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 119315,
+        "escape": 35236,
+        "memory": 35236
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 6626,
+        "errors": 160,
+        "sum_q": 477157704,
+        "sum_t": 1824942,
+        "sum_q2": 3744677514600,
+        "sum_t2": 16128836,
+        "sum_qA": 72534822,
+        "sum_tA": 119268,
+        "q_min": 13,
+        "q_max": 10947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 19,
+        "p": 0.004,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 40878,
+        "escape": 8767,
+        "memory": 8767
+      },
+      "statistics": {
+        "n": 40960,
+        "k": 1301,
+        "errors": 38,
+        "sum_q": 187047341,
+        "sum_t": 352482,
+        "sum_q2": 1460802649753,
+        "sum_t2": 4223098,
+        "sum_qA": 15894357,
+        "sum_tA": 23433,
+        "q_min": 260,
+        "q_max": 14457,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 119830,
+        "escape": 35598,
+        "memory": 35598
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 6807,
+        "errors": 174,
+        "sum_q": 697510164,
+        "sum_t": 1831724,
+        "sum_q2": 8080338007224,
+        "sum_t2": 16254416,
+        "sum_qA": 108823509,
+        "sum_tA": 122526,
+        "q_min": 13,
+        "q_max": 15987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 23,
+        "p": 0.004,
+        "N": 24,
+        "pooled_with_prior": false,
+        "ic": 51181,
+        "escape": 8817,
+        "memory": 8817
+      },
+      "statistics": {
+        "n": 51200,
+        "k": 1049,
+        "errors": 34,
+        "sum_q": 292082467,
+        "sum_t": 410495,
+        "sum_q2": 3032463956361,
+        "sum_t2": 4564665,
+        "sum_qA": 18287217,
+        "sum_tA": 18882,
+        "q_min": 312,
+        "q_max": 20748,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 119790,
+        "escape": 35748,
+        "memory": 35748
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 6534,
+        "errors": 185,
+        "sum_q": 954826516,
+        "sum_t": 1834901,
+        "sum_q2": 15285566068320,
+        "sum_t2": 16302309,
+        "sum_qA": 143663058,
+        "sum_tA": 117612,
+        "q_min": 13,
+        "q_max": 21987,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 27,
+        "p": 0.004,
+        "N": 48,
+        "pooled_with_prior": false,
+        "ic": 40960,
+        "escape": 6596,
+        "memory": 6596
+      },
+      "statistics": {
+        "n": 40960,
+        "k": 1072,
+        "errors": 24,
+        "sum_q": 358993417,
+        "sum_t": 327579,
+        "sum_q2": 5244957504651,
+        "sum_t2": 3630249,
+        "sum_qA": 26594265,
+        "sum_tA": 19296,
+        "q_min": 624,
+        "q_max": 29307,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 119360,
+        "escape": 35347,
+        "memory": 35347
+      },
+      "statistics": {
+        "n": 409600,
+        "k": 6230,
+        "errors": 192,
+        "sum_q": 1242898656,
+        "sum_t": 1827354,
+        "sum_q2": 26203626233712,
+        "sum_t2": 16169112,
+        "sum_qA": 180339810,
+        "sum_tA": 112140,
+        "q_min": 13,
+        "q_max": 28947,
+        "t_min": 1,
+        "t_max": 18
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d3-fixed-precision-replication-20261228",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 3,
+        "D": 31,
+        "p": 0.004,
+        "N": 72,
+        "pooled_with_prior": false,
+        "ic": 40960,
+        "escape": 5571,
+        "memory": 5374
+      },
+      "statistics": {
+        "n": 40960,
+        "k": 1090,
+        "errors": 23,
+        "sum_q": 472500998,
+        "sum_t": 310882,
+        "sum_q2": 8748983046540,
+        "sum_t2": 3188782,
+        "sum_qA": 36083862,
+        "sum_tA": 19620,
+        "q_min": 936,
+        "q_max": 39063,
+        "t_min": 1,
+        "t_max": 21
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 57801,
+        "escape": 16171,
+        "memory": 16171
+      },
+      "statistics": {
+        "n": 307200,
+        "k": 16118,
+        "errors": 1,
+        "sum_q": 218568520,
+        "sum_t": 2155735,
+        "sum_q2": 1180470422666,
+        "sum_t2": 23259709,
+        "sum_qA": 131216638,
+        "sum_tA": 402950,
+        "q_min": 13,
+        "q_max": 8141,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.001,
+        "N": 5,
+        "pooled_with_prior": false,
+        "ic": 64413,
+        "escape": 17354,
+        "memory": 17354
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 17267,
+        "errors": 0,
+        "sum_q": 332161536,
+        "sum_t": 1353296,
+        "sum_q2": 2017249104652,
+        "sum_t2": 21735802,
+        "sum_qA": 166751621,
+        "sum_tA": 448942,
+        "q_min": 65,
+        "q_max": 9673,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 57350,
+        "escape": 16008,
+        "memory": 16008
+      },
+      "statistics": {
+        "n": 307200,
+        "k": 15957,
+        "errors": 5,
+        "sum_q": 317242911,
+        "sum_t": 2152639,
+        "sum_q2": 2850924106607,
+        "sum_t2": 23163667,
+        "sum_qA": 203691105,
+        "sum_tA": 398925,
+        "q_min": 13,
+        "q_max": 12765,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.001,
+        "N": 8,
+        "pooled_with_prior": false,
+        "ic": 81681,
+        "escape": 22185,
+        "memory": 22185
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 22100,
+        "errors": 1,
+        "sum_q": 618526418,
+        "sum_t": 1493092,
+        "sum_q2": 6243286179696,
+        "sum_t2": 25755826,
+        "sum_qA": 333893719,
+        "sum_tA": 574600,
+        "q_min": 104,
+        "q_max": 15167,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 38589,
+        "escape": 10781,
+        "memory": 10781
+      },
+      "statistics": {
+        "n": 204800,
+        "k": 10732,
+        "errors": 0,
+        "sum_q": 295599022,
+        "sum_t": 1437408,
+        "sum_q2": 3995404445240,
+        "sum_t2": 15508822,
+        "sum_qA": 198295164,
+        "sum_tA": 268300,
+        "q_min": 13,
+        "q_max": 18477,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.001,
+        "N": 16,
+        "pooled_with_prior": false,
+        "ic": 98139,
+        "escape": 25590,
+        "memory": 25590
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25517,
+        "errors": 1,
+        "sum_q": 1122510820,
+        "sum_t": 1585241,
+        "sum_q2": 17673440852988,
+        "sum_t2": 28498299,
+        "sum_qA": 590196972,
+        "sum_tA": 663442,
+        "q_min": 208,
+        "q_max": 23199,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 57454,
+        "escape": 15925,
+        "memory": 15925
+      },
+      "statistics": {
+        "n": 307200,
+        "k": 15883,
+        "errors": 1,
+        "sum_q": 585056374,
+        "sum_t": 2150323,
+        "sum_q2": 11047645679150,
+        "sum_t2": 23102623,
+        "sum_qA": 401474591,
+        "sum_tA": 397075,
+        "q_min": 13,
+        "q_max": 25277,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.001,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 100461,
+        "escape": 25730,
+        "memory": 25730
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25548,
+        "errors": 2,
+        "sum_q": 1486777590,
+        "sum_t": 1590625,
+        "sum_q2": 31584593039496,
+        "sum_t2": 28645251,
+        "sum_qA": 794419445,
+        "sum_tA": 664248,
+        "q_min": 260,
+        "q_max": 31159,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.001,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 57542,
+        "escape": 15966,
+        "memory": 15966
+      },
+      "statistics": {
+        "n": 307200,
+        "k": 15922,
+        "errors": 2,
+        "sum_q": 755788030,
+        "sum_t": 2152946,
+        "sum_q2": 19000098299692,
+        "sum_t2": 23148166,
+        "sum_qA": 528053130,
+        "sum_tA": 398050,
+        "q_min": 13,
+        "q_max": 33165,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.001,
+        "N": 28,
+        "pooled_with_prior": false,
+        "ic": 102001,
+        "escape": 25950,
+        "memory": 25950
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 25757,
+        "errors": 4,
+        "sum_q": 2014455948,
+        "sum_t": 1596432,
+        "sum_q2": 56811595144840,
+        "sum_t2": 28821714,
+        "sum_qA": 1063283341,
+        "sum_tA": 669682,
+        "q_min": 364,
+        "q_max": 41367,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 134561,
+        "escape": 10181,
+        "memory": 10181
+      },
+      "statistics": {
+        "n": 3788800,
+        "k": 9667,
+        "errors": 19,
+        "sum_q": 574776980,
+        "sum_t": 17355494,
+        "sum_q2": 929586614416,
+        "sum_t2": 103617296,
+        "sum_qA": 78699047,
+        "sum_tA": 241675,
+        "q_min": 13,
+        "q_max": 8141,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.002,
+        "N": 5,
+        "pooled_with_prior": false,
+        "ic": 15712,
+        "escape": 1107,
+        "memory": 1107
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 1035,
+        "errors": 0,
+        "sum_q": 127895260,
+        "sum_t": 859669,
+        "sum_q2": 276864200710,
+        "sum_t2": 8030239,
+        "sum_qA": 9997425,
+        "sum_tA": 26910,
+        "q_min": 65,
+        "q_max": 9673,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 116058,
+        "escape": 8974,
+        "memory": 8974
+      },
+      "statistics": {
+        "n": 3276800,
+        "k": 8530,
+        "errors": 5,
+        "sum_q": 591960610,
+        "sum_t": 15001490,
+        "sum_q2": 1897800113884,
+        "sum_t2": 89585678,
+        "sum_qA": 108885450,
+        "sum_tA": 213250,
+        "q_min": 13,
+        "q_max": 12765,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.002,
+        "N": 8,
+        "pooled_with_prior": false,
+        "ic": 23961,
+        "escape": 1785,
+        "memory": 1785
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 1670,
+        "errors": 2,
+        "sum_q": 244467114,
+        "sum_t": 952244,
+        "sum_q2": 983318764664,
+        "sum_t2": 9778280,
+        "sum_qA": 25234404,
+        "sum_tA": 43420,
+        "q_min": 104,
+        "q_max": 15167,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 105215,
+        "escape": 8196,
+        "memory": 8196
+      },
+      "statistics": {
+        "n": 2969600,
+        "k": 7842,
+        "errors": 9,
+        "sum_q": 641825278,
+        "sum_t": 13598149,
+        "sum_q2": 3526183889254,
+        "sum_t2": 81228823,
+        "sum_qA": 144896634,
+        "sum_tA": 196050,
+        "q_min": 13,
+        "q_max": 18477,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.002,
+        "N": 16,
+        "pooled_with_prior": false,
+        "ic": 42334,
+        "escape": 2977,
+        "memory": 2977
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 2843,
+        "errors": 2,
+        "sum_q": 565481736,
+        "sum_t": 1079716,
+        "sum_q2": 4347493895274,
+        "sum_t2": 12429348,
+        "sum_qA": 65759573,
+        "sum_tA": 73918,
+        "q_min": 208,
+        "q_max": 23199,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 116375,
+        "escape": 8960,
+        "memory": 8960
+      },
+      "statistics": {
+        "n": 3276800,
+        "k": 8512,
+        "errors": 10,
+        "sum_q": 846082200,
+        "sum_t": 15010902,
+        "sum_q2": 7139121721458,
+        "sum_t2": 89684756,
+        "sum_qA": 215157824,
+        "sum_tA": 212800,
+        "q_min": 13,
+        "q_max": 25277,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.002,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 49803,
+        "escape": 3406,
+        "memory": 3406
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 3131,
+        "errors": 4,
+        "sum_q": 764865545,
+        "sum_t": 1116199,
+        "sum_q2": 8141664220469,
+        "sum_t2": 13237843,
+        "sum_qA": 97365050,
+        "sum_tA": 81406,
+        "q_min": 260,
+        "q_max": 31159,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.002,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 127321,
+        "escape": 9872,
+        "memory": 9872
+      },
+      "statistics": {
+        "n": 3584000,
+        "k": 9414,
+        "errors": 9,
+        "sum_q": 1103018490,
+        "sum_t": 16414698,
+        "sum_q2": 13447359134962,
+        "sum_t2": 98074898,
+        "sum_qA": 312215310,
+        "sum_tA": 235350,
+        "q_min": 13,
+        "q_max": 33165,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.002,
+        "N": 28,
+        "pooled_with_prior": false,
+        "ic": 62223,
+        "escape": 4065,
+        "memory": 4065
+      },
+      "statistics": {
+        "n": 102400,
+        "k": 3719,
+        "errors": 4,
+        "sum_q": 1137075063,
+        "sum_t": 1166813,
+        "sum_q2": 17237636113557,
+        "sum_t2": 14414979,
+        "sum_qA": 153528758,
+        "sum_tA": 96694,
+        "q_min": 364,
+        "q_max": 41367,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 147027,
+        "escape": 3133,
+        "memory": 3133
+      },
+      "statistics": {
+        "n": 21606400,
+        "k": 2202,
+        "errors": 7,
+        "sum_q": 1807627698,
+        "sum_t": 81239973,
+        "sum_q2": 556721194164,
+        "sum_t2": 379750015,
+        "sum_qA": 17926482,
+        "sum_tA": 55050,
+        "q_min": 13,
+        "q_max": 8141,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.003,
+        "N": 5,
+        "pooled_with_prior": false,
+        "ic": 76068,
+        "escape": 1518,
+        "memory": 1518
+      },
+      "statistics": {
+        "n": 2549760,
+        "k": 986,
+        "errors": 4,
+        "sum_q": 2097379840,
+        "sum_t": 17324299,
+        "sum_q2": 2212151525922,
+        "sum_t2": 126376119,
+        "sum_qA": 9530198,
+        "sum_tA": 25636,
+        "q_min": 65,
+        "q_max": 9673,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 219595,
+        "escape": 4746,
+        "memory": 4746
+      },
+      "statistics": {
+        "n": 32358400,
+        "k": 3449,
+        "errors": 21,
+        "sum_q": 2814314212,
+        "sum_t": 121664528,
+        "sum_q2": 1555696989090,
+        "sum_t2": 568673426,
+        "sum_qA": 44026485,
+        "sum_tA": 86225,
+        "q_min": 13,
+        "q_max": 12765,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.003,
+        "N": 8,
+        "pooled_with_prior": false,
+        "ic": 66202,
+        "escape": 1365,
+        "memory": 1365
+      },
+      "statistics": {
+        "n": 1402880,
+        "k": 926,
+        "errors": 6,
+        "sum_q": 2135728623,
+        "sum_t": 10441512,
+        "sum_q2": 4051034595221,
+        "sum_t2": 82056426,
+        "sum_qA": 13995495,
+        "sum_tA": 24076,
+        "q_min": 104,
+        "q_max": 15167,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 254175,
+        "escape": 5466,
+        "memory": 5466
+      },
+      "statistics": {
+        "n": 37171200,
+        "k": 4065,
+        "errors": 20,
+        "sum_q": 3388995179,
+        "sum_t": 139767869,
+        "sum_q2": 3301558902367,
+        "sum_t2": 653418925,
+        "sum_qA": 75109005,
+        "sum_tA": 101625,
+        "q_min": 13,
+        "q_max": 18477,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.003,
+        "N": 16,
+        "pooled_with_prior": false,
+        "ic": 69298,
+        "escape": 1327,
+        "memory": 1327
+      },
+      "statistics": {
+        "n": 747520,
+        "k": 988,
+        "errors": 9,
+        "sum_q": 2697300951,
+        "sum_t": 6224989,
+        "sum_q2": 11347446183095,
+        "sum_t2": 54287541,
+        "sum_qA": 22853977,
+        "sum_tA": 25688,
+        "q_min": 208,
+        "q_max": 23199,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 408695,
+        "escape": 8952,
+        "memory": 8952
+      },
+      "statistics": {
+        "n": 59904000,
+        "k": 6767,
+        "errors": 19,
+        "sum_q": 5757170340,
+        "sum_t": 225244875,
+        "sum_q2": 9405096127080,
+        "sum_t2": 1053012709,
+        "sum_qA": 171049459,
+        "sum_tA": 169175,
+        "q_min": 13,
+        "q_max": 25277,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.003,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 77984,
+        "escape": 1385,
+        "memory": 1385
+      },
+      "statistics": {
+        "n": 686080,
+        "k": 989,
+        "errors": 6,
+        "sum_q": 3282867005,
+        "sum_t": 5910502,
+        "sum_q2": 18380231741997,
+        "sum_t2": 53168196,
+        "sum_qA": 30756019,
+        "sum_tA": 25714,
+        "q_min": 260,
+        "q_max": 31159,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.003,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 501422,
+        "escape": 11010,
+        "memory": 11010
+      },
+      "statistics": {
+        "n": 73523200,
+        "k": 8268,
+        "errors": 50,
+        "sum_q": 7486862166,
+        "sum_t": 276452818,
+        "sum_q2": 19197353070740,
+        "sum_t2": 1292453516,
+        "sum_qA": 274208220,
+        "sum_tA": 206700,
+        "q_min": 13,
+        "q_max": 33165,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261226",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.003,
+        "N": 28,
+        "pooled_with_prior": false,
+        "ic": 81664,
+        "escape": 1458,
+        "memory": 1458
+      },
+      "statistics": {
+        "n": 522240,
+        "k": 941,
+        "errors": 4,
+        "sum_q": 3778406908,
+        "sum_t": 4729958,
+        "sum_q2": 31457366734758,
+        "sum_t2": 44570660,
+        "sum_qA": 38847600,
+        "sum_tA": 24466,
+        "q_min": 364,
+        "q_max": 41367,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 524705,
+        "escape": 3223,
+        "memory": 3223
+      },
+      "statistics": {
+        "n": 396800000,
+        "k": 671,
+        "errors": 17,
+        "sum_q": 25636781604,
+        "sum_t": 1313612362,
+        "sum_q2": 3106306144914,
+        "sum_t2": 5322286928,
+        "sum_qA": 5462611,
+        "sum_tA": 16775,
+        "q_min": 13,
+        "q_max": 8141,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 15,
+        "p": 0.004,
+        "N": 5,
+        "pooled_with_prior": false,
+        "ic": 461626,
+        "escape": 2610,
+        "memory": 2610
+      },
+      "statistics": {
+        "n": 81920000,
+        "k": 512,
+        "errors": 20,
+        "sum_q": 53135314848,
+        "sum_t": 484713227,
+        "sum_q2": 41605066487478,
+        "sum_t2": 3089089231,
+        "sum_qA": 4949066,
+        "sum_tA": 13312,
+        "q_min": 65,
+        "q_max": 9673,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 1061892,
+        "escape": 6561,
+        "memory": 6561
+      },
+      "statistics": {
+        "n": 800768000,
+        "k": 1677,
+        "errors": 39,
+        "sum_q": 52128194456,
+        "sum_t": 2650864983,
+        "sum_q2": 7787298082522,
+        "sum_t2": 10740172373,
+        "sum_qA": 21406905,
+        "sum_tA": 41925,
+        "q_min": 13,
+        "q_max": 12765,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 19,
+        "p": 0.004,
+        "N": 8,
+        "pooled_with_prior": false,
+        "ic": 920896,
+        "escape": 5429,
+        "memory": 5429
+      },
+      "statistics": {
+        "n": 102400000,
+        "k": 1245,
+        "errors": 41,
+        "sum_q": 123129673566,
+        "sum_t": 667412974,
+        "sum_q2": 169149405053576,
+        "sum_t2": 4549569338,
+        "sum_qA": 18819012,
+        "sum_tA": 32370,
+        "q_min": 104,
+        "q_max": 15167,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 603744,
+        "escape": 3783,
+        "memory": 3783
+      },
+      "statistics": {
+        "n": 456089600,
+        "k": 950,
+        "errors": 34,
+        "sum_q": 29965101290,
+        "sum_t": 1509831708,
+        "sum_q2": 5967318845736,
+        "sum_t2": 6117286496,
+        "sum_qA": 17553150,
+        "sum_tA": 23750,
+        "q_min": 13,
+        "q_max": 18477,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 23,
+        "p": 0.004,
+        "N": 16,
+        "pooled_with_prior": false,
+        "ic": 610833,
+        "escape": 3198,
+        "memory": 3198
+      },
+      "statistics": {
+        "n": 34140160,
+        "k": 829,
+        "errors": 24,
+        "sum_q": 96377839195,
+        "sum_t": 246000444,
+        "sum_q2": 299539752917939,
+        "sum_t2": 1832000756,
+        "sum_qA": 19175981,
+        "sum_tA": 21554,
+        "q_min": 208,
+        "q_max": 23199,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 1093594,
+        "escape": 6673,
+        "memory": 6673
+      },
+      "statistics": {
+        "n": 824934400,
+        "k": 1721,
+        "errors": 43,
+        "sum_q": 54795411319,
+        "sum_t": 2730904787,
+        "sum_q2": 15251542530827,
+        "sum_t2": 11064783591,
+        "sum_qA": 43501717,
+        "sum_tA": 43025,
+        "q_min": 13,
+        "q_max": 25277,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 27,
+        "p": 0.004,
+        "N": 20,
+        "pooled_with_prior": false,
+        "ic": 760000,
+        "escape": 3768,
+        "memory": 3768
+      },
+      "statistics": {
+        "n": 34140160,
+        "k": 1048,
+        "errors": 35,
+        "sum_q": 126319984057,
+        "sum_t": 253094570,
+        "sum_q2": 514193065155547,
+        "sum_t2": 1937672336,
+        "sum_qA": 32588487,
+        "sum_tA": 27248,
+        "q_min": 260,
+        "q_max": 31159,
+        "t_min": 1,
+        "t_max": 26
+      }
+    },
+    {
+      "metadata": {
+        "method": "Gidney",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.004,
+        "N": 1,
+        "pooled_with_prior": false,
+        "ic": 889438,
+        "escape": 5319,
+        "memory": 5319
+      },
+      "statistics": {
+        "n": 670720000,
+        "k": 1397,
+        "errors": 37,
+        "sum_q": 45111188367,
+        "sum_t": 2220414614,
+        "sum_q2": 17869219448863,
+        "sum_t2": 8996511330,
+        "sum_qA": 46331505,
+        "sum_tA": 34925,
+        "q_min": 13,
+        "q_max": 33165,
+        "t_min": 1,
+        "t_max": 25
+      }
+    },
+    {
+      "metadata": {
+        "method": "Multiplexing",
+        "revision": "d5-fixed-precision-replication-20261224",
+        "sample_origin": "new-independent-fixed-N",
+        "d": 5,
+        "D": 31,
+        "p": 0.004,
+        "N": 28,
+        "pooled_with_prior": false,
+        "ic": 747163,
+        "escape": 3619,
+        "memory": 3619
+      },
+      "statistics": {
+        "n": 24094720,
+        "k": 814,
+        "errors": 24,
+        "sum_q": 133678947750,
+        "sum_t": 186438178,
+        "sum_q2": 811033845324804,
+        "sum_t2": 1488361780,
+        "sum_qA": 33601707,
+        "sum_tA": 21164,
+        "q_min": 364,
+        "q_max": 41367,
+        "t_min": 1,
+        "t_max": 26
+      }
+    }
+  ]
+}

@@ -20,6 +20,8 @@ Our original design places one IC site at each corner. The four sites run IC in 
 
 The current representative layouts place IC sites at corners, edges, and in the interior. Each selected site has a validated same-state, same-position Escape branch.
 
+Here, **d** is the local IC distance, **D** is the final escaped-patch distance parameter, and **N** is the number of multiplexed IC sites. The table gives N for each evaluated layout.
+
 ![Placement principles and the ten verified layouts](code/docs/figures/geometry.png)
 
 | Local IC distance | D = 15 | D = 19 | D = 23 | D = 27 | D = 31 |
@@ -29,11 +31,27 @@ The current representative layouts place IC sites at corners, edges, and in the 
 
 These are completed representative layouts, not maximum capacities or a theorem for arbitrary D. The d5, D15 layout includes a separately added central site. Corner protrusions belong to the original permitted geometry.
 
-## Reproduce the revised paper
+## Experiments
 
-The December 30 release separates executable experiments, compact scientific inputs, and the final figure renderers. Historical search attempts and discarded figure versions remain in Git history; they are not needed in the current checkout. The original introduction and four-corner illustration above are preserved.
+This repository compares Gidney's single-site MSC protocol with in-patch multiplexing in two experiment families.
 
-Use **Python 3.12 on Linux**. A shallow clone downloads the cleaned current tree without the large historical research archive.
+| Experiment | Parameters | Quantities evaluated |
+| --- | --- | --- |
+| Four-corner multiplexing | d = 3, 5; D = 15; p = 0.05%, 0.1%, 0.2% | Logical error rate, attempts per accepted state, and correct/error output fractions per attempt |
+| Full-layout multiplexing | d = 3, 5; D = 15, 19, 23, 27, 31; p = 0.1%, 0.2%, 0.3%, 0.4% | Mean qubit-rounds per accepted state and mean completion rounds |
+
+The four-corner experiments study acceptance and logical errors as the decoder's confidence threshold changes. Logical error rate is the fraction of accepted outputs with an error. The correct and erroneous accepted-output fractions instead use all attempts as their denominator. The full-layout experiments study how the resource and completion-time trade-off depends on the layout and physical error rate p.
+
+Full-layout accounting includes failed attempts, IC, same-position Escape, and ten subsequent memory cycles. A state is accepted only after the required checks and the final 20 dB gap threshold. Mean qubit-rounds and mean completion rounds are each calculated by dividing the accumulated cost or rounds by the number of accepted states.
+
+- **Cost factor:** multiplexing / single-site mean qubit-rounds per accepted state.
+- **Completion speedup:** single-site / multiplexing mean completion rounds.
+
+For example, a cost factor of 3 and a speedup of 5 mean that multiplexing uses three times the qubit-rounds and one fifth of the completion rounds. Completion speedup measures circuit rounds, not simulation wall-clock time.
+
+## Installation
+
+Use **Python 3.12 on Linux**.
 
 ```bash
 git clone --depth 1 https://github.com/QCL-PKNU/MSC-In-Patch-Multiplexing.git
@@ -44,25 +62,29 @@ code/.venv/bin/python -m pip install --no-deps -e .
 ./collab.sh check publication
 ```
 
-The check command runs Python tests only; it does not call an AI service. It checks frozen circuits, decoder inputs, scientific accounting, checkpoint recovery, and final figure generation. Small validation samples are independent of the published data. See the [release validation record](publication/VALIDATION.md) for the tested environment and scope.
+The validation command checks circuits, decoder inputs, statistical accounting, checkpoint recovery, and figure generation. See the [validation record](publication/VALIDATION.md) for the tested environment and scope.
 
-Regenerate the final figures and the full-layout cost/completion statistics:
+## Analyze results and generate figures
+
+The repository includes measured aggregates and exact sufficient statistics. These commands analyze the stored results and generate figures without collecting new samples:
 
 ```bash
 code/.venv/bin/python -m msc_multiplexing plot --figure all --output results/figures
 code/.venv/bin/python -m msc_multiplexing experiment analyze --out results/statistics
 ```
 
-| Output | Experiment represented |
+| Analysis | Output directory under `results/figures/` |
 | --- | --- |
-| Figure 7 | LER versus attempts, four corners, D=15, p=0.05%, 0.1%, 0.2% |
-| Figure 11 | Accepted errors and outputs per attempt for the same four-corner data |
-| Figure 12 | Placement principles and the 253 verified sites |
-| Figure 13 | Qubit-rounds cost versus completion speedup, all ten full layouts, p=0.1%–0.4% |
+| Logical error rate versus attempts for the four-corner protocols (Figure 7) | `figure7/` |
+| Correct and erroneous accepted outputs per attempt (Figure 11) | `figure11/` |
+| Placement principles and the 253 verified sites (Figure 12) | `geometry/` |
+| Qubit-rounds cost versus completion speedup for all ten full layouts (Figure 13) | `tradeoff/` |
 
-The compact measured aggregates reproduce the paper's results without repeating billions of samples. Figure 13's cropped publication PDF is `results/figures/tradeoff/Figure13_tight.pdf`. Extrapolated curves in Figures 7 and 11 are explicitly separated from measurements.
+The cost/speedup plot is available as `results/figures/tradeoff/Figure13_tight.pdf`. Extrapolated curves in Figures 7 and 11 are stored separately from measurements and are used only for display.
 
-Run a small new full-layout comparison, with an immutable plan and resumable checkpoints:
+## Run new experiments
+
+Run a small full-layout comparison using both single-site MSC and multiplexing, with a fixed sample plan and resumable checkpoints:
 
 ```bash
 code/.venv/bin/python -m msc_multiplexing experiment run \
@@ -71,11 +93,13 @@ code/.venv/bin/python -m msc_multiplexing experiment status --out results/smoke
 code/.venv/bin/python -m msc_multiplexing experiment run --resume --out results/smoke
 ```
 
-The [reproduction guide](publication/REPRODUCING.md) covers four-corner resampling, full fixed-N runs, stopping/restarting, output files, and the scope of the validation. Large runs are explicit opt-ins and may take substantial time; smoke samples do not have the precision of the paper.
+Here, `--shots 256` specifies 256 attempts per method. New samples are independent of the stored results and are never pooled into them. A small run verifies execution but can have few or no accepted states and does not provide the precision of the full experiments.
+
+The [experiment and reproduction guide](publication/REPRODUCING.md) covers four-corner sampling, larger fixed-N runs, stopping/restarting, and output files. The full sample plans require substantial computing time and must be requested explicitly.
 
 ## Scientific scope
 
-The published comparisons retain the verified Clifford/Y proxy, original physical-noise and decoder policies, and ideal zero-duration loser resets. Full-layout costs include failed attempts, IC, same-position Escape, and ten subsequent memory cycles, with the final gap threshold of 20 dB. Completion speedup is a ratio of mean completion rounds; it is not a wall-clock software benchmark.
+The simulations use the verified Clifford/Y proxy, original physical-noise and decoder policies, and ideal zero-duration loser resets.
 
 The frozen full-layout inputs contain the selected optimized circuits and decoder policies. Reproduction executes those circuits; it does not repeat the historical optimization search or claim optimality. Actual T-state fidelity and full physical circuit distance D are not certified by these checks. Pointwise 95% intervals are retained without clipping. The S=C line compares two factors; it is not a universal economic break-even criterion.
 
@@ -85,8 +109,8 @@ The frozen full-layout inputs contain the selected optimized circuits and decode
 - `code/src/cultiv/`, `code/src/gen/`, `code/src/latte/`: required circuit/decoder implementation and its dependencies.
 - `reproduction/circuits/`: compressed selected circuit inputs and manifests.
 - `reproduction/experiments/`: fixed sample plans and exact sufficient statistics.
-- `reproduction/figures/`: one renderer and compact inputs for each final figure.
-- `tests/`: runnable release regression tests, separated from historical research trials.
+- `reproduction/figures/`: figure renderers and their compact inputs.
+- `tests/`: circuit, sampler, statistics, checkpoint, and figure validation.
 - `results/`: local generated outputs, excluded from Git.
 
-The original cultivation code's [license](code/LICENSE) is preserved. [Release notes](publication/RELEASE_NOTES.md) describe the changes from the previous public snapshot.
+The original cultivation code's [license](code/LICENSE) is preserved.

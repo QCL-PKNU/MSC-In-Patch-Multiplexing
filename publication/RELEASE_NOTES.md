@@ -1,4 +1,12 @@
-# Reproducible paper release — December 30, 2026
+# Release notes
+
+## January 2, 2027 — approved Figure 12
+
+The geometry renderer and README preview now use the final style approved on December 30: fainter gray allocation dots, black panel titles and legend labels, and a 7.5 pt legend. The three principles, ten layouts, 253 sites, coordinates, and scientific inputs are unchanged. The output name remains `Figure12` for the existing plotting command.
+
+The experiment implementation, selected circuits, decoder policies, fixed sample plans, and stored results were checked against the current research sources. No scientific update was missing from the December 30 release. Earlier draft figures and manuscript-review files remain outside the reproducibility checkout.
+
+## December 30, 2026 — reproducible experiments
 
 The current checkout now contains the code and inputs needed for the revised paper. The original English introduction, four-corner illustration and attribution, license, and Git history are retained.
 

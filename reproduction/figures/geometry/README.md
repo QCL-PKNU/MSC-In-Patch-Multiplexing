@@ -1,6 +1,10 @@
 # Figure 12: geometry principles and verified layouts
 
-Final user-approved geometry: short filled arrow, aligned N labels, lower centered legend.
+Final style approved on December 30, 2026: manuscript-matched colors, faint gray
+allocation dots (#d3d3d3), black panel titles and legend, and a 7.5 pt legend.
+The short filled arrow, aligned N labels, and lower centered legend are retained.
+This is a presentation-only update; coordinates, checks, layouts, and all five frozen
+scientific inputs are unchanged from the preceding geometry version.
 The ten layouts contain 253 verified sites: d3 N=12/20/24/48/72, d5 N=5/8/16/20/28
 for D=15/19/23/27/31. Panel (d) uses one physical scale. The d5,D15 central singleton
 is added separately to four corners; it is an exception to four-site rotation groups.
@@ -20,4 +24,6 @@ Dependencies: NumPy and Matplotlib. Frozen coordinates/check supports replace li
 The renderer rechecks displayed commutation, three distances, rigid rotations and common scale.
 verified_sites.csv/coverage.csv preserve the saved site-level validation record.
 JSON whitespace was compacted without changing values; manifest.json pins these exact inputs.
-The release verification reproduced the accepted Figure12 PNG byte for byte.
+The manifest pins the approved full-resolution PNG and preview hashes. The renderer
+retains the established Figure12 output filenames; its only adaptation from the
+approved renderer is this filename stem. The README illustration uses the approved preview.

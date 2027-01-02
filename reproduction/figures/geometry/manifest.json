@@ -1,7 +1,8 @@
 {
-  "source_revision": "ic_geometry_short_arrow_20261229",
+  "source_revision": "figure12_manuscript_style_20261230/final",
   "reference_outputs_sha256": {
-    "Figure12.png": "02759a8816353aa45182878fa11d958142389f8a46876adaca6080ec13674e57"
+    "Figure12.png": "bc511ad85ea2c636800e68d5f292c86ccdc8d6d97dc50be1e854801396d84fbf",
+    "Figure12_preview.png": "cd587acdca9032f9866abe7045d88e0703d1c12c3d4abde48ad9512c504771bf"
   },
   "inputs_sha256": {
     "layout_geometry.json": "6e2b10e46dc0e36f1ab08db2b87d5902b3b01ea50b2d749e324367862ea4e446",
@@ -10,5 +11,15 @@
     "verified_sites.csv": "cde96c3c492f1eeebb31231ac85f36f6e991521b0cf46c9a987ff60681bafb5c",
     "coverage.csv": "b86b0bb13a7c04e8df59116b7362a01db6850c63aebd07d2f833a98dcc5c96b6"
   },
-  "new_samples": 0
+  "new_samples": 0,
+  "previous_geometry_revision": "ic_geometry_short_arrow_20261229",
+  "approval_date": "2026-12-30",
+  "approved_style": {
+    "background_allocation_dot_color": "#d3d3d3",
+    "legend_font_pt": 7.5,
+    "panel_title_and_legend_color": "#000000",
+    "geometry_and_scientific_inputs_unchanged": true
+  },
+  "approved_renderer_sha256": "9aea6c86856fe1d5ae7e5340644a4db53a0b669e2b4023f9033a05aad1ec0c65",
+  "renderer_adaptation": "Output filename STEM only: Figure12_final to Figure12."
 }
